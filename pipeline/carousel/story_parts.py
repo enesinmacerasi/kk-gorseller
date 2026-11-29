@@ -12,7 +12,7 @@ def save_png(L, name):
     L = L.resize((L.width // S2, L.height // S2), Image.LANCZOS); L.save(os.path.join(out, name)); return L
 
 def logo_piece():
-    h = 150 * S2; w = int(LN.width * h / LN.height); pad = 40 * S2
+    h = 120 * S2; w = int(LN.width * h / LN.height); pad = 36 * S2
     L = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     d.rounded_rectangle((0, 0, L.width - 1, L.height - 1), 50 * S2, fill=BG + (255,))
     n, r = LN.resize((w, h), Image.LANCZOS), LR.resize((w, h), Image.LANCZOS)
@@ -55,22 +55,22 @@ small = {k: save_png(v, k) for k, v in pieces.items()}
 
 # all-in-one transparent overlay (1080x1920): pieces placed around an empty 4:5 centre
 A = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
-lg = small["logo.png"]; A.alpha_composite(lg, (40, 60))
-tg = small["yeni-gonderi.png"]; A.alpha_composite(tg, (1080 - 40 - tg.width, 60 + (lg.height - tg.height) // 2))
-bd = small["indirim.png"]; A.alpha_composite(bd, ((1080 - bd.width) // 2, 1355))
-lk = small["linke-dokun.png"]; A.alpha_composite(lk, ((1080 - lk.width) // 2, 1540))
+lg = small["logo.png"]; A.alpha_composite(lg, (40, 50))
+tg = small["yeni-gonderi.png"]; A.alpha_composite(tg, (1080 - 40 - tg.width, 50 + (lg.height - tg.height) // 2))
+bd = small["indirim.png"]; A.alpha_composite(bd, ((1080 - bd.width) // 2, 1175))
+lk = small["linke-dokun.png"]; A.alpha_composite(lk, ((1080 - lk.width) // 2, 1370))
 A.save(os.path.join(out, "hepsi-bir-arada.png"))
 
 # preview: black IG background + placeholder post + overlay
 pv = Image.new("RGBA", (1080, 1920), BG + (255,)); d = ImageDraw.Draw(pv)
-d.rounded_rectangle((140, 330, 940, 1330), 24, fill=(70, 66, 62))
+d.rounded_rectangle((188, 275, 892, 1155), 24, fill=(70, 66, 62))
 f = ImageFont.truetype(BEBAS, 60); t = "GÖNDERİ BURADA"
-d.text(((1080 - d.textlength(t, font=f)) / 2, 800), t, font=f, fill=(150, 145, 140))
+d.text(((1080 - d.textlength(t, font=f)) / 2, 670), t, font=f, fill=(150, 145, 140))
 pv.alpha_composite(A)
 d = ImageDraw.Draw(pv)
-d.rounded_rectangle((250, 1730, 830, 1830), 50, fill=(255, 255, 255))
+d.rounded_rectangle((250, 1555, 830, 1655), 50, fill=(255, 255, 255))
 fl = ImageFont.truetype(FIRA, 34); tl = "🔗 SHOPIER.COM/KONUSANKOKTEYLLER"
 tl = "shopier.com/konusankokteyller"
-d.text(((1080 - d.textlength(tl, font=fl)) / 2, 1758), tl, font=fl, fill=(40, 90, 200))
+d.text(((1080 - d.textlength(tl, font=fl)) / 2, 1583), tl, font=fl, fill=(40, 90, 200))
 pv.convert("RGB").save(os.path.join(out, "onizleme.jpg"), quality=92)
 print("ok")
