@@ -24,9 +24,9 @@ def recipe(n, w, h):
     d.text((70 * S, y + 92 * S), "çırp. Kokusu açılır, yaprak acılaşmaz.", font=F(BRUSH, 40), fill=DARK_T)
     y += 160 * S
     fsd = F(BEBAS, 58)
-    tw = d.textlength("SIRLARIN DEVAMI", font=fsd)
+    tw = d.textlength("ÖLÇÜLER VE SIRLARIN DEVAMI", font=fsd)
     tx = w - 70 * S - 110 * S - tw
-    d.text((tx, y + 30 * S), "SIRLARIN DEVAMI", font=fsd, fill=ORG)
+    d.text((tx, y + 30 * S), "ÖLÇÜLER VE SIRLARIN DEVAMI", font=fsd, fill=ORG)
     ay = y + 62 * S; ax0 = w - 70 * S - 95 * S; ax1 = w - 75 * S
     wobble(d, [(ax0, ay), (ax1, ay)], ORG, 5 * S, jitter=2, passes=2)
     wobble(d, [(ax1 - 26 * S, ay - 20 * S), (ax1, ay), (ax1 - 26 * S, ay + 20 * S)], ORG, 5 * S, jitter=2, passes=2)

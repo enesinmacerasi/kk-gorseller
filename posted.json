@@ -59,7 +59,7 @@
     {
       "cocktail": "Mai Tai",
       "palette": "bordo",
-      "folder": "mai-tai/v1",
+      "folder": "mai-tai/v2",
       "slot": "2026-11-29 17:30",
       "script": "pipeline/carousel/mt.py (kk3.py)",
       "series_no": 7,
@@ -69,7 +69,7 @@
     {
       "cocktail": "Espresso Martini",
       "palette": "komur",
-      "folder": "espresso-martini/v1",
+      "folder": "espresso-martini/v2",
       "slot": "2026-11-29 20:30",
       "script": "pipeline/carousel/em.py (kk3.py)",
       "series_no": 8,
@@ -79,7 +79,7 @@
     {
       "cocktail": "French 75",
       "palette": "bordo",
-      "folder": "french-75/v1",
+      "folder": "french-75/v2",
       "slot": "2026-11-30 12:30",
       "script": "pipeline/carousel/f75.py (kk3.py)",
       "series_no": 9,
@@ -115,6 +115,6 @@
       "q": "Yılbaşına doğru 'yılbaşı sofrası' temalı bi mini seri (şampanyalı/köpüklü kokteyller) yapalım mı, yoksa klasik sırayla mı devam edelim?"
     }
   ],
-  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat).",
+  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım).",
   "next_series_no": 10
 }
