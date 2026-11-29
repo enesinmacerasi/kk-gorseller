@@ -58,11 +58,8 @@ def story(cover_path, pal, out):
     f1 = F(BEBAS, 76); f2 = F(BEBAS, 46)
     t1 = "E-KİTAPLAR %20 İNDİRİMDE"
     d.text(((SW - d.textlength(t1, font=f1)) / 2, by + 28 * S), t1, font=f1, fill=(34, 24, 20))
-    a, b = "LANSMANA ÖZEL · ", "YILBAŞINA KADAR"
-    wa, wb = d.textlength(a, font=f2), d.textlength(b, font=f2)
-    x0 = (SW - wa - wb) / 2
-    d.text((x0, by + 120 * S), a, font=f2, fill=(34, 24, 20))
-    d.text((x0 + wa, by + 120 * S), b, font=f2, fill=(178, 22, 32))
+    a = "LANSMANA ÖZEL"
+    d.text(((SW - d.textlength(a, font=f2)) / 2, by + 120 * S), a, font=f2, fill=(34, 24, 20))
     # link sticker spot
     ly = 1600 * S
     d.rounded_rectangle((270 * S, ly, SW - 270 * S, ly + 120 * S), 60 * S, outline=P["text"], width=4 * S)

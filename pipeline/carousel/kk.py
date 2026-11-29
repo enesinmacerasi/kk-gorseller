@@ -221,7 +221,7 @@ def render(pal, prefix):
     sd.ellipse((c - R, c - R, c + R, c + R), fill=P["emph_text"])
     sd.ellipse((c - R + 12 * S, c - R + 12 * S, c + R - 12 * S, c + R - 12 * S), outline=(34, 24, 20), width=4 * S)
     RED = (178, 22, 32)
-    for txt, fs, yy, col in (("LANSMANA ÖZEL", 34, -112, (34, 24, 20)), ("%20", 120, -78, (34, 24, 20)), ("İNDİRİM", 42, 40, (34, 24, 20)), ("YILBAŞINA KADAR", 34, 84, RED)):
+    for txt, fs, yy, col in (("LANSMANA ÖZEL", 36, -96, (34, 24, 20)), ("%20", 130, -60, (34, 24, 20)), ("İNDİRİM", 46, 66, (34, 24, 20))):
         f_ = F(BEBAS, fs)
         # fit inside the inner ring: chord width at the line's farthest edge, with margin
         top, bot = yy * S, yy * S + f_.size * 0.85
