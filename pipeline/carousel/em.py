@@ -50,7 +50,7 @@ pages = [
     (4, "PARÇA 3/3 · KAHVE LİKÖRÜ", ["ÜÇÜNCÜ PARÇAM:", "KAHVE LİKÖRÜ."], art_bottle((60, 34, 20), glass=(120, 80, 50), label="LİKÖR", cap=(214, 168, 112), round_=True, h=560), (540, 715), 6, (690, 715), LIMEC,
      [("İlk hâlimde yoktu, sonradan katıldı.", 0), ("Tatlılığım ve derinliğim artık ondan.", 1)]),
     (5, None, ["80'LER,", "LONDRA."], art_alarm(), (540, 715), -6, (700, 715), CORAL,
-     [("Rivayete göre Soho'da bi manken, barmen Dick Bradsell'den onu uyandıracak bi içki istedi.", 0), ("Bradsell votkayı espressoyla çalkaladı.", 1)]),
+     [("Rivayete göre Soho'da bi manken, barmen Dick Bradsell'den onu hem ayıltacak hem bayıltacak bi içki istedi.", 0), ("Bradsell votkayı espressoyla çalkaladı.", 1)]),
     (6, None, ["BENİM İLK İSMİM:", "VODKA ESPRESSO."], art_vglass(COF, FOAM), (540, 715), -3, (690, 715), CREAMD,
      [("90'larda V biçimli kadehte gelen her votkalı içkiye Martini dendi.", 0), ("Benim adım da öyle değişti.", 1)]),
 ]
