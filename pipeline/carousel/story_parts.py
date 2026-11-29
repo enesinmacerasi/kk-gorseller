@@ -39,22 +39,26 @@ def band_piece():
     return L
 
 def link_piece():
-    f = ImageFont.truetype(BEBAS, 64 * S2); t = "LİNK BURADA"
+    # label + arrow pointing DOWN to the empty spot where Enes puts the link sticker (sticker goes under it, nothing gets covered)
+    f = ImageFont.truetype(BEBAS, 66 * S2); t = "LİNKE DOKUN"
     d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1))); tw = d0.textlength(t, font=f)
-    W_ = int(tw + 100 * S2); L = Image.new("RGBA", (W_, 150 * S2), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
-    d.rounded_rectangle((0, 0, W_ - 1, L.height - 1), 75 * S2, fill=BG + (255,), outline=CREAM + (255,), width=5 * S2)
-    d.text((50 * S2, 34 * S2), t, font=f, fill=CREAM)
+    W_ = int(tw + 60 * S2); H2 = 175 * S2
+    L = Image.new("RGBA", (W_, H2), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.text(((W_ - tw) / 2, 0), t, font=f, fill=CREAM)
+    cx = W_ / 2
+    d.line((cx, 88 * S2, cx, 140 * S2), fill=LIME + (255,), width=10 * S2)
+    d.polygon([(cx - 34 * S2, 130 * S2), (cx + 34 * S2, 130 * S2), (cx, 172 * S2)], fill=LIME + (255,))
     return L
 
-pieces = {"logo.png": logo_piece(), "yeni-gonderi.png": tag_piece(), "indirim.png": band_piece(), "link-burada.png": link_piece()}
+pieces = {"logo.png": logo_piece(), "yeni-gonderi.png": tag_piece(), "indirim.png": band_piece(), "linke-dokun.png": link_piece()}
 small = {k: save_png(v, k) for k, v in pieces.items()}
 
 # all-in-one transparent overlay (1080x1920): pieces placed around an empty 4:5 centre
 A = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
 lg = small["logo.png"]; A.alpha_composite(lg, (40, 60))
 tg = small["yeni-gonderi.png"]; A.alpha_composite(tg, (1080 - 40 - tg.width, 60 + (lg.height - tg.height) // 2))
-bd = small["indirim.png"]; A.alpha_composite(bd, ((1080 - bd.width) // 2, 1420))
-lk = small["link-burada.png"]; A.alpha_composite(lk, ((1080 - lk.width) // 2, 1680))
+bd = small["indirim.png"]; A.alpha_composite(bd, ((1080 - bd.width) // 2, 1355))
+lk = small["linke-dokun.png"]; A.alpha_composite(lk, ((1080 - lk.width) // 2, 1540))
 A.save(os.path.join(out, "hepsi-bir-arada.png"))
 
 # preview: black IG background + placeholder post + overlay
@@ -63,5 +67,10 @@ d.rounded_rectangle((140, 330, 940, 1330), 24, fill=(70, 66, 62))
 f = ImageFont.truetype(BEBAS, 60); t = "GÖNDERİ BURADA"
 d.text(((1080 - d.textlength(t, font=f)) / 2, 800), t, font=f, fill=(150, 145, 140))
 pv.alpha_composite(A)
+d = ImageDraw.Draw(pv)
+d.rounded_rectangle((250, 1730, 830, 1830), 50, fill=(255, 255, 255))
+fl = ImageFont.truetype(FIRA, 34); tl = "🔗 SHOPIER.COM/KONUSANKOKTEYLLER"
+tl = "shopier.com/konusankokteyller"
+d.text(((1080 - d.textlength(tl, font=fl)) / 2, 1758), tl, font=fl, fill=(40, 90, 200))
 pv.convert("RGB").save(os.path.join(out, "onizleme.jpg"), quality=92)
 print("ok")
