@@ -214,18 +214,25 @@ def render(pal, prefix):
         img.alpha_composite(bk, (bx, by))
 
     # launch discount sticker
-    R = 150 * S
+    R = 172 * S
     st = Image.new("RGBA", (2 * R + 20 * S, 2 * R + 20 * S), (0, 0, 0, 0))
     sd = ImageDraw.Draw(st)
     c = st.width / 2
     sd.ellipse((c - R, c - R, c + R, c + R), fill=P["emph_text"])
     sd.ellipse((c - R + 12 * S, c - R + 12 * S, c + R - 12 * S, c + R - 12 * S), outline=(34, 24, 20), width=4 * S)
-    for txt, fs, yy in (("LANSMANA ÖZEL", 30, -104), ("%20", 112, -70), ("İNDİRİM", 40, 40), ("YILBAŞINA KADAR", 29, 86)):
+    RED = (178, 22, 32)
+    for txt, fs, yy, col in (("LANSMANA ÖZEL", 34, -112, (34, 24, 20)), ("%20", 120, -78, (34, 24, 20)), ("İNDİRİM", 42, 40, (34, 24, 20)), ("YILBAŞINA KADAR", 34, 84, RED)):
         f_ = F(BEBAS, fs)
+        # fit inside the inner ring: chord width at the line's farthest edge, with margin
+        top, bot = yy * S, yy * S + f_.size * 0.85
+        far = max(abs(top), abs(bot))
+        chord = 2 * ((R - 30 * S) ** 2 - far ** 2) ** 0.5
+        while sd.textlength(txt, font=f_) > chord * 0.92 and fs > 14:
+            fs -= 1; f_ = F(BEBAS, fs); bot = yy * S + f_.size * 0.85; far = max(abs(top), abs(bot)); chord = 2 * ((R - 30 * S) ** 2 - far ** 2) ** 0.5
         tw = sd.textlength(txt, font=f_)
-        sd.text((c - tw / 2, c + yy * S), txt, font=f_, fill=(34, 24, 20))
+        sd.text((c - tw / 2, c + yy * S), txt, font=f_, fill=col)
     st = st.rotate(12, expand=True, resample=Image.BICUBIC)
-    img.alpha_composite(st, (int(W - st.width - 22 * S), int(790 * S)))
+    img.alpha_composite(st, (int(W - st.width - 16 * S), int(760 * S)))
     body(img, P, [("Ölçüler, yapılış, bar sırları ve evde kokteyl rehberi:", 0), ("shopier.com/konusankokteyller", 1)], 1150 * S, 48)
     save(img, f"{prefix}_08.jpg")
 
