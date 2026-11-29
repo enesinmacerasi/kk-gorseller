@@ -361,3 +361,45 @@ def art_cannon():
     for (x, y, r) in [(880, 110, 40), (850, 60, 30), (905, 40, 22)]:
         d.ellipse(((x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S), fill=(236, 228, 214))
     return L
+
+
+def art_model80s():
+    """generic flat 80s fashion model (invented figure): big hair, shoulder pads, sleepy eyes, raising a coffee cocktail"""
+    L = Image.new("RGBA", (800 * S, 860 * S), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    HAIR = (70, 40, 30); HAIR_L = (110, 66, 46); SKIN = (232, 186, 150); SKIN_D = (206, 156, 122)
+    JACKET = (40, 120, 140); JACKET_L = (70, 156, 176); LIP = (190, 40, 60)
+    cx = 330 * S
+    # big 80s hair (behind)
+    for (x, y, r) in [(-150, 250, 150), (150, 250, 150), (-110, 140, 140), (110, 140, 140), (0, 110, 160), (-170, 380, 120), (170, 380, 120)]:
+        d.ellipse((cx + (x - r) * S, (y - r) * S, cx + (x + r) * S, (y + r) * S), fill=HAIR)
+    for (x, y, r) in [(-60, 90, 70), (80, 120, 60), (-150, 230, 60)]:
+        d.ellipse((cx + (x - r) * S, (y - r) * S, cx + (x + r) * S, (y + r) * S), fill=HAIR_L)
+    # neck + shoulder-padded jacket
+    d.rectangle((cx - 45 * S, 380 * S, cx + 45 * S, 520 * S), fill=SKIN_D)
+    d.polygon([(cx - 300 * S, 560 * S), (cx - 60 * S, 490 * S), (cx, 600 * S), (cx + 60 * S, 490 * S), (cx + 300 * S, 560 * S),
+               (cx + 260 * S, 860 * S), (cx - 260 * S, 860 * S)], fill=JACKET)
+    d.polygon([(cx - 300 * S, 560 * S), (cx - 170 * S, 520 * S), (cx - 150 * S, 600 * S), (cx - 290 * S, 640 * S)], fill=JACKET_L)  # pad
+    d.polygon([(cx + 300 * S, 560 * S), (cx + 170 * S, 520 * S), (cx + 150 * S, 600 * S), (cx + 290 * S, 640 * S)], fill=JACKET_L)
+    d.polygon([(cx - 60 * S, 490 * S), (cx, 600 * S), (cx + 60 * S, 490 * S)], fill=SKIN_D)
+    # face
+    d.ellipse((cx - 115 * S, 170 * S, cx + 115 * S, 440 * S), fill=SKIN)
+    # fringe
+    d.chord((cx - 125 * S, 130 * S, cx + 125 * S, 300 * S), 180, 360, fill=HAIR)
+    # sleepy half-closed eyes + lashes
+    for ex in (-50, 50):
+        d.chord((cx + (ex - 32) * S, 280 * S, cx + (ex + 32) * S, 318 * S), 0, 180, fill=(60, 36, 30))
+        d.line((cx + (ex - 34) * S, 299 * S, cx + (ex + 34) * S, 299 * S), fill=(40, 24, 20), width=6 * S)
+        d.arc((cx + (ex - 40) * S, 250 * S, cx + (ex + 40) * S, 300 * S), 200, 340, fill=(150, 90, 150), width=10 * S)  # 80s eyeshadow
+    # blush + lips + earrings
+    for ex in (-70, 70):
+        d.ellipse((cx + (ex - 26) * S, 335 * S, cx + (ex + 26) * S, 362 * S), fill=(236, 150, 140))
+    d.ellipse((cx - 28 * S, 375 * S, cx + 28 * S, 400 * S), fill=LIP)
+    for ex in (-118, 118):
+        d.ellipse((cx + (ex - 20) * S, 340 * S, cx + (ex + 20) * S, 380 * S), fill=(240, 200, 80))
+    # raised hand holding a V-glass of coffee cocktail
+    hx, hy = cx + 330 * S, 400 * S
+    d.polygon([(cx + 230 * S, 620 * S), (cx + 290 * S, 600 * S), (hx + 20 * S, hy + 40 * S), (hx - 30 * S, hy + 50 * S)], fill=JACKET)
+    d.ellipse((hx - 40 * S, hy - 10 * S, hx + 30 * S, hy + 60 * S), fill=SKIN)
+    g = art_vglass((70, 40, 24), (214, 168, 112), k=.42)
+    L.alpha_composite(g, (int(hx - g.width / 2), int(hy - g.height * .78)))
+    return L

@@ -69,7 +69,7 @@
     {
       "cocktail": "Espresso Martini",
       "palette": "komur",
-      "folder": "espresso-martini/v3",
+      "folder": "espresso-martini/v4",
       "slot": "2026-11-29 20:30",
       "script": "pipeline/carousel/em.py (kk3.py)",
       "series_no": 8,
