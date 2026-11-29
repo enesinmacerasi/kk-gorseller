@@ -33,9 +33,8 @@ def band_piece():
     f1 = ImageFont.truetype(BEBAS, 76 * S2); f2 = ImageFont.truetype(BEBAS, 46 * S2)
     t1 = "E-KİTAPLAR %20 İNDİRİMDE"
     d.text(((W_ - d.textlength(t1, font=f1)) / 2, 28 * S2), t1, font=f1, fill=INK_)
-    a, b = "LANSMANA ÖZEL · ", "YILBAŞINA KADAR"
-    wa, wb = d.textlength(a, font=f2), d.textlength(b, font=f2); x0 = (W_ - wa - wb) / 2
-    d.text((x0, 120 * S2), a, font=f2, fill=INK_); d.text((x0 + wa, 120 * S2), b, font=f2, fill=RED_)
+    a = "LANSMANA ÖZEL"
+    d.text(((W_ - d.textlength(a, font=f2)) / 2, 120 * S2), a, font=f2, fill=INK_)
     return L
 
 def link_piece():
