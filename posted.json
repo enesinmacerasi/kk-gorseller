@@ -63,7 +63,8 @@
       "slot": "2026-11-29 17:30",
       "script": "pipeline/carousel/mt.py (kk3.py)",
       "series_no": 7,
-      "hook": "Havaili sanılırım, Kaliforniya'da doğdum."
+      "hook": "Havaili sanılırım, Kaliforniya'da doğdum.",
+      "buffer_id": "6b0bd37f64285fb337707c02"
     },
     {
       "cocktail": "Espresso Martini",
@@ -72,7 +73,8 @@
       "slot": "2026-11-29 20:30",
       "script": "pipeline/carousel/em.py (kk3.py)",
       "series_no": 8,
-      "hook": "Adımda Martini var, içimde yok."
+      "hook": "Adımda Martini var, içimde yok.",
+      "buffer_id": "6b0bd3801a50ad4050a15193"
     },
     {
       "cocktail": "French 75",
@@ -81,7 +83,8 @@
       "slot": "2026-11-30 12:30",
       "script": "pipeline/carousel/f75.py (kk3.py)",
       "series_no": 9,
-      "hook": "Şampanyalıyım ama adım bir savaş topu."
+      "hook": "Şampanyalıyım ama adım bir savaş topu.",
+      "buffer_id": "6b0bd3806deb6443511484f2"
     }
   ],
   "next_palette": "komur",
