@@ -93,7 +93,8 @@
       "slot": "2026-11-30 17:30",
       "script": "pipeline/carousel/as_.py (kk4.py)",
       "series_no": 10,
-      "hook": "İtalyan'ım ama adım Almanca."
+      "hook": "İtalyan'ım ama adım Almanca.",
+      "buffer_id": "6b0d24b429c771e7201b16f2"
     },
     {
       "cocktail": "Manhattan",
@@ -102,7 +103,8 @@
       "slot": "2026-11-30 20:30",
       "script": "pipeline/carousel/mn.py (kk4.py)",
       "series_no": 11,
-      "hook": "Mucidim sanılan kadın o gece İngiltere'deydi."
+      "hook": "Mucidim sanılan kadın o gece İngiltere'deydi.",
+      "buffer_id": "6b0d24b5fdca5b489443949e"
     },
     {
       "cocktail": "Tom Collins",
@@ -111,7 +113,8 @@
       "slot": "2026-12-01 12:30",
       "script": "pipeline/carousel/tc.py (kk4.py)",
       "series_no": 12,
-      "hook": "Var olmayan bir adamın adını taşıyorum."
+      "hook": "Var olmayan bir adamın adını taşıyorum.",
+      "buffer_id": "6b0d24b5f3fb620256aaba61"
     }
   ],
   "next_palette": "bordo",
