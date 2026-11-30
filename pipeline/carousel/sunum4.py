@@ -47,8 +47,29 @@ def foot(img, P, txt):
     d.polygon([(ax + aw + 4 * S, ay), (ax + aw - 14 * S, ay - 12 * S), (ax + aw - 14 * S, ay + 12 * S)], fill=P["num"])
 
 
-def spread(img, a, b, y, w=930):
-    pw = w // 2 * S; A_ = Image.open(a).convert("RGB"); B_ = Image.open(b).convert("RGB")
+def veil(im, boxes, dark=False):
+    im = im.convert("RGB"); W0, H0 = im.size; d = ImageDraw.Draw(im)
+    for (x0, y0, x1, y1) in boxes:
+        bx = (int(x0 * W0), int(y0 * H0), int(x1 * W0), int(y1 * H0))
+        reg = im.crop(bx).filter(ImageFilter.GaussianBlur(max(6, W0 // 110)))
+        im.paste(reg, bx[:2])
+        # lock pill
+        f = ImageFont.truetype(BEBAS, max(18, W0 // 26)); t = "DEVAMI KİTAPTA"
+        tw = d.textlength(t, font=f); ph = f.size * 1.5; lw = f.size * 0.9
+        cx, cy = (bx[0] + bx[2]) / 2, (bx[1] + bx[3]) / 2
+        pw_ = tw + lw + f.size * 1.6
+        x = cx - pw_ / 2
+        d.rounded_rectangle((x, cy - ph / 2, x + pw_, cy + ph / 2), ph / 2, fill=(34, 24, 20))
+        # padlock
+        lx = x + f.size * 0.7; ly = cy - lw * 0.15
+        d.arc((lx + lw * 0.18, ly - lw * 0.55, lx + lw * 0.82, ly + lw * 0.15), 180, 360, fill=(246, 234, 214), width=max(2, int(lw / 7)))
+        d.rounded_rectangle((lx, ly - lw * 0.1, lx + lw, ly + lw * 0.6), lw * 0.12, fill=(246, 234, 214))
+        d.text((lx + lw + f.size * 0.4, cy - f.size * 0.55), t, font=f, fill=(246, 234, 214))
+    return im
+
+
+def spread(img, a, b, y, w=930, va=(), vb=()):
+    pw = w // 2 * S; A_ = veil(Image.open(a), va); B_ = veil(Image.open(b), vb)
     ph = int(A_.height * pw / A_.width)
     sp = Image.new("RGBA", (2 * pw, ph)); sp.paste(A_.resize((pw, ph), Image.LANCZOS), (0, 0)); sp.paste(B_.resize((pw, ph), Image.LANCZOS), (pw, 0))
     d = ImageDraw.Draw(sp); d.line((pw, 0, pw, ph), fill=(0, 0, 0, 90), width=3 * S)
@@ -107,7 +128,7 @@ save(img, f"{OUT}/01.jpg")
 # 2 sample 100 Klasik
 P = B_; img = bg(P, 302); head(img, P, 2, "ÖRNEK SAYFA")
 title(img, P, "TÜM ÖLÇÜLER", "CL CİNSİNDEN", 150, 100)
-spread(img, "/tmp/sun/k9-009.png", "/tmp/sun/k10-010.png", 380)
+spread(img, "/tmp/sun/k9-009.png", "/tmp/sun/k10-010.png", 380, vb=[(0.08, 0.585, 0.92, 0.725), (0.12, 0.775, 0.90, 0.855)])
 mark(img, P, (572, 596, 970, 744), "CL ÖLÇÜLER")
 d = ImageDraw.Draw(img); f = F(FIRA, 32)
 t = "Her tarifte ölçü (cl), yapılış ve bar sırrı"
@@ -118,7 +139,7 @@ save(img, f"{OUT}/02.jpg")
 # 3 sample Evde
 P = K_; img = bg(P, 303); head(img, P, 3, "ÖRNEK SAYFA")
 title(img, P, "BARIN YOK MU?", "EVİNDE KUR.", 150, 100)
-spread(img, "/tmp/sun/e6-06.png", "/tmp/sun/e25-25.png", 380)
+spread(img, "/tmp/sun/e6-06.png", "/tmp/sun/e25-25.png", 380, va=[(0.27, 0.43, 0.99, 0.88)], vb=[(0.08, 0.595, 0.92, 0.675), (0.12, 0.735, 0.90, 0.80)])
 d = ImageDraw.Draw(img); f = F(FIRA, 32)
 t = "Kavanoz shaker olur, çay süzgeci süzgeç olur."
 d.text(((W - d.textlength(t, font=f)) / 2, 1110 * S), t, font=f, fill=P["text"])
