@@ -58,6 +58,28 @@ def spread(img, a, b, y, w=930):
 
 B_ = PALETTES["bordo"]; K_ = PALETTES["komur"]
 
+def callout(img, P, txt, cx, cy, r=105):
+    st = Image.new("RGBA", (2 * r * S + 20 * S, 2 * r * S + 20 * S), (0, 0, 0, 0)); sd = ImageDraw.Draw(st); c = st.width / 2
+    sd.ellipse((c - r * S, c - r * S, c + r * S, c + r * S), fill=P["emph_text"])
+    sd.ellipse((c - (r - 9) * S, c - (r - 9) * S, c + (r - 9) * S, c + (r - 9) * S), outline=(34, 24, 20), width=3 * S)
+    lines = txt.split("\n"); f = F(BEBAS, 50); lh = 48 * S; y0 = c - lh * len(lines) / 2
+    for i, l in enumerate(lines):
+        sd.text((c - sd.textlength(l, font=f) / 2, y0 + i * lh), l, font=f, fill=(34, 24, 20))
+    st = st.rotate(10, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(st, (int(cx * S - st.width / 2), int(cy * S - st.height / 2)))
+
+
+def mark(img, P, box, label):
+    d = ImageDraw.Draw(img); x0, y0, x1, y1 = [v * S for v in box]
+    d.rounded_rectangle((x0, y0, x1, y1), 14 * S, outline=P["emph_text"], width=6 * S)
+    f = F(BEBAS, 44); tw = d.textlength(label, font=f)
+    pw, ph = tw + 50 * S, 70 * S; cy = (y0 + y1) / 2
+    px1 = x0 - 26 * S; px0 = px1 - pw
+    d.rounded_rectangle((px0, cy - ph / 2, px1, cy + ph / 2), 35 * S, fill=P["emph_text"])
+    d.text((px0 + 25 * S, cy - 26 * S), label, font=f, fill=(34, 24, 20))
+    d.polygon([(px1 - 2 * S, cy - 14 * S), (x0 - 4 * S, cy), (px1 - 2 * S, cy + 14 * S)], fill=P["emph_text"])
+
+
 def bullets(d, P, items, y, size=34):
     f = F(FIRA, size)
     for t in items:
@@ -75,29 +97,31 @@ shadowed(img, c1, 150 * S, 380 * S, 4); shadowed(img, c2, 590 * S, 395 * S, -4)
 d = ImageDraw.Draw(img)
 y = 860 * S
 d.text((MX, y), "100 KLASİK KOKTEYL", font=F(BEBAS, 50), fill=P["emph_text"]); y += 60 * S
-y = bullets(d, P, ["100 tarif: ölçü, yapılış, bar sırrı", "Her tarife tam sayfa illüstrasyon"], y, 32)
+y = bullets(d, P, ["100 tarif, cl cinsinden tam ölçüleriyle", "Yapılış, bar sırrı, tam sayfa illüstrasyon"], y, 32)
 y += 10 * S
 d.text((MX, y), "EVDE KOKTEYL", font=F(BEBAS, 50), fill=P["emph_text"]); y += 60 * S
-y = bullets(d, P, ["Kavanozla, kaşıkla kokteyl rehberi", "+ 20 resimli bonus tarif"], y, 32)
+y = bullets(d, P, ["Kaşık ve shot ölçüleri, cl karşılığıyla", "Kavanoz rehberi + 20 resimli bonus tarif"], y, 32)
 foot(img, P, "KAYDIR →")
 save(img, f"{OUT}/01.jpg")
 
 # 2 sample 100 Klasik
 P = B_; img = bg(P, 302); head(img, P, 2, "ÖRNEK SAYFA")
-title(img, P, "SOLDA KOKTEYL,", "SAĞDA TARİFİ", 150, 100)
+title(img, P, "TÜM ÖLÇÜLER", "CL CİNSİNDEN", 150, 100)
 spread(img, "/tmp/sun/k9-009.png", "/tmp/sun/k10-010.png", 380)
+mark(img, P, (572, 596, 970, 744), "CL ÖLÇÜLER")
 d = ImageDraw.Draw(img); f = F(FIRA, 32)
-t = "Negroni'den Mai Tai'ye 100 klasik"
+t = "Her tarifte ölçü (cl), yapılış ve bar sırrı"
 d.text(((W - d.textlength(t, font=f)) / 2, 1110 * S), t, font=f, fill=P["text"])
 foot(img, P, "KAYDIR →")
 save(img, f"{OUT}/02.jpg")
 
 # 3 sample Evde
 P = K_; img = bg(P, 303); head(img, P, 3, "ÖRNEK SAYFA")
-title(img, P, "SHAKER YOK MU?", "SORUN YOK.", 150, 100)
+title(img, P, "KAŞIKLA ÖLÇ,", "CL KARŞILIĞI YANINDA", 150, 100)
 spread(img, "/tmp/sun/e34-34.png", "/tmp/sun/e35-35.png", 380)
+mark(img, P, (572, 620, 970, 752), "KAŞIK + CL")
 d = ImageDraw.Draw(img); f = F(FIRA, 32)
-t = "Mutfağındaki eşyalarla kokteyl"
+t = "Shaker ve jigger olmadan, mutfaktaki eşyalarla"
 d.text(((W - d.textlength(t, font=f)) / 2, 1110 * S), t, font=f, fill=P["text"])
 foot(img, P, "KAYDIR →")
 save(img, f"{OUT}/03.jpg")
