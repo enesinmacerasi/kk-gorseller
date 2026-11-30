@@ -79,11 +79,11 @@
     {
       "cocktail": "French 75",
       "palette": "bordo",
-      "folder": "french-75/v3",
+      "folder": "french-75/v4",
       "slot": "2026-11-30 12:30",
-      "script": "pipeline/carousel/f75.py (kk3.py)",
+      "script": "pipeline/carousel/f75.py + f75_cover_v4.py (kk4.py)",
       "series_no": 9,
-      "hook": "Şampanyalıyım ama adım bir savaş topu.",
+      "hook": "Beni bir savaş topuna benzettiler.",
       "buffer_id": "6b0bd3806deb6443511484f2"
     },
     {
