@@ -85,19 +85,43 @@
       "series_no": 9,
       "hook": "Şampanyalıyım ama adım bir savaş topu.",
       "buffer_id": "6b0bd3806deb6443511484f2"
+    },
+    {
+      "cocktail": "Aperol Spritz",
+      "palette": "komur",
+      "folder": "aperol-spritz/v1",
+      "slot": "2026-11-30 17:30",
+      "script": "pipeline/carousel/as_.py (kk4.py)",
+      "series_no": 10,
+      "hook": "İtalyan'ım ama adım Almanca."
+    },
+    {
+      "cocktail": "Manhattan",
+      "palette": "bordo",
+      "folder": "manhattan/v1",
+      "slot": "2026-11-30 20:30",
+      "script": "pipeline/carousel/mn.py (kk4.py)",
+      "series_no": 11,
+      "hook": "Mucidim sanılan kadın o gece İngiltere'deydi."
+    },
+    {
+      "cocktail": "Tom Collins",
+      "palette": "komur",
+      "folder": "tom-collins/v1",
+      "slot": "2026-12-01 12:30",
+      "script": "pipeline/carousel/tc.py (kk4.py)",
+      "series_no": 12,
+      "hook": "Var olmayan bir adamın adını taşıyorum."
     }
   ],
-  "next_palette": "komur",
+  "next_palette": "bordo",
   "queue_ideas": [
-    "Aperol Spritz",
     "Whiskey Sour",
     "Martini",
-    "Manhattan",
     "Paloma",
     "Cosmopolitan",
     "Pina Colada",
     "Bloody Mary",
-    "Tom Collins",
     "Sazerac",
     "Gimlet",
     "Caipirinha",
@@ -113,8 +137,13 @@
       "date": "2026-11-29",
       "topic": "içerik yönü",
       "q": "Yılbaşına doğru 'yılbaşı sofrası' temalı bi mini seri (şampanyalı/köpüklü kokteyller) yapalım mı, yoksa klasik sırayla mı devam edelim?"
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "yeni format",
+      "q": "Haftada bir, kapaktaki zıtlığı soru olarak soran (\"Sence Manhattan'ı kim icat etti?\") bir anket story'si ekleyelim mi?"
     }
   ],
-  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım).",
-  "next_series_no": 10
+  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel.",
+  "next_series_no": 13
 }
