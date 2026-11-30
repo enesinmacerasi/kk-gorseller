@@ -100,7 +100,7 @@ d.text((MX, y), "100 KLASİK KOKTEYL", font=F(BEBAS, 50), fill=P["emph_text"]); 
 y = bullets(d, P, ["100 tarif, cl cinsinden tam ölçüleriyle", "Yapılış, bar sırrı, tam sayfa illüstrasyon"], y, 32)
 y += 10 * S
 d.text((MX, y), "EVDE KOKTEYL", font=F(BEBAS, 50), fill=P["emph_text"]); y += 60 * S
-y = bullets(d, P, ["Kaşık ve shot ölçüleri, cl karşılığıyla", "Kavanoz rehberi + 20 resimli bonus tarif"], y, 32)
+y = bullets(d, P, ["Bar ekipmanı olmadan evde kokteyl rehberi", "Kaşık ölçüleri cl karşılığıyla + 20 tarif"], y, 32)
 foot(img, P, "KAYDIR →")
 save(img, f"{OUT}/01.jpg")
 
@@ -117,11 +117,15 @@ save(img, f"{OUT}/02.jpg")
 
 # 3 sample Evde
 P = K_; img = bg(P, 303); head(img, P, 3, "ÖRNEK SAYFA")
-title(img, P, "KAŞIKLA ÖLÇ,", "CL KARŞILIĞI YANINDA", 150, 100)
-spread(img, "/tmp/sun/e34-34.png", "/tmp/sun/e35-35.png", 380)
-mark(img, P, (572, 620, 970, 752), "KAŞIK + CL")
+title(img, P, "BARIN YOK MU?", "EVİNDE KUR.", 150, 100)
+spread(img, "/tmp/sun/e6-06.png", "/tmp/sun/e25-25.png", 380)
 d = ImageDraw.Draw(img); f = F(FIRA, 32)
-t = "Shaker ve jigger olmadan, mutfaktaki eşyalarla"
+t = "Kavanoz shaker olur, çay süzgeci süzgeç olur."
+d.text(((W - d.textlength(t, font=f)) / 2, 1110 * S), t, font=f, fill=P["text"])
+t = "Evde kokteyl yapmanın bütün yolu, adım adım."
+f = F(FIRA, 28)
+d.text(((W - d.textlength(t, font=f)) / 2, 1160 * S), t, font=f, fill=P["emph_text"])
+t = ""
 d.text(((W - d.textlength(t, font=f)) / 2, 1110 * S), t, font=f, fill=P["text"])
 foot(img, P, "KAYDIR →")
 save(img, f"{OUT}/03.jpg")
