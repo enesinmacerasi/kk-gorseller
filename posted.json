@@ -123,7 +123,8 @@
       "slot": "2026-12-01 17:30",
       "script": "pipeline/carousel/ws.py (kk5.py)",
       "series_no": 13,
-      "hook": "Köpüğüm kremadan değil, yumurtadan."
+      "hook": "Köpüğüm kremadan değil, yumurtadan.",
+      "buffer_id": "6b0e773d48bc0a8b6eee8b29"
     },
     {
       "cocktail": "Martini",
@@ -132,7 +133,8 @@
       "slot": "2026-12-01 20:30",
       "script": "pipeline/carousel/mr.py (kk5.py)",
       "series_no": 14,
-      "hook": "James Bond beni yanlış sipariş etti."
+      "hook": "James Bond beni yanlış sipariş etti.",
+      "buffer_id": "6b0e773e48bc0a8b6eee8b59"
     },
     {
       "cocktail": "Piña Colada",
@@ -141,7 +143,8 @@
       "slot": "2026-12-02 12:30",
       "script": "pipeline/carousel/pc.py (kk5.py)",
       "series_no": 15,
-      "hook": "İki mucidim var, ikisinin de adı Ramón."
+      "hook": "İki mucidim var, ikisinin de adı Ramón.",
+      "buffer_id": "6b0e773f0da1630b29d3c891"
     }
   ],
   "next_palette": "komur",
