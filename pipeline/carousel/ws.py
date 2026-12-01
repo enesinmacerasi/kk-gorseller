@@ -14,7 +14,7 @@ d = ImageDraw.Draw(img)
 for (x, y, r) in [(gx + 700 * k, gy + 120 * k, 14), (gx + 740 * k, gy + 190 * k, 10), (gx + 40 * k, gy + 90 * k, 12), (gx + 10 * k, gy + 160 * k, 8)]:
     d.ellipse(((x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S), fill=FOAM)
 motion(d, int(gx + 690 * k), int(gy + 300 * k), P["emph_text"], angs=(-0.4, 0.1, 0.6))
-bubble(img, "BEN WHISKEY SOUR.", "İÇİMDE ÇİĞ YUMURTA VAR,", "TADI HİÇ YOK.", (150, 90, 30), (170, 50, 50), tilt=2)
+bubble_emoji(img, "BEN WHISKEY SOUR.", "İÇİMDE ÇİĞ", "YUMURTA VAR", (150, 90, 30), (170, 50, 50), "😱", tilt=2)
 cover_footer(img, P, 13, "WHISKEY SOUR")
 save_cover(img, "WS_01.jpg")
 # ---- pages 2-6 ----

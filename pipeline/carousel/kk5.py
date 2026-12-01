@@ -360,3 +360,39 @@ def art_plaque(l1="BARRACHINA", l2="1963", l3="PIÑA COLADA"):
     f3 = F(BEBAS, 80); tw = d.textlength(l3, font=f3)
     d.text((430 * S - tw / 2, 485 * S), l3, font=f3, fill=INK)
     return L
+
+
+EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+
+
+def emoji_img(ch, px):
+    f = ImageFont.truetype(EMOJI_FONT, 109)
+    t = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+    ImageDraw.Draw(t).text((10, 10), ch, font=f, embedded_color=True)
+    t = t.crop(t.getbbox())
+    return t.resize((px, int(px * t.height / t.width)), Image.LANCZOS)
+
+
+def bubble_emoji(img, l1, l2, l3, c1, c3, emoji, tilt=2, size=150):
+    """same as kk3.bubble but appends a colour emoji after line 3"""
+    INK_ = (34, 24, 20)
+    bub = Image.new("RGBA", (980 * S, 560 * S), (0, 0, 0, 0)); bd = ImageDraw.Draw(bub)
+    bx0, by0, bx1, by1 = 20 * S, 20 * S, 950 * S, 420 * S
+    bd.rounded_rectangle((bx0, by0, bx1, by1), 60 * S, fill=CREAM, outline=INK_, width=7 * S)
+    bd.polygon([(250 * S, by1 - 6 * S), (330 * S, 540 * S), (380 * S, by1 - 6 * S)], fill=CREAM)
+    bd.line([(250 * S, by1), (330 * S, 540 * S), (380 * S, by1)], fill=INK_, width=7 * S)
+    bd.text((70 * S, 45 * S), l1, font=F(BEBAS, 86), fill=c1)
+    s = size; f = F(BEBAS, s)
+    while max(bd.textlength(l2, font=f), bd.textlength(l3, font=f) + s * 1.15 * S) > 820 * S:
+        s -= 4; f = F(BEBAS, s)
+    bd.text((70 * S, 130 * S), l2, font=f, fill=INK_)
+    bd.text((70 * S, 262 * S), l3, font=f, fill=c3)
+    em = emoji_img(emoji, int(s * .95 * S))
+    ex = int(70 * S + bd.textlength(l3, font=f) + 22 * S)
+    bub.alpha_composite(em, (ex, int(262 * S + s * .12 * S)))
+    shadow = Image.new("RGBA", bub.size, (0, 0, 0, 0))
+    shadow.paste((0, 0, 0, 150), (0, 0), bub)
+    shadow = shadow.filter(ImageFilter.GaussianBlur(14 * S)).rotate(tilt, expand=True, resample=Image.BICUBIC)
+    bub = bub.rotate(tilt, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(shadow, (int(60 * S), int(178 * S)))
+    img.alpha_composite(bub, (int(45 * S), int(160 * S)))
