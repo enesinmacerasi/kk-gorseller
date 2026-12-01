@@ -119,12 +119,13 @@
     {
       "cocktail": "Whiskey Sour",
       "palette": "bordo",
-      "folder": "whiskey-sour/v1",
+      "folder": "whiskey-sour/v2",
       "slot": "2026-12-01 17:30",
       "script": "pipeline/carousel/ws.py (kk5.py)",
       "series_no": 13,
-      "hook": "Köpüğüm kremadan değil, yumurtadan.",
-      "buffer_id": "6b0e773d48bc0a8b6eee8b29"
+      "hook": "İçimde çiğ yumurta var, tadı hiç yok.",
+      "buffer_id": "6b0e773d48bc0a8b6eee8b29",
+      "note": "Enes ilk kancayı ('Köpüğüm kremadan değil, yumurtadan.') değiştirtti."
     },
     {
       "cocktail": "Martini",
