@@ -46,6 +46,7 @@ def art_bottle(liquid, glass=(225, 232, 228), label="", label_col=(246, 234, 214
         d.polygon([(cx - neck_w / 2, body_top), (cx - w / 2, body_top + 90 * S), (cx + w / 2, body_top + 90 * S), (cx + neck_w / 2, body_top)], fill=glass)
         d.rounded_rectangle((cx - w / 2, body_top + 80 * S, cx + w / 2, top + H_), 40 * S, fill=glass)
         d.rounded_rectangle((cx - w / 2 + 16 * S, body_top + 150 * S, cx + w / 2 - 16 * S, top + H_ - 16 * S), 30 * S, fill=liquid)
+    d.line((cx - w / 2 + 40 * S, body_top + 120 * S, cx - w / 2 + 40 * S, top + H_ - 60 * S), fill=(255, 255, 255, 170), width=14 * S)
     lh = H_ * .26; ly = top + H_ * .58
     d.rounded_rectangle((cx - w / 2 + 22 * S, ly, cx + w / 2 - 22 * S, ly + lh), 14 * S, fill=label_col)
     if label:
@@ -53,7 +54,6 @@ def art_bottle(liquid, glass=(225, 232, 228), label="", label_col=(246, 234, 214
         while d.textlength(label, font=f) > w - 70 * S: f = F(BEBAS, f.size // S - 4)
         tw = d.textlength(label, font=f)
         d.text((cx - tw / 2, ly + lh * .26), label, font=f, fill=INK)
-    d.line((cx - w / 2 + 40 * S, body_top + 120 * S, cx - w / 2 + 40 * S, top + H_ - 60 * S), fill=(255, 255, 255, 170), width=14 * S)
     return L
 
 def art_wheel(rind, flesh, flesh_l, pith=(242, 238, 214), r=330, seg=10, seed=1):

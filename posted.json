@@ -146,17 +146,41 @@
       "series_no": 15,
       "hook": "İki mucidim var, ikisinin de adı Ramón.",
       "buffer_id": "6b0e773f0da1630b29d3c891"
+    },
+    {
+      "cocktail": "Caipirinha",
+      "palette": "komur",
+      "slot": "2026-12-02 17:30",
+      "series_no": 16,
+      "hook": "İlk tarifimde sarımsak vardı.",
+      "folder": "caipirinha/v1"
+    },
+    {
+      "cocktail": "Sazerac",
+      "palette": "bordo",
+      "slot": "2026-12-02 20:30",
+      "series_no": 17,
+      "hook": "Adımı bir konyaktan aldım, içimde viski var.",
+      "folder": "sazerac/v1"
+    },
+    {
+      "cocktail": "Bloody Mary",
+      "palette": "komur",
+      "slot": "2026-12-03 12:30",
+      "series_no": 18,
+      "hook": "Paris'te doğdum, New York Bar'da.",
+      "folder": "bloody-mary/v1"
     }
   ],
-  "next_palette": "komur",
+  "next_palette": "bordo",
   "queue_ideas": [
     "Paloma",
     "Cosmopolitan",
-    "Bloody Mary",
-    "Sazerac",
     "Gimlet",
-    "Caipirinha",
-    "Boulevardier"
+    "Boulevardier",
+    "Cuba Libre",
+    "Dark 'n' Stormy",
+    "Hemingway Daiquiri"
   ],
   "questions_asked": [
     {
@@ -178,8 +202,13 @@
       "date": "2026-12-01",
       "topic": "kokteyl seçimi",
       "q": "Yorumlarda ya da DM'lerde en çok sorulan bi kokteyl var mı? Varsa onu sıradaki gönderilere öne alayım."
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "satış",
+      "q": "Shopier'de iki e-kitabı birlikte alana ekstra bi fiyat avantajı (paket) koyalım mı, yoksa tek tek satış mı kalsın?"
     }
   ],
-  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel. kk5.py (1 Aralık): backdrop_olive, backdrop_pineapple, art_sour (köpük taşan), art_martini (kaşıkla karıştırma), art_hurricane, art_egg, art_shaker, art_shake_scene, art_mixing_vs_shaker, art_olive_pick, art_book, art_coconut, art_can, art_plaque. kk5.bubble_emoji: balonun 3. satırına renkli emoji ekler (Noto Color Emoji).",
-  "next_series_no": 16
+  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel. kk5.py (1 Aralık): backdrop_olive, backdrop_pineapple, art_sour (köpük taşan), art_martini (kaşıkla karıştırma), art_hurricane, art_egg, art_shaker, art_shake_scene, art_mixing_vs_shaker, art_olive_pick, art_book, art_coconut, art_can, art_plaque. kk5.bubble_emoji: balonun 3. satırına renkli emoji ekler (Noto Color Emoji). kk6.py (2 Aralık): backdrop_tomato, backdrop_grapes, art_caipi, art_sazerac, art_bm, art_hotsauce, art_tomato, art_remedy, art_cognac, art_dead_vine, art_paris_bar, garlic_bulb/garlic_clove. bold.py: şişe etiketindeki parlama çizgisi artık yazının altında.",
+  "next_series_no": 19
 }
