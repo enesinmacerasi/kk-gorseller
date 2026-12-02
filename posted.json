@@ -153,7 +153,8 @@
       "slot": "2026-12-02 17:30",
       "series_no": 16,
       "hook": "İlk tarifimde sarımsak vardı.",
-      "folder": "caipirinha/v1"
+      "folder": "caipirinha/v1",
+      "buffer_id": "6b0fc8ae587c7033f5a5078f"
     },
     {
       "cocktail": "Sazerac",
@@ -161,7 +162,8 @@
       "slot": "2026-12-02 20:30",
       "series_no": 17,
       "hook": "Adımı bir konyaktan aldım, içimde viski var.",
-      "folder": "sazerac/v1"
+      "folder": "sazerac/v1",
+      "buffer_id": "6b0fc8af9d8ac2ded170c6b1"
     },
     {
       "cocktail": "Bloody Mary",
@@ -169,7 +171,8 @@
       "slot": "2026-12-03 12:30",
       "series_no": 18,
       "hook": "Paris'te doğdum, New York Bar'da.",
-      "folder": "bloody-mary/v1"
+      "folder": "bloody-mary/v1",
+      "buffer_id": "6b0fc8af43b88a018ed6188c"
     }
   ],
   "next_palette": "bordo",
