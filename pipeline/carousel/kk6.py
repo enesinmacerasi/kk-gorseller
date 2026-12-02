@@ -281,3 +281,85 @@ def art_paris_bar():
     f2 = F(BEBAS, 72); t2 = "PARİS · 1921"; tw = d.textlength(t2, font=f2)
     d.text((305 * S - tw / 2, 420 * S), t2, font=f2, fill=INK)
     return L
+
+
+# ---------------- Cuba Libre (2026-12-02, replaces Bloody Mary) ----------------
+COLA = (70, 30, 18); COLA_L = (120, 60, 34); CAPRED = (200, 40, 36); CAPRED_D = (140, 20, 20)
+
+
+def backdrop_cap(img, cx, cy, R):
+    """giant crimped bottle cap (unbranded)"""
+    lw = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lw)
+    cx, cy, R = cx * S, cy * S, R * S
+    pts = []
+    for i in range(84):
+        a = i * 2 * math.pi / 84; r = R if i % 2 == 0 else R * .93
+        pts.append((cx + r * math.cos(a), cy + r * math.sin(a)))
+    d.polygon(pts, fill=CAPRED_D)
+    d.ellipse((cx - R * .88, cy - R * .88, cx + R * .88, cy + R * .88), fill=CAPRED)
+    d.ellipse((cx - R * .7, cy - R * .7, cx + R * .7, cy + R * .7), outline=(226, 80, 70), width=14 * S)
+    d.ellipse((cx - R * .62, cy - R * .62, cx - R * .1, cy - R * .25), fill=(232, 96, 86))
+    img.alpha_composite(lw)
+
+
+def art_cola_glass(k=1.0):
+    """highball full of dark cola, ice, fizz, lime wedge"""
+    s = S * k; L = Image.new("RGBA", (int(560 * s), int(900 * s)), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    x0, x1, top, bot = 100 * s, 460 * s, 160 * s, 860 * s
+    lt = top + 60 * s
+    d.rectangle((x0 + 12 * s, lt, x1 - 12 * s, bot - 30 * s), fill=COLA)
+    d.ellipse((x0 + 12 * s, lt - 18 * s, x1 - 12 * s, lt + 18 * s), fill=(190, 120, 80))
+    rr = random.Random(13)
+    for (cx, cy) in [(200, 300), (350, 290), (270, 440), (190, 580), (350, 560)]:
+        a = rr.uniform(-.4, .4); r = 64 * s
+        pts = [(cx * s + r * math.cos(a + i * math.pi / 2), cy * s + r * math.sin(a + i * math.pi / 2)) for i in range(4)]
+        d.polygon(pts, fill=(150, 90, 60)); d.line(pts + [pts[0]], fill=(214, 160, 120), width=int(5 * s))
+    # lime wedge sunk inside
+    w = art_wheel(LIME_D, LIME, LIME_L, r=int(70 * k), seg=8, seed=6)
+    L.alpha_composite(w.crop((0, 0, w.width, w.height // 2 + 4 * S)).rotate(160, expand=True), (int(160 * s), int(700 * s)))
+    d = ImageDraw.Draw(L)
+    for _ in range(80):
+        x = rr.uniform(x0 + 30 * s, x1 - 30 * s); y = rr.uniform(lt + 10 * s, bot - 60 * s); r = rr.uniform(3, 8) * s
+        d.ellipse((x - r, y - r, x + r, y + r), outline=(230, 190, 160), width=int(2 * s))
+    d.rectangle((x0 + 12 * s, bot - 34 * s, x1 - 12 * s, bot), fill=(240, 228, 210))
+    d.line([(x0, top), (x0 + 12 * s, bot), (x1 - 12 * s, bot), (x1, top)], fill=CREAM, width=int(11 * s))
+    d.ellipse((x0, top - 22 * s, x1, top + 22 * s), outline=CREAM, width=int(8 * s))
+    d.line((x0 + 40 * s, top + 60 * s, x0 + 52 * s, bot - 120 * s), fill=(255, 236, 220), width=int(12 * s))
+    w = art_wheel(LIME_D, LIME, LIME_L, r=int(85 * k), seg=8, seed=3)
+    w = w.crop((0, 0, w.width, w.height // 2 + 4 * S))
+    L.alpha_composite(w.rotate(-20, expand=True), (int(360 * s), int(95 * s)))
+    return L
+
+
+def art_cola_bottle(k=1.0, text=True):
+    """plain unbranded glass soda bottle full of cola"""
+    s = S * k; L = Image.new("RGBA", (int(260 * s), int(700 * s)), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    cx = 130 * s
+    d.rectangle((cx - 30 * s, 20 * s, cx + 30 * s, 60 * s), fill=CAPRED)
+    d.polygon([(cx - 30 * s, 60 * s), (cx + 30 * s, 60 * s), (cx + 40 * s, 230 * s), (cx + 90 * s, 340 * s), (cx + 90 * s, 680 * s),
+               (cx - 90 * s, 680 * s), (cx - 90 * s, 340 * s), (cx - 40 * s, 230 * s)], fill=(150, 200, 190))
+    d.polygon([(cx - 22 * s, 120 * s), (cx + 22 * s, 120 * s), (cx + 30 * s, 240 * s), (cx + 76 * s, 350 * s), (cx + 76 * s, 664 * s),
+               (cx - 76 * s, 664 * s), (cx - 76 * s, 350 * s), (cx - 30 * s, 240 * s)], fill=COLA)
+    d.rounded_rectangle((cx - 80 * s, 420 * s, cx + 80 * s, 540 * s), int(14 * s), fill=CAPRED)
+    if text:
+        f = F(BEBAS, int(64 * k)); tw = d.textlength("KOLA", font=f)
+        d.text((cx - tw / 2, 440 * s), "KOLA", font=f, fill=CREAM)
+    d.line((cx - 56 * s, 360 * s, cx - 56 * s, 640 * s), fill=(200, 240, 230), width=int(10 * s))
+    return L
+
+
+def art_cuba_flag():
+    L = Image.new("RGBA", (900 * S, 760 * S), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rectangle((60 * S, 40 * S, 90 * S, 740 * S), fill=(150, 110, 70))
+    x0, y0, x1, y1 = 90 * S, 60 * S, 860 * S, 520 * S
+    hh = (y1 - y0) / 5
+    for i in range(5):
+        d.rectangle((x0, y0 + i * hh, x1, y0 + (i + 1) * hh), fill=(30, 70, 160) if i % 2 == 0 else (246, 240, 228))
+    d.polygon([(x0, y0), (x0 + (y1 - y0) * .866, (y0 + y1) / 2), (x0, y1)], fill=(210, 40, 40))
+    cx, cy, r = x0 + (y1 - y0) * .3, (y0 + y1) / 2, 70 * S
+    pts = []
+    for i in range(10):
+        a = -math.pi / 2 + i * math.pi / 5; rr_ = r if i % 2 == 0 else r * .4
+        pts.append((cx + rr_ * math.cos(a), cy + rr_ * math.sin(a)))
+    d.polygon(pts, fill=(255, 255, 255))
+    return L
