@@ -116,8 +116,8 @@ for _ in range(90):  # kar taneleri
     bd.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, rs.randint(50, 140)))
 
 STEP = 1.0
-SC = [(0, 2.4), (2.4, 3.8), (3.8, 3.8 + STEP * NI), (3.8 + STEP * NI, 5.8 + STEP * NI), (5.8 + STEP * NI, 7.2 + STEP * NI),
-      (7.2 + STEP * NI, 8.6 + STEP * NI), (8.6 + STEP * NI, 11.8 + STEP * NI)]
+SC = [(0, 1.2), (1.2, 2.6), (2.6, 2.6 + STEP * NI), (2.6 + STEP * NI, 4.6 + STEP * NI), (4.6 + STEP * NI, 6.0 + STEP * NI),
+      (6.0 + STEP * NI, 7.4 + STEP * NI), (7.4 + STEP * NI, 10.6 + STEP * NI)]
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
 PX = RW / 2
 
@@ -214,7 +214,7 @@ def put(name, t, maxdur=None, gain=1.0):
     if x is not None: m.add(x, t, gain=gain)
 
 
-put("fokur", 0.0, 1.0, .7); put("fokur", 1.1, 1.0, .6); put("pop", 0.9, .3, .5)
+put("fokur", 0.0, 1.1, .7)
 put("vuus", SC[1][0], .4, .45); put("dokme", SC[1][0] + .1, 1.3, .95)
 put("vuus", SC[2][0], .4, .4)
 for j in range(NI):
