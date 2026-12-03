@@ -16,5 +16,8 @@ curl -sL -m 60 -A "Mozilla/5.0" -o muzik.mp3 "https://assets.mixkit.co/music/39/
 get 2833 kopuk_dokme.mp3   # Pouring soda in a glass (köpüklü döküm)
 get 154  serefe.mp3        # A couple of glasses clink
 curl -sL -m 60 -A "Mozilla/5.0" -o muzik_yilbasi.mp3 "https://assets.mixkit.co/music/911/911.mp3"   # Let's All Dance This Christmas (Mixkit Stock Music Free License)
+get 1311 plop.mp3          # Water splash (malzeme düşme)
+get 3000 fokur.mp3         # Liquid bubble (kısık ateşte fokurdama)
+curl -sL -m 60 -A "Mozilla/5.0" -o muzik_kis.mp3 "https://assets.mixkit.co/music/503/503.mp3"   # Christmas Jazz (Mixkit Stock Music Free License)
 python3 /home/claude/carousel/make_shake.py "$D"
 echo "sesler hazır"
