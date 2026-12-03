@@ -12,5 +12,6 @@ get 2936 kadeh.mp3        # Wine glass clink
 get 1490 vuus.mp3         # Fast whoosh transition
 get 3005 pop.mp3          # Explainer video pops whoosh light pop
 get 135  _calkalama_kaynak.mp3  # Shaking jelly liquid on a plastic box (çalkalama ritmi)
+curl -sL -m 60 -A "Mozilla/5.0" -o muzik.mp3 "https://assets.mixkit.co/music/39/39.mp3"   # Latin Lovers (Mixkit Stock Music Free License)
 python3 /home/claude/carousel/make_shake.py "$D"
 echo "sesler hazır"

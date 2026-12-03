@@ -66,7 +66,7 @@ pages.append(img)
 
 RECIPES = [
     ("DAIQUIRI", "Rom, lime, şeker. Üç malzeme, sıfır bahane.", art_coupe((226, 236, 176), garnish="lime"),
-     [("Beyaz rom", "1 shot + 1 kaşık", "4 kaşık"), ("Taze lime suyu", "yarım shot", "1,5 kaşık"), ("Şeker şurubu", "1 kaşık", "1 kaşık")],
+     [("Beyaz rom", "1 shot", "3 kaşık"), ("Taze lime suyu", "yarım shot", "1,5 kaşık"), ("Şeker şurubu", "1/3 shot", "1 kaşık")],
      ["Hepsini buzlu kavanoza koy.", "15 saniye sert salla.", "Süzgeçten soğuk bi kadehe süz."], "Kadehi önceden buzlukta 5 dakika beklet."),
     ("WHISKEY SOUR", "Ekşi, tatlı, yumuşak. Kışın en iyi arkadaşı.", art_sour(),
      [("Burbon", "1 shot", "3 kaşık"), ("Taze limon suyu", "yarım shot", "1,5 kaşık"), ("Şeker şurubu", "yarım shot", "1,5 kaşık"), ("Yumurta akı (isteğe)", "1 tane", "1 tane")],
@@ -98,8 +98,8 @@ for i, (name, tag, art, ings, steps, tip) in enumerate(RECIPES):
     d = ImageDraw.Draw(img)
     y = 560 * S
     d.text((MX, y), "MALZEMELER", font=F(BEBAS, 52), fill=Pp["emph_text"]); y += 70 * S
-    fb = F(FIRA, 42); fh = F(BEBAS, 34); C1, C2 = 540 * S, 850 * S
-    d.text((C1, y - 58 * S), "SHOT BARDAĞIYLA", font=fh, fill=Pp["num"]); d.text((C2, y - 58 * S), "KAŞIKLA", font=fh, fill=Pp["num"])
+    fb = F(FIRA, 42); fh = F(BEBAS, 32); C1, C2 = 530 * S, 800 * S
+    d.text((C1, y - 58 * S), "SHOT BARDAĞIYLA", font=fh, fill=Pp["num"]); d.text((C2, y - 58 * S), "YEMEK KAŞIĞIYLA", font=fh, fill=Pp["num"])
     fs_ = F(FIRA, 35)
     for nm, a, b in ings:
         d.ellipse((MX, y + 18 * S, MX + 16 * S, y + 34 * S), fill=Pp["emph_text"])

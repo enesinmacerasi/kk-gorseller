@@ -6,7 +6,7 @@ import json
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel_daiquiri.mp4"
 # config: {"name": "DAIQUIRI", "items": ["4 KAŞIK BEYAZ ROM", ...3 satır], "liquid": [r,g,b], "glass": "coupe|rocks|highball",
 #          "fruit": "lime|lemon|orange", "spirit_label": "ROM"}
-CFG = dict(name="DAIQUIRI", items=["1 SHOT + 1 KAŞIK ROM", "YARIM SHOT LIME SUYU", "1 KAŞIK ŞEKER ŞURUBU"], liquid=[226, 236, 176],
+CFG = dict(name="DAIQUIRI", items=["ROM: 1 SHOT VEYA 3 YEMEK KAŞIĞI", "LIME: YARIM SHOT VEYA 1,5 YEMEK KAŞIĞI", "ŞURUP: 1/3 SHOT VEYA 1 YEMEK KAŞIĞI"], liquid=[226, 236, 176],
            glass="coupe", fruit="lime", spirit_label="ROM")
 if len(sys.argv) > 2: CFG.update(json.load(open(sys.argv[2])))
 FR = "reel_frames"; os.makedirs(FR, exist_ok=True)
@@ -93,13 +93,14 @@ def ctext(d, y, t, f, col):
 def ease(t): t = max(0, min(1, t)); return 1 - (1 - t) ** 3
 
 
-def pill(d, y, t, f, fill, col):
+def pill(d, y, t, f, fill, col, maxw=940):
+    while d.textlength(t, font=f) > maxw: f = B(f.size - 2)
     w = d.textlength(t, font=f)
     d.rounded_rectangle((RW / 2 - w / 2 - 34, y - 14, RW / 2 + w / 2 + 34, y + f.size + 18), 40, fill=fill)
     ctext(d, y, t, f, col)
 
 
-SCENES = [(0, 2.6), (2.6, 5.0), (5.0, 9.0), (9.0, 12.0), (12.0, 14.6), (14.6, 18.0)]
+SCENES = [(0, 2.6), (2.6, 5.0), (5.0, 9.0), (9.0, 12.0), (12.0, 13.6), (13.6, 17.0)]
 TOTAL = SCENES[-1][1]
 N = int(TOTAL * FPS)
 for fi in range(N):
@@ -138,7 +139,7 @@ for fi in range(N):
         items = CFG["items"]
         for j, it in enumerate(items):
             if lt > j * 1.2:
-                pill(d, 565 + j * 108, it, B(76), CREAM if j != 1 else LIMEG, INK)
+                pill(d, 565 + j * 108, it, B(70), CREAM if j != 1 else LIMEG, INK)
         ph = lt % 1.2; j = int(lt // 1.2)
         if j < 3 and ph < .95:  # shot glass tipping in, pouring a stream
             tilt = 40 + 90 * ease(ph / .25)
@@ -166,7 +167,7 @@ for fi in range(N):
         k = ease(lt / .6)
         paste_c(img, coupe, RW / 2, 1150 + 300 * (1 - k))
         d = ImageDraw.Draw(img)
-        if lt > .7: pill(d, 1600, CFG["name"], B(110), LIMEG, INK)
+        if lt > .55: pill(d, 1600, CFG["name"], B(110), LIMEG, INK)
     else:
         lt = t - SCENES[5][0]
         ctext(d, 300, "SHAKER YOK,", B(150), CREAM); ctext(d, 450, "JIGGER YOK.", B(150), CREAM)
@@ -221,6 +222,14 @@ put("calkalama", sfx.shake(strokes, 3.0, 1.1), SCENES[3][0] + .3, 2.7, gain=1.0)
 put("dokme", sfx.pour(.85, .8, pitch=.85), SCENES[4][0] + .05, 1.1, gain=.8)
 put("kadeh", sfx.glass_ting(1.4, .9), SCENES[4][0] + .6, 1.4)
 put("vuus", sfx.whoosh(.5, .6), SCENES[5][0], .7, gain=.5); put("pop", sfx.pop(.4), SCENES[5][0] + .4, .3, gain=.5); put("kadeh", sfx.glass_ting(1.6, .6), SCENES[5][0] + .7, 1.2, gain=.6)
+mus = real("muzik", TOTAL + .5, fade=1.2)
+if mus is not None:
+    mus = mus[:len(m.L)]; fi_ = int(.4 * sfx.SR); mus[:fi_] *= np.linspace(0, 1, fi_)
+    env = np.abs(m.L) + np.abs(m.R)
+    k_ = int(.08 * sfx.SR); env = np.convolve(env, np.ones(k_) / k_, mode="same")
+    duck = 1 - .45 * np.clip(env / .12, 0, 1)
+    bed = mus * duck * .32
+    m.L[:len(bed)] += bed; m.R[:len(bed)] += bed
 m.write(f"{FR}/audio.wav", target=-1.5, room=False)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{FR}/%04d.jpg", "-i", f"{FR}/audio.wav", "-shortest",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], check=True)
