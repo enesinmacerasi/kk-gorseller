@@ -131,78 +131,96 @@ for _ in range(70):  # gold confetti / sparkles
     x, y, r = rs.uniform(0, RW), rs.uniform(0, RH), rs.uniform(2, 6)
     bd.ellipse((x - r, y - r, x + r, y + r), fill=(GOLD[0], GOLD[1], GOLD[2], rs.randint(60, 160)))
 
-S2 = 1.2 * NI + .4
-SC = [(0, 3.6), (3.6, 6.0), (6.0, 6.0 + S2), (6.0 + S2, 8.2 + S2), (8.2 + S2, 10.6 + S2), (10.6 + S2, 12.4 + S2), (12.4 + S2, 15.8 + S2)]
+STEP = 1.0
+SC = [(0, 2.2), (2.2, 3.4), (3.4, 3.4 + STEP * NI), (3.4 + STEP * NI, 4.6 + STEP * NI), (4.6 + STEP * NI, 6.2 + STEP * NI),
+      (6.2 + STEP * NI, 7.6 + STEP * NI), (7.6 + STEP * NI, 10.8 + STEP * NI)]
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
+PX = RW / 2 - 60
+
+
+def hook_frame(img, t, final=False):
+    """sonuç kareyle açılış: dolu, köpüren sürahi + 3 kadeh, prosecco dökülürken; dev kanca yazısı 0. saniyeden"""
+    lvl = .9
+    paste_c(img, pitcher(lvl, fizz=True, t=t), PX, 1180)
+    for j, x in enumerate((150, 930)):
+        paste_c(img, wine_glass(PUNCH), x, 1330)
+    d = ImageDraw.Draw(img)
+    if not final:
+        bt = bottle.rotate(122 + 4 * math.sin(t * 6), expand=True, resample=Image.BICUBIC)
+        paste_c(img, bt, 830, 900)
+        d = ImageDraw.Draw(img)
+        d.line([(670, 950), (590, 975), (520, 1010)], fill=(250, 236, 170), width=18, joint="curve")
+        rs_ = random.Random(int(t * 30))
+        for _ in range(14):  # köpük sıçraması
+            x = rs_.uniform(380, 640); y = rs_.uniform(930, 1000); r = rs_.uniform(4, 9)
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 236, 240))
+    return d
+
+
 for fi in range(N):
     t = fi / FPS
     img = base.copy()
     pr = pom.rotate(-t * 5, resample=Image.BICUBIC)
-    img.alpha_composite(pr, (int(RW - pr.width * .40), int(1600 - pr.height / 2)))
+    img.alpha_composite(pr, (int(RW - pr.width * .40), int(1650 - pr.height / 2)))
     d = ImageDraw.Draw(img)
     if t < SC[0][1]:
-        k = ease(t / .5)
-        ctext(d, 230 - 60 * (1 - k), "YILBAŞINDA EVDE", B(140), CREAM)
-        ctext(d, 370 - 60 * (1 - k), "10 KİŞİ Mİ VAR?", B(140), CREAM)
-        if t > 1.5: ctext(d, 560 + 40 * (1 - ease((t - 1.5) / .4)), "TEK TEK KOKTEYL YAPMA.", B(110), ACC)
-        if t > 2.5: pill(d, 730, "BİR SÜRAHİ YETER.", B(100), CREAM, INK)
-        paste_c(img, pitcher(0, ice=False), RW / 2 - 60, 1360)
+        d = hook_frame(img, t)
+        ctext(d, 150, "YILBAŞINDA", B(150), ACC)
+        ctext(d, 290, "10 KİŞİYE KOKTEYL", B(150), CREAM)
+        ctext(d, 430, "TEK SÜRAHİDE.", B(150), CREAM)
     elif t < SC[1][1]:
         lt = t - SC[1][0]
-        ctext(d, 300, "1. SÜRAHİYİ", B(150), CREAM); ctext(d, 450, "BUZLA DOLDUR.", B(150), ACC)
-        paste_c(img, pitcher(0, ice=lt > .9), RW / 2 - 60, 1320)
+        ctext(d, 200, "1. SÜRAHİYE", B(170), CREAM); ctext(d, 360, "BUZ DOLDUR.", B(170), ACC)
+        paste_c(img, pitcher(0, ice=lt > .55), PX, 1180)
         d = ImageDraw.Draw(img)
-        if lt < .9:
+        if lt < .55:
             for j, (cx, sp) in enumerate([(420, 1.0), (560, 1.2), (480, .9), (380, 1.1)]):
-                yy = 650 + (lt * sp) * 700; r = 50; a = lt * 3 + j
+                yy = 560 + (lt * sp) * 1100; r = 50; a = lt * 4 + j
                 pts = [(cx + r * math.cos(a + i * math.pi / 2), yy + r * math.sin(a + i * math.pi / 2)) for i in range(4)]
                 d.polygon(pts, fill=(226, 240, 244)); d.line(pts + [pts[0]], fill=(255, 255, 255), width=5)
     elif t < SC[2][1]:
         lt = t - SC[2][0]
-        ctext(d, 240, "2. SU BARDAĞIYLA", B(140), CREAM); ctext(d, 380, "ÖLÇÜP EKLE.", B(140), ACC)
-        paste_c(img, pitcher(min(.6, lt / (1.2 * NI) * .6)), RW / 2 - 60, 1400)
+        ctext(d, 170, "2. SU BARDAĞIYLA", B(150), CREAM); ctext(d, 320, "ÖLÇÜP EKLE.", B(150), ACC)
+        paste_c(img, pitcher(min(.6, lt / (STEP * NI) * .6)), PX, 1260)
         d = ImageDraw.Draw(img)
         for j, (it, _) in enumerate(ITEMS):
-            if lt > j * 1.2: pill(d, 540 + j * 100, it, B(66), CREAM if j % 2 == 0 else ACC, INK)
-        ph = lt % 1.2; j = int(lt // 1.2)
-        if j < NI and ph < .95:
-            sg = cup(ITEMS[j][1]).rotate(40 + 90 * ease(ph / .25), expand=True, resample=Image.BICUBIC)
-            paste_c(img, sg, 760, 1030)
+            if lt > j * STEP: pill(d, 480 + j * 92, it, B(66), CREAM if j % 2 == 0 else ACC, INK)
+        ph = lt % STEP; j = int(lt // STEP)
+        if j < NI and ph < .85:
+            sg = cup(ITEMS[j][1]).rotate(40 + 90 * ease(ph / .2), expand=True, resample=Image.BICUBIC)
+            paste_c(img, sg, 770, 1010)
             d = ImageDraw.Draw(img)
-            if ph > .25: d.line([(670, 1060), (600, 1090), (560, 1160)], fill=gr(ITEMS[j][1], -20), width=22, joint="curve")
+            if ph > .2: d.line([(680, 1040), (610, 1070), (565, 1140)], fill=gr(ITEMS[j][1], -20), width=22, joint="curve")
     elif t < SC[3][1]:
         lt = t - SC[3][0]
-        ctext(d, 300, "3. UZUN KAŞIKLA", B(150), CREAM); ctext(d, 450, "KARIŞTIR.", B(150), ACC)
-        paste_c(img, pitcher(.6, spoon=lt * 7), RW / 2 - 60, 1320)
+        ctext(d, 200, "3. UZUN KAŞIKLA", B(170), CREAM); ctext(d, 360, "KARIŞTIR.", B(170), ACC)
+        paste_c(img, pitcher(.6, spoon=lt * 9), PX, 1180)
     elif t < SC[4][1]:
         lt = t - SC[4][0]
-        ctext(d, 260, "4. MİSAFİR GELİNCE", B(140), CREAM); ctext(d, 400, "PROSECCO'YU EKLE.", B(140), ACC)
-        pill(d, 580, "1 ŞİŞE PROSECCO YA DA KÖPÜKLÜ ŞARAP", B(66), CREAM, INK)
-        lvl = .6 + .3 * ease(lt / 2.0)
-        paste_c(img, pitcher(lvl, fizz=True, t=t), RW / 2 - 60, 1320)
+        ctext(d, 170, "4. MİSAFİR GELİNCE", B(150), CREAM); ctext(d, 320, "PROSECCO'YU EKLE.", B(150), ACC)
+        pill(d, 500, "1 ŞİŞE PROSECCO YA DA KÖPÜKLÜ ŞARAP", B(70), CREAM, INK)
+        paste_c(img, pitcher(.6 + .3 * ease(lt / 1.4), fizz=True, t=t), PX, 1200)
         bt = bottle.rotate(120 + 10 * ease(lt / .3), expand=True, resample=Image.BICUBIC)
-        paste_c(img, bt, 800, 900)
+        paste_c(img, bt, 830, 900)
         d = ImageDraw.Draw(img)
-        d.line([(640, 960), (560, 990), (510, 1040)], fill=(250, 236, 170), width=18, joint="curve")
+        d.line([(670, 950), (590, 975), (520, 1010)], fill=(250, 236, 170), width=18, joint="curve")
     elif t < SC[5][1]:
         lt = t - SC[5][0]
-        ctext(d, 280, "BİTTİ.", B(170), CREAM); ctext(d, 460, "10 KADEH HAZIR.", B(140), ACC)
+        ctext(d, 200, "BİTTİ.", B(190), CREAM); ctext(d, 390, "10 KADEH HAZIR.", B(160), ACC)
         for j in range(5):
-            k = ease((lt - j * .08) / .4)
-            paste_c(img, wine_glass(PUNCH), 150 + j * 195, 1000 + 200 * (1 - k))
+            k = ease((lt - j * .06) / .35)
+            paste_c(img, wine_glass(PUNCH), 150 + j * 195, 900 + 200 * (1 - k))
         d = ImageDraw.Draw(img)
-        if lt > .5: pill(d, 1270, "NARLI YILBAŞI PUNCH'I", B(96), ACC, INK)
+        if lt > .4: pill(d, 1150, "NARLI YILBAŞI PUNCH'I", B(100), ACC, INK)
     else:
         lt = t - SC[6][0]
-        ctext(d, 260, "SHAKER YOK,", B(150), CREAM); ctext(d, 410, "JIGGER YOK.", B(150), CREAM)
-        ctext(d, 570, "SÜRAHİ VE SU BARDAĞI YETER.", B(90), ACC)
-        paste_c(img, pitcher(.9), RW / 2 - 230, 1060)
-        paste_c(img, cover, RW / 2 + 250, 1040)
-        d = ImageDraw.Draw(img)
-        if lt > .4:
-            pill(d, 1400, "ÜCRETSİZ 5 TARİF İÇİN", B(80), CREAM, INK)
-            pill(d, 1525, "YORUMLARA \"TARİF\" YAZ,", B(80), ACC, INK)
-            pill(d, 1650, "DM'DEN GÖNDEREYİM.", B(80), CREAM, INK)
+        d = hook_frame(img, t, final=True)  # döngü: son kare açılışa benzesin
+        ctext(d, 150, "SHAKER YOK, JIGGER YOK.", B(120), CREAM)
+        ctext(d, 280, "SÜRAHİ VE SU BARDAĞI YETER.", B(96), ACC)
+        if lt > .3:
+            pill(d, 420, "ÜCRETSİZ 5 TARİF İÇİN", B(80), CREAM, INK)
+            pill(d, 545, "YORUMLARA \"TARİF\" YAZ,", B(80), ACC, INK)
+            pill(d, 670, "DM'DEN GÖNDEREYİM.", B(80), CREAM, INK)
     img.convert("RGB").save(f"{FR}/{fi:04d}.jpg", quality=88)
 
 
@@ -226,21 +244,20 @@ def put(name, t, maxdur=None, gain=1.0):
     if x is not None: m.add(x, t, gain=gain)
 
 
-put("vuus", 0.0, .7, .55); put("vuus", 1.5, .5, .4); put("pop", 2.5, .3, .6)
-put("vuus", SC[1][0], .5, .45); put("buz", SC[1][0] + .5, 1.9); put("buz", SC[1][0] + .8, 1.5, .6)
-put("vuus", SC[2][0], .5, .45)
+put("kopuk_dokme", 0.0, 2.2, 1.0); put("serefe", 1.5, 1.0, .8)
+put("vuus", SC[1][0], .4, .45); put("buz", SC[1][0] + .25, 1.3)
+put("vuus", SC[2][0], .4, .4)
 for j in range(NI):
-    put("pop", SC[2][0] + j * 1.2, .3, .45); put("dokme", SC[2][0] + j * 1.2 + .25, .9, .95)
-# stirring: real ice-on-glass grains at a slow circular rhythm
+    put("pop", SC[2][0] + j * STEP, .3, .4); put("dokme", SC[2][0] + j * STEP + .2, .75, .95)
 ice = real("buz", None, trim=False)
 if ice is not None:
-    rr = np.random.default_rng(5); tt = SC[3][0] + .2
-    while tt < SC[3][1] - .2:
+    rr = np.random.default_rng(5); tt = SC[3][0] + .1
+    while tt < SC[3][1] - .1:
         st = rr.uniform(.30, .40); g = ice[int(st * sfx.SR):int((st + .12) * sfx.SR)].copy() * np.hanning(int(.12 * sfx.SR)) ** .5
-        m.add(g, tt, gain=rr.uniform(.35, .6)); tt += (2 * math.pi / 7) / 2 + rr.uniform(-.03, .03)
-put("kopuk_dokme", SC[4][0] + .2, 2.2, .9)
-put("serefe", SC[5][0] + .45, 1.6)
-put("vuus", SC[6][0], .7, .5); put("pop", SC[6][0] + .4, .3, .5); put("kadeh", SC[6][0] + .7, 1.2, .6)
+        m.add(g, tt, gain=rr.uniform(.35, .6)); tt += (2 * math.pi / 9) / 2 + rr.uniform(-.03, .03)
+put("kopuk_dokme", SC[4][0] + .1, 1.5, .9)
+put("serefe", SC[5][0] + .3, 1.2)
+put("kopuk_dokme", SC[6][0], 2.0, .6); put("pop", SC[6][0] + .3, .3, .5); put("kadeh", SC[6][0] + 1.2, 1.2, .6)
 mus = real("muzik_yilbasi", TOTAL + .5, fade=1.2, trim=False)
 if mus is not None:
     mus = mus[:len(m.L)]; fi_ = int(.4 * sfx.SR); mus[:fi_] *= np.linspace(0, 1, fi_)
