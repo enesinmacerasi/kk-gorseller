@@ -182,23 +182,44 @@ for fi in range(N):
     img.convert("RGB").save(f"{FR}/{fi:04d}.jpg", quality=88)
 # ---- sound design (procedural SFX, synced to scenes) ----
 import sfx
+import numpy as np
+SND = os.environ.get("KK_SESLER", "/home/claude/kk-gorseller/sesler")  # gerçek kayıtlar: buz, dokme, kapak, calkalama, kadeh, vuus (.wav/.mp3/.m4a...)
+
+
+def real(name, maxdur=None, fade=.08):
+    """Enes'in arşivinden gerçek ses (varsa); yoksa None -> sentez yedeği"""
+    import glob
+    fs = sorted(glob.glob(f"{SND}/{name}.*")) + sorted(glob.glob(f"{SND}/{name}_*.*"))
+    if not fs: return None
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", fs[0], "-ac", "1", "-ar", str(sfx.SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, "<i2").astype(float) / 32768
+    nz = np.where(np.abs(x) > .02)[0]  # baştaki sessizliği kırp
+    if len(nz): x = x[max(0, nz[0] - int(.01 * sfx.SR)):]
+    if maxdur: x = x[:int(maxdur * sfx.SR)]
+    k = min(len(x) // 2, int(fade * sfx.SR)); x[-k:] *= np.linspace(1, 0, k)
+    return x / (np.max(np.abs(x)) + 1e-9) * .8
+
+
+def put(name, synth, t, maxdur=None, pan=0.0, gain=1.0):
+    x = real(name, maxdur)
+    m.add(x if x is not None else synth, t, pan=pan, gain=gain)
+
+
 m = sfx.Mix(TOTAL)
-m.add(sfx.whoosh(.5, .7), 0.0); m.add(sfx.pop(.7), 1.2)
-m.add(sfx.whoosh(.4, .5), SCENES[1][0])
-m.add(sfx.ice_drop(4, .3, 1.0), SCENES[1][0] + .45, pan=.1)
-for tt_ in (1.5, 1.75, 2.1): m.add(sfx.clink(amp=.35), SCENES[1][0] + tt_, pan=-.1)
-m.add(sfx.whoosh(.4, .5), SCENES[2][0])
+put("vuus", sfx.whoosh(.5, .7), 0.0, .7, gain=.6); m.add(sfx.pop(.5), 1.2)
+put("vuus", sfx.whoosh(.4, .5), SCENES[1][0], .5, gain=.5)
+put("buz", sfx.ice_drop(4, .3, 1.0), SCENES[1][0] + .45, 1.8, pan=.1)
+put("vuus", sfx.whoosh(.4, .5), SCENES[2][0], .5, gain=.5)
 for j in range(3):
     t0 = SCENES[2][0] + j * 1.2
-    m.add(sfx.pop(.45), t0)
-    m.add(sfx.pour(.7, .9, pitch=1.0 + .1 * j), t0 + .25, pan=.15)
-m.add(sfx.lid_twist(), SCENES[3][0])
+    put("dokme", sfx.pour(.7, .9, pitch=1.0 + .1 * j), t0 + .25, .85, pan=.15)
+put("kapak", sfx.lid_twist(), SCENES[3][0], .6)
 strokes = [(math.pi / 2 + k * math.pi) / 14 for k in range(40)]
 strokes = [x for x in strokes if .35 < x < 2.95]
-m.add(sfx.shake([x for x in strokes], 3.0, 1.1), SCENES[3][0])
-m.add(sfx.pour(.85, .8, pitch=.85), SCENES[4][0] + .05)
-m.add(sfx.glass_ting(1.4, .9), SCENES[4][0] + .6)
-m.add(sfx.whoosh(.5, .6), SCENES[5][0]); m.add(sfx.pop(.6), SCENES[5][0] + .4); m.add(sfx.glass_ting(1.6, .6), SCENES[5][0] + .45)
+put("calkalama", sfx.shake(strokes, 3.0, 1.1), SCENES[3][0] + .2, 2.8, gain=1.1)
+put("dokme", sfx.pour(.85, .8, pitch=.85), SCENES[4][0] + .05, 1.0)
+put("kadeh", sfx.glass_ting(1.4, .9), SCENES[4][0] + .6, 1.4)
+put("vuus", sfx.whoosh(.5, .6), SCENES[5][0], .7, gain=.5); put("kadeh", sfx.glass_ting(1.6, .6), SCENES[5][0] + .45, 1.6, gain=.7)
 m.write(f"{FR}/audio.wav")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{FR}/%04d.jpg", "-i", f"{FR}/audio.wav", "-shortest",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], check=True)
