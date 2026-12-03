@@ -27,7 +27,7 @@ def wrap(d, s, f, maxw):
 def foot(img, Pp, n):
     d = ImageDraw.Draw(img); f = F(FIRA, 30)
     t = f"Konuşan Kokteyller · Evde 5 Kokteyl · {n}/8"
-    d.text((W / 2 - d.textlength(t, font=f) / 2, H - 80 * S), t, font=f, fill=Pp["num"])
+    d.text((W / 2 - d.textlength(t, font=f) / 2, H - 56 * S), t, font=f, fill=Pp["num"])
 
 
 # 1 · kapak
@@ -37,7 +37,7 @@ d.text((MX, 250 * S), "ÜCRETSİZ MİNİ REHBER", font=F(BEBAS, 56), fill=P["num
 d.text((MX, 320 * S), "EVDE", font=F(BEBAS, 230), fill=CREAM)
 d.text((MX, 530 * S), "5 KOKTEYL", font=F(BEBAS, 230), fill=P["emph_text"])
 d.text((MX, 770 * S), "Shaker yok, jigger yok.", font=F(FIRA, 50), fill=CREAM)
-d.text((MX, 840 * S), "Kavanoz, yemek kaşığı ve buz yeter.", font=F(FIRA, 50), fill=CREAM)
+d.text((MX, 840 * S), "Kavanoz, shot bardağı ya da kaşık yeter.", font=F(FIRA, 50), fill=CREAM)
 for i, (L, x, y) in enumerate([(art_coupe((226, 236, 176), k=.55, garnish="lime"), 70, 930), (art_sour(k=.5), 330, 900),
                               (art_rocks((176, 40, 34), k=.52, peel=True), 600, 960), (art_wineglass(k=.5), 820, 890)]):
     place(img, L, (x + L.width / S / 2) * S, (y + L.height / S / 2) * S, 0, maxw=330, maxh=360)
@@ -48,36 +48,37 @@ img = bg(PB, 202); d = ImageDraw.Draw(img)
 wordmark(img, MX, 58 * S, 88 * S, *PB["logo"])
 d.text((MX, 170 * S), "KAVANOZ", font=F(BEBAS, 140), fill=CREAM)
 d.text((MX, 300 * S), "YÖNTEMİ.", font=F(BEBAS, 140), fill=PB["emph_text"])
-fb = F(FIRA, 44); y = 480 * S
-steps = ["Kapaklı bi kavanozu buzla doldur.", "Malzemeleri kaşıkla ölçüp ekle.", "Kapağı sıkıca kapat, 15 saniye sert salla.",
+fb = F(FIRA, 44); y = 475 * S
+steps = ["Kapaklı bi kavanozu buzla doldur.", "Shot bardağıyla ya da kaşıkla ölçüp ekle.", "Kapağı sıkıca kapat, 15 saniye sert salla.",
          "Çay süzgecinden bardağa süz."]
 for i, s_ in enumerate(steps):
     d.ellipse((MX, y, MX + 64 * S, y + 64 * S), fill=PB["emph_text"])
     n = str(i + 1); fn = F(BEBAS, 52)
     d.text((MX + 32 * S - d.textlength(n, font=fn) / 2, y + 4 * S), n, font=fn, fill=INK)
-    d.text((MX + 90 * S, y + 6 * S), s_, font=fb, fill=CREAM); y += 92 * S
+    d.text((MX + 90 * S, y + 6 * S), s_, font=fb, fill=CREAM); y += 82 * S
 y += 30 * S
 d.text((MX, y), "MUTFAK ÖLÇÜLERİ", font=F(BEBAS, 64), fill=PB["emph_text"]); y += 90 * S
-for a, b in [("1 yemek kaşığı", "≈ 15 ml"), ("1 çay kaşığı", "≈ 5 ml"), ("Şeker şurubu", "1 ölçü şeker + 1 ölçü sıcak su")]:
-    d.text((MX, y), a, font=fb, fill=CREAM); d.text((MX + 360 * S, y), b, font=fb, fill=(236, 214, 196)); y += 70 * S
+for a, b in [("1 shot bardağı", "≈ 45 ml = 3 kaşık"), ("Yarım shot", "≈ 1,5 kaşık"), ("1 kaşık", "1 yemek kaşığı ≈ 15 ml"), ("Şeker şurubu", "1 ölçü şeker + 1 ölçü sıcak su")]:
+    d.text((MX, y), a, font=fb, fill=CREAM); d.text((MX + 330 * S, y), b, font=fb, fill=(236, 214, 196)); y += 66 * S
+d.text((MX, y + 10 * S), "Shot bardakları 40-50 ml arası değişir; seninkini bi kez suyla ölç.", font=F(FIRA, 32), fill=PB["num"])
 foot(img, PB, 2)
 pages.append(img)
 
 RECIPES = [
     ("DAIQUIRI", "Rom, lime, şeker. Üç malzeme, sıfır bahane.", art_coupe((226, 236, 176), garnish="lime"),
-     ["4 yemek kaşığı beyaz rom", "1,5 yemek kaşığı taze lime suyu", "1 yemek kaşığı şeker şurubu"],
+     [("Beyaz rom", "1 shot + 1 kaşık", "4 kaşık"), ("Taze lime suyu", "yarım shot", "1,5 kaşık"), ("Şeker şurubu", "1 kaşık", "1 kaşık")],
      ["Hepsini buzlu kavanoza koy.", "15 saniye sert salla.", "Süzgeçten soğuk bi kadehe süz."], "Kadehi önceden buzlukta 5 dakika beklet."),
     ("WHISKEY SOUR", "Ekşi, tatlı, yumuşak. Kışın en iyi arkadaşı.", art_sour(),
-     ["3 yemek kaşığı burbon", "1,5 yemek kaşığı taze limon suyu", "1,5 yemek kaşığı şeker şurubu", "İstersen: 1 yumurta akı"],
+     [("Burbon", "1 shot", "3 kaşık"), ("Taze limon suyu", "yarım shot", "1,5 kaşık"), ("Şeker şurubu", "yarım shot", "1,5 kaşık"), ("Yumurta akı (isteğe)", "1 tane", "1 tane")],
      ["Yumurta akı varsa önce buzsuz 10 saniye salla.", "Sonra buz ekle, 15 saniye daha salla.", "Buzlu kısa bardağa süz."], "Limonu hep taze sık, hazırı tadı düzleştirir."),
     ("MOJITO", "Kavanoz bile gerekmez, her şey bardakta.", art_highball(),
-     ["3 yemek kaşığı beyaz rom", "1,5 yemek kaşığı taze lime suyu", "6 nane yaprağı, 2 çay kaşığı şeker", "Soda"],
-     ["Naneyi, şekeri ve lime suyunu bardağa koy.", "Kaşığın arkasıyla hafifçe bastır, ezme.", "Buz, rom ekle; sodayla tamamla, karıştır."], "Naneyi ezersen acılaşır; sadece kokusunu çıkar."),
+     [("Beyaz rom", "1 shot", "3 kaşık"), ("Taze lime suyu", "yarım shot", "1,5 kaşık"), ("Nane yaprağı", "6 yaprak", "6 yaprak"), ("Şeker", "2 çay kaşığı", "2 çay kaşığı"), ("Soda", "üstüne", "üstüne")],
+     ["Naneyi, şekeri ve lime suyunu bardağa koy.", "Kaşığın arkasıyla hafifçe bastır, ezme.", "Buz, rom ekle; sodayla tamamla, karıştır."], "Naneyi ezme, acılaşır."),
     ("NEGRONI", "Eşit ölçü, kolay ezber: 1-1-1.", art_rocks((176, 40, 34), peel=True),
-     ["2 yemek kaşığı cin", "2 yemek kaşığı Campari", "2 yemek kaşığı tatlı vermut", "Portakal kabuğu"],
+     [("Cin", "1 shot", "3 kaşık"), ("Campari", "1 shot", "3 kaşık"), ("Tatlı vermut", "1 shot", "3 kaşık"), ("Portakal kabuğu", "1 parça", "1 parça")],
      ["Buzlu kısa bardağa üçünü de koy.", "Kaşıkla 20-30 saniye karıştır.", "Kabuğu üstüne sık, bardağa at."], "Çalkalama; karıştırınca ipek gibi kalır."),
     ("APEROL SPRITZ", "Ölçü yok, oran var: 3-2-1.", art_wineglass(),
-     ["3 ölçü prosecco", "2 ölçü Aperol", "1 ölçü soda", "Portakal dilimi"],
+     [("Prosecco", "3 shot", "3 ölçü"), ("Aperol", "2 shot", "2 ölçü"), ("Soda", "1 shot", "1 ölçü"), ("Portakal dilimi", "1 dilim", "1 dilim")],
      ["Büyük kadehi buzla doldur.", "Önce prosecco, sonra Aperol, en son soda.", "Bi kez karıştır, portakalı ekle."], "Prosecco soğuk olsun, gazı kaçmasın."),
 ]
 for i, (name, tag, art, ings, steps, tip) in enumerate(RECIPES):
@@ -97,10 +98,14 @@ for i, (name, tag, art, ings, steps, tip) in enumerate(RECIPES):
     d = ImageDraw.Draw(img)
     y = 560 * S
     d.text((MX, y), "MALZEMELER", font=F(BEBAS, 52), fill=Pp["emph_text"]); y += 70 * S
-    fb = F(FIRA, 42)
-    for it in ings:
+    fb = F(FIRA, 42); fh = F(BEBAS, 34); C1, C2 = 540 * S, 850 * S
+    d.text((C1, y - 58 * S), "SHOT BARDAĞIYLA", font=fh, fill=Pp["num"]); d.text((C2, y - 58 * S), "KAŞIKLA", font=fh, fill=Pp["num"])
+    fs_ = F(FIRA, 35)
+    for nm, a, b in ings:
         d.ellipse((MX, y + 18 * S, MX + 16 * S, y + 34 * S), fill=Pp["emph_text"])
-        d.text((MX + 36 * S, y), it, font=fb, fill=CREAM); y += 60 * S
+        d.text((MX + 36 * S, y), nm, font=fb, fill=CREAM)
+        d.text((C1, y + 3 * S), a, font=fs_, fill=(236, 214, 196)); d.text((C2, y + 3 * S), b, font=fs_, fill=(236, 214, 196))
+        y += 60 * S
     y += 20 * S
     d.text((MX, y), "YAPILIŞI", font=F(BEBAS, 52), fill=Pp["emph_text"]); y += 70 * S
     for j, st in enumerate(steps):

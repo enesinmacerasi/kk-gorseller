@@ -6,7 +6,7 @@ import json
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel_daiquiri.mp4"
 # config: {"name": "DAIQUIRI", "items": ["4 KAŞIK BEYAZ ROM", ...3 satır], "liquid": [r,g,b], "glass": "coupe|rocks|highball",
 #          "fruit": "lime|lemon|orange", "spirit_label": "ROM"}
-CFG = dict(name="DAIQUIRI", items=["4 KAŞIK BEYAZ ROM", "1,5 KAŞIK LIME SUYU", "1 KAŞIK ŞEKER ŞURUBU"], liquid=[226, 236, 176],
+CFG = dict(name="DAIQUIRI", items=["1 SHOT + 1 KAŞIK ROM", "YARIM SHOT LIME SUYU", "1 KAŞIK ŞEKER ŞURUBU"], liquid=[226, 236, 176],
            glass="coupe", fruit="lime", spirit_label="ROM")
 if len(sys.argv) > 2: CFG.update(json.load(open(sys.argv[2])))
 FR = "reel_frames"; os.makedirs(FR, exist_ok=True)
@@ -68,6 +68,16 @@ def jar(level, liquid=DAQ, ice=True, lid=True, ang=0.0):
     return L
 
 
+def shot_glass(liquid):
+    L = Image.new("RGBA", (200, 240), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.polygon([(20, 20), (180, 20), (160, 220), (40, 220)], fill=(214, 232, 236, 140), outline=CREAM)
+    d.polygon([(34, 70), (166, 70), (152, 190), (48, 190)], fill=liquid)
+    d.rectangle((40, 190, 160, 222), fill=(230, 240, 242))
+    d.line([(20, 20), (40, 220), (160, 220), (180, 20)], fill=CREAM, width=8)
+    d.line((48, 40, 60, 180), fill=(255, 255, 255), width=8)
+    return L
+
+
 def paste_c(img, L, cx, cy, shadow=True):
     x, y = int(cx - L.width / 2), int(cy - L.height / 2)
     if shadow:
@@ -121,16 +131,23 @@ for fi in range(N):
                 d.polygon(pts, fill=(226, 240, 244)); d.line(pts + [pts[0]], fill=(255, 255, 255), width=5)
     elif t < SCENES[2][1]:
         lt = t - SCENES[2][0]
-        ctext(d, 260, "2. MALZEMELERİ", B(140), CREAM); ctext(d, 400, "KAŞIKLA EKLE.", B(140), LIMEG)
+        ctext(d, 260, "2. SHOT BARDAĞIYLA", B(130), CREAM); ctext(d, 390, "YA DA KAŞIKLA EKLE.", B(130), LIMEG)
         lvl = min(.62, lt / 3.6 * .62)
         paste_c(img, jar(lvl, lid=False), RW / 2, 1300)
         d = ImageDraw.Draw(img)
         items = CFG["items"]
         for j, it in enumerate(items):
             if lt > j * 1.2:
-                pill(d, 590 + j * 120, it, B(80), CREAM if j != 1 else LIMEG, INK)
-        if lt < 1.3: paste_c(img, rum.rotate(130, expand=True, resample=Image.BICUBIC), RW / 2 + 260, 880)
-        elif lt < 2.5: paste_c(img, limew, RW / 2 + 230, 900)
+                pill(d, 565 + j * 108, it, B(76), CREAM if j != 1 else LIMEG, INK)
+        ph = lt % 1.2; j = int(lt // 1.2)
+        if j < 3 and ph < .95:  # shot glass tipping in, pouring a stream
+            tilt = 40 + 90 * ease(ph / .25)
+            cols = [(236, 236, 226), LIME_L, (250, 246, 230)] if CFG.get("pour_cols") is None else [tuple(c) for c in CFG["pour_cols"]]
+            sg = shot_glass(cols[j]).rotate(tilt, expand=True, resample=Image.BICUBIC)
+            paste_c(img, sg, 730, 1000)
+            d = ImageDraw.Draw(img)
+            if ph > .25:
+                d.line([(660, 1025), (610, 1050), (585, 1140)], fill=gr(cols[j], -20), width=14, joint="curve")
     elif t < SCENES[3][1]:
         lt = t - SCENES[3][0]
         ctext(d, 300, "3. KAPAĞI KAPAT,", B(130), CREAM); ctext(d, 430, "15 SANİYE SALLA.", B(130), LIMEG)
@@ -153,7 +170,7 @@ for fi in range(N):
     else:
         lt = t - SCENES[5][0]
         ctext(d, 300, "SHAKER YOK,", B(150), CREAM); ctext(d, 450, "JIGGER YOK.", B(150), CREAM)
-        ctext(d, 600, "KAVANOZ VE KAŞIK YETER.", B(110), LIMEG)
+        ctext(d, 600, "KAVANOZ VE SHOT BARDAĞI YETER.", B(88), LIMEG)
         paste_c(img, coupe, RW / 2 - 250, 1130)
         c = Image.open("/home/claude/book/assets/cover_evde.png").convert("RGBA")
         c = c.resize((360, int(360 * c.height / c.width)), Image.LANCZOS).rotate(-5, expand=True, resample=Image.BICUBIC)
@@ -163,7 +180,26 @@ for fi in range(N):
             pill(d, 1450, "ÜCRETSİZ 5 TARİF İÇİN", B(84), CREAM, INK)
             pill(d, 1580, "YORUMLARA \"TARİF\" YAZ", B(84), LIMEG, INK)
     img.convert("RGB").save(f"{FR}/{fi:04d}.jpg", quality=88)
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{FR}/%04d.jpg",
-                "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-movflags", "+faststart", OUT], check=True)
+# ---- sound design (procedural SFX, synced to scenes) ----
+import sfx
+m = sfx.Mix(TOTAL)
+m.add(sfx.whoosh(.5, .7), 0.0); m.add(sfx.pop(.7), 1.2)
+m.add(sfx.whoosh(.4, .5), SCENES[1][0])
+m.add(sfx.ice_drop(4, .3, 1.0), SCENES[1][0] + .45, pan=.1)
+for tt_ in (1.5, 1.75, 2.1): m.add(sfx.clink(amp=.35), SCENES[1][0] + tt_, pan=-.1)
+m.add(sfx.whoosh(.4, .5), SCENES[2][0])
+for j in range(3):
+    t0 = SCENES[2][0] + j * 1.2
+    m.add(sfx.pop(.45), t0)
+    m.add(sfx.pour(.7, .9, pitch=1.0 + .1 * j), t0 + .25, pan=.15)
+m.add(sfx.lid_twist(), SCENES[3][0])
+strokes = [(math.pi / 2 + k * math.pi) / 14 for k in range(40)]
+strokes = [x for x in strokes if .35 < x < 2.95]
+m.add(sfx.shake([x for x in strokes], 3.0, 1.1), SCENES[3][0])
+m.add(sfx.pour(.85, .8, pitch=.85), SCENES[4][0] + .05)
+m.add(sfx.glass_ting(1.4, .9), SCENES[4][0] + .6)
+m.add(sfx.whoosh(.5, .6), SCENES[5][0]); m.add(sfx.pop(.6), SCENES[5][0] + .4); m.add(sfx.glass_ting(1.6, .6), SCENES[5][0] + .45)
+m.write(f"{FR}/audio.wav")
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{FR}/%04d.jpg", "-i", f"{FR}/audio.wav", "-shortest",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], check=True)
 print("ok", OUT, N, "frames")
