@@ -124,10 +124,10 @@ class Mix:
         st = int(t * SR); x = x[:max(0, len(self.L) - st)] * gain
         self.L[st:st + len(x)] += x * (1 - max(0, pan)); self.R[st:st + len(x)] += x * (1 + min(0, pan))
 
-    def write(self, path, target=-1.0):
+    def write(self, path, target=-1.0, room=True):
         st = np.stack([self.L, self.R], 1)
         # gentle room: short feedback delays
-        for d_, g in [(.023, .18), (.041, .12), (.067, .08)]:
+        for d_, g in ([(.023, .18), (.041, .12), (.067, .08)] if room else []):
             k = int(d_ * SR); st[k:] += st[:-k] * g
         peak = np.max(np.abs(st)) + 1e-9
         st = st / peak * (10 ** (target / 20))

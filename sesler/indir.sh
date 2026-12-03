@@ -1,0 +1,16 @@
+#!/bin/bash
+# Mixkit'ten gerçek ses kayıtlarını indirir (Mixkit Sound Effects Free License: ticari kullanım serbest, atıf gerekmez;
+# dosyaların kendisi tek başına yeniden dağıtılamaz -> bu yüzden ses dosyaları depoya konmaz, her çalışmada indirilir).
+set -e
+D="$(cd "$(dirname "$0")" && pwd)"; cd "$D"
+get() { curl -sL -m 30 -A "Mozilla/5.0" -o "$2" "https://assets.mixkit.co/active_storage/sfx/$1/$1-preview.mp3"; }
+get 2834 buz.mp3          # Dropping ice into a glass
+get 2829 dokme.mp3        # Pouring drink with ice
+get 125  dokme_kavanoz.mp3 # Liquid poured in a jar with ice
+get 1809 kapak.mp3        # Spice jar open
+get 2936 kadeh.mp3        # Wine glass clink
+get 1490 vuus.mp3         # Fast whoosh transition
+get 3005 pop.mp3          # Explainer video pops whoosh light pop
+get 135  _calkalama_kaynak.mp3  # Shaking jelly liquid on a plastic box (çalkalama ritmi)
+python3 /home/claude/carousel/make_shake.py "$D"
+echo "sesler hazır"

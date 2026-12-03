@@ -206,21 +206,22 @@ def put(name, synth, t, maxdur=None, pan=0.0, gain=1.0):
 
 
 m = sfx.Mix(TOTAL)
-put("vuus", sfx.whoosh(.5, .7), 0.0, .7, gain=.6); m.add(sfx.pop(.5), 1.2)
+put("vuus", sfx.whoosh(.5, .7), 0.0, .7, gain=.6); put("pop", sfx.pop(.5), 1.2, .3, gain=.6)
 put("vuus", sfx.whoosh(.4, .5), SCENES[1][0], .5, gain=.5)
-put("buz", sfx.ice_drop(4, .3, 1.0), SCENES[1][0] + .45, 1.8, pan=.1)
+put("buz", sfx.ice_drop(4, .3, 1.0), SCENES[1][0] + .5, 1.9)
 put("vuus", sfx.whoosh(.4, .5), SCENES[2][0], .5, gain=.5)
 for j in range(3):
     t0 = SCENES[2][0] + j * 1.2
-    put("dokme", sfx.pour(.7, .9, pitch=1.0 + .1 * j), t0 + .25, .85, pan=.15)
-put("kapak", sfx.lid_twist(), SCENES[3][0], .6)
+    put("pop", sfx.pop(.4), t0, .3, gain=.45)
+    put("dokme", sfx.pour(.7, .9, pitch=1.0 + .1 * j), t0 + .25, .85, gain=.9)
+put("kapak", sfx.lid_twist(), SCENES[3][0], .6, gain=1.0)
 strokes = [(math.pi / 2 + k * math.pi) / 14 for k in range(40)]
 strokes = [x for x in strokes if .35 < x < 2.95]
-put("calkalama", sfx.shake(strokes, 3.0, 1.1), SCENES[3][0] + .2, 2.8, gain=1.1)
-put("dokme", sfx.pour(.85, .8, pitch=.85), SCENES[4][0] + .05, 1.0)
+put("calkalama", sfx.shake(strokes, 3.0, 1.1), SCENES[3][0] + .3, 2.7, gain=1.0)
+put("dokme", sfx.pour(.85, .8, pitch=.85), SCENES[4][0] + .05, 1.1, gain=.8)
 put("kadeh", sfx.glass_ting(1.4, .9), SCENES[4][0] + .6, 1.4)
-put("vuus", sfx.whoosh(.5, .6), SCENES[5][0], .7, gain=.5); put("kadeh", sfx.glass_ting(1.6, .6), SCENES[5][0] + .45, 1.6, gain=.7)
-m.write(f"{FR}/audio.wav")
+put("vuus", sfx.whoosh(.5, .6), SCENES[5][0], .7, gain=.5); put("pop", sfx.pop(.4), SCENES[5][0] + .4, .3, gain=.5); put("kadeh", sfx.glass_ting(1.6, .6), SCENES[5][0] + .7, 1.2, gain=.6)
+m.write(f"{FR}/audio.wav", target=-1.5, room=False)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{FR}/%04d.jpg", "-i", f"{FR}/audio.wav", "-shortest",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], check=True)
 print("ok", OUT, N, "frames")
