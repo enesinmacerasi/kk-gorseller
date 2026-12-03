@@ -180,7 +180,8 @@
    "slot": "2026-12-03 17:30",
    "series_no": 19,
    "hook": "Meksika'nın gözdesi Margarita değil, benim.",
-   "folder": "paloma/v1"
+   "folder": "paloma/v1",
+   "buffer_id": "6b111977f0f85dd52c6773d6"
   },
   {
    "cocktail": "Bloody Mary",
@@ -189,7 +190,8 @@
    "series_no": 20,
    "hook": "Paris'te doğdum, New York Bar'da.",
    "folder": "bloody-mary/v2",
-   "note": "v1 taslağı yayınlanmadı; v2'de parça sayfaları yenilendi (buzlu votka, domates+domates suyu, baharat sofrası)"
+   "note": "v1 taslağı yayınlanmadı; v2'de parça sayfaları yenilendi (buzlu votka, domates+domates suyu, baharat sofrası)",
+   "buffer_id": "6b1119775b599d9ceabbd051"
   },
   {
    "cocktail": "Boulevardier",
@@ -197,7 +199,8 @@
    "slot": "2026-12-04 12:30",
    "series_no": 21,
    "hook": "Beni barmen değil, bir dergi sahibi icat etti.",
-   "folder": "boulevardier/v1"
+   "folder": "boulevardier/v1",
+   "buffer_id": "6b111978f0f85dd52c677405"
   }
  ],
  "next_palette": "komur",
