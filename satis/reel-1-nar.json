@@ -1,0 +1,4 @@
+{"name": "NARLI MARTINI",
+ "items": ["VOTKA: 1 SHOT VEYA 3 YEMEK KAŞIĞI", "NAR SUYU: 1 SHOT VEYA 3 YEMEK KAŞIĞI", "LİMON SUYU: YARIM SHOT VEYA 1,5 YEMEK KAŞIĞI", "ŞEKER ŞURUBU: 1/3 SHOT VEYA 1 YEMEK KAŞIĞI"],
+ "liquid": [196, 36, 66], "glass": "coupe", "fruit": "pomegranate", "accent": [240, 100, 124],
+ "pour_cols": [[236, 236, 226], [190, 20, 50], [250, 236, 160], [250, 246, 230]]}

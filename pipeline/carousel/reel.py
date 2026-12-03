@@ -6,7 +6,7 @@ import json
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel_daiquiri.mp4"
 # config: {"name": "DAIQUIRI", "items": ["4 KAŞIK BEYAZ ROM", ...3 satır], "liquid": [r,g,b], "glass": "coupe|rocks|highball",
 #          "fruit": "lime|lemon|orange", "spirit_label": "ROM"}
-CFG = dict(name="DAIQUIRI", items=["ROM: 1 SHOT VEYA 3 YEMEK KAŞIĞI", "LIME: YARIM SHOT VEYA 1,5 YEMEK KAŞIĞI", "ŞURUP: 1/3 SHOT VEYA 1 YEMEK KAŞIĞI"], liquid=[226, 236, 176],
+CFG = dict(name="DAIQUIRI", items=["ROM: 1 SHOT VEYA 3 YEMEK KAŞIĞI", "LIME: YARIM SHOT VEYA 1,5 YEMEK KAŞIĞI", "ŞEKER ŞURUBU: 1/3 SHOT VEYA 1 YEMEK KAŞIĞI"], liquid=[226, 236, 176],
            glass="coupe", fruit="lime", spirit_label="ROM")
 if len(sys.argv) > 2: CFG.update(json.load(open(sys.argv[2])))
 FR = "reel_frames"; os.makedirs(FR, exist_ok=True)
@@ -15,7 +15,8 @@ P = PALETTES["komur"]
 BG = P["bg"]; LIMEG = P["emph_text"]
 DAQ = tuple(CFG["liquid"])
 FRUITS = {"lime": (LIME_D, LIME, LIME_L), "lemon": ((214, 170, 30), (250, 214, 60), (255, 236, 150)), "orange": (OR_RIND, ORANGE, ORANGE_L)}
-FR_C = FRUITS[CFG["fruit"]]
+FR_C = FRUITS.get(CFG["fruit"], FRUITS["lime"])
+ACC = tuple(CFG.get("accent", LIMEG))
 
 
 def down(L):  # S-scaled layer -> 1x
@@ -33,11 +34,38 @@ base = Image.new("RGB", (RW, RH), BG)
 grain_src = Image.effect_noise((RW, RH), 10).convert("L")
 base = Image.composite(Image.new("RGB", (RW, RH), gr(BG, 8)), base, grain_src.point(lambda v: 60 if v > 140 else 0)).convert("RGBA")
 logo = Image.new("RGBA", (W, 200 * S), (0, 0, 0, 0)); lw = wordmark(logo, 0, 0, 110 * S, *P["logo"]); logo = down(logo.crop((0, 0, lw, 110 * S)))
-lime_bg = down(art_wheel(*FR_C, r=520, seg=12, seed=4))
+def pomegranate_half(R=520):
+    """giant pomegranate cross-section: rind, cream membranes, ruby arils in chambers"""
+    L = Image.new("RGBA", (2 * R + 20, 2 * R + 20), (0, 0, 0, 0)); d = ImageDraw.Draw(L); c = R + 10
+    d.ellipse((c - R, c - R, c + R, c + R), fill=(140, 22, 36))
+    d.ellipse((c - R * .93, c - R * .93, c + R * .93, c + R * .93), fill=(246, 222, 200))
+    rr = random.Random(11); n = 6
+    for i in range(n):
+        a0 = i * 2 * math.pi / n + .08; a1 = (i + 1) * 2 * math.pi / n - .08
+        for _ in range(170):
+            a = rr.uniform(a0, a1); r = R * .9 * math.sqrt(rr.uniform(.04, 1))
+            if r < R * .12: continue
+            x = c + r * math.cos(a); y = c + r * math.sin(a); s_ = rr.uniform(16, 26); ang = rr.uniform(0, math.pi)
+            pts = [(x + s_ * math.cos(ang + k * math.pi / 3) * (1 if k % 2 else .8), y + s_ * math.sin(ang + k * math.pi / 3) * (1 if k % 2 else .8)) for k in range(6)]
+            d.polygon(pts, fill=rr.choice([(196, 18, 48), (214, 30, 60), (176, 12, 40)]))
+            d.ellipse((x - s_ * .35, y - s_ * .5, x - s_ * .05, y - s_ * .2), fill=(255, 140, 160))
+    for i in range(n):
+        a = i * 2 * math.pi / n
+        d.line((c, c, c + R * .92 * math.cos(a), c + R * .92 * math.sin(a)), fill=(246, 222, 200), width=14)
+    d.ellipse((c - R * .12, c - R * .12, c + R * .12, c + R * .12), fill=(246, 222, 200))
+    return L
+
+
+lime_bg = pomegranate_half() if CFG["fruit"] == "pomegranate" else down(art_wheel(*FR_C, r=520, seg=12, seed=4))
 from mj_art import art_highball
 coupe = down({"coupe": lambda: art_coupe(DAQ, k=1.1, garnish="lime" if CFG["fruit"] == "lime" else None),
               "rocks": lambda: art_rocks(DAQ, k=1.0, peel=CFG["fruit"] == "orange"),
               "highball": lambda: art_highball(DAQ, k=.9)}[CFG["glass"]]())
+if CFG["fruit"] == "pomegranate":  # nar taneleri süs
+    dd = ImageDraw.Draw(coupe); rr_ = random.Random(5); cx_ = coupe.width / 2; top_ = int(120 * 1.1)
+    for k_ in range(9):
+        x_ = cx_ + rr_.uniform(-150, 150); y_ = top_ + rr_.uniform(-14, 10); s_ = rr_.uniform(13, 17)
+        dd.ellipse((x_ - s_, y_ - s_ * 1.1, x_ + s_, y_ + s_ * 1.1), fill=(200, 20, 50)); dd.ellipse((x_ - s_ * .5, y_ - s_ * .7, x_ - s_ * .1, y_ - s_ * .3), fill=(255, 150, 170))
 rum = down(art_bottle((240, 240, 232), glass=(206, 226, 222), label=CFG["spirit_label"], cap=(196, 60, 50), h=560))
 limew = down(art_wheel(*FR_C, r=150, seg=10, seed=2))
 
@@ -100,27 +128,31 @@ def pill(d, y, t, f, fill, col, maxw=940):
     ctext(d, y, t, f, col)
 
 
-SCENES = [(0, 2.6), (2.6, 5.0), (5.0, 9.0), (9.0, 12.0), (12.0, 13.6), (13.6, 17.0)]
+NI = len(CFG["items"])
+_s2 = 1.2 * NI + .4
+SCENES = [(0, 3.4), (3.4, 5.8), (5.8, 5.8 + _s2), (5.8 + _s2, 8.8 + _s2), (8.8 + _s2, 10.4 + _s2), (10.4 + _s2, 13.8 + _s2)]
 TOTAL = SCENES[-1][1]
 N = int(TOTAL * FPS)
 for fi in range(N):
     t = fi / FPS
     img = base.copy(); d = ImageDraw.Draw(img)
-    img.alpha_composite(logo, (60, 70))
     # big lime backdrop, slowly rotating
     lb = lime_bg.rotate(-t * 6, resample=Image.BICUBIC)
     img.alpha_composite(lb, (int(RW - lb.width * .42), int(1560 - lb.height / 2)))
     d = ImageDraw.Draw(img)
     if t < SCENES[0][1]:
         k = ease(t / .5)
-        ctext(d, 300 - 80 * (1 - k), "SHAKER'IN", B(210), CREAM)
-        ctext(d, 510 - 80 * (1 - k), "YOK MU?", B(210), LIMEG)
+        ctext(d, 230 - 60 * (1 - k), "EVDE KOKTEYL", B(150), CREAM)
+        ctext(d, 380 - 60 * (1 - k), "YAPMAK İSTİYORSUN.", B(120), CREAM)
         if t > 1.2:
+            k2 = ease((t - 1.2) / .4)
+            ctext(d, 560 + 50 * (1 - k2), "SHAKER'IN YOK MU?", B(150), ACC)
+        if t > 2.3:
             pill(d, 790, "SORUN DEĞİL.", B(110), CREAM, INK)
         paste_c(img, jar(0, ice=False, ang=6 * math.sin(t * 5)), RW / 2, 1380)
     elif t < SCENES[1][1]:
         lt = t - SCENES[1][0]
-        ctext(d, 330, "1. KAVANOZA", B(150), CREAM); ctext(d, 480, "BUZ DOLDUR.", B(150), LIMEG)
+        ctext(d, 330, "1. KAVANOZA", B(150), CREAM); ctext(d, 480, "BUZ DOLDUR.", B(150), ACC)
         J = jar(0, ice=lt > .9, lid=False)
         paste_c(img, J, RW / 2, 1230)
         d = ImageDraw.Draw(img)
@@ -132,26 +164,26 @@ for fi in range(N):
                 d.polygon(pts, fill=(226, 240, 244)); d.line(pts + [pts[0]], fill=(255, 255, 255), width=5)
     elif t < SCENES[2][1]:
         lt = t - SCENES[2][0]
-        ctext(d, 260, "2. SHOT BARDAĞIYLA", B(130), CREAM); ctext(d, 390, "YA DA KAŞIKLA EKLE.", B(130), LIMEG)
-        lvl = min(.62, lt / 3.6 * .62)
-        paste_c(img, jar(lvl, lid=False), RW / 2, 1300)
+        ctext(d, 260, "2. SHOT BARDAĞIYLA", B(130), CREAM); ctext(d, 390, "YA DA KAŞIKLA EKLE.", B(130), ACC)
+        lvl = min(.62, lt / (1.2 * NI) * .62)
+        paste_c(img, jar(lvl, lid=False), RW / 2, 1360)
         d = ImageDraw.Draw(img)
         items = CFG["items"]
         for j, it in enumerate(items):
             if lt > j * 1.2:
-                pill(d, 565 + j * 108, it, B(70), CREAM if j != 1 else LIMEG, INK)
+                pill(d, 545 + j * (100 if NI > 3 else 108), it, B(64 if NI > 3 else 70), CREAM if j % 2 == 0 else ACC, INK)
         ph = lt % 1.2; j = int(lt // 1.2)
-        if j < 3 and ph < .95:  # shot glass tipping in, pouring a stream
+        if j < NI and ph < .95:  # shot glass tipping in, pouring a stream
             tilt = 40 + 90 * ease(ph / .25)
             cols = [(236, 236, 226), LIME_L, (250, 246, 230)] if CFG.get("pour_cols") is None else [tuple(c) for c in CFG["pour_cols"]]
             sg = shot_glass(cols[j]).rotate(tilt, expand=True, resample=Image.BICUBIC)
-            paste_c(img, sg, 730, 1000)
+            paste_c(img, sg, 745, 1060)
             d = ImageDraw.Draw(img)
             if ph > .25:
-                d.line([(660, 1025), (610, 1050), (585, 1140)], fill=gr(cols[j], -20), width=14, joint="curve")
+                d.line([(675, 1085), (625, 1110), (595, 1200)], fill=gr(cols[j], -20), width=14, joint="curve")
     elif t < SCENES[3][1]:
         lt = t - SCENES[3][0]
-        ctext(d, 300, "3. KAPAĞI KAPAT,", B(130), CREAM); ctext(d, 430, "15 SANİYE SALLA.", B(130), LIMEG)
+        ctext(d, 300, "3. KAPAĞI KAPAT,", B(130), CREAM); ctext(d, 430, "15 SANİYE SALLA.", B(130), ACC)
         a = 22 * math.sin(lt * 14); dx = 40 * math.sin(lt * 14 + .6)
         paste_c(img, jar(.62, ang=a), RW / 2 + dx, 1180)
         d = ImageDraw.Draw(img)
@@ -163,23 +195,24 @@ for fi in range(N):
         pill(d, 1620, f"{sec} SN", B(90), CREAM, INK)
     elif t < SCENES[4][1]:
         lt = t - SCENES[4][0]
-        ctext(d, 300, "4. SÜZ.", B(160), CREAM); ctext(d, 460, "BİTTİ.", B(160), LIMEG)
+        ctext(d, 300, "4. SÜZ.", B(160), CREAM); ctext(d, 460, "BİTTİ.", B(160), ACC)
         k = ease(lt / .6)
         paste_c(img, coupe, RW / 2, 1150 + 300 * (1 - k))
         d = ImageDraw.Draw(img)
-        if lt > .55: pill(d, 1600, CFG["name"], B(110), LIMEG, INK)
+        if lt > .55: pill(d, 1600, CFG["name"], B(110), ACC, INK)
     else:
         lt = t - SCENES[5][0]
         ctext(d, 300, "SHAKER YOK,", B(150), CREAM); ctext(d, 450, "JIGGER YOK.", B(150), CREAM)
-        ctext(d, 600, "KAVANOZ VE SHOT BARDAĞI YETER.", B(88), LIMEG)
+        ctext(d, 600, "KAVANOZ VE SHOT BARDAĞI YETER.", B(88), ACC)
         paste_c(img, coupe, RW / 2 - 250, 1130)
         c = Image.open("/home/claude/book/assets/cover_evde.png").convert("RGBA")
         c = c.resize((360, int(360 * c.height / c.width)), Image.LANCZOS).rotate(-5, expand=True, resample=Image.BICUBIC)
         paste_c(img, c, RW / 2 + 260, 1110)
         d = ImageDraw.Draw(img)
         if lt > .4:
-            pill(d, 1450, "ÜCRETSİZ 5 TARİF İÇİN", B(84), CREAM, INK)
-            pill(d, 1580, "YORUMLARA \"TARİF\" YAZ", B(84), LIMEG, INK)
+            pill(d, 1400, "ÜCRETSİZ 5 TARİF İÇİN", B(80), CREAM, INK)
+            pill(d, 1525, "YORUMLARA \"TARİF\" YAZ,", B(80), ACC, INK)
+            pill(d, 1650, "DM'DEN GÖNDEREYİM.", B(80), CREAM, INK)
     img.convert("RGB").save(f"{FR}/{fi:04d}.jpg", quality=88)
 # ---- sound design (procedural SFX, synced to scenes) ----
 import sfx
@@ -207,11 +240,11 @@ def put(name, synth, t, maxdur=None, pan=0.0, gain=1.0):
 
 
 m = sfx.Mix(TOTAL)
-put("vuus", sfx.whoosh(.5, .7), 0.0, .7, gain=.6); put("pop", sfx.pop(.5), 1.2, .3, gain=.6)
+put("vuus", sfx.whoosh(.5, .7), 0.0, .7, gain=.6); put("vuus", sfx.whoosh(.4, .5), 1.15, .5, gain=.45); put("pop", sfx.pop(.5), 2.3, .3, gain=.6)
 put("vuus", sfx.whoosh(.4, .5), SCENES[1][0], .5, gain=.5)
 put("buz", sfx.ice_drop(4, .3, 1.0), SCENES[1][0] + .5, 1.9)
 put("vuus", sfx.whoosh(.4, .5), SCENES[2][0], .5, gain=.5)
-for j in range(3):
+for j in range(NI):
     t0 = SCENES[2][0] + j * 1.2
     put("pop", sfx.pop(.4), t0, .3, gain=.45)
     put("dokme", sfx.pour(.7, .9, pitch=1.0 + .1 * j), t0 + .25, .85, gain=.9)

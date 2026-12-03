@@ -13,5 +13,8 @@ get 1490 vuus.mp3         # Fast whoosh transition
 get 3005 pop.mp3          # Explainer video pops whoosh light pop
 get 135  _calkalama_kaynak.mp3  # Shaking jelly liquid on a plastic box (çalkalama ritmi)
 curl -sL -m 60 -A "Mozilla/5.0" -o muzik.mp3 "https://assets.mixkit.co/music/39/39.mp3"   # Latin Lovers (Mixkit Stock Music Free License)
+get 2833 kopuk_dokme.mp3   # Pouring soda in a glass (köpüklü döküm)
+get 154  serefe.mp3        # A couple of glasses clink
+curl -sL -m 60 -A "Mozilla/5.0" -o muzik_yilbasi.mp3 "https://assets.mixkit.co/music/911/911.mp3"   # Let's All Dance This Christmas (Mixkit Stock Music Free License)
 python3 /home/claude/carousel/make_shake.py "$D"
 echo "sesler hazır"
