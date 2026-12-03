@@ -1,217 +1,244 @@
 {
-  "posts": [
-    {
-      "cocktail": "Moscow Mule",
-      "palette": "bordo",
-      "folder": "moscow-mule/v10",
-      "slot": "2026-11-27 19:46 (paylaşıldı)",
-      "buffer_id": "6b09968ab83ec61257d5a6cf",
-      "series_no": 1
-    },
-    {
-      "cocktail": "Negroni",
-      "palette": "komur",
-      "folder": "negroni/v6",
-      "slot": "2026-11-27 22:00",
-      "buffer_id": "6b09a527b83ec61257dd0ace",
-      "series_no": 2
-    },
-    {
-      "cocktail": "Margarita",
-      "palette": "bordo",
-      "folder": "margarita/v5",
-      "slot": "2026-11-28 12:30",
-      "script": "pipeline/carousel/margarita.py",
-      "series_no": 3,
-      "buffer_id": "6b09c522446d2e47aaaa0a32",
-      "hook": "Ben Margarita'yım. Barmen yanlış şişeyi kullandı."
-    },
-    {
-      "cocktail": "Daiquiri",
-      "palette": "komur",
-      "folder": "daiquiri/v6",
-      "slot": "2026-11-28 21:30",
-      "script": "pipeline/carousel/daiquiri.py + dq_cover.py",
-      "series_no": 4,
-      "hook": "Adımı bir maden kasabasından aldım.",
-      "buffer_id": "6b0a80fcd7e53b12ebe8417c"
-    },
-    {
-      "cocktail": "Old Fashioned",
-      "palette": "bordo",
-      "folder": "old-fashioned/v9",
-      "slot": "2026-11-29 13:30",
-      "script": "pipeline/carousel/oldfashioned.py + of_cover.py",
-      "series_no": 5,
-      "hook": "Adımı kızgın müşteriler koydu.",
-      "buffer_id": "6b0a80fcd718580fbd691653"
-    },
-    {
-      "cocktail": "Mojito",
-      "palette": "komur",
-      "folder": "mojito/v1",
-      "slot": "2026-11-28 19:00",
-      "script": "pipeline/carousel/mj_cover2.py + mj_bold.py + mj_recipe.py (mj_art.py)",
-      "series_no": 6,
-      "hook": "Bir korsanın ilacıydım.",
-      "buffer_id": "6b0af2f479d323bf648fe9b4"
-    },
-    {
-      "cocktail": "Mai Tai",
-      "palette": "bordo",
-      "folder": "mai-tai/v2",
-      "slot": "2026-11-29 17:30",
-      "script": "pipeline/carousel/mt.py (kk3.py)",
-      "series_no": 7,
-      "hook": "Havaili sanılırım, Kaliforniya'da doğdum.",
-      "buffer_id": "6b0bd37f64285fb337707c02"
-    },
-    {
-      "cocktail": "Espresso Martini",
-      "palette": "komur",
-      "folder": "espresso-martini/v4",
-      "slot": "2026-11-29 20:30",
-      "script": "pipeline/carousel/em.py (kk3.py)",
-      "series_no": 8,
-      "hook": "Adımda Martini var, içimde yok.",
-      "buffer_id": "6b0bd3801a50ad4050a15193"
-    },
-    {
-      "cocktail": "French 75",
-      "palette": "bordo",
-      "folder": "french-75/v4",
-      "slot": "2026-11-30 12:30",
-      "script": "pipeline/carousel/f75.py + f75_cover_v4.py (kk4.py)",
-      "series_no": 9,
-      "hook": "Beni bir savaş topuna benzettiler.",
-      "buffer_id": "6b0bd3806deb6443511484f2"
-    },
-    {
-      "cocktail": "Aperol Spritz",
-      "palette": "komur",
-      "folder": "aperol-spritz/v1",
-      "slot": "2026-11-30 17:30",
-      "script": "pipeline/carousel/as_.py (kk4.py)",
-      "series_no": 10,
-      "hook": "İtalyan'ım ama adım Almanca.",
-      "buffer_id": "6b0d24b429c771e7201b16f2"
-    },
-    {
-      "cocktail": "Manhattan",
-      "palette": "bordo",
-      "folder": "manhattan/v1",
-      "slot": "2026-11-30 20:30",
-      "script": "pipeline/carousel/mn.py (kk4.py)",
-      "series_no": 11,
-      "hook": "Mucidim sanılan kadın o gece İngiltere'deydi.",
-      "buffer_id": "6b0d24b5fdca5b489443949e"
-    },
-    {
-      "cocktail": "Tom Collins",
-      "palette": "komur",
-      "folder": "tom-collins/v1",
-      "slot": "2026-12-01 12:30",
-      "script": "pipeline/carousel/tc.py (kk4.py)",
-      "series_no": 12,
-      "hook": "Var olmayan bir adamın adını taşıyorum.",
-      "buffer_id": "6b0d24b5f3fb620256aaba61"
-    },
-    {
-      "cocktail": "Whiskey Sour",
-      "palette": "bordo",
-      "folder": "whiskey-sour/v3",
-      "slot": "2026-12-01 17:30",
-      "script": "pipeline/carousel/ws.py (kk5.py)",
-      "series_no": 13,
-      "hook": "İçimde çiğ yumurta var 😱",
-      "buffer_id": "6b0e773d48bc0a8b6eee8b29",
-      "note": "Enes kancayı kendisi yazdı: 'İçimde çiğ yumurta var 😱' (emojiyle; kapakta bubble_emoji). Önceki: 'Köpüğüm kremadan değil, yumurtadan.', 'İçimde çiğ yumurta var, tadı hiç yok.'"
-    },
-    {
-      "cocktail": "Martini",
-      "palette": "komur",
-      "folder": "martini/v1",
-      "slot": "2026-12-01 20:30",
-      "script": "pipeline/carousel/mr.py (kk5.py)",
-      "series_no": 14,
-      "hook": "James Bond beni yanlış sipariş etti.",
-      "buffer_id": "6b0e773e48bc0a8b6eee8b59"
-    },
-    {
-      "cocktail": "Piña Colada",
-      "palette": "bordo",
-      "folder": "pina-colada/v1",
-      "slot": "2026-12-02 12:30",
-      "script": "pipeline/carousel/pc.py (kk5.py)",
-      "series_no": 15,
-      "hook": "İki mucidim var, ikisinin de adı Ramón.",
-      "buffer_id": "6b0e773f0da1630b29d3c891"
-    },
-    {
-      "cocktail": "Caipirinha",
-      "palette": "komur",
-      "slot": "2026-12-02 17:30",
-      "series_no": 16,
-      "hook": "İlk tarifimde sarımsak vardı.",
-      "folder": "caipirinha/v1",
-      "buffer_id": "6b0fc8ae587c7033f5a5078f"
-    },
-    {
-      "cocktail": "Sazerac",
-      "palette": "bordo",
-      "slot": "2026-12-02 20:30",
-      "series_no": 17,
-      "hook": "Adımı bir konyaktan aldım, içimde viski var.",
-      "folder": "sazerac/v1",
-      "buffer_id": "6b0fc8af9d8ac2ded170c6b1"
-    },
-    {
-      "cocktail": "Cuba Libre",
-      "palette": "komur",
-      "slot": "2026-12-03 12:30",
-      "series_no": 18,
-      "hook": "Adım 'Özgür Küba', içimde Amerikan kolası.",
-      "folder": "cuba-libre/v1",
-      "buffer_id": "6b0fe99cbdc1303b91196dd1"
-    }
-  ],
-  "next_palette": "bordo",
-  "queue_ideas": [
-    "Bloody Mary (ÖNCELİKLİ: Enes 2 Aralık'ta 'üzerinde çalışıp sonraki postlara koyarız' dedi. Taslak bloody-mary/v1'de, betik pipeline/carousel/bm.py, kanca 'Paris'te doğdum, New York Bar'da.' Malzeme/parça sayfalarını daha iştah açıcı hâle getirip yeniden üret; yayınlamadan önce 3 tur kontrol)",
-    "Paloma",
-    "Cosmopolitan",
-    "Gimlet",
-    "Boulevardier",
-    "Dark 'n' Stormy",
-    "Hemingway Daiquiri"
-  ],
-  "questions_asked": [
-    {
-      "date": "2026-11-28",
-      "topic": "satış",
-      "q": "Profilde öne çıkan hikâyelere 100 Klasik Kokteyl'den ücretsiz bi örnek sayfa koyalım mı?"
-    },
-    {
-      "date": "2026-11-29",
-      "topic": "içerik yönü",
-      "q": "Yılbaşına doğru 'yılbaşı sofrası' temalı bi mini seri (şampanyalı/köpüklü kokteyller) yapalım mı, yoksa klasik sırayla mı devam edelim?"
-    },
-    {
-      "date": "2026-11-30",
-      "topic": "yeni format",
-      "q": "Haftada bir, kapaktaki zıtlığı soru olarak soran (\"Sence Manhattan'ı kim icat etti?\") bir anket story'si ekleyelim mi?"
-    },
-    {
-      "date": "2026-12-01",
-      "topic": "kokteyl seçimi",
-      "q": "Yorumlarda ya da DM'lerde en çok sorulan bi kokteyl var mı? Varsa onu sıradaki gönderilere öne alayım."
-    },
-    {
-      "date": "2026-12-02",
-      "topic": "satış",
-      "q": "Shopier'de iki e-kitabı birlikte alana ekstra bi fiyat avantajı (paket) koyalım mı, yoksa tek tek satış mı kalsın?"
-    }
-  ],
-  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel. kk5.py (1 Aralık): backdrop_olive, backdrop_pineapple, art_sour (köpük taşan), art_martini (kaşıkla karıştırma), art_hurricane, art_egg, art_shaker, art_shake_scene, art_mixing_vs_shaker, art_olive_pick, art_book, art_coconut, art_can, art_plaque. kk5.bubble_emoji: balonun 3. satırına renkli emoji ekler (Noto Color Emoji). kk6.py (2 Aralık): backdrop_tomato, backdrop_grapes, art_caipi, art_sazerac, art_bm, art_hotsauce, art_tomato, art_remedy, art_cognac, art_dead_vine, art_paris_bar, garlic_bulb/garlic_clove. bold.py: şişe etiketindeki parlama çizgisi artık yazının altında. 2 Aralık: Enes Bloody Mary'yi beğenmedi ('daha iyi malzemesi vardır'), yerine Cuba Libre kondu; bloody-mary/v1 yayınlanmadı; Enes geliştirilip sonraki gönderilerde kullanılmasını istedi (queue_ideas başında). kk6.py'ye backdrop_cap, art_cola_glass, art_cola_bottle, art_cuba_flag eklendi.",
-  "next_series_no": 19
+ "posts": [
+  {
+   "cocktail": "Moscow Mule",
+   "palette": "bordo",
+   "folder": "moscow-mule/v10",
+   "slot": "2026-11-27 19:46 (paylaşıldı)",
+   "buffer_id": "6b09968ab83ec61257d5a6cf",
+   "series_no": 1
+  },
+  {
+   "cocktail": "Negroni",
+   "palette": "komur",
+   "folder": "negroni/v6",
+   "slot": "2026-11-27 22:00",
+   "buffer_id": "6b09a527b83ec61257dd0ace",
+   "series_no": 2
+  },
+  {
+   "cocktail": "Margarita",
+   "palette": "bordo",
+   "folder": "margarita/v5",
+   "slot": "2026-11-28 12:30",
+   "script": "pipeline/carousel/margarita.py",
+   "series_no": 3,
+   "buffer_id": "6b09c522446d2e47aaaa0a32",
+   "hook": "Ben Margarita'yım. Barmen yanlış şişeyi kullandı."
+  },
+  {
+   "cocktail": "Daiquiri",
+   "palette": "komur",
+   "folder": "daiquiri/v6",
+   "slot": "2026-11-28 21:30",
+   "script": "pipeline/carousel/daiquiri.py + dq_cover.py",
+   "series_no": 4,
+   "hook": "Adımı bir maden kasabasından aldım.",
+   "buffer_id": "6b0a80fcd7e53b12ebe8417c"
+  },
+  {
+   "cocktail": "Old Fashioned",
+   "palette": "bordo",
+   "folder": "old-fashioned/v9",
+   "slot": "2026-11-29 13:30",
+   "script": "pipeline/carousel/oldfashioned.py + of_cover.py",
+   "series_no": 5,
+   "hook": "Adımı kızgın müşteriler koydu.",
+   "buffer_id": "6b0a80fcd718580fbd691653"
+  },
+  {
+   "cocktail": "Mojito",
+   "palette": "komur",
+   "folder": "mojito/v1",
+   "slot": "2026-11-28 19:00",
+   "script": "pipeline/carousel/mj_cover2.py + mj_bold.py + mj_recipe.py (mj_art.py)",
+   "series_no": 6,
+   "hook": "Bir korsanın ilacıydım.",
+   "buffer_id": "6b0af2f479d323bf648fe9b4"
+  },
+  {
+   "cocktail": "Mai Tai",
+   "palette": "bordo",
+   "folder": "mai-tai/v2",
+   "slot": "2026-11-29 17:30",
+   "script": "pipeline/carousel/mt.py (kk3.py)",
+   "series_no": 7,
+   "hook": "Havaili sanılırım, Kaliforniya'da doğdum.",
+   "buffer_id": "6b0bd37f64285fb337707c02"
+  },
+  {
+   "cocktail": "Espresso Martini",
+   "palette": "komur",
+   "folder": "espresso-martini/v4",
+   "slot": "2026-11-29 20:30",
+   "script": "pipeline/carousel/em.py (kk3.py)",
+   "series_no": 8,
+   "hook": "Adımda Martini var, içimde yok.",
+   "buffer_id": "6b0bd3801a50ad4050a15193"
+  },
+  {
+   "cocktail": "French 75",
+   "palette": "bordo",
+   "folder": "french-75/v4",
+   "slot": "2026-11-30 12:30",
+   "script": "pipeline/carousel/f75.py + f75_cover_v4.py (kk4.py)",
+   "series_no": 9,
+   "hook": "Beni bir savaş topuna benzettiler.",
+   "buffer_id": "6b0bd3806deb6443511484f2"
+  },
+  {
+   "cocktail": "Aperol Spritz",
+   "palette": "komur",
+   "folder": "aperol-spritz/v1",
+   "slot": "2026-11-30 17:30",
+   "script": "pipeline/carousel/as_.py (kk4.py)",
+   "series_no": 10,
+   "hook": "İtalyan'ım ama adım Almanca.",
+   "buffer_id": "6b0d24b429c771e7201b16f2"
+  },
+  {
+   "cocktail": "Manhattan",
+   "palette": "bordo",
+   "folder": "manhattan/v1",
+   "slot": "2026-11-30 20:30",
+   "script": "pipeline/carousel/mn.py (kk4.py)",
+   "series_no": 11,
+   "hook": "Mucidim sanılan kadın o gece İngiltere'deydi.",
+   "buffer_id": "6b0d24b5fdca5b489443949e"
+  },
+  {
+   "cocktail": "Tom Collins",
+   "palette": "komur",
+   "folder": "tom-collins/v1",
+   "slot": "2026-12-01 12:30",
+   "script": "pipeline/carousel/tc.py (kk4.py)",
+   "series_no": 12,
+   "hook": "Var olmayan bir adamın adını taşıyorum.",
+   "buffer_id": "6b0d24b5f3fb620256aaba61"
+  },
+  {
+   "cocktail": "Whiskey Sour",
+   "palette": "bordo",
+   "folder": "whiskey-sour/v3",
+   "slot": "2026-12-01 17:30",
+   "script": "pipeline/carousel/ws.py (kk5.py)",
+   "series_no": 13,
+   "hook": "İçimde çiğ yumurta var 😱",
+   "buffer_id": "6b0e773d48bc0a8b6eee8b29",
+   "note": "Enes kancayı kendisi yazdı: 'İçimde çiğ yumurta var 😱' (emojiyle; kapakta bubble_emoji). Önceki: 'Köpüğüm kremadan değil, yumurtadan.', 'İçimde çiğ yumurta var, tadı hiç yok.'"
+  },
+  {
+   "cocktail": "Martini",
+   "palette": "komur",
+   "folder": "martini/v1",
+   "slot": "2026-12-01 20:30",
+   "script": "pipeline/carousel/mr.py (kk5.py)",
+   "series_no": 14,
+   "hook": "James Bond beni yanlış sipariş etti.",
+   "buffer_id": "6b0e773e48bc0a8b6eee8b59"
+  },
+  {
+   "cocktail": "Piña Colada",
+   "palette": "bordo",
+   "folder": "pina-colada/v1",
+   "slot": "2026-12-02 12:30",
+   "script": "pipeline/carousel/pc.py (kk5.py)",
+   "series_no": 15,
+   "hook": "İki mucidim var, ikisinin de adı Ramón.",
+   "buffer_id": "6b0e773f0da1630b29d3c891"
+  },
+  {
+   "cocktail": "Caipirinha",
+   "palette": "komur",
+   "slot": "2026-12-02 17:30",
+   "series_no": 16,
+   "hook": "İlk tarifimde sarımsak vardı.",
+   "folder": "caipirinha/v1",
+   "buffer_id": "6b0fc8ae587c7033f5a5078f"
+  },
+  {
+   "cocktail": "Sazerac",
+   "palette": "bordo",
+   "slot": "2026-12-02 20:30",
+   "series_no": 17,
+   "hook": "Adımı bir konyaktan aldım, içimde viski var.",
+   "folder": "sazerac/v1",
+   "buffer_id": "6b0fc8af9d8ac2ded170c6b1"
+  },
+  {
+   "cocktail": "Cuba Libre",
+   "palette": "komur",
+   "slot": "2026-12-03 12:30",
+   "series_no": 18,
+   "hook": "Adım 'Özgür Küba', içimde Amerikan kolası.",
+   "folder": "cuba-libre/v1",
+   "buffer_id": "6b0fe99cbdc1303b91196dd1"
+  },
+  {
+   "cocktail": "Paloma",
+   "palette": "bordo",
+   "slot": "2026-12-03 17:30",
+   "series_no": 19,
+   "hook": "Meksika'nın gözdesi Margarita değil, benim.",
+   "folder": "paloma/v1"
+  },
+  {
+   "cocktail": "Bloody Mary",
+   "palette": "komur",
+   "slot": "2026-12-03 20:30",
+   "series_no": 20,
+   "hook": "Paris'te doğdum, New York Bar'da.",
+   "folder": "bloody-mary/v2",
+   "note": "v1 taslağı yayınlanmadı; v2'de parça sayfaları yenilendi (buzlu votka, domates+domates suyu, baharat sofrası)"
+  },
+  {
+   "cocktail": "Boulevardier",
+   "palette": "bordo",
+   "slot": "2026-12-04 12:30",
+   "series_no": 21,
+   "hook": "Beni barmen değil, bir dergi sahibi icat etti.",
+   "folder": "boulevardier/v1"
+  }
+ ],
+ "next_palette": "komur",
+ "queue_ideas": [
+  "Cosmopolitan",
+  "Gimlet",
+  "Dark 'n' Stormy",
+  "Hemingway Daiquiri"
+ ],
+ "questions_asked": [
+  {
+   "date": "2026-11-28",
+   "topic": "satış",
+   "q": "Profilde öne çıkan hikâyelere 100 Klasik Kokteyl'den ücretsiz bi örnek sayfa koyalım mı?"
+  },
+  {
+   "date": "2026-11-29",
+   "topic": "içerik yönü",
+   "q": "Yılbaşına doğru 'yılbaşı sofrası' temalı bi mini seri (şampanyalı/köpüklü kokteyller) yapalım mı, yoksa klasik sırayla mı devam edelim?"
+  },
+  {
+   "date": "2026-11-30",
+   "topic": "yeni format",
+   "q": "Haftada bir, kapaktaki zıtlığı soru olarak soran (\"Sence Manhattan'ı kim icat etti?\") bir anket story'si ekleyelim mi?"
+  },
+  {
+   "date": "2026-12-01",
+   "topic": "kokteyl seçimi",
+   "q": "Yorumlarda ya da DM'lerde en çok sorulan bi kokteyl var mı? Varsa onu sıradaki gönderilere öne alayım."
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "satış",
+   "q": "Shopier'de iki e-kitabı birlikte alana ekstra bi fiyat avantajı (paket) koyalım mı, yoksa tek tek satış mı kalsın?"
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "analiz",
+   "q": "Instagram istatistiklerinde en çok kaydedilen ya da paylaşılan gönderi hangisi? Bana söylersen o gönderinin tarzını (kanca tipi, kokteyl türü) daha sık kullanayım."
+  }
+ ],
+ "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel. kk5.py (1 Aralık): backdrop_olive, backdrop_pineapple, art_sour (köpük taşan), art_martini (kaşıkla karıştırma), art_hurricane, art_egg, art_shaker, art_shake_scene, art_mixing_vs_shaker, art_olive_pick, art_book, art_coconut, art_can, art_plaque. kk5.bubble_emoji: balonun 3. satırına renkli emoji ekler (Noto Color Emoji). kk6.py (2 Aralık): backdrop_tomato, backdrop_grapes, art_caipi, art_sazerac, art_bm, art_hotsauce, art_tomato, art_remedy, art_cognac, art_dead_vine, art_paris_bar, garlic_bulb/garlic_clove. bold.py: şişe etiketindeki parlama çizgisi artık yazının altında. 2 Aralık: Enes Bloody Mary'yi beğenmedi ('daha iyi malzemesi vardır'), yerine Cuba Libre kondu; bloody-mary/v1 yayınlanmadı; Enes geliştirilip sonraki gönderilerde kullanılmasını istedi (queue_ideas başında). kk6.py'ye backdrop_cap, art_cola_glass, art_cola_bottle, art_cuba_flag eklendi. kk7.py (3 Aralık): art_paloma, art_salt_shaker, art_soda_bottle, art_grapefruit_soda, art_lime_salt, art_margarita, art_dove, art_vodka_ice, art_tomato_juice, tomato_half, pepper_grinder, art_spices, art_blv, art_peel (kıvrık portakal kabuğu), art_magazine, art_barbook, put_cover_glass/put_obj yardımcıları; GF_*/OR_* renkleri.",
+ "next_series_no": 22
 }

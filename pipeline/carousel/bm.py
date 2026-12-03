@@ -1,5 +1,5 @@
-"""Bloody Mary (komur, #18): cover + pages 2-8."""
-from kk6 import *
+"""Bloody Mary (komur, #20; 3 Aralık: iştah açıcı parça sayfaları): cover + pages 2-8."""
+from kk7 import *
 P = PALETTES["komur"]
 # ---- cover ----
 img = bg(P, 98)
@@ -21,21 +21,21 @@ for (x, y, r) in [(rimx + 95, rimy + 10, 13), (rimx + 70, rimy - 30, 10), (rimx 
     d.ellipse(((x - r) * S, (y - r * 1.4) * S, (x + r) * S, (y + r) * S), fill=(230, 50, 36))
 motion(d, int(hx + 230), int(hy + 40), P["emph_text"], angs=(-0.6, -0.1, 0.4))
 bubble(img, "BEN BLOODY MARY.", "PARİS'TE DOĞDUM,", "NEW YORK BAR'DA.", (176, 64, 52), (96, 140, 32), tilt=2)
-cover_footer(img, P, 18, "BLOODY MARY")
+cover_footer(img, P, 20, "BLOODY MARY")
 save_cover(img, "BM_01.jpg")
 # ---- pages 2-6 ----
 CREAMD = (236, 226, 200); CORAL = (242, 140, 110); LIMEC = (150, 196, 70)
 pages = [
-    (2, "PARÇA 1/3 · VOTKA", ["İLK PARÇAM:", "VOTKA."], art_bottle((228, 238, 240), glass=(190, 216, 224), label="VOTKA", cap=(170, 50, 50), h=640), (540, 715), -8, (690, 715), CORAL,
+    (2, "PARÇA 1/3 · VOTKA", ["İLK PARÇAM:", "VOTKA."], art_vodka_ice(), (540, 720), 0, (690, 715), CORAL,
      [("Kokusu da tadı da belli belirsiz; domatesin önüne geçmez.", 0), ("Bana sadece gücümü verir.", 1)]),
-    (3, "PARÇA 2/3 · DOMATES SUYU", ["İKİNCİ PARÇAM:", "DOMATES SUYU."], art_tomato(), (540, 715), 0, (660, 715), CREAMD,
+    (3, "PARÇA 2/3 · DOMATES SUYU", ["İKİNCİ PARÇAM:", "DOMATES SUYU."], art_tomato_juice(), (540, 720), 0, (660, 715), CREAMD,
      [("Asıl gövdem o.", 0), ("Koyu kıvamlı, tuzsuz bi domates suyu seç; tuzunu sen ayarla.", 1)]),
-    (4, "PARÇA 3/3 · BAHARATLAR", ["ÜÇÜNCÜ PARÇAM:", "BAHARATLAR."], two_bottles((70, 40, 24), "WORCESTER", (200, 40, 30), "ACI SOS"), (540, 715), -4, (690, 715), LIMEC,
-     [("Worcestershire sos, acı sos, kereviz tuzu ve karabiber.", 0), ("Worcestershire bulamazsan birkaç damla soya sosu dene.", 1)]),
+    (4, "PARÇA 3/3 · BAHARATLAR", ["ÜÇÜNCÜ PARÇAM:", "BAHARATLAR."], art_spices(), (540, 720), 0, (690, 715), LIMEC,
+     [("Worcestershire sos, acı sos, kereviz tuzu ve karabiber.", 0), ("Kereviz tuzu bulamazsan normal tuz ve bi kereviz sapı yeter.", 1)]),
     (5, None, ["PARİS'TE BİR", "NEW YORK BAR."], art_paris_bar(), (540, 720), -3, (700, 715), CREAMD,
      [("Rivayete göre 1921'de bu barda Fernand Petiot beni votka ve domates suyuyla yaptı.", 0), ("Bar Paris'teydi.", 1)]),
     (6, None, ["NEW YORK'TA", "BAHARATLANDIM."], art_bm(), (540, 715), 3, (690, 715), CORAL,
-     [("Petiot 1934'te New York'a geçti ve bana baharat ekledi.", 0), ("Aktör George Jessel ise mucidimin kendisi olduğunu söyler.", 1)]),
+     [("Petiot 1934'te New York'ta, St. Regis'te bana baharat ekledi.", 0), ("Aktör George Jessel ise beni kendisinin icat ettiğini söyler.", 1)]),
 ]
 run_pages(P, "BM", pages)
 recipe_page(P, "komur", "BLOODY MARY", ["Votka", "Domates suyu", "Limon suyu", "Worcestershire sos, acı sos", "Kereviz tuzu, karabiber"],
