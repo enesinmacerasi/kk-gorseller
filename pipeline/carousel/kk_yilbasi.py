@@ -43,17 +43,23 @@ def price_tag(R=170, col=GREEN, l1="SADECE", l2="49,90", l3="TL"):
     return st.rotate(12, expand=True, resample=Image.BICUBIC)
 
 
-def promo_page(pal, out):
-    """9. sayfa: her gönderinin sonuna eklenen yılbaşı kitabı sayfası"""
+def promo_page(pal, out, num="9/9"):
+    """9. sayfa (final afişi): okura faydası öne çıkar – MİSAFİRLER GELMEDEN KOKTEYLLER HAZIR + 3 fayda + kitap + 49,90 TL.
+    Reels kapanışında da bu afiş kullanılır (reel_cta.py)."""
     P = PALETTES[pal]
-    img = bg(P, 909); head(img, P, "YILBAŞINA ÖZEL", "9/9")
-    big_stack(img, P, ["YENİ E-KİTAP:", "KALABALIĞA KOKTEYL"], 160 * S, 120, {1})
-    b = book(430 * S, -5)
-    shadowed(img, b, 110 * S, 430 * S)
-    st = price_tag(165)
-    img.alpha_composite(st, (int(W - st.width - 40 * S), int(560 * S)))
-    y = body(img, P, [("50 tarif, hepsi 10 kişilik. Linki profilin açıklama kısmında:", 0)], 1060 * S, 46)
-    body(img, P, [(URL, 1)], y, 46)
+    img = bg(P, 909); head(img, P, "KALABALIĞA KOKTEYL", num)
+    big_stack(img, P, ["MİSAFİRLER GELMEDEN", "KOKTEYLLER HAZIR."], 160 * S, 120, {1})
+    d = ImageDraw.Draw(img)
+    for i, t in enumerate(["Her tarif 10 kişilik, tek sürahide", "Kaç bardak, ne kadar buz: hesabı hazır", "Hazırlık planı ve alışveriş listesi"]):
+        y = (430 + i * 84) * S; cx, cy, r = MX + 26 * S, y + 30 * S, 26 * S
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GREEN)
+        d.line([(cx - r * .45, cy), (cx - r * .1, cy + r * .38), (cx + r * .5, cy - r * .35)], fill=INK, width=7 * S, joint="curve")
+        d.text((MX + 72 * S, y), t, font=F(FIRA, 44), fill=P["text"])
+    b = book(285 * S, -5)
+    shadowed(img, b, 140 * S, 680 * S)
+    st = price_tag(150)
+    img.alpha_composite(st, (int(W - st.width - 110 * S), int(740 * S)))
+    body(img, P, [("50 tarif, sadece 49,90 TL.", 0), ("Linki profilin açıklama kısmında.", 1)], 1190 * S, 46)
     save(img, out)
 
 
@@ -127,5 +133,6 @@ def page_cta():
 
 if __name__ == "__main__":
     promo_page("bordo", "YB_bordo_09.jpg"); promo_page("komur", "YB_komur_09.jpg")
+    promo_page("bordo", "/home/claude/book/assets/afis_reels.jpg", num=None)  # Reels kapanışı (sayfa numarasız)
     page_cover(); page_inside(); page_sample(); page_bonus(); page_cta()
     print("ok")
