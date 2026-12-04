@@ -244,6 +244,41 @@ TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
 PX = RW / 2
 
 
+def football(r=95):
+    """flat vector football: white ball, black pentagon + seams"""
+    L = Image.new("RGBA", (2 * r + 20, 2 * r + 20), (0, 0, 0, 0)); d = ImageDraw.Draw(L); c = L.width / 2
+    d.ellipse((c - r, c - r, c + r, c + r), fill=(250, 250, 246), outline=(30, 30, 30), width=6)
+    def pent(cx, cy, rr, rot):
+        return [(cx + rr * math.cos(rot + i * 2 * math.pi / 5), cy + rr * math.sin(rot + i * 2 * math.pi / 5)) for i in range(5)]
+    d.polygon(pent(c, c, r * .32, -math.pi / 2), fill=(30, 30, 30))
+    for i in range(5):
+        a = -math.pi / 2 + i * 2 * math.pi / 5
+        px, py = c + r * .32 * math.cos(a), c + r * .32 * math.sin(a)
+        qx, qy = c + r * .78 * math.cos(a), c + r * .78 * math.sin(a)
+        d.line((px, py, qx, qy), fill=(30, 30, 30), width=5)
+        ox, oy = c + r * .98 * math.cos(a + math.pi / 5), c + r * .98 * math.sin(a + math.pi / 5)
+        d.polygon(pent(ox, oy, r * .26, a + math.pi / 5), fill=(30, 30, 30))
+    mask = Image.new("L", L.size, 0); ImageDraw.Draw(mask).ellipse((c - r, c - r, c + r, c + r), fill=255)
+    out = Image.new("RGBA", L.size, (0, 0, 0, 0)); out.paste(L, (0, 0), mask)
+    ImageDraw.Draw(out).ellipse((c - r, c - r, c + r, c + r), outline=(30, 30, 30), width=6)
+    ImageDraw.Draw(out).ellipse((c - r * .7, c - r * .75, c - r * .25, c - r * .45), fill=(255, 255, 255, 200))
+    return out
+
+
+BALL = football(118)
+
+
+def mic_pill(d, y, text, f, fill, col):
+    """röportaj etiketi: mikrofon simgesi + yazı"""
+    w = d.textlength(text, font=f); x0 = RW / 2 - (w + 90) / 2
+    d.rounded_rectangle((x0 - 30, y - 14, x0 + w + 120, y + f.size + 18), 40, fill=fill)
+    mx, my = x0 + 25, y + f.size * .45
+    d.rounded_rectangle((mx - 16, my - 34, mx + 16, my + 14), 16, fill=col)
+    d.arc((mx - 26, my - 20, mx + 26, my + 26), 0, 180, fill=col, width=6)
+    d.line((mx, my + 26, mx, my + 40), fill=col, width=6); d.line((mx - 14, my + 40, mx + 14, my + 40), fill=col, width=6)
+    d.text((x0 + 80, y), text, font=f, fill=col)
+
+
 def pour(img, bottle, mouth_to, ang, length_col, t, w=18):
     bt = bottle.rotate(ang, expand=True, resample=Image.BICUBIC)
     paste_c(img, bt, mouth_to[0] + 170, mouth_to[1] - 170)
@@ -256,13 +291,14 @@ def frame(fi):
     img = base.copy(); d = ImageDraw.Draw(img)
     if t < SC[0][1]:
         lt = t
-        ctext(d, 190, "MESSI BİR RÖPORTAJINDA:", B(92), CREAM)
+        mic_pill(d, 180, "MESSI BİR RÖPORTAJINDA DEMİŞTİ:", B(76), CREAM, INK)
         ctext(d, 310, "“ŞARABI GAZOZLA", B(168), ACC)
         ctext(d, 470, "KARIŞTIRIRIM.”", B(168), ACC)
         paste_c(img, glass(.5, .45 * min(1, lt / 1.6), t, fizz=True), PX - 120, 1300)
         paste_c(img, SODA.resize((int(SODA.width * 1.4), int(SODA.height * 1.4))).rotate(120, expand=True, resample=Image.BICUBIC), PX + 270, 960)
         d = ImageDraw.Draw(img)
         d.line([(PX + 110, 1040), (PX + 30, 1060), (PX - 100, 1100)], fill=(236, 240, 214), width=16, joint="curve")
+        bb = BALL.rotate(-lt * 120, resample=Image.BICUBIC); paste_c(img, bb, PX + 300, 1440)
     elif t < SC[1][1]:
         lt = t - SC[1][0]
         ctext(d, 200, "İSPANYA'DA BUNUN ADI VAR:", B(96), CREAM)
