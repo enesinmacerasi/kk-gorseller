@@ -5,6 +5,7 @@ import sys, os, subprocess, math, glob
 import numpy as np
 from kk7 import *
 import sfx
+from reel_cta import cta_yilbasi
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel_sangria.mp4"
 ONLY = [float(a) for a in sys.argv[2:]]  # preview: render only these seconds as PNG
@@ -338,23 +339,7 @@ def frame(fi):
         d = ImageDraw.Draw(img)
     else:
         lt = t - SC[CT][0]
-        ctext(d, 220, "E-KİTAPLARIN LİNKİ", B(128), CREAM)
-        ctext(d, 350, "PROFİL AÇIKLAMASINDA", B(128), ACC)
-        k1, k2 = ease(lt / .45), ease((lt - .15) / .45)
-        for bk, bx, by, kk in ((BK2, 520, 560, k2), (BK1, 90, 530, k1)):
-            off = int((1 - kk) * 700) * (1 if bx > 300 else -1)
-            sh = Image.new("RGBA", bk.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 160), (0, 0), bk); sh = sh.filter(ImageFilter.GaussianBlur(18))
-            img.alpha_composite(sh, (bx + off + 18, by + 26)); img.alpha_composite(bk, (bx + off, by))
-        if lt > .6:
-            ks = min(1.0, .6 + .4 * ease((lt - .6) / .25)) * (1 + .06 * max(0, math.sin((lt - .6) * 10)) * (lt < 1.2))
-            st = STK.resize((int(STK.width * ks), int(STK.height * ks)), Image.LANCZOS)
-            paste_c(img, st, 820, 1080)
-        d = ImageDraw.Draw(img)
-        if lt > .9:
-            f = FI(48)
-            for i, (ln, col) in enumerate([("Ölçüler, yapılış, bar sırları ve", CREAM), ("evde kokteyl rehberi:", CREAM), ("shopier.com/konusankokteyller", ACC)]):
-                ff = FI(58) if i == 2 else f
-                d.text((RW / 2 - d.textlength(ln, font=ff) / 2, 1250 + i * 66 + (10 if i == 2 else 0)), ln, font=ff, fill=col)
+        cta_yilbasi(img, lt)
     return img
 
 
