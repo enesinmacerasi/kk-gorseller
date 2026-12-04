@@ -1,4 +1,4 @@
-"""Reels kapanış sahnesi – yılbaşı kampanyası: 'YILBAŞINA ÖZEL YENİ E-KİTAP' + Kalabalığa Kokteyl kapağı + SADECE 49,90 TL + ürün linki.
+"""Reels kapanış sahnesi – yılbaşı kampanyası (Enes: süs yerine okura faydası vurgulansın): MİSAFİRLER GELMEDEN KOKTEYLLER HAZIR + 3 fayda + Kalabalığa Kokteyl + 49,90 TL + ürün linki.
 Kullanım: from reel_cta import cta_yilbasi; cta_yilbasi(img, lt)   (img 1080x1920 RGBA, lt = sahnenin başından beri saniye)"""
 import math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -35,21 +35,40 @@ def _ctext(d, y, t, f, col, maxw=1000):
     d.text((540 - d.textlength(t, font=f) / 2, y), t, font=f, fill=col)
 
 
+BENEFITS = ["Her tarif 10 kişilik, tek sürahide", "Kaç bardak, ne kadar buz: hesabı hazır", "Hazırlık planı ve alışveriş listesi"]
+SMALL = BOOK.resize((int(BOOK.width * .58), int(BOOK.height * .58)), Image.LANCZOS)
+TAG_S = TAG.resize((int(TAG.width * .82), int(TAG.height * .82)), Image.LANCZOS)
+
+
+def _check(d, cx, cy, r=30):
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GREEN)
+    d.line([(cx - r * .45, cy), (cx - r * .1, cy + r * .38), (cx + r * .5, cy - r * .35)], fill=INK, width=8, joint="curve")
+
+
 def cta_yilbasi(img, lt):
+    """fayda odaklı kapanış: MİSAFİRLER GELMEDEN KOKTEYLLER HAZIR + 3 fayda + kitap + 49,90 TL + ürün linki"""
     d = ImageDraw.Draw(img)
-    _ctext(d, 200, "YILBAŞINA ÖZEL", B(110), CREAM)
-    _ctext(d, 310, "YENİ E-KİTAP ÇIKTI", B(128), GOLD)
-    k = _ease(lt / .45); off = int((1 - k) * 800)
-    bx, by = 110 - off, 470
-    sh = Image.new("RGBA", BOOK.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 170), (0, 0), BOOK); sh = sh.filter(ImageFilter.GaussianBlur(20))
-    img.alpha_composite(sh, (bx + 20, by + 28)); img.alpha_composite(BOOK, (bx, by))
-    if lt > .5:
-        ks = min(1.0, .6 + .4 * _ease((lt - .5) / .25)) * (1 + .06 * max(0, math.sin((lt - .5) * 10)) * (lt < 1.1))
-        st = TAG.resize((int(TAG.width * ks), int(TAG.height * ks)), Image.LANCZOS)
-        img.alpha_composite(st, (int(830 - st.width / 2), int(1000 - st.height / 2)))
+    _ctext(d, 200, "MİSAFİRLER GELMEDEN", B(112), CREAM)
+    _ctext(d, 318, "KOKTEYLLER HAZIR.", B(140), GOLD)
+    for i, t in enumerate(BENEFITS):
+        if lt > .25 + i * .3:
+            y = 520 + i * 100
+            _check(d, 120, y + 28)
+            f = FI(46)
+            while d.textlength(t, font=f) > 860: f = FI(f.size - 2)
+            d.text((170, y), t, font=f, fill=CREAM)
+    if lt > 1.1:
+        k = _ease((lt - 1.1) / .4); off = int((1 - k) * 700)
+        bx, by = 150 - off, 860
+        sh = Image.new("RGBA", SMALL.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 170), (0, 0), SMALL); sh = sh.filter(ImageFilter.GaussianBlur(16))
+        img.alpha_composite(sh, (bx + 16, by + 22)); img.alpha_composite(SMALL, (bx, by))
+    if lt > 1.4:
+        ks = min(1.0, .6 + .4 * _ease((lt - 1.4) / .25))
+        st = TAG_S.resize((int(TAG_S.width * ks), int(TAG_S.height * ks)), Image.LANCZOS)
+        img.alpha_composite(st, (int(760 - st.width / 2), int(1080 - st.height / 2)))
     d = ImageDraw.Draw(img)
-    if lt > .8:
-        lines = [("Kalabalığa Kokteyl: 50 tarif, hepsi 10 kişilik.", CREAM, FI(44)), ("Linki profilin açıklama kısmında:", CREAM, FI(44)), (URL, GOLD, FI(46))]
+    if lt > 1.6:
+        lines = [("Kalabalığa Kokteyl · 50 tarif · e-kitap", CREAM, FI(42)), ("Linki profilin açıklama kısmında:", CREAM, FI(42)), (URL, GOLD, FI(46))]
         for i, (ln, col, f) in enumerate(lines):
             while d.textlength(ln, font=f) > 1000: f = FI(f.size - 2)
-            d.text((540 - d.textlength(ln, font=f) / 2, 1290 + i * 64), ln, font=f, fill=col)
+            d.text((540 - d.textlength(ln, font=f) / 2, 1320 + i * 60), ln, font=f, fill=col)
