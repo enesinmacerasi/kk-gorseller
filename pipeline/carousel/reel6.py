@@ -332,9 +332,9 @@ def frame(fi):
         paste_c(img, glass(.5, .45, t, lemon=True, scale=1.5, fizz=True), PX, 1140)
         d = ImageDraw.Draw(img)
         if lt > .8:
-            pill(d, 520, "ARAŞTIRMAYA GÖRE: ÇOĞU KİŞİDE EVET.", B(70), ACC, INK)
+            pill(d, 520, "KÜÇÜK BİR ARAŞTIRMA: 21 KİŞİDEN 14'ÜNDE EVET.", B(64), ACC, INK)
         if lt > 1.4:
-            for i, ln in enumerate(["Gazlı karışımla alkol kana daha hızlı geçebiliyor.", "O yüzden yavaş iç, yanında su olsun."]):
+            for i, ln in enumerate(["Alkol kana biraz daha hızlı geçti; fark ilk yarım saatte.", "Toplam miktar değişmiyor. Yine de yavaş iç, yanında su olsun."]):
                 f = FI(42)
                 while d.textlength(ln, font=f) > 980: f = FI(f.size - 2)
                 d.text((RW / 2 - d.textlength(ln, font=f) / 2, 1430 + i * 60), ln, font=f, fill=CREAM)

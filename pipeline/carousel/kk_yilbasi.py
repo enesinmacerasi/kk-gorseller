@@ -70,7 +70,7 @@ def chip(img, x, y, text, fill, rot, size=58):
     shadowed(img, L, x, y, op=120)
 
 
-def promo_page(pal, out, num="9/9"):
+def promo_page(pal, out, num="9/9", draw_book=True, band=None):
     """9. sayfa (final afişi, Reels kapanışında da): dikkat çekici, okura faydası öne çıkar.
     Işın patlaması önünde büyük kitap, dev fiyat etiketi, tikli fayda çıkartmaları, alt bant."""
     P = PALETTES[pal]
@@ -83,17 +83,25 @@ def promo_page(pal, out, num="9/9"):
     t2 = "KOKTEYLLER HAZIR!"; f2 = F(BEBAS, 150); w2 = d.textlength(t2, font=f2)
     d.rounded_rectangle((MX - 16 * S, 262 * S, MX + w2 + 22 * S, 420 * S), 18 * S, fill=GOLD)
     d.text((MX, 262 * S), t2, font=f2, fill=INK)
-    b = book(420 * S, -6)
-    shadowed(img, b, 520 * S, 455 * S, op=200)
+    if draw_book:
+        b = book(420 * S, -6)
+        shadowed(img, b, 520 * S, 455 * S, op=200)
     for i, (t, c, rot) in enumerate([("10 KİŞİLİK TARİFLER", (246, 234, 214), 3), ("BUZ VE BARDAK HESABI", acc, -2), ("HAZIRLIK PLANI", GREEN, 2)]):
         chip(img, (40 + (i % 2) * 20) * S, (480 + i * 120) * S, t, c, rot, 52)
-    st = price_tag(150)
-    img.alpha_composite(st, (int(300 * S), int(835 * S)))
+    if draw_book:
+        st = price_tag(150)
+        img.alpha_composite(st, (int(300 * S), int(835 * S)))
     d = ImageDraw.Draw(img)
     d.rectangle((0, 1238 * S, W, H), fill=(18, 14, 12))
-    t = "50 TARİF · LİNKİ PROFİLİN AÇIKLAMA KISMINDA"; f = F(BEBAS, 56)
-    while d.textlength(t, font=f) > W - 120 * S: f = F(BEBAS, f.size // S - 2)
-    d.text(((W - d.textlength(t, font=f)) / 2, 1262 * S), t, font=f, fill=GOLD)
+    if band:  # (beyaz kısım, altın kısım)
+        a1, a2 = band; f = F(BEBAS, 56)
+        while d.textlength(a1 + a2, font=f) > W - 120 * S: f = F(BEBAS, f.size // S - 2)
+        x = (W - d.textlength(a1 + a2, font=f)) / 2
+        d.text((x, 1262 * S), a1, font=f, fill=(255, 255, 255)); d.text((x + d.textlength(a1, font=f), 1262 * S), a2, font=f, fill=GOLD)
+    else:
+        t = "50 TARİF · LİNKİ PROFİLİN AÇIKLAMA KISMINDA"; f = F(BEBAS, 56)
+        while d.textlength(t, font=f) > W - 120 * S: f = F(BEBAS, f.size // S - 2)
+        d.text(((W - d.textlength(t, font=f)) / 2, 1262 * S), t, font=f, fill=GOLD)
     save(img, out)
 
 
@@ -167,6 +175,7 @@ def page_cta():
 
 if __name__ == "__main__":
     promo_page("bordo", "YB_bordo_09.jpg"); promo_page("komur", "YB_komur_09.jpg")
-    promo_page("bordo", "/home/claude/book/assets/afis_reels.jpg", num=None)  # Reels kapanışı (sayfa numarasız)
+    promo_page("bordo", "/home/claude/book/assets/afis_reels.jpg", num=None, draw_book=False,
+               band=("YENİ E-KİTAP · ", "LİNKİ PROFİLİN AÇIKLAMA KISMINDA"))  # Reels kapanışı: kitap ve etiket reel_cta'da hareketli
     page_cover(); page_inside(); page_sample(); page_bonus(); page_cta()
     print("ok")

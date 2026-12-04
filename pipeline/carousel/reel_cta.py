@@ -36,13 +36,31 @@ def _ctext(d, y, t, f, col, maxw=1000):
 
 
 POSTER = Image.open("/home/claude/book/assets/afis_reels.jpg").convert("RGBA")
-_pw = 940; POSTER = POSTER.resize((_pw, int(POSTER.height * _pw / POSTER.width)), Image.LANCZOS)
+_pw = 940; _k = _pw / POSTER.width
+POSTER = POSTER.resize((_pw, int(POSTER.height * _k)), Image.LANCZOS)
+import kk_yilbasi as _Y
+from kk import S as _S
+_bk = _Y.book(420 * _S, 0); _bk = _bk.resize((int(_bk.width * _k / _S), int(_bk.height * _k / _S)), Image.LANCZOS)
+_tg = _Y.price_tag(150); _tg = _tg.resize((int(_tg.width * _k / _S), int(_tg.height * _k / _S)), Image.LANCZOS)
+_BKX, _BKY = 520 * _k, 455 * _k  # afişteki kitap yeri (poster koordinatı)
+_TGX, _TGY = 300 * _k, 835 * _k
 
 
 def cta_yilbasi(img, lt):
-    """Reels kapanışı = gönderilerin final afişi (kk_yilbasi.promo_page, sayfa numarasız): fayda + kitap + 49,90 TL"""
+    """Reels kapanışı = final afişi; kitap sağa sola kıpır kıpır sallanır, fiyat etiketi nabız gibi atar, alt bantta YENİ E-KİTAP"""
     k = _ease(lt / .45)
-    y = int(250 + (1 - k) * 160)
+    x0 = (1080 - _pw) // 2; y0 = int(250 + (1 - k) * 160)
     sh = Image.new("RGBA", POSTER.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, int(170 * k)), (0, 0), POSTER); sh = sh.filter(ImageFilter.GaussianBlur(24))
     p = POSTER.copy(); p.putalpha(int(255 * k))
-    img.alpha_composite(sh, ((1080 - _pw) // 2 + 18, y + 26)); img.alpha_composite(p, ((1080 - _pw) // 2, y))
+    img.alpha_composite(sh, (x0 + 18, y0 + 26)); img.alpha_composite(p, (x0, y0))
+    if lt > .3:
+        ang = -6 + 5 * math.sin(2 * math.pi * 2.6 * lt)
+        b = _bk.rotate(ang, expand=True, resample=Image.BICUBIC)
+        cx, cy = x0 + _BKX + _bk.width / 2, y0 + _BKY + _bk.height / 2
+        bs = Image.new("RGBA", b.size, (0, 0, 0, 0)); bs.paste((0, 0, 0, 170), (0, 0), b); bs = bs.filter(ImageFilter.GaussianBlur(16))
+        img.alpha_composite(bs, (int(cx - b.width / 2 + 16), int(cy - b.height / 2 + 22)))
+        img.alpha_composite(b, (int(cx - b.width / 2), int(cy - b.height / 2)))
+        ks = 1 + .06 * math.sin(2 * math.pi * 1.6 * lt)
+        t = _tg.resize((int(_tg.width * ks), int(_tg.height * ks)), Image.LANCZOS)
+        tx, ty = x0 + _TGX + _tg.width / 2, y0 + _TGY + _tg.height / 2
+        img.alpha_composite(t, (int(tx - t.width / 2), int(ty - t.height / 2)))
