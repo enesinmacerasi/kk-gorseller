@@ -3,6 +3,7 @@ python3 kk_yilbasi.py  ->  YB_bordo_09.jpg, YB_komur_09.jpg (gönderilerin 9. sa
 Kitap kapağı: /home/claude/book/assets/cover_kalabalik.jpg ; örnek sayfalar: /home/claude/book/assets/kk_ornek_*.png"""
 from kk7 import *
 import kk
+import math
 
 A = "/home/claude/book/assets/"
 COVER = Image.open(A + "cover_kalabalik.jpg").convert("RGBA")
@@ -43,23 +44,56 @@ def price_tag(R=170, col=GREEN, l1="SADECE", l2="49,90", l3="TL"):
     return st.rotate(12, expand=True, resample=Image.BICUBIC)
 
 
+def sunburst(img, cx, cy, R, col, n=24, alpha=60):
+    L = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    for i in range(n):
+        a0 = 2 * math.pi * i / n; a1 = a0 + math.pi / n
+        d.polygon([(cx, cy), (cx + R * math.cos(a0), cy + R * math.sin(a0)), (cx + R * math.cos(a1), cy + R * math.sin(a1))], fill=col + (alpha,))
+    g = Image.new("L", img.size, 0); ImageDraw.Draw(g).ellipse((cx - R, cy - R, cx + R, cy + R), fill=255)
+    g = g.filter(ImageFilter.GaussianBlur(R * .35))
+    L.putalpha(Image.composite(L.split()[3], Image.new("L", img.size, 0), g))
+    img.alpha_composite(L)
+    glow = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(glow).ellipse((cx - R * .45, cy - R * .45, cx + R * .45, cy + R * .45), fill=col + (70,))
+    img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(R * .2)))
+
+
+def chip(img, x, y, text, fill, rot, size=58):
+    f = F(BEBAS, size); tmp = ImageDraw.Draw(img)
+    tw = tmp.textlength(text, font=f); h = int(f.size * 1.25)
+    L = Image.new("RGBA", (int(tw + 120 * S), h + 20 * S), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((0, 0, L.width - 1, h), h // 2, fill=fill)
+    r = h * .3; cx, cy = h * .5, h * .5
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=INK)
+    d.line([(cx - r * .45, cy), (cx - r * .1, cy + r * .38), (cx + r * .5, cy - r * .35)], fill=fill, width=6 * S, joint="curve")
+    d.text((h * .95, h * .14), text, font=f, fill=INK)
+    L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
+    shadowed(img, L, x, y, op=120)
+
+
 def promo_page(pal, out, num="9/9"):
-    """9. sayfa (final afişi): okura faydası öne çıkar – MİSAFİRLER GELMEDEN KOKTEYLLER HAZIR + 3 fayda + kitap + 49,90 TL.
-    Reels kapanışında da bu afiş kullanılır (reel_cta.py)."""
+    """9. sayfa (final afişi, Reels kapanışında da): dikkat çekici, okura faydası öne çıkar.
+    Işın patlaması önünde büyük kitap, dev fiyat etiketi, tikli fayda çıkartmaları, alt bant."""
     P = PALETTES[pal]
-    img = bg(P, 909); head(img, P, "KALABALIĞA KOKTEYL", num)
-    big_stack(img, P, ["MİSAFİRLER GELMEDEN", "KOKTEYLLER HAZIR."], 160 * S, 120, {1})
+    acc = P["emph_text"]; GOLD = (246, 196, 84)
+    img = bg(P, 909)
+    sunburst(img, 720 * S, 760 * S, 620 * S, GOLD, alpha=38)
+    head(img, P, "KALABALIĞA KOKTEYL", num)
     d = ImageDraw.Draw(img)
-    for i, t in enumerate(["Her tarif 10 kişilik, tek sürahide", "Kaç bardak, ne kadar buz: hesabı hazır", "Hazırlık planı ve alışveriş listesi"]):
-        y = (430 + i * 84) * S; cx, cy, r = MX + 26 * S, y + 30 * S, 26 * S
-        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GREEN)
-        d.line([(cx - r * .45, cy), (cx - r * .1, cy + r * .38), (cx + r * .5, cy - r * .35)], fill=INK, width=7 * S, joint="curve")
-        d.text((MX + 72 * S, y), t, font=F(FIRA, 44), fill=P["text"])
-    b = book(285 * S, -5)
-    shadowed(img, b, 140 * S, 680 * S)
+    d.text((MX, 150 * S), "MİSAFİRLER GELMEDEN", font=F(BEBAS, 104), fill=P["text"])
+    t2 = "KOKTEYLLER HAZIR!"; f2 = F(BEBAS, 150); w2 = d.textlength(t2, font=f2)
+    d.rounded_rectangle((MX - 16 * S, 262 * S, MX + w2 + 22 * S, 420 * S), 18 * S, fill=GOLD)
+    d.text((MX, 262 * S), t2, font=f2, fill=INK)
+    b = book(420 * S, -6)
+    shadowed(img, b, 520 * S, 455 * S, op=200)
+    for i, (t, c, rot) in enumerate([("10 KİŞİLİK TARİFLER", (246, 234, 214), 3), ("BUZ VE BARDAK HESABI", acc, -2), ("HAZIRLIK PLANI", GREEN, 2)]):
+        chip(img, (40 + (i % 2) * 20) * S, (480 + i * 120) * S, t, c, rot, 52)
     st = price_tag(150)
-    img.alpha_composite(st, (int(W - st.width - 110 * S), int(740 * S)))
-    body(img, P, [("50 tarif, sadece 49,90 TL.", 0), ("Linki profilin açıklama kısmında.", 1)], 1190 * S, 46)
+    img.alpha_composite(st, (int(300 * S), int(835 * S)))
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, 1238 * S, W, H), fill=(18, 14, 12))
+    t = "50 TARİF · LİNKİ PROFİLİN AÇIKLAMA KISMINDA"; f = F(BEBAS, 56)
+    while d.textlength(t, font=f) > W - 120 * S: f = F(BEBAS, f.size // S - 2)
+    d.text(((W - d.textlength(t, font=f)) / 2, 1262 * S), t, font=f, fill=GOLD)
     save(img, out)
 
 
