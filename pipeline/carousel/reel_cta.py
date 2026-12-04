@@ -64,3 +64,36 @@ def cta_yilbasi(img, lt):
         t = _tg.resize((int(_tg.width * ks), int(_tg.height * ks)), Image.LANCZOS)
         tx, ty = x0 + _TGX + _tg.width / 2, y0 + _TGY + _tg.height / 2
         img.alpha_composite(t, (int(tx - t.width / 2), int(ty - t.height / 2)))
+
+
+_CMT = {}
+def _comment(n):
+    if n not in _CMT:
+        c = _Y.comment_card(760 * _S, typed="TARİF"[:n] + ("|" if n < 5 else ""), heart=n >= 5)
+        _CMT[n] = c.resize((c.width // _S, c.height // _S), Image.LANCZOS)
+    return _CMT[n]
+
+
+_DM = _Y.dm_bubble(640 * _S); _DM = _DM.resize((_DM.width // _S, _DM.height // _S), Image.LANCZOS)
+
+
+def cta_tarif(img, lt):
+    """'Yorumlara TARİF yaz' Reels kapanışı (otomatik DM): başlık, yorum kartına TARİF harf harf yazılır, DM balonu gelir"""
+    d = ImageDraw.Draw(img)
+    _ctext(d, 230, "TARİFİN TAMAMI İÇİN", B(120), CREAM)
+    t2 = "YORUMLARA TARİF YAZ!"; f2 = B(140)
+    while d.textlength(t2, font=f2) > 960: f2 = B(f2.size - 4)
+    w2 = d.textlength(t2, font=f2)
+    d.rounded_rectangle((540 - w2 / 2 - 24, 360, 540 + w2 / 2 + 24, 360 + f2.size * 1.06), 22, fill=GOLD)
+    d.text((540 - w2 / 2, 360), t2, font=f2, fill=INK)
+    n = max(0, min(5, int((lt - .4) / .18)))
+    c = _comment(n)
+    img.alpha_composite(c, (int(540 - c.width / 2), 640))
+    if lt > 1.6:
+        k = _ease((lt - 1.6) / .35)
+        b = _DM.resize((max(1, int(_DM.width * (0.6 + 0.4 * k))), max(1, int(_DM.height * (0.6 + 0.4 * k)))), Image.LANCZOS)
+        img.alpha_composite(b, (int(600 - b.width / 2 + 60), int(930)))
+    if lt > 2.1:
+        f = FI(46)
+        for i, ln in enumerate(["Tarif otomatik olarak", "DM'den gelsin."]):
+            d.text((540 - d.textlength(ln, font=f) / 2, 1250 + i * 64), ln, font=f, fill=CREAM)

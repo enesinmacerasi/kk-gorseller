@@ -282,7 +282,7 @@
       "q": "Reels'ler carousel'lerden daha çok erişim alıyorsa, günlük 3 carousel'i 2'ye indirip her gün 1 Reels koyalım mı?"
     }
   ],
-  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel. kk5.py (1 Aralık): backdrop_olive, backdrop_pineapple, art_sour (köpük taşan), art_martini (kaşıkla karıştırma), art_hurricane, art_egg, art_shaker, art_shake_scene, art_mixing_vs_shaker, art_olive_pick, art_book, art_coconut, art_can, art_plaque. kk5.bubble_emoji: balonun 3. satırına renkli emoji ekler (Noto Color Emoji). kk6.py (2 Aralık): backdrop_tomato, backdrop_grapes, art_caipi, art_sazerac, art_bm, art_hotsauce, art_tomato, art_remedy, art_cognac, art_dead_vine, art_paris_bar, garlic_bulb/garlic_clove. bold.py: şişe etiketindeki parlama çizgisi artık yazının altında. 2 Aralık: Enes Bloody Mary'yi beğenmedi ('daha iyi malzemesi vardır'), yerine Cuba Libre kondu; bloody-mary/v1 yayınlanmadı; Enes geliştirilip sonraki gönderilerde kullanılmasını istedi (queue_ideas başında). kk6.py'ye backdrop_cap, art_cola_glass, art_cola_bottle, art_cuba_flag eklendi. kk7.py (3 Aralık): art_paloma, art_salt_shaker, art_soda_bottle, art_grapefruit_soda, art_lime_salt, art_margarita, art_dove, art_vodka_ice, art_tomato_juice, tomato_half, pepper_grinder, art_spices, art_blv, art_peel (kıvrık portakal kabuğu), art_magazine, art_barbook, put_cover_glass/put_obj yardımcıları; GF_*/OR_* renkleri. kk8.py (4 Aralık): backdrop_ginger (zencefil kökü), backdrop_bean (dev kahve çekirdeği), art_dns (rom bulutlu highball), art_certificate (marka tescil belgesi), art_bermuda_ship, art_cordial (lime cordial + PATENT 1867), art_savoy (kitap, başlık/tarif parametreli), art_irish (kremalı Irish coffee bardağı), art_flying_boat (deniz uçağı), art_carafe, art_cream_bowl, art_jug, art_spoon; bubble_s: küçültülmüş konuşma balonu (uzun bardaklarda hareketi balonun altına sığdırmak için). 4 Aralık: Reels 4 (Şampanya Kokteyli, 4 Aralık 19:00) ve Reels 5 (Sangria, 5 Aralık 19:00) planlandı; Reels sonunda e-kitap+%20 sayfası (reel4.py/reel5.py). 'Kalabalığa Kokteyl' e-kitabı (50 tarif, 49,90 TL, 64 sayfa PDF) hazırlandı; PDF ve tarif dosyaları herkese açık depoya KONMADI. Duyuru gönderisi 5 Aralık 17:30. kk_yilbasi.py: YB_<palet>_09.jpg (9. sayfa) ve duyuru sayfaları; kitap kapağı ve örnek sayfalar pipeline/book_assets (cover_kalabalik.jpg, kk_ornek_*.png). satis/bar: 'Elinde Ne Var?' malzemeden kokteyl bulma sayfası (yayınlanmadı; Enes uzak buldu, rafa kalktı). Kalabalığa Kokteyl ürün linki: shopier.com/konusankokteyller/53810127 (duyuru, 9. sayfa, Reels kapanışı ve açıklamalarda). Kapak yılbaşı renklerinde (çam yeşili, altın, kırmızı, ışık zinciri): ebook/cover_yb.py; book_assets/cover_kalabalik.jpg.",
+  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel. kk5.py (1 Aralık): backdrop_olive, backdrop_pineapple, art_sour (köpük taşan), art_martini (kaşıkla karıştırma), art_hurricane, art_egg, art_shaker, art_shake_scene, art_mixing_vs_shaker, art_olive_pick, art_book, art_coconut, art_can, art_plaque. kk5.bubble_emoji: balonun 3. satırına renkli emoji ekler (Noto Color Emoji). kk6.py (2 Aralık): backdrop_tomato, backdrop_grapes, art_caipi, art_sazerac, art_bm, art_hotsauce, art_tomato, art_remedy, art_cognac, art_dead_vine, art_paris_bar, garlic_bulb/garlic_clove. bold.py: şişe etiketindeki parlama çizgisi artık yazının altında. 2 Aralık: Enes Bloody Mary'yi beğenmedi ('daha iyi malzemesi vardır'), yerine Cuba Libre kondu; bloody-mary/v1 yayınlanmadı; Enes geliştirilip sonraki gönderilerde kullanılmasını istedi (queue_ideas başında). kk6.py'ye backdrop_cap, art_cola_glass, art_cola_bottle, art_cuba_flag eklendi. kk7.py (3 Aralık): art_paloma, art_salt_shaker, art_soda_bottle, art_grapefruit_soda, art_lime_salt, art_margarita, art_dove, art_vodka_ice, art_tomato_juice, tomato_half, pepper_grinder, art_spices, art_blv, art_peel (kıvrık portakal kabuğu), art_magazine, art_barbook, put_cover_glass/put_obj yardımcıları; GF_*/OR_* renkleri. kk8.py (4 Aralık): backdrop_ginger (zencefil kökü), backdrop_bean (dev kahve çekirdeği), art_dns (rom bulutlu highball), art_certificate (marka tescil belgesi), art_bermuda_ship, art_cordial (lime cordial + PATENT 1867), art_savoy (kitap, başlık/tarif parametreli), art_irish (kremalı Irish coffee bardağı), art_flying_boat (deniz uçağı), art_carafe, art_cream_bowl, art_jug, art_spoon; bubble_s: küçültülmüş konuşma balonu (uzun bardaklarda hareketi balonun altına sığdırmak için). 4 Aralık: Reels 4 (Şampanya Kokteyli, 4 Aralık 19:00) ve Reels 5 (Sangria, 5 Aralık 19:00) planlandı; Reels sonunda e-kitap+%20 sayfası (reel4.py/reel5.py). 'Kalabalığa Kokteyl' e-kitabı (50 tarif, 49,90 TL, 64 sayfa PDF) hazırlandı; PDF ve tarif dosyaları herkese açık depoya KONMADI. Duyuru gönderisi 5 Aralık 17:30. kk_yilbasi.py: YB_<palet>_09.jpg (9. sayfa) ve duyuru sayfaları; kitap kapağı ve örnek sayfalar pipeline/book_assets (cover_kalabalik.jpg, kk_ornek_*.png). satis/bar: 'Elinde Ne Var?' malzemeden kokteyl bulma sayfası (yayınlanmadı; Enes uzak buldu, rafa kalktı). Kalabalığa Kokteyl ürün linki: shopier.com/konusankokteyller/53810127 (duyuru, 9. sayfa, Reels kapanışı ve açıklamalarda). Kapak yılbaşı renklerinde (çam yeşili, altın, kırmızı, ışık zinciri): ebook/cover_yb.py; book_assets/cover_kalabalik.jpg. 4 Aralık: Enes yeni düzen istedi: günde 2 karusel + 2 Reels (12:30 karusel TARİF, 15:30 Reels TARİF, 18:30 karusel kitap, 21:00 Reels kitap); yorumlara TARİF yazanlara otomatik DM gidiyor (Enes'in kurulumu). Messi/ünlü fotoğrafı ya da yüz çizimi kullanılmaz; sözü yazıyla aktarılabilir.",
   "next_series_no": 25,
   "campaign": {
     "name": "Kalabalığa Kokteyl (yılbaşı e-kitabı)",
@@ -303,5 +303,62 @@
       "script": "story_yb.py"
     },
     "reels": "Reels kapanışı: reel_cta.cta_yilbasi(img, lt) (Kalabalığa Kokteyl kapağı + SADECE 49,90 TL + ürün linki). reel5.py örnek."
+  },
+  "reels": [
+    {
+      "n": 1,
+      "cocktail": "Narlı Martini",
+      "hook": "(Reels 1)",
+      "file": "satis/reel-1-narli-martini.mp4"
+    },
+    {
+      "n": 2,
+      "cocktail": "Yılbaşı Nar Punch'ı",
+      "hook": "10 kişiye kokteyl",
+      "file": "satis/reel-2-yilbasi-punch.mp4"
+    },
+    {
+      "n": 3,
+      "cocktail": "Sıcak Şarap",
+      "hook": "Sıcak şarabı sakın kaynatma.",
+      "file": "satis/reel-3-sicak-sarap-v2.mp4"
+    },
+    {
+      "n": 4,
+      "cocktail": "Şampanya Kokteyli",
+      "hook": "Şampanyayı patlatarak açma.",
+      "file": "satis/reel-4-sampanya-kokteyli.mp4",
+      "slot": "2026-12-04 19:00",
+      "type": "kitap(eski kapanış)"
+    },
+    {
+      "n": 5,
+      "cocktail": "Sangria",
+      "hook": "Sangria'ya pahalı şarap koyma!",
+      "file": "satis/reel-5-sangria-v9.mp4",
+      "slot": "2026-12-05 19:00",
+      "type": "kitap",
+      "buffer_id": "6b12b841d48fee49363a0eef"
+    },
+    {
+      "n": 6,
+      "cocktail": "Tinto de Verano",
+      "hook": "Messi bir röportajında demişti: Şarabı gazozla karıştırırım.",
+      "file": "satis/reel-6-tinto-de-verano.mp4",
+      "slot": "2026-12-06 21:00",
+      "type": "kitap",
+      "buffer_id": "6b1324d1eeb274c85c08de1e"
+    }
+  ],
+  "schedule": {
+    "since": "2026-12-05",
+    "daily": {
+      "12:30": "karusel – TARİF (yorumlara TARİF yaz, otomatik DM)",
+      "15:30": "Reels – TARİF",
+      "18:30": "karusel – kitap (Kalabalığa Kokteyl, 9 sayfa)",
+      "21:00": "Reels – kitap (Kalabalığa Kokteyl kapanışı)"
+    },
+    "gecis": "5 Aralık'ta eski düzenden 13:30 karusel (Irish Coffee), 17:30 duyuru karuseli, 19:00 Sangria Reels var: o gün sadece 15:30 Reels (TARİF) eklenir. 6 Aralık 21:00 Tinto de Verano Reels (kitap) planlı.",
+    "assets": "TARİF karusel 8. sayfa: kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (kk_yilbasi.tarif_page). Reels kapanışları: reel_cta.cta_tarif / reel_cta.cta_yilbasi. Reels iskeleti: reel6.py (kanca sahnesi, adımlar, bilgi sahnesi, kapanış; sesler/indir.sh)."
   }
 }

@@ -179,3 +179,59 @@ if __name__ == "__main__":
                band=("YENİ E-KİTAP · ", "LİNKİ PROFİLİN AÇIKLAMA KISMINDA"))  # Reels kapanışı: kitap ve etiket reel_cta'da hareketli
     page_cover(); page_inside(); page_sample(); page_bonus(); page_cta()
     print("ok")
+
+
+# ---------------- "Yorumlara TARİF yaz" (otomatik DM) ----------------
+def comment_card(w, typed="TARİF", user="sen", heart=True):
+    """Instagram yorum satırı gibi beyaz kart: avatar + kullanıcı adı + yazılan yorum"""
+    h = 190 * S
+    L = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), 40 * S, fill=(252, 250, 246))
+    d.ellipse((30 * S, 45 * S, 130 * S, 145 * S), fill=(242, 160, 130))
+    d.ellipse((62 * S, 62 * S, 98 * S, 98 * S), fill=(252, 250, 246)); d.chord((48 * S, 100 * S, 112 * S, 160 * S), 180, 360, fill=(252, 250, 246))
+    d.text((160 * S, 40 * S), user, font=F(FIRA, 36), fill=(120, 110, 100))
+    d.text((160 * S, 80 * S), typed, font=F(BEBAS, 86), fill=INK)
+    if heart:
+        hx, hy = w - 90 * S, 95 * S
+        d.ellipse((hx - 30 * S, hy - 24 * S, hx, hy + 6 * S), fill=(230, 60, 80)); d.ellipse((hx, hy - 24 * S, hx + 30 * S, hy + 6 * S), fill=(230, 60, 80))
+        d.polygon([(hx - 30 * S, hy - 4 * S), (hx + 30 * S, hy - 4 * S), (hx, hy + 34 * S)], fill=(230, 60, 80))
+    return L
+
+
+def dm_bubble(w):
+    h = 170 * S
+    L = Image.new("RGBA", (w, h + 30 * S), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((0, 0, w - 1, h), 50 * S, fill=(80, 120, 240))
+    d.polygon([(w - 120 * S, h - 4 * S), (w - 60 * S, h - 4 * S), (w - 50 * S, h + 28 * S)], fill=(80, 120, 240))
+    # paper-plane icon
+    px, py = 60 * S, 50 * S
+    d.polygon([(px, py + 40 * S), (px + 80 * S, py), (px + 55 * S, py + 75 * S), (px + 40 * S, py + 45 * S)], fill=(255, 255, 255))
+    d.text((170 * S, 45 * S), "Tarifin DM'de!", font=F(FIRA, 52), fill=(255, 255, 255))
+    return L
+
+
+def tarif_page(pal, out, num="8/8"):
+    """'Yorumlara TARİF yaz' karuselinin son sayfası: yorum kartı + otomatik DM balonu"""
+    P = PALETTES[pal]; GOLD = (246, 196, 84)
+    img = bg(P, 808)
+    sunburst(img, 540 * S, 760 * S, 600 * S, GOLD, alpha=30)
+    head(img, P, "TARİF", num)
+    d = ImageDraw.Draw(img)
+    d.text((MX, 150 * S), "TARİFİN TAMAMI İÇİN", font=F(BEBAS, 104), fill=P["text"])
+    t2 = "YORUMLARA TARİF YAZ!"; f2 = F(BEBAS, 140)
+    while d.textlength(t2, font=f2) > W - 2 * MX - 40 * S: f2 = F(BEBAS, f2.size // S - 4)
+    w2 = d.textlength(t2, font=f2)
+    d.rounded_rectangle((MX - 16 * S, 262 * S, MX + w2 + 22 * S, 262 * S + f2.size * 1.06), 18 * S, fill=GOLD)
+    d.text((MX, 262 * S), t2, font=f2, fill=INK)
+    c = comment_card(760 * S).rotate(-3, expand=True, resample=Image.BICUBIC)
+    shadowed(img, c, 120 * S, 500 * S, op=150)
+    b = dm_bubble(640 * S).rotate(2, expand=True, resample=Image.BICUBIC)
+    shadowed(img, b, 330 * S, 760 * S, op=150)
+    d = ImageDraw.Draw(img)
+    # curved arrow from comment to DM
+    pts = [(250 * S + 120 * S * math.sin(t / 10 * math.pi / 2), (720 + t * 9) * S) for t in range(11)]
+    d.line(pts, fill=GOLD, width=10 * S, joint="curve")
+    ex, ey = pts[-1]
+    d.polygon([(ex - 26 * S, ey - 10 * S), (ex + 26 * S, ey - 10 * S), (ex, ey + 30 * S)], fill=GOLD)
+    body(img, P, [("Yorumlara TARİF yaz,", 0), ("tarif otomatik olarak DM'den gelsin.", 1)], 1050 * S, 50)
+    save(img, out)
