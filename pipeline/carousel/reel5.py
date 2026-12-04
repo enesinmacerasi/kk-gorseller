@@ -12,7 +12,7 @@ FR = "reel5_frames"; os.makedirs(FR, exist_ok=True)
 SND = os.environ.get("KK_SESLER", "/home/claude/kk-gorseller/sesler")
 RW, RH, FPS = 1080, 1920, 30
 BG = (52, 16, 26); ACC = (250, 170, 60); WINE = (128, 20, 40); WINE_L = (176, 46, 64)
-FRUITS = [("2 PORTAKAL (DİLİMLE)", "orange"), ("1 ELMA (DOĞRA)", "apple"), ("1 ÇUBUK TARÇIN", "cinnamon")]
+FRUITS = [("2 PORTAKAL (DİLİMLE)", "orange"), ("1 ELMA (DOĞRA)", "apple"), ("1 AVUÇ NAR TANESİ", "pom"), ("1 ÇUBUK TARÇIN, 4 KARANFİL", "cinnamon")]
 ITEMS = FRUITS
 NI = len(ITEMS)
 B = lambda s: ImageFont.truetype(BEBAS, s)
@@ -60,12 +60,24 @@ def cinnamon(d, cx, cy, L, ang):
     for k in (-1, 1): d.ellipse((cx + k * dx - 13, cy + k * dy - 13, cx + k * dx + 13, cy + k * dy + 13), fill=(90, 48, 24))
 
 
+def pom_seed(d, cx, cy, a=0.0, r=13):
+    pts = [(cx + r * 1.15 * math.cos(a + i * 2 * math.pi / 6) * (1.25 if i % 3 == 0 else 1), cy + r * math.sin(a + i * 2 * math.pi / 6)) for i in range(6)]
+    d.polygon(pts, fill=(196, 22, 52)); d.ellipse((cx - r * .45, cy - r * .5, cx - r * .05, cy - r * .1), fill=(250, 140, 150))
+
+
+def clove(d, cx, cy, s=1.0):
+    d.line((cx, cy, cx, cy + 34 * s), fill=(70, 36, 20), width=int(8 * s))
+    for a in range(4):
+        aa = a * math.pi / 2 + .4
+        d.ellipse((cx + 10 * s * math.cos(aa) - 7 * s, cy + 10 * s * math.sin(aa) - 7 * s, cx + 10 * s * math.cos(aa) + 7 * s, cy + 10 * s * math.sin(aa) + 7 * s), fill=(90, 46, 24))
+
+
 def apple_cube(d, cx, cy, r=22, a=0.3):
     pts = [(cx + r * math.cos(a + i * math.pi / 2), cy + r * math.sin(a + i * math.pi / 2)) for i in range(4)]
     d.polygon(pts, fill=(250, 240, 200)); d.line(pts[:2], fill=(200, 40, 40), width=8)
 
 
-def pitcher(level=1.0, fruit=3, t=0.0, scale=1.0):
+def pitcher(level=1.0, fruit=4, t=0.0, scale=1.0):
     """large glass pitcher: wine level 0..1, orange wheels, apple cubes, cinnamon stick"""
     L = Image.new("RGBA", (700, 900), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     x0, x1, top, bot = 150, 530, 150, 840
@@ -92,7 +104,14 @@ def pitcher(level=1.0, fruit=3, t=0.0, scale=1.0):
         for i in range(7):
             ax = rr.uniform(x0 + 40, x1 - 40); ay = rr.uniform(max(lt + 60, top + 120) if level > .02 else top + 300, bot - 50)
             apple_cube(d, ax, ay, 20, rr.uniform(0, 1.5))
-    if fruit >= 3: cinnamon(d, 360, max(lt, top + 60) + 40, 300, -1.2)
+    if fruit >= 3:
+        for i in range(16):
+            px_ = rr.uniform(x0 + 40, x1 - 40); py_ = rr.uniform(max(lt + 40, top + 100) if level > .02 else top + 360, bot - 40)
+            pom_seed(d, px_, py_, rr.uniform(0, 3))
+    if fruit >= 4:
+        cinnamon(d, 360, max(lt, top + 60) + 40, 300, -1.2)
+        for i in range(4):
+            clove(d, rr.uniform(x0 + 60, x1 - 60), max(lt, top + 60) + 10 + rr.uniform(-6, 14), .8)
     d.polygon([(x0 - 6, top - 6), (x0 - 60, top - 40), (x0 + 30, top + 4)], fill=(236, 240, 244))  # spout
     d.line(body + [body[0]], fill=(236, 240, 244), width=10)
     d.line((x0 + 30, top + 60, x0 + 10, bot - 120), fill=(255, 255, 255, 170), width=14)
@@ -128,8 +147,8 @@ def fridge(t, k):
     d.rounded_rectangle((20, 20, 600, 840), 40, fill=(214, 222, 228))
     d.rounded_rectangle((60, 60, 560, 800), 24, fill=(240, 246, 250))
     for y in (330, 560): d.rectangle((60, y, 560, y + 12), fill=(196, 206, 214))
-    L.alpha_composite(pitcher(1, 3, scale=.36), (175, 340 - 324))
-    L.alpha_composite(pitcher(1, 3, scale=.26), (60, 560 - 234)); L.alpha_composite(pitcher(1, 3, scale=.26), (330, 560 - 234))
+    L.alpha_composite(pitcher(1, 4, scale=.36), (175, 340 - 324))
+    L.alpha_composite(pitcher(1, 4, scale=.26), (60, 560 - 234)); L.alpha_composite(pitcher(1, 4, scale=.26), (330, 560 - 234))
     return L
 
 
@@ -183,8 +202,8 @@ for _ in range(110):  # kar taneleri / yıldızlar
 
 
 STEP = .8
-SC = [(0, 1.3), (1.3, 1.5 + STEP * 3), (1.5 + STEP * 3, 4.0 + STEP * 3), (4.0 + STEP * 3, 5.8 + STEP * 3), (5.8 + STEP * 3, 7.6 + STEP * 3),
-      (7.6 + STEP * 3, 9.4 + STEP * 3), (9.4 + STEP * 3, 11.8 + STEP * 3), (11.8 + STEP * 3, 13.2 + STEP * 3), (13.2 + STEP * 3, 18.0 + STEP * 3)]
+SC = [(0, 1.3), (1.3, 1.5 + STEP * 4), (1.5 + STEP * 4, 4.0 + STEP * 4), (4.0 + STEP * 4, 5.8 + STEP * 4), (5.8 + STEP * 4, 7.6 + STEP * 4),
+      (7.6 + STEP * 4, 9.4 + STEP * 4), (9.4 + STEP * 4, 11.8 + STEP * 4), (11.8 + STEP * 4, 13.2 + STEP * 4), (13.2 + STEP * 4, 18.0 + STEP * 4)]
 PF = 6  # püf noktası scene index
 CT = 8  # CTA scene index
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
@@ -192,7 +211,7 @@ PX = RW / 2
 
 
 def hook_frame(img, t):
-    paste_c(img, pitcher(1, 3, t, scale=.95), PX - 120, 1260)
+    paste_c(img, pitcher(1, 4, t, scale=.95), PX - 120, 1260)
     for j, x in enumerate((780, 960)):
         paste_c(img, tumbler(1, scale=1.0), x - j * 40, 1380 + j * 110)
     return ImageDraw.Draw(img)
@@ -227,22 +246,27 @@ def frame(fi):
     elif t < SC[1][1]:
         lt = t - SC[1][0]
         ctext(d, 180, "1. MEYVELERİ", B(160), CREAM); ctext(d, 340, "SÜRAHİYE AT.", B(160), ACC)
-        j = min(2, int(max(0, lt - .2) // STEP)); ph = max(0, lt - .2) % STEP
-        paste_c(img, pitcher(0, j + (1 if ph > .45 else 0), t, scale=.95), PX, 1250)
+        j = min(3, int(max(0, lt - .2) // STEP)); ph = max(0, lt - .2) % STEP
+        paste_c(img, pitcher(0, j + (1 if ph > .45 else 0), t, scale=.95), PX, 1320)
         d = ImageDraw.Draw(img)
         for k, (it, _) in enumerate(FRUITS):
-            if lt > .2 + k * STEP: pill(d, 530 + k * 96, it, B(68), CREAM if k % 2 == 0 else ACC, INK)
+            if lt > .2 + k * STEP: pill(d, 520 + k * 90, it, B(64), CREAM if k % 2 == 0 else ACC, INK)
         if ph < .45 and lt > .2:
-            yy = 830 + ph / .45 * 420; kind = FRUITS[j][1]
+            yy = 920 + ph / .45 * 400; kind = FRUITS[j][1]
             if kind == "orange":
                 img.alpha_composite(ORW.resize((130, 130)), (int(PX - 65), int(yy - 65))); img.alpha_composite(ORW.resize((110, 110)), (int(PX + 40), int(yy - 110)))
             elif kind == "apple":
                 for q in range(4): apple_cube(d, PX - 70 + q * 45, yy - (q % 2) * 40, 22, q)
-            else: cinnamon(d, PX, yy, 260, .5 + ph * 3)
+            elif kind == "pom":
+                rr2 = random.Random(2)
+                for q in range(14): pom_seed(d, PX - 90 + rr2.uniform(0, 180), yy - rr2.uniform(0, 90), q)
+            else:
+                cinnamon(d, PX, yy, 260, .5 + ph * 3)
+                for q in range(4): clove(d, PX - 120 + q * 80, yy - 60 - (q % 2) * 30, 1.0)
     elif t < SC[2][1]:
         lt = t - SC[2][0]
         ctext(d, 180, "2. ŞEKER VE", B(160), CREAM); ctext(d, 340, "SERT İÇKİ EKLE.", B(160), ACC)
-        paste_c(img, pitcher(.12 if lt > 1.0 else 0, 3, t, scale=.95), PX, 1330)
+        paste_c(img, pitcher(.12 if lt > 1.0 else 0, 4, t, scale=.95), PX, 1330)
         d = ImageDraw.Draw(img)
         pill(d, 530, "3 YEMEK KAŞIĞI ŞEKER YA DA BAL", B(68), CREAM, INK)
         if lt > .8: pill(d, 626, "YARIM SU BARDAĞI BRENDİ YA DA VOTKA", B(68), ACC, INK)
@@ -263,7 +287,7 @@ def frame(fi):
     elif t < SC[3][1]:
         lt = t - SC[3][0]
         ctext(d, 180, "3. 2 ŞİŞE", B(160), CREAM); ctext(d, 340, "ŞARABI DÖK.", B(160), ACC)
-        paste_c(img, pitcher(.12 + .85 * ease(lt / 1.6), 3, t, scale=.95), PX - 40, 1250)
+        paste_c(img, pitcher(.12 + .85 * ease(lt / 1.6), 4, t, scale=.95), PX - 40, 1250)
         bt = BOTTLE.rotate(125, expand=True, resample=Image.BICUBIC)
         paste_c(img, bt, PX + 250, 800)
         d = ImageDraw.Draw(img)
@@ -279,7 +303,7 @@ def frame(fi):
     elif t < SC[5][1]:
         lt = t - SC[5][0]
         ctext(d, 180, "5. BUZU BARDAĞA KOY,", B(150), CREAM); ctext(d, 340, "SÜRAHİYE DEĞİL.", B(160), ACC)
-        pv = pitcher(.8, 3, t, scale=.62).rotate(38, expand=True, resample=Image.BICUBIC)
+        pv = pitcher(.8, 4, t, scale=.62).rotate(38, expand=True, resample=Image.BICUBIC)
         paste_c(img, pv, PX + 160, 960)
         paste_c(img, tumbler(ease(lt / 1.4), scale=1.4), PX - 140, 1260)
         d = ImageDraw.Draw(img)
@@ -364,7 +388,7 @@ def put(name, t, maxdur=None, gain=1.0):
 
 put("dokme", 0.0, 1.1, .6)
 put("vuus", SC[1][0], .4, .45)
-for j in range(3):
+for j in range(4):
     put("pop", SC[1][0] + .2 + j * STEP, .3, .4); put("plop", SC[1][0] + .2 + j * STEP + .4, .5, .6)
 put("vuus", SC[2][0], .4, .4); put("pop", SC[2][0] + .3, .3, .4); put("dokme", SC[2][0] + .85, .9, .7)
 put("dokme", SC[3][0], 1.8, .95)
