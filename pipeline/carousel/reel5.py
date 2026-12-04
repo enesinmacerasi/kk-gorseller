@@ -191,9 +191,9 @@ PX = RW / 2
 
 
 def hook_frame(img, t):
-    paste_c(img, pitcher(1, 3, t, scale=1.05), PX - 120, 1170)
+    paste_c(img, pitcher(1, 3, t, scale=.95), PX - 120, 1260)
     for j, x in enumerate((780, 960)):
-        paste_c(img, tumbler(1, scale=1.0), x - j * 40, 1330 + j * 110)
+        paste_c(img, tumbler(1, scale=1.0), x - j * 40, 1380 + j * 110)
     return ImageDraw.Draw(img)
 
 
@@ -206,8 +206,23 @@ def frame(fi):
     d = ImageDraw.Draw(img)
     if t < SC[0][1]:
         d = hook_frame(img, t)
-        ctext(d, 200, "SANGRIA'YA", B(200), CREAM)
-        ctext(d, 400, "PAHALI ŞARAP KOYMA.", B(200), ACC)
+        ctext(d, 150, "SANGRIA'YA", B(170), CREAM)
+        f2 = B(190); t2 = "PAHALI ŞARAP"
+        w2 = d.textlength(t2, font=f2); x2 = RW / 2 - w2 / 2
+        d.text((x2, 320), t2, font=f2, fill=ACC)
+        # hand-drawn double underline under PAHALI ŞARAP
+        for k, yy in enumerate((500, 524)):
+            pts = [(x2 - 10 + (w2 + 20) * j / 12, yy + 5 * math.sin(j * 1.7 + k)) for j in range(13)]
+            d.line(pts, fill=ACC, width=10 - 3 * k, joint="curve")
+        # KOYMA: big, red highlight box, slight tilt + pulse
+        f3 = B(int(230 * (1 + .05 * math.sin(t * 9)))); t3 = "KOYMA!"
+        w3 = d.textlength(t3, font=f3)
+        box = Image.new("RGBA", (int(w3 + 90), f3.size + 50), (0, 0, 0, 0)); bd_ = ImageDraw.Draw(box)
+        bd_.rounded_rectangle((0, 0, box.width - 1, box.height - 1), 30, fill=(214, 34, 44))
+        bd_.text((45, 8), t3, font=f3, fill=CREAM)
+        box = box.rotate(-3, expand=True, resample=Image.BICUBIC)
+        paste_c(img, box, RW / 2, 700)
+        d = ImageDraw.Draw(img)
     elif t < SC[1][1]:
         lt = t - SC[1][0]
         ctext(d, 180, "1. MEYVELERİ", B(160), CREAM); ctext(d, 340, "SÜRAHİYE AT.", B(160), ACC)
