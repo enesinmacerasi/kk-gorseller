@@ -183,9 +183,10 @@ for _ in range(110):  # kar taneleri / yıldızlar
 
 
 STEP = .8
-SC = [(0, 1.3), (1.3, 1.5 + STEP * 3), (1.5 + STEP * 3, 3.5 + STEP * 3), (3.5 + STEP * 3, 5.3 + STEP * 3), (5.3 + STEP * 3, 7.1 + STEP * 3),
-      (7.1 + STEP * 3, 9.1 + STEP * 3), (9.1 + STEP * 3, 10.5 + STEP * 3), (10.5 + STEP * 3, 15.3 + STEP * 3)]
-CT = 7  # CTA scene index
+SC = [(0, 1.3), (1.3, 1.5 + STEP * 3), (1.5 + STEP * 3, 4.0 + STEP * 3), (4.0 + STEP * 3, 5.8 + STEP * 3), (5.8 + STEP * 3, 7.6 + STEP * 3),
+      (7.6 + STEP * 3, 9.4 + STEP * 3), (9.4 + STEP * 3, 11.8 + STEP * 3), (11.8 + STEP * 3, 13.2 + STEP * 3), (13.2 + STEP * 3, 18.0 + STEP * 3)]
+PF = 6  # püf noktası scene index
+CT = 8  # CTA scene index
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
 PX = RW / 2
 
@@ -240,21 +241,25 @@ def frame(fi):
             else: cinnamon(d, PX, yy, 260, .5 + ph * 3)
     elif t < SC[2][1]:
         lt = t - SC[2][0]
-        ctext(d, 180, "2. ŞEKER VE", B(160), CREAM); ctext(d, 340, "BRENDİ EKLE.", B(160), ACC)
-        paste_c(img, pitcher(.12 if lt > 1.0 else 0, 3, t, scale=.95), PX, 1250)
+        ctext(d, 180, "2. ŞEKER VE", B(160), CREAM); ctext(d, 340, "SERT İÇKİ EKLE.", B(160), ACC)
+        paste_c(img, pitcher(.12 if lt > 1.0 else 0, 3, t, scale=.95), PX, 1330)
         d = ImageDraw.Draw(img)
         pill(d, 530, "3 YEMEK KAŞIĞI ŞEKER YA DA BAL", B(68), CREAM, INK)
-        if lt > .8: pill(d, 626, "YARIM SU BARDAĞI BRENDİ", B(68), ACC, INK)
+        if lt > .8: pill(d, 626, "YARIM SU BARDAĞI BRENDİ YA DA VOTKA", B(68), ACC, INK)
+        if lt > 1.4: pill(d, 722, "İSTERSEN BİRAZ ELMA LİKÖRÜ", B(68), CREAM, INK)
+        if lt > 1.7:
+            f_ = B(56); tt = "(BUNLAR TERCİHİNE KALMIŞ)"
+            d.text((RW / 2 - d.textlength(tt, font=f_) / 2, 812), tt, font=f_, fill=(240, 210, 190))
         if lt < .8:  # spoon of sugar tipping in
-            yy = 860; d.ellipse((PX - 90, yy - 30, PX + 30, yy + 30), fill=(200, 200, 206)); d.line((PX + 20, yy, PX + 170, yy - 60), fill=(200, 200, 206), width=18)
+            yy = 960; d.ellipse((PX - 90, yy - 30, PX + 30, yy + 30), fill=(200, 200, 206)); d.line((PX + 20, yy, PX + 170, yy - 60), fill=(200, 200, 206), width=18)
             d.ellipse((PX - 70, yy - 20, PX + 10, yy + 14), fill=(250, 246, 236))
             for q in range(6):
                 y_ = yy + 30 + ((lt * 3 + q * .17) % 1) * 300; d.rectangle((PX - 40 + q * 8, y_, PX - 34 + q * 8, y_ + 6), fill=(250, 246, 236))
         else:
             bt = BRANDY.rotate(125, expand=True, resample=Image.BICUBIC)
-            paste_c(img, bt, PX + 220, 820)
+            paste_c(img, bt, PX + 280, 1050)
             d = ImageDraw.Draw(img)
-            d.line([(PX + 105, 880), (PX + 40, 920), (PX - 10, 1000)], fill=(214, 140, 60), width=14, joint="curve")
+            d.line([(PX + 165, 1110), (PX + 90, 1130), (PX + 10, 1180)], fill=(214, 140, 60), width=14, joint="curve")
     elif t < SC[3][1]:
         lt = t - SC[3][0]
         ctext(d, 180, "3. 2 ŞİŞE", B(160), CREAM); ctext(d, 340, "ŞARABI DÖK.", B(160), ACC)
@@ -279,9 +284,28 @@ def frame(fi):
         paste_c(img, tumbler(ease(lt / 1.4), scale=1.4), PX - 140, 1260)
         d = ImageDraw.Draw(img)
         if lt < 1.4: d.line([(PX - 50, 930), (PX - 110, 980), (PX - 140, 1120)], fill=WINE_L, width=16, joint="curve")
-        pill(d, 1440, "İSTERSEN ÜSTÜNE BİRAZ SODA.", B(76), CREAM, INK)
-    elif t < SC[6][1]:
-        lt = t - SC[6][0]
+    elif t < SC[PF][1]:
+        lt = t - SC[PF][0]
+        # star badge + title
+        f_ = B(150); tt = "PÜF NOKTASI:"; w_ = d.textlength(tt, font=f_)
+        d.rounded_rectangle((RW / 2 - w_ / 2 - 40, 160, RW / 2 + w_ / 2 + 40, 160 + 170), 40, fill=ACC)
+        d.text((RW / 2 - w_ / 2, 172), tt, font=f_, fill=INK)
+        ctext(d, 370, "SERVİSTE ÜSTÜNE EKLE:", B(130), CREAM)
+        for k, it in enumerate(["ZENCEFİLLİ TONİK", "SODA", "YA DA GAZOZ"]):
+            if lt > .25 + k * .4: pill(d, 540 + k * 100, it, B(72), ACC if k % 2 == 0 else CREAM, INK)
+        paste_c(img, tumbler(1, scale=1.45), PX - 120, 1300)
+        lab = ["TONİK", "SODA", "GAZOZ"][min(2, int(lt / .8))]
+        sb = down(art_soda_bottle((230, 236, 200), label=lab, cap=(60, 140, 80), glass=(170, 214, 196))).rotate(120, expand=True, resample=Image.BICUBIC)
+        paste_c(img, sb, PX + 210, 1000)
+        d = ImageDraw.Draw(img)
+        d.line([(PX + 75, 1060), (PX + 20, 1090), (PX - 70, 1160)], fill=(236, 240, 220), width=12, joint="curve")
+        rr = random.Random(int(t * 12))
+        for _ in range(26):  # fizz
+            x = PX - 120 + rr.uniform(-120, 120); y = 1130 + rr.uniform(-90, 220); r = rr.uniform(4, 10)
+            d.ellipse((x - r, y - r, x + r, y + r), outline=(255, 236, 230), width=3)
+        pill(d, 1460, "FERAHLATIR, KALABALIKTA DAHA ÇOK BARDAK ÇIKAR.", B(60), CREAM, INK)
+    elif t < SC[7][1]:
+        lt = t - SC[7][0]
         ctext(d, 180, "BİTTİ.", B(190), CREAM); ctext(d, 370, "10 BARDAK SANGRIA.", B(170), ACC)
         for j in range(10):
             k = ease((lt - j * .05) / .35)
@@ -346,7 +370,8 @@ put("vuus", SC[2][0], .4, .4); put("pop", SC[2][0] + .3, .3, .4); put("dokme", S
 put("dokme", SC[3][0], 1.8, .95)
 put("vuus", SC[4][0], .4, .4); put("kapak", SC[4][0] + .3, .5, .5)
 put("buz", SC[5][0], 1.0, .8); put("dokme", SC[5][0] + .2, 1.2, .8)
-put("serefe", SC[6][0] + .4, 1.2)
+put("vuus", SC[PF][0], .4, .4); put("kopuk_dokme", SC[PF][0] + .3, 1.6, .9)
+put("serefe", SC[7][0] + .4, 1.2)
 put("vuus", SC[CT][0], .5, .45); put("pop", SC[CT][0] + .6, .3, .55)
 mus = real("muzik_yilbasi", TOTAL + .5, fade=1.2, trim=False)
 if mus is not None:
