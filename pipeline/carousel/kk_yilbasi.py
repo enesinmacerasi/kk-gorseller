@@ -9,10 +9,12 @@ COVER = Image.open(A + "cover_kalabalik.jpg").convert("RGBA")
 GREEN = (150, 196, 70)
 
 
-def head(img, P, label):
+def head(img, P, label, num=None):
     d = ImageDraw.Draw(img)
     lw = wordmark(img, MX, 58 * S, 88 * S, *P["logo"])
     d.text((MX + lw + 30 * S, 82 * S), label, font=F(BEBAS, 44), fill=P["text"])
+    if num:
+        f = F(BEBAS, 44); d.text((W - MX - d.textlength(num, font=f), 73 * S), num, font=f, fill=P["num"])
 
 
 def book(w, rot):
@@ -43,7 +45,7 @@ def price_tag(R=170, col=GREEN, l1="SADECE", l2="49,90", l3="TL"):
 def promo_page(pal, out):
     """9. sayfa: her gönderinin sonuna eklenen yılbaşı kitabı sayfası"""
     P = PALETTES[pal]
-    img = bg(P, 909); head(img, P, "YILBAŞINA ÖZEL")
+    img = bg(P, 909); head(img, P, "YILBAŞINA ÖZEL", "9/9")
     big_stack(img, P, ["YENİ E-KİTAP:", "KALABALIĞA KOKTEYL"], 160 * S, 120, {1})
     b = book(430 * S, -5)
     shadowed(img, b, 110 * S, 430 * S)
