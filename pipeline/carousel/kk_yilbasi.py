@@ -7,6 +7,7 @@ import kk
 A = "/home/claude/book/assets/"
 COVER = Image.open(A + "cover_kalabalik.jpg").convert("RGBA")
 GREEN = (150, 196, 70)
+URL = "shopier.com/konusankokteyller/53810127"
 
 
 def head(img, P, label, num=None):
@@ -51,7 +52,8 @@ def promo_page(pal, out):
     shadowed(img, b, 110 * S, 430 * S)
     st = price_tag(165)
     img.alpha_composite(st, (int(W - st.width - 40 * S), int(560 * S)))
-    body(img, P, [("Sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik.", 0), ("Linki profilin açıklama kısmında.", 1)], 1080 * S, 48)
+    y = body(img, P, [("50 tarif, hepsi 10 kişilik. Linki profilin açıklama kısmında:", 0)], 1060 * S, 46)
+    body(img, P, [(URL, 1)], y, 46)
     save(img, out)
 
 
@@ -119,7 +121,7 @@ def page_cta():
     big_stack(img, P, ["LİNK PROFİLİN", "AÇIKLAMA KISMINDA"], 160 * S, 112, {1})
     b = book(440 * S, -5); shadowed(img, b, 100 * S, 430 * S)
     st = price_tag(175); img.alpha_composite(st, (int(W - st.width - 40 * S), int(520 * S)))
-    body(img, P, [("Kalabalığa Kokteyl · 50 tarif · 64 sayfa PDF", 0), ("shopier.com/konusankokteyller", 1)], 1100 * S, 48)
+    body(img, P, [("Kalabalığa Kokteyl · 50 tarif · 64 sayfa PDF", 0), (URL, 1)], 1100 * S, 48)
     save(img, "DUYURU_05.jpg")
 
 
