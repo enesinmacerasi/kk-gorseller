@@ -20,7 +20,7 @@ def head(img, P, label, num=None):
 def book(w, rot):
     h = int(COVER.height * w / COVER.width)
     b = Image.new("RGBA", (w + 26 * S, h), (0, 0, 0, 0))
-    ImageDraw.Draw(b).rectangle((0, 0, 26 * S, h), fill=(70, 14, 22))
+    ImageDraw.Draw(b).rectangle((0, 0, 26 * S, h), fill=(12, 34, 28))
     b.alpha_composite(COVER.resize((w, h), Image.LANCZOS), (26 * S, 0))
     return b.rotate(rot, expand=True, resample=Image.BICUBIC)
 
