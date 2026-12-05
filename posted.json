@@ -237,7 +237,7 @@
    "hook": "Adımı bir rahipten aldım.",
    "folder": "kir-royale/v2",
    "type": "tarif",
-   "buffer_id": "6b13bcaaeaa13026b64c8588",
+   "buffer_id": "6b1461ee8f3fff7d727dbf95",
    "not": "v2: yeni TARİF çağrısı (ücretsiz 5 yeni tarif, DM yok)"
   }
  ],
@@ -380,8 +380,8 @@
    "file": "satis/reel-8-hot-toddy-v2.mp4",
    "slot": "2026-12-06 15:30",
    "type": "tarif",
-   "buffer_id": null,
-   "not": "5 Aralık; kapanış yeni TARİF çağrısıyla (DM yok, 5 yeni tarif). Henüz planlanmadı."
+   "buffer_id": "6b1461ef1835e1e9e9d97042",
+   "not": "Ücretsiz 5 yeni tarif kapanışı (v2)."
   }
  ],
  "schedule": {
