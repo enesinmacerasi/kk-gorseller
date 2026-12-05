@@ -50,12 +50,14 @@ SPOON = down(art_spoon(.9))
 ICE = [(110, 210, .2), (200, 180, .9), (150, 300, 1.4), (220, 320, .5)]
 
 
-def rocks(v=0.0, c=0.0, cr=0.0, swirl=0.0, t=0.0, scale=2.0):
+def rocks(v=0.0, c=0.0, cr=0.0, swirl=0.0, t=0.0, scale=2.0, ice_n=4, ice_dy=None):
     """old fashioned glass with ice; layers: vodka v, coffee liqueur c (mixes into a dark body), cream float cr; swirl 0..1 marbles cream into it"""
     L = Image.new("RGBA", (320, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     x0, x1, top, bot = 30, 290, 60, 400
     H_ = bot - 12 - (top + 30)
-    for (cx, cy, a) in ICE:
+    dys = ice_dy or [0] * 4
+    ICE_ = [(cx, cy - dys[i], a + dys[i] / 200) for i, (cx, cy, a) in enumerate(ICE[:ice_n])]
+    for (cx, cy, a) in ICE_:
         r = 50; pts = [(cx + r * math.cos(a + i * math.pi / 2), cy + r * math.sin(a + i * math.pi / 2)) for i in range(4)]
         d.polygon(pts, fill=(220, 236, 244, 170))
     body = v + c
@@ -69,7 +71,7 @@ def rocks(v=0.0, c=0.0, cr=0.0, swirl=0.0, t=0.0, scale=2.0):
         if swirl > 0:
             col = tuple(int(col[i] * (1 - .55 * swirl) + (196, 150, 104)[i] * .55 * swirl) for i in range(3))
         d.rectangle((x0 + 10, lt, x1 - 10, bot - 12), fill=col)
-        for (cx, cy, a) in ICE:
+        for (cx, cy, a) in ICE_:
             if cy > lt + 20:
                 r = 50; pts = [(cx + r * math.cos(a + i * math.pi / 2), cy + r * math.sin(a + i * math.pi / 2)) for i in range(4)]
                 d.polygon(pts, fill=tuple(min(255, k + 40) for k in col)); d.line(pts + [pts[0]], fill=(240, 236, 230), width=4)
@@ -98,86 +100,192 @@ def rocks(v=0.0, c=0.0, cr=0.0, swirl=0.0, t=0.0, scale=2.0):
     return L.resize((int(L.width * scale), int(L.height * scale)), Image.LANCZOS)
 
 
-base = Image.new("RGBA", (RW, RH), BG + (255,)); bd = ImageDraw.Draw(base)
-rs = random.Random(21)
-for _ in range(90):
-    x, y, r = rs.uniform(0, RW), rs.uniform(0, RH), rs.uniform(2, 6)
-    bd.ellipse((x - r, y - r, x + r, y + r), fill=(255, 240, 220, rs.randint(30, 100)))
-# dev kahve çekirdekleri (arka plan dokusu)
-for (cx, cy, l, ang) in [(930, 1700, 260, .5), (120, 1620, 200, -.6), (980, 760, 150, 1.1)]:
-    coffee_bean(bd, cx, cy, l, l * .66, ang, col=(70, 44, 30), crease=(46, 28, 18), hi=(86, 56, 38))
+# ================= v2: sürekli hareket (Enes, 5 Aralık: sabit ekran yok; her an bir şey hareket etsin) =================
+def back(t):  # easeOutBack: overshoot then settle
+    t = max(0, min(1, t)); c = 1.9
+    return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
 
-SC = [(0, 2.4), (2.4, 4.6), (4.6, 6.8), (6.8, 9.2), (9.2, 10.6), (10.6, 14.2), (14.2, 17.8)]
+
+BEANS = [(930, 1700, 260, .5), (120, 1620, 200, -.6), (980, 760, 150, 1.1), (90, 900, 120, 2.0)]
+rs = random.Random(21)
+DOTS = [(rs.uniform(0, RW), rs.uniform(0, RH), rs.uniform(2, 6), rs.randint(30, 100), rs.uniform(20, 70)) for _ in range(90)]
+
+
+def background(t):
+    img = Image.new("RGBA", (RW, RH), BG + (255,)); d = ImageDraw.Draw(img)
+    for (x, y, r, a, sp) in DOTS:  # yukarı süzülen tozlar
+        yy = (y - t * sp) % RH
+        d.ellipse((x - r, yy - r, x + r, yy + r), fill=(255, 240, 220, a))
+    for i, (cx, cy, l, ang) in enumerate(BEANS):  # yavaşça dönen, salınan çekirdekler
+        coffee_bean(d, cx + 18 * math.sin(t * 1.3 + i), cy + 14 * math.cos(t * 1.1 + i), l, l * .66, ang + t * (.25 if i % 2 else -.2),
+                    col=(70, 44, 30), crease=(46, 28, 18), hi=(86, 56, 38))
+    return img
+
+
+def text_layer(t, f, col, box=None):
+    w = int(ImageDraw.Draw(Image.new("RGBA", (1, 1))).textlength(t, font=f))
+    pad = 34 if box else 6
+    L = Image.new("RGBA", (w + 2 * pad, int(f.size * 1.25) + 2 * (14 if box else 4)), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    if box: d.rounded_rectangle((0, 0, L.width - 1, L.height - 1), 36, fill=box)
+    d.text((pad, (14 if box else 4)), t, font=f, fill=col)
+    return L
+
+
+def fit(t, f, maxw=1000):
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    while d.textlength(t, font=f) > maxw: f = B(f.size - 4)
+    return f
+
+
+def slide(img, y, t, f, col, lt, delay=0.0, side=1, box=None, wob=True):
+    """yazı yandan kayarak gelir (overshoot), sonra hafif nefes alır"""
+    f = fit(t, f, 1000 if not box else 960)
+    L = text_layer(t, f, col, box)
+    k = back((lt - delay) / .35)
+    if lt < delay: return
+    x = RW / 2 - L.width / 2 + side * (1 - k) * 900
+    if wob: y = y + 4 * math.sin((lt - delay) * 5)
+    img.alpha_composite(L, (int(x), int(y)))
+
+
+def pop(img, cy, t, f, col, lt, delay=0.0, box=None, rot=0.0, pulse=.03):
+    """yazı küçükten büyüyüp yerine oturur, sonra nabız gibi atar"""
+    if lt < delay: return
+    f = fit(t, f, 960)
+    L = text_layer(t, f, col, box)
+    k = back((lt - delay) / .3) * (1 + pulse * math.sin((lt - delay) * 8))
+    k = max(.05, k)
+    L = L.resize((max(1, int(L.width * k)), max(1, int(L.height * k))), Image.LANCZOS)
+    if rot: L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(L, (int(RW / 2 - L.width / 2), int(cy - L.height / 2)))
+
+
+def bottle_pour(img, bot_img, target, lt, t_in=.0, t_tilt=.35, t_back=1.5, t_out=1.85, ang_max=125, stream=None):
+    """şişe sağdan girer + kalkar, eğilip döker, doğrulup çıkar. dönüş: döküyor mu"""
+    h = bot_img.height
+    if lt < t_in or lt > t_out + .35: return False
+    if lt < t_tilt:
+        a = ang_max * .15 * ease((lt - t_in) / (t_tilt - t_in)); off = (1 - ease((lt - t_in) / (t_tilt - t_in))) * 700
+    elif lt < t_tilt + .25:
+        a = ang_max * (.15 + .85 * back((lt - t_tilt) / .25)); off = 0
+    elif lt < t_back:
+        a = ang_max + 6 * math.sin((lt - t_tilt) * 14); off = 0  # döküşte hafif titreme
+    elif lt < t_out:
+        a = ang_max * (1 - .85 * ease((lt - t_back) / (t_out - t_back))); off = 0
+    else:
+        a = ang_max * .15; off = ease((lt - t_out) / .35) * 800
+    rad = math.radians(a); my = -h / 2 + 12
+    mx_, my_ = my * math.sin(rad), my * math.cos(rad)
+    cx, cy = target[0] - mx_ + off, target[1] - my_ - off * .4
+    bt = bot_img.rotate(a, expand=True, resample=Image.BICUBIC)
+    pouring = t_tilt + .2 < lt < t_back
+    if pouring and stream:
+        d = ImageDraw.Draw(img)
+        wob = 6 * math.sin(lt * 30)
+        d.line([target, (target[0] - 30 + wob, target[1] + 60), stream[0]], fill=stream[1], width=22, joint="curve")
+        rr = random.Random(int(lt * 30))
+        for _ in range(5):  # sıçrayan damlalar
+            x = stream[0][0] + rr.uniform(-60, 60); y = stream[0][1] - rr.uniform(0, 50); r = rr.uniform(4, 9)
+            d.ellipse((x - r, y - r, x + r, y + r), fill=stream[1])
+    paste_c(img, bt, cx, cy)
+    return pouring
+
+
+SC = [(0, 1.7), (1.7, 4.1), (4.1, 6.2), (6.2, 8.4), (8.4, 9.8), (9.8, 13.6), (13.6, 17.2)]
 CT = 6
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
 PX = RW / 2
-GY = 1200
+GX, GY = PX - 80, 1250
+RIM = (GX + 40, 900)
 
 
-def hook(img, d, t):
-    ctext(d, 170, "WHITE RUSSIAN", B(190), CREAM)
-    f3 = B(int(230 * (1 + .05 * math.sin(t * 9)))); t3 = "RUS DEĞİL!"
-    w3 = d.textlength(t3, font=f3)
-    box = Image.new("RGBA", (int(w3 + 90), f3.size + 50), (0, 0, 0, 0)); bd_ = ImageDraw.Draw(box)
-    bd_.rounded_rectangle((0, 0, box.width - 1, box.height - 1), 30, fill=RED)
-    bd_.text((45, 8), t3, font=f3, fill=CREAM)
-    box = box.rotate(-3, expand=True, resample=Image.BICUBIC)
-    img.alpha_composite(box, (int(RW / 2 - box.width / 2), 390))
+def punch(img, lt):
+    """sahne girişinde kamera 'zoom punch' + ufak sarsıntı"""
+    if lt > .22: return img
+    k = 1 + .07 * (1 - lt / .22)
+    big = img.resize((int(RW * k), int(RH * k)), Image.BILINEAR)
+    sx = int((big.width - RW) / 2 + 10 * math.sin(lt * 80)); sy = int((big.height - RH) / 2)
+    return big.crop((sx, sy, sx + RW, sy + RH))
 
 
 def frame(fi):
     t = fi / FPS
-    img = base.copy(); d = ImageDraw.Draw(img)
-    if t < SC[0][1]:
-        paste_c(img, rocks(.42, .18, .22, 0, t, scale=2.2), PX, GY + 80)
-        d = ImageDraw.Draw(img); hook(img, d, t)
-    elif t < SC[1][1]:
-        lt = t - SC[1][0]
-        ctext(d, 190, "1. BARDAĞI BUZLA DOLDUR,", B(104), CREAM); ctext(d, 320, "2 SHOT VOTKA.", B(160), ACC)
-        paste_c(img, rocks(.42 * ease(lt / 1.6), 0, 0, 0, t), PX - 90, GY + 60)
-        bt = VODKA.rotate(125, expand=True, resample=Image.BICUBIC); paste_c(img, bt, PX + 250, 800)
+    img = background(t)
+    sc = max(i for i, (a, _) in enumerate(SC) if t >= a)
+    lt = t - SC[sc][0]
+    bob = 8 * math.sin(t * 3.2)
+    if sc == 0:
+        g = rocks(.42, .18, .22, 0, t, scale=2.2 * (1 + .02 * math.sin(t * 4)))
+        paste_c(img, g.rotate(2 * math.sin(t * 2.5), expand=True, resample=Image.BICUBIC), PX, GY + 60 + bob)
         d = ImageDraw.Draw(img)
-        if lt < 1.6: d.line([(PX + 110, 880), (PX + 40, 910), (PX - 80, 1000)], fill=(236, 244, 246), width=16, joint="curve")
-    elif t < SC[2][1]:
-        lt = t - SC[2][0]
-        ctext(d, 190, "2. ÜSTÜNE", B(120), CREAM); ctext(d, 320, "1 SHOT KAHVE LİKÖRÜ.", B(140), ACC)
-        paste_c(img, rocks(.42, .18 * ease(lt / 1.5), 0, 0, t), PX - 90, GY + 60)
-        bt = LIQ.rotate(125, expand=True, resample=Image.BICUBIC); paste_c(img, bt, PX + 250, 800)
+        ctext(d, 170, "WHITE RUSSIAN", B(190), CREAM)
+        sh = 14 * math.sin(t * 40) if 0.9 < t < 1.2 else 0  # "RUS DEĞİL" bir kez titrer
+        f3 = B(int(230 * (1 + .06 * math.sin(t * 9)))); t3 = "RUS DEĞİL!"
+        w3 = d.textlength(t3, font=f3)
+        box = Image.new("RGBA", (int(w3 + 90), f3.size + 50), (0, 0, 0, 0)); bd_ = ImageDraw.Draw(box)
+        bd_.rounded_rectangle((0, 0, box.width - 1, box.height - 1), 30, fill=RED); bd_.text((45, 8), t3, font=f3, fill=CREAM)
+        box = box.rotate(-3 + 2 * math.sin(t * 6), expand=True, resample=Image.BICUBIC)
+        img.alpha_composite(box, (int(RW / 2 - box.width / 2 + sh), 390))
+        return img
+    if sc == 1:
+        slide(img, 180, "1. BARDAĞI BUZLA DOLDUR,", B(104), CREAM, lt, 0, -1)
+        slide(img, 310, "2 SHOT VOTKA.", B(170), ACC, lt, .25, 1)
+        # buzlar sırayla zıplayarak düşer (0-0.7), sonra votka dökülür
+        dys = []
+        for i in range(4):
+            u = (lt - .1 * i) / .3
+            dys.append(0 if u >= 1 else (600 if u <= 0 else 600 * (1 - u) ** 2 - 40 * math.sin(u * math.pi)))
+        lvl = .42 * ease((lt - 1.0) / 1.0)
+        paste_c(img, rocks(lvl, 0, 0, 0, t, ice_dy=dys), GX, GY + bob * .5)
+        bottle_pour(img, VODKA, RIM, lt, t_in=.5, t_tilt=.8, t_back=2.0, t_out=2.2, stream=((GX + 10, GY - 120), (236, 244, 246)))
+    elif sc == 2:
+        slide(img, 180, "2. ÜSTÜNE", B(120), CREAM, lt, 0, 1)
+        slide(img, 310, "1 SHOT KAHVE LİKÖRÜ.", B(150), ACC, lt, .2, -1)
+        paste_c(img, rocks(.42, .18 * ease((lt - .5) / 1.0), 0, 0, t), GX, GY + bob * .5)
+        bottle_pour(img, LIQ, RIM, lt, t_in=0, t_tilt=.3, t_back=1.5, t_out=1.75, stream=((GX + 10, GY - 120), KAH_L))
+        pop(img, 1650, "YOKSA: SOĞUK ESPRESSO + BİRAZ ŞEKER", B(64), INK, lt, .9, box=CREAM)
+    elif sc == 3:
+        slide(img, 180, "3. EN ÜSTE", B(120), CREAM, lt, 0, -1)
+        slide(img, 310, "1 SHOT KREMA.", B(170), ACC, lt, .2, 1)
+        paste_c(img, rocks(.42, .18, .22 * ease((lt - .6) / 1.3), 0, t), GX, GY + bob * .5)
+        # kaşık soldan kayar gelir, krema sürahisi sağdan girer ve eğilir
+        sk = ease(lt / .4)
+        sp = SPOON.rotate(30, expand=True, resample=Image.BICUBIC); paste_c(img, sp, GX + 80 - (1 - sk) * 700, 880)
+        bottle_pour(img, JUG, (GX + 150, 800), lt, t_in=.1, t_tilt=.4, t_back=1.8, t_out=2.0, ang_max=95, stream=((GX + 120, 870), CRM))
+        pop(img, 1650, "KAŞIĞIN SIRTINDAN YAVAŞÇA DÖK", B(72), INK, lt, .7, box=CREAM)
+    elif sc == 4:
+        slide(img, 180, "4. İSTERSEN KARIŞTIR,", B(120), CREAM, lt, 0, 1)
+        slide(img, 310, "İSTERSEN BÖYLE İÇ.", B(140), ACC, lt, .2, -1)
+        sw = ease(lt / 1.0)
+        g = rocks(.42, .18, .22, sw, t).rotate(3 * math.sin(t * 12), expand=True, resample=Image.BICUBIC)
+        paste_c(img, g, PX, GY + bob)
         d = ImageDraw.Draw(img)
-        if lt < 1.5: d.line([(PX + 100, 890), (PX + 30, 920), (PX - 80, 1000)], fill=KAH_L, width=16, joint="curve")
-        if lt > .5: pill(d, 1610, "YOKSA: SOĞUK ESPRESSO + BİRAZ ŞEKER", B(64), CREAM, INK)
-    elif t < SC[3][1]:
-        lt = t - SC[3][0]
-        ctext(d, 190, "3. EN ÜSTE", B(120), CREAM); ctext(d, 320, "1 SHOT KREMA.", B(160), ACC)
-        paste_c(img, rocks(.42, .18, .22 * ease(lt / 1.8), 0, t), PX - 90, GY + 60)
-        jg = JUG.rotate(-95, expand=True, resample=Image.BICUBIC); paste_c(img, jg, PX + 230, 760)
-        sp = SPOON.rotate(30, expand=True, resample=Image.BICUBIC); paste_c(img, sp, PX + 20, 880)
-        d = ImageDraw.Draw(img)
-        if lt < 1.8: d.line([(PX + 120, 790), (PX + 90, 830), (PX + 70, 860)], fill=CRM, width=14, joint="curve")
-        pill(d, 1610, "KAŞIĞIN SIRTINDAN YAVAŞÇA DÖK", B(72), CREAM, INK)
-    elif t < SC[4][1]:
-        lt = t - SC[4][0]
-        ctext(d, 190, "4. İSTERSEN KARIŞTIR,", B(120), CREAM); ctext(d, 320, "İSTERSEN BÖYLE İÇ.", B(140), ACC)
-        sw = ease(lt / 1.2)
-        paste_c(img, rocks(.42, .18, .22, sw, t), PX, GY + 60)
-        d = ImageDraw.Draw(img)
-        a = t * 8
-        d.line((PX + 60 * math.cos(a), 900, PX + 60 * math.cos(a) + 30, 640), fill=(190, 196, 202), width=14)
-    elif t < SC[5][1]:
-        lt = t - SC[5][0]
-        ctext(d, 180, "PEKİ NEDEN “RUS”?", B(130), CREAM)
-        if lt > .4: ctext(d, 320, "1949, BRÜKSEL.", B(170), ACC)
-        paste_c(img, rocks(.42, .18, .22, 1, t, scale=1.3), PX, 900)
-        d = ImageDraw.Draw(img)
-        if lt > .9: pill(d, 1280, "BELÇİKALI BARMEN GUSTAVE TOPS", B(70), ACC, INK)
-        if lt > 1.5:
-            for i, ln in enumerate(["Önce kremasız halimi yaptı: Black Russian.", "Adımdaki “Rus” sadece votkadan geliyor.", "Kremalı halim 1960'larda çıktı."]):
-                f = FI(44)
-                while d.textlength(ln, font=f) > 980: f = FI(f.size - 2)
-                d.text((RW / 2 - d.textlength(ln, font=f) / 2, 1390 + i * 62), ln, font=f, fill=CREAM)
+        a = t * 10  # bar kaşığı daire çizerek karıştırır
+        x = PX + 70 * math.cos(a); d.line((x, 1000 + 20 * math.sin(a), x + 40, 620), fill=(190, 196, 202), width=16)
+        d.ellipse((x + 22, 600, x + 58, 636), fill=(190, 196, 202))
+    elif sc == 5:
+        slide(img, 170, "PEKİ NEDEN “RUS”?", B(130), CREAM, lt, 0, -1)
+        pop(img, 400, "1949, BRÜKSEL.", B(170), ACC, lt, .35, rot=-2, pulse=.02)
+        g = rocks(.42, .18, .22, 1, t, scale=1.3).rotate(4 * math.sin(t * 2), expand=True, resample=Image.BICUBIC)
+        paste_c(img, g, PX, 900 + bob)
+        pop(img, 1310, "BELÇİKALI BARMEN GUSTAVE TOPS", B(70), INK, lt, .9, box=ACC)
+        for i, ln in enumerate(["Önce kremasız halimi yaptı: Black Russian.", "Adımdaki “Rus” sadece votkadan geliyor.", "Kremalı halim 1960'larda çıktı."]):
+            dl = 1.4 + .5 * i
+            if lt < dl: continue
+            f = FI(44); d = ImageDraw.Draw(img)
+            while d.textlength(ln, font=f) > 980: f = FI(f.size - 2)
+            k = ease((lt - dl) / .3)
+            L = Image.new("RGBA", (RW, 70), (0, 0, 0, 0)); ImageDraw.Draw(L).text((RW / 2 - d.textlength(ln, font=f) / 2, 4), ln, font=f, fill=CREAM)
+            L.putalpha(L.split()[3].point(lambda v: int(v * k)))
+            img.alpha_composite(L, (int((1 - k) * 120 * (-1) ** i), int(1400 + i * 62)))
     else:
-        cta_tarif(img, t - SC[CT][0])
-    return img
+        cta_tarif(img, lt)
+        # kapanışta da kıpırtı: arka planda kayan bardak ikonları
+        g = rocks(.42, .18, .22, 1, t, scale=.6)
+        for i in range(3):
+            x = (lt * 220 + i * 420) % (RW + 300) - 150
+            paste_c(img, g.rotate(10 * math.sin(t * 3 + i), expand=True, resample=Image.BICUBIC), x, 1560 + 20 * math.sin(t * 4 + i))
+    return punch(img, lt) if sc > 0 else img
 
 
 if ONLY:
@@ -208,13 +316,18 @@ def put(name, t, maxdur=None, gain=1.0):
     if x is not None: m.add(x, t, gain=gain)
 
 
-put("buz", 0.05, .9, .6)
-put("vuus", SC[1][0], .4, .4); put("buz", SC[1][0] + .05, .9, .7); put("dokme", SC[1][0] + .3, 1.5, .9)
-put("vuus", SC[2][0], .4, .4); put("dokme", SC[2][0] + .2, 1.4, .85)
-put("vuus", SC[3][0], .4, .4); put("dokme", SC[3][0] + .2, 1.6, .6)
-put("buz", SC[4][0] + .1, 1.0, .7)
-put("vuus", SC[5][0], .4, .45); put("pop", SC[5][0] + .9, .3, .5)
-put("vuus", SC[CT][0], .5, .45); put("pop", SC[CT][0] + 1.6, .3, .55)
+# ses: her sahne girişi vuus, her yazı pop, her buz tık, döküşler, karıştırmada kadeh şıngırtısı
+put("buz", 0.05, .9, .6); put("pop", .9, .3, .5)
+for a, _ in SC[1:]: put("vuus", a, .4, .5)
+for a, _ in SC[1:5]: put("pop", a + .25, .25, .4)
+for i in range(4): put("buz", SC[1][0] + .1 * i + .25, .35, .55)
+put("dokme", SC[1][0] + 1.0, 1.2, .9)
+put("dokme", SC[2][0] + .5, 1.0, .85); put("pop", SC[2][0] + .9, .25, .45)
+put("dokme", SC[3][0] + .6, 1.2, .6); put("pop", SC[3][0] + .7, .25, .45)
+for k in range(4): put("kadeh", SC[4][0] + .15 + .3 * k, .25, .35)
+put("pop", SC[5][0] + .35, .3, .6); put("pop", SC[5][0] + .9, .3, .5)
+for i in range(3): put("pop", SC[5][0] + 1.4 + .5 * i, .2, .3)
+put("pop", SC[CT][0] + 1.6, .3, .55)
 mus = real("muzik_kis", TOTAL + .5, fade=1.2, trim=False)
 if mus is not None:
     mus = mus[:len(m.L)]; fi_ = int(.3 * sfx.SR); mus[:fi_] *= np.linspace(0, 1, fi_)
