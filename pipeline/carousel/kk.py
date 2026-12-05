@@ -28,6 +28,7 @@ PALETTES = {
                   num=(150, 196, 70), shadow=(0, 0, 0), logo=((246, 234, 214), (150, 196, 70))),
 }
 TOTAL = 8
+AI_LINE = False  # True: 8. sayfa altı 'Tarifi yapay zeka da verir...' (her 4 paylaşımda bir)
 MX = 75 * S
 INK = (34, 24, 20)
 ORG = (196, 90, 42)
@@ -233,7 +234,10 @@ def render(pal, prefix):
         sd.text((c - tw / 2, c + yy * S), txt, font=f_, fill=col)
     st = st.rotate(12, expand=True, resample=Image.BICUBIC)
     img.alpha_composite(st, (int(W - st.width - 16 * S), int(760 * S)))
-    body(img, P, [("Ölçüler, yapılış, bar sırları ve evde kokteyl rehberi:", 0), ("shopier.com/konusankokteyller", 1)], 1150 * S, 48)
+    if AI_LINE:  # Enes, 5 Aralık: her 4 paylaşımda bir (KİTAP) yapay zeka mesajı
+        body(img, P, [("Tarifi yapay zeka da verir.", 0), ("Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.", 1)], 1150 * S, 48)
+    else:
+        body(img, P, [("Ölçüler, yapılış, bar sırları ve evde kokteyl rehberi:", 0), ("shopier.com/konusankokteyller", 1)], 1150 * S, 48)
     save(img, f"{prefix}_08.jpg")
 
 
