@@ -218,7 +218,7 @@ def guide_card(w, tilt=-4):
     L.alpha_composite(cv.resize((w, h), Image.LANCZOS), (0, 60 * S))
     d = ImageDraw.Draw(L); R = 82 * S; cx, cy = w - 10 * S, 80 * S
     d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=(246, 196, 84), outline=INK, width=4 * S)
-    for t, fs, yy in (("5 YENİ", 44, -52), ("TARİF", 58, -8)):
+    for t, fs, yy in (("ÜCRETSİZ", 38, -50), ("5 TARİF", 52, -10)):
         f = F(BEBAS, fs); d.text((cx - d.textlength(t, font=f) / 2, cy + yy * S), t, font=f, fill=INK)
     return L.rotate(tilt, expand=True, resample=Image.BICUBIC)
 
@@ -230,7 +230,9 @@ def tarif_page(pal, out, num="8/8"):
     sunburst(img, 540 * S, 760 * S, 600 * S, GOLD, alpha=30)
     head(img, P, "TARİF", num)
     d = ImageDraw.Draw(img)
-    d.text((MX, 150 * S), "5 YENİ TARİF İÇİN", font=F(BEBAS, 104), fill=P["text"])
+    t1 = "ÜCRETSİZ 5 YENİ TARİF İÇİN"; f1 = F(BEBAS, 104)
+    while d.textlength(t1, font=f1) > W - 2 * MX - 20 * S: f1 = F(BEBAS, f1.size // S - 4)
+    d.text((MX, 150 * S), t1, font=f1, fill=P["text"])
     t2 = "YORUMLARA TARİF YAZ!"; f2 = F(BEBAS, 140)
     while d.textlength(t2, font=f2) > W - 2 * MX - 40 * S: f2 = F(BEBAS, f2.size // S - 4)
     w2 = d.textlength(t2, font=f2)
@@ -246,5 +248,5 @@ def tarif_page(pal, out, num="8/8"):
     d.line(pts, fill=GOLD, width=10 * S, joint="curve")
     ex, ey = pts[-1]
     d.polygon([(ex - 26 * S, ey - 10 * S), (ex + 26 * S, ey - 10 * S), (ex, ey + 30 * S)], fill=GOLD)
-    body(img, P, [("Evde yapabileceğin 5 yeni tarif:", 0), ("yorumlara TARİF yaz, göndereyim.", 1)], 1110 * S, 50)
+    body(img, P, [("Evde yapabileceğin 5 yeni tarif, ücretsiz:", 0), ("yorumlara TARİF yaz, göndereyim.", 1)], 1110 * S, 50)
     save(img, out)

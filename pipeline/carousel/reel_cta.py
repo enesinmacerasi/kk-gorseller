@@ -91,7 +91,7 @@ def cta_tarif(img, lt):
     """'Yorumlara TARİF yaz' Reels kapanışı (Enes, 5 Aralık: DM kelimesi yok, '5 yeni tarif' vaadi):
     başlık, yorum kartına TARİF harf harf yazılır, ücretsiz rehber kapağı zıplayarak gelir ve sallanır"""
     d = ImageDraw.Draw(img)
-    _ctext(d, 230, "5 YENİ TARİF İÇİN", B(120), CREAM)
+    _ctext(d, 230, "ÜCRETSİZ 5 YENİ TARİF İÇİN", B(120), CREAM, maxw=960)
     t2 = "YORUMLARA TARİF YAZ!"; f2 = B(140)
     while d.textlength(t2, font=f2) > 960: f2 = B(f2.size - 4)
     w2 = d.textlength(t2, font=f2)
@@ -109,6 +109,6 @@ def cta_tarif(img, lt):
         img.alpha_composite(sh, (int(cx - g.width / 2 + 14), int(cy - g.height / 2 + 20)))
         img.alpha_composite(g, (int(cx - g.width / 2), int(cy - g.height / 2)))
     if lt > 2.0:
-        f = FI(52); ln = "Yaz, göndereyim."
+        f = FI(52); ln = "Yaz, ücretsiz göndereyim."
         d = ImageDraw.Draw(img)
         d.text((540 - d.textlength(ln, font=f) / 2, 1400), ln, font=f, fill=CREAM)
