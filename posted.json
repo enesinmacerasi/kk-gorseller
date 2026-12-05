@@ -367,10 +367,11 @@
    "n": 7,
    "cocktail": "White Russian",
    "hook": "White Russian Rus değil!",
-   "file": "satis/reel-7-white-russian-v2.mp4",
+   "file": "satis/reel-7-white-russian.mp4",
    "slot": "2026-12-05 15:30",
    "type": "tarif",
-   "buffer_id": "6b13bcaa440ea314296f04a5"
+   "buffer_id": "6b13bcaa440ea314296f04a5",
+   "not": "Buffer'da eski (v1) video planlı; hareketli v2 (reel-7-white-russian-v2.mp4) hazır ama Enes eski kalsın dedi. Hareket kuralı sonraki Reels'lerden itibaren."
   }
  ],
  "schedule": {
