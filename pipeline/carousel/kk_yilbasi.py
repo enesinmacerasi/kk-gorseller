@@ -210,6 +210,19 @@ def dm_bubble(w):
     return L
 
 
+def guide_card(w, tilt=-4):
+    """ücretsiz 'Evde 5 Kokteyl' rehberinin kapağı + '5 TARİF' rozeti (DM balonu yerine; Enes 5 Aralık: 'DM' yazma)"""
+    cv = Image.open("/home/claude/book/assets/rehber_kapak.jpg").convert("RGBA")
+    h = int(cv.height * w / cv.width)
+    L = Image.new("RGBA", (w + 90 * S, h + 90 * S), (0, 0, 0, 0))
+    L.alpha_composite(cv.resize((w, h), Image.LANCZOS), (0, 60 * S))
+    d = ImageDraw.Draw(L); R = 82 * S; cx, cy = w - 10 * S, 80 * S
+    d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=(246, 196, 84), outline=INK, width=4 * S)
+    for t, fs, yy in (("5 YENİ", 44, -52), ("TARİF", 58, -8)):
+        f = F(BEBAS, fs); d.text((cx - d.textlength(t, font=f) / 2, cy + yy * S), t, font=f, fill=INK)
+    return L.rotate(tilt, expand=True, resample=Image.BICUBIC)
+
+
 def tarif_page(pal, out, num="8/8"):
     """'Yorumlara TARİF yaz' karuselinin son sayfası: yorum kartı + otomatik DM balonu"""
     P = PALETTES[pal]; GOLD = (246, 196, 84)
@@ -217,7 +230,7 @@ def tarif_page(pal, out, num="8/8"):
     sunburst(img, 540 * S, 760 * S, 600 * S, GOLD, alpha=30)
     head(img, P, "TARİF", num)
     d = ImageDraw.Draw(img)
-    d.text((MX, 150 * S), "TARİFİN TAMAMI İÇİN", font=F(BEBAS, 104), fill=P["text"])
+    d.text((MX, 150 * S), "5 YENİ TARİF İÇİN", font=F(BEBAS, 104), fill=P["text"])
     t2 = "YORUMLARA TARİF YAZ!"; f2 = F(BEBAS, 140)
     while d.textlength(t2, font=f2) > W - 2 * MX - 40 * S: f2 = F(BEBAS, f2.size // S - 4)
     w2 = d.textlength(t2, font=f2)
@@ -225,13 +238,13 @@ def tarif_page(pal, out, num="8/8"):
     d.text((MX, 262 * S), t2, font=f2, fill=INK)
     c = comment_card(760 * S).rotate(-3, expand=True, resample=Image.BICUBIC)
     shadowed(img, c, 120 * S, 500 * S, op=150)
-    b = dm_bubble(640 * S).rotate(2, expand=True, resample=Image.BICUBIC)
-    shadowed(img, b, 330 * S, 760 * S, op=150)
+    b = guide_card(330 * S)
+    shadowed(img, b, 560 * S, 640 * S, op=150)
     d = ImageDraw.Draw(img)
     # curved arrow from comment to DM
-    pts = [(250 * S + 120 * S * math.sin(t / 10 * math.pi / 2), (720 + t * 9) * S) for t in range(11)]
+    pts = [(330 * S + 200 * S * math.sin(t / 10 * math.pi / 2), (720 + t * 14) * S) for t in range(11)]
     d.line(pts, fill=GOLD, width=10 * S, joint="curve")
     ex, ey = pts[-1]
     d.polygon([(ex - 26 * S, ey - 10 * S), (ex + 26 * S, ey - 10 * S), (ex, ey + 30 * S)], fill=GOLD)
-    body(img, P, [("Yorumlara TARİF yaz,", 0), ("tarif otomatik olarak DM'den gelsin.", 1)], 1050 * S, 50)
+    body(img, P, [("Evde yapabileceğin 5 yeni tarif:", 0), ("yorumlara TARİF yaz, göndereyim.", 1)], 1110 * S, 50)
     save(img, out)

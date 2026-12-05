@@ -84,13 +84,14 @@ def _comment(n):
     return _CMT[n]
 
 
-_DM = _Y.dm_bubble(640 * _S); _DM = _DM.resize((_DM.width // _S, _DM.height // _S), Image.LANCZOS)
+_GC = _Y.guide_card(380 * _S, tilt=0); _GC = _GC.resize((_GC.width // _S, _GC.height // _S), Image.LANCZOS)
 
 
 def cta_tarif(img, lt):
-    """'Yorumlara TARİF yaz' Reels kapanışı (otomatik DM): başlık, yorum kartına TARİF harf harf yazılır, DM balonu gelir"""
+    """'Yorumlara TARİF yaz' Reels kapanışı (Enes, 5 Aralık: DM kelimesi yok, '5 yeni tarif' vaadi):
+    başlık, yorum kartına TARİF harf harf yazılır, ücretsiz rehber kapağı zıplayarak gelir ve sallanır"""
     d = ImageDraw.Draw(img)
-    _ctext(d, 230, "TARİFİN TAMAMI İÇİN", B(120), CREAM)
+    _ctext(d, 230, "5 YENİ TARİF İÇİN", B(120), CREAM)
     t2 = "YORUMLARA TARİF YAZ!"; f2 = B(140)
     while d.textlength(t2, font=f2) > 960: f2 = B(f2.size - 4)
     w2 = d.textlength(t2, font=f2)
@@ -98,12 +99,16 @@ def cta_tarif(img, lt):
     d.text((540 - w2 / 2, 360), t2, font=f2, fill=INK)
     n = max(0, min(5, int((lt - .4) / .18)))
     c = _comment(n)
-    img.alpha_composite(c, (int(540 - c.width / 2), 640))
-    if lt > 1.6:
-        k = _ease((lt - 1.6) / .35)
-        b = _DM.resize((max(1, int(_DM.width * (0.6 + 0.4 * k))), max(1, int(_DM.height * (0.6 + 0.4 * k)))), Image.LANCZOS)
-        img.alpha_composite(b, (int(600 - b.width / 2 + 60), int(930)))
-    if lt > 2.1:
-        f = FI(46)
-        for i, ln in enumerate(["Tarif otomatik olarak", "DM'den gelsin."]):
-            d.text((540 - d.textlength(ln, font=f) / 2, 1250 + i * 64), ln, font=f, fill=CREAM)
+    img.alpha_composite(c, (int(540 - c.width / 2), 600))
+    if lt > 1.5:
+        k = _ease((lt - 1.5) / .35); ks = .5 + .5 * k
+        g = _GC.resize((max(1, int(_GC.width * ks)), max(1, int(_GC.height * ks))), Image.LANCZOS)
+        g = g.rotate(-4 + 4 * math.sin(2 * math.pi * 1.8 * lt), expand=True, resample=Image.BICUBIC)
+        sh = Image.new("RGBA", g.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 160), (0, 0), g); sh = sh.filter(ImageFilter.GaussianBlur(16))
+        cx, cy = 560, 1090 + 10 * math.sin(lt * 5)
+        img.alpha_composite(sh, (int(cx - g.width / 2 + 14), int(cy - g.height / 2 + 20)))
+        img.alpha_composite(g, (int(cx - g.width / 2), int(cy - g.height / 2)))
+    if lt > 2.0:
+        f = FI(52); ln = "Yaz, göndereyim."
+        d = ImageDraw.Draw(img)
+        d.text((540 - d.textlength(ln, font=f) / 2, 1400), ln, font=f, fill=CREAM)
