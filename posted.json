@@ -246,14 +246,13 @@
       "slot": "2026-12-06 18:30",
       "series_no": 26,
       "hook": "Nanemi sakın ezme.",
-      "folder": "hugo/v3",
+      "folder": "hugo/v2",
       "script": "pipeline/carousel/hg.py (kk8.py)",
       "type": "kitap",
       "ai": true,
       "barmen_notu": "Naneyi ezme; avucunda bi şaplak at, kokusu açılsın, acılaşmasın.",
       "buffer_id": "6b1553ac1835e1e9e94a53d6",
-      "not": "v3: 5 sayfa, satış sayfası sadece e-kitaplar + %20 (Enes: Kalabalığa Kokteyl ile aynı postta olmaz). v1/v2 Buffer'dan silindi.",
-      "son": "kitaplar"
+      "not": "v2 (6 sayfa, e-kitaplar + Kalabalığa Kokteyl birlikte) 18:31'de paylaşıldı: instagram.com/p/DgnLlEFFTpb. Enes sonra ikisinin aynı postta olmamasını istedi; hugo/v3 (5 sayfa) hazır ama paylaşılmadı."
     },
     {
       "cocktail": "Sidecar",
