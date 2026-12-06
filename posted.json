@@ -1,401 +1,427 @@
 {
- "posts": [
-  {
-   "cocktail": "Moscow Mule",
-   "palette": "bordo",
-   "folder": "moscow-mule/v10",
-   "slot": "2026-11-27 19:46 (paylaşıldı)",
-   "buffer_id": "6b09968ab83ec61257d5a6cf",
-   "series_no": 1
+  "posts": [
+    {
+      "cocktail": "Moscow Mule",
+      "palette": "bordo",
+      "folder": "moscow-mule/v10",
+      "slot": "2026-11-27 19:46 (paylaşıldı)",
+      "buffer_id": "6b09968ab83ec61257d5a6cf",
+      "series_no": 1
+    },
+    {
+      "cocktail": "Negroni",
+      "palette": "komur",
+      "folder": "negroni/v6",
+      "slot": "2026-11-27 22:00",
+      "buffer_id": "6b09a527b83ec61257dd0ace",
+      "series_no": 2
+    },
+    {
+      "cocktail": "Margarita",
+      "palette": "bordo",
+      "folder": "margarita/v5",
+      "slot": "2026-11-28 12:30",
+      "script": "pipeline/carousel/margarita.py",
+      "series_no": 3,
+      "buffer_id": "6b09c522446d2e47aaaa0a32",
+      "hook": "Ben Margarita'yım. Barmen yanlış şişeyi kullandı."
+    },
+    {
+      "cocktail": "Daiquiri",
+      "palette": "komur",
+      "folder": "daiquiri/v6",
+      "slot": "2026-11-28 21:30",
+      "script": "pipeline/carousel/daiquiri.py + dq_cover.py",
+      "series_no": 4,
+      "hook": "Adımı bir maden kasabasından aldım.",
+      "buffer_id": "6b0a80fcd7e53b12ebe8417c"
+    },
+    {
+      "cocktail": "Old Fashioned",
+      "palette": "bordo",
+      "folder": "old-fashioned/v9",
+      "slot": "2026-11-29 13:30",
+      "script": "pipeline/carousel/oldfashioned.py + of_cover.py",
+      "series_no": 5,
+      "hook": "Adımı kızgın müşteriler koydu.",
+      "buffer_id": "6b0a80fcd718580fbd691653"
+    },
+    {
+      "cocktail": "Mojito",
+      "palette": "komur",
+      "folder": "mojito/v1",
+      "slot": "2026-11-28 19:00",
+      "script": "pipeline/carousel/mj_cover2.py + mj_bold.py + mj_recipe.py (mj_art.py)",
+      "series_no": 6,
+      "hook": "Bir korsanın ilacıydım.",
+      "buffer_id": "6b0af2f479d323bf648fe9b4"
+    },
+    {
+      "cocktail": "Mai Tai",
+      "palette": "bordo",
+      "folder": "mai-tai/v2",
+      "slot": "2026-11-29 17:30",
+      "script": "pipeline/carousel/mt.py (kk3.py)",
+      "series_no": 7,
+      "hook": "Havaili sanılırım, Kaliforniya'da doğdum.",
+      "buffer_id": "6b0bd37f64285fb337707c02"
+    },
+    {
+      "cocktail": "Espresso Martini",
+      "palette": "komur",
+      "folder": "espresso-martini/v4",
+      "slot": "2026-11-29 20:30",
+      "script": "pipeline/carousel/em.py (kk3.py)",
+      "series_no": 8,
+      "hook": "Adımda Martini var, içimde yok.",
+      "buffer_id": "6b0bd3801a50ad4050a15193"
+    },
+    {
+      "cocktail": "French 75",
+      "palette": "bordo",
+      "folder": "french-75/v4",
+      "slot": "2026-11-30 12:30",
+      "script": "pipeline/carousel/f75.py + f75_cover_v4.py (kk4.py)",
+      "series_no": 9,
+      "hook": "Beni bir savaş topuna benzettiler.",
+      "buffer_id": "6b0bd3806deb6443511484f2"
+    },
+    {
+      "cocktail": "Aperol Spritz",
+      "palette": "komur",
+      "folder": "aperol-spritz/v1",
+      "slot": "2026-11-30 17:30",
+      "script": "pipeline/carousel/as_.py (kk4.py)",
+      "series_no": 10,
+      "hook": "İtalyan'ım ama adım Almanca.",
+      "buffer_id": "6b0d24b429c771e7201b16f2"
+    },
+    {
+      "cocktail": "Manhattan",
+      "palette": "bordo",
+      "folder": "manhattan/v1",
+      "slot": "2026-11-30 20:30",
+      "script": "pipeline/carousel/mn.py (kk4.py)",
+      "series_no": 11,
+      "hook": "Mucidim sanılan kadın o gece İngiltere'deydi.",
+      "buffer_id": "6b0d24b5fdca5b489443949e"
+    },
+    {
+      "cocktail": "Tom Collins",
+      "palette": "komur",
+      "folder": "tom-collins/v1",
+      "slot": "2026-12-01 12:30",
+      "script": "pipeline/carousel/tc.py (kk4.py)",
+      "series_no": 12,
+      "hook": "Var olmayan bir adamın adını taşıyorum.",
+      "buffer_id": "6b0d24b5f3fb620256aaba61"
+    },
+    {
+      "cocktail": "Whiskey Sour",
+      "palette": "bordo",
+      "folder": "whiskey-sour/v3",
+      "slot": "2026-12-01 17:30",
+      "script": "pipeline/carousel/ws.py (kk5.py)",
+      "series_no": 13,
+      "hook": "İçimde çiğ yumurta var 😱",
+      "buffer_id": "6b0e773d48bc0a8b6eee8b29",
+      "note": "Enes kancayı kendisi yazdı: 'İçimde çiğ yumurta var 😱' (emojiyle; kapakta bubble_emoji). Önceki: 'Köpüğüm kremadan değil, yumurtadan.', 'İçimde çiğ yumurta var, tadı hiç yok.'"
+    },
+    {
+      "cocktail": "Martini",
+      "palette": "komur",
+      "folder": "martini/v1",
+      "slot": "2026-12-01 20:30",
+      "script": "pipeline/carousel/mr.py (kk5.py)",
+      "series_no": 14,
+      "hook": "James Bond beni yanlış sipariş etti.",
+      "buffer_id": "6b0e773e48bc0a8b6eee8b59"
+    },
+    {
+      "cocktail": "Piña Colada",
+      "palette": "bordo",
+      "folder": "pina-colada/v1",
+      "slot": "2026-12-02 12:30",
+      "script": "pipeline/carousel/pc.py (kk5.py)",
+      "series_no": 15,
+      "hook": "İki mucidim var, ikisinin de adı Ramón.",
+      "buffer_id": "6b0e773f0da1630b29d3c891"
+    },
+    {
+      "cocktail": "Caipirinha",
+      "palette": "komur",
+      "slot": "2026-12-02 17:30",
+      "series_no": 16,
+      "hook": "İlk tarifimde sarımsak vardı.",
+      "folder": "caipirinha/v1",
+      "buffer_id": "6b0fc8ae587c7033f5a5078f"
+    },
+    {
+      "cocktail": "Sazerac",
+      "palette": "bordo",
+      "slot": "2026-12-02 20:30",
+      "series_no": 17,
+      "hook": "Adımı bir konyaktan aldım, içimde viski var.",
+      "folder": "sazerac/v1",
+      "buffer_id": "6b0fc8af9d8ac2ded170c6b1"
+    },
+    {
+      "cocktail": "Cuba Libre",
+      "palette": "komur",
+      "slot": "2026-12-03 12:30",
+      "series_no": 18,
+      "hook": "Adım 'Özgür Küba', içimde Amerikan kolası.",
+      "folder": "cuba-libre/v1",
+      "buffer_id": "6b0fe99cbdc1303b91196dd1"
+    },
+    {
+      "cocktail": "Paloma",
+      "palette": "bordo",
+      "slot": "2026-12-03 17:30",
+      "series_no": 19,
+      "hook": "Meksika'nın gözdesi Margarita değil, benim.",
+      "folder": "paloma/v1",
+      "buffer_id": "6b111977f0f85dd52c6773d6"
+    },
+    {
+      "cocktail": "Bloody Mary",
+      "palette": "komur",
+      "slot": "2026-12-03 20:30",
+      "series_no": 20,
+      "hook": "Paris'te doğdum, New York Bar'da.",
+      "folder": "bloody-mary/v2",
+      "note": "v1 taslağı yayınlanmadı; v2'de parça sayfaları yenilendi (buzlu votka, domates+domates suyu, baharat sofrası)",
+      "buffer_id": "6b1119775b599d9ceabbd051"
+    },
+    {
+      "cocktail": "Boulevardier",
+      "palette": "bordo",
+      "slot": "2026-12-04 12:30",
+      "series_no": 21,
+      "hook": "Beni barmen değil, bir dergi sahibi icat etti.",
+      "folder": "boulevardier/v1",
+      "buffer_id": "6b111978f0f85dd52c677405"
+    },
+    {
+      "cocktail": "Dark 'n' Stormy",
+      "palette": "komur",
+      "slot": "2026-12-04 17:30",
+      "series_no": 22,
+      "hook": "Adım tescilli bir marka.",
+      "folder": "dark-n-stormy/v1",
+      "buffer_id": "6b126b1bbfab66921bd149de"
+    },
+    {
+      "cocktail": "Gimlet",
+      "palette": "bordo",
+      "slot": "2026-12-04 20:30",
+      "series_no": 23,
+      "hook": "İlk tarifimde taze lime yoktu.",
+      "folder": "gimlet/v1",
+      "buffer_id": "6b126b1b8bc82fb2c613cfcb"
+    },
+    {
+      "cocktail": "Irish Coffee",
+      "palette": "komur",
+      "slot": "2026-12-05 13:30",
+      "series_no": 24,
+      "hook": "Bir barda değil, havalimanında doğdum.",
+      "folder": "irish-coffee/v1",
+      "buffer_id": "6b126b1ccdf2d3a0413919e7"
+    },
+    {
+      "cocktail": "Kir Royale",
+      "palette": "bordo",
+      "slot": "2026-12-06 12:30",
+      "series_no": 25,
+      "hook": "Adımı bir rahipten aldım.",
+      "folder": "kir-royale/v2",
+      "type": "tarif",
+      "buffer_id": "6b1461ee8f3fff7d727dbf95",
+      "not": "v2: yeni TARİF çağrısı (ücretsiz 5 yeni tarif, DM yok)"
+    },
+    {
+      "cocktail": "Hugo",
+      "palette": "komur",
+      "slot": "2026-12-06 18:30",
+      "series_no": 26,
+      "hook": "Nanemi sakın ezme.",
+      "folder": "hugo/v1",
+      "script": "pipeline/carousel/hg.py (kk8.py)",
+      "type": "kitap",
+      "ai": true,
+      "barmen_notu": "Naneyi ezme; avucunda bi şaplak at, kokusu açılsın, acılaşmasın."
+    },
+    {
+      "cocktail": "Sidecar",
+      "palette": "bordo",
+      "slot": "2026-12-07 12:30",
+      "series_no": 27,
+      "hook": "Adım bir motosiklet parçası.",
+      "folder": "sidecar/v1",
+      "script": "pipeline/carousel/sc.py (kk8.py)",
+      "type": "tarif",
+      "barmen_notu": "Şekeri kadehin sadece dış kenarına sür; içine düşerse içki fazla tatlanır."
+    }
+  ],
+  "next_palette": "komur",
+  "queue_ideas": [
+    "Cosmopolitan",
+    "Brandy Alexander",
+    "Clover Club",
+    "Bellini",
+    "Mimosa",
+    "Hemingway Daiquiri",
+    "Eggnog"
+  ],
+  "questions_asked": [
+    {
+      "date": "2026-11-28",
+      "topic": "satış",
+      "q": "Profilde öne çıkan hikâyelere 100 Klasik Kokteyl'den ücretsiz bi örnek sayfa koyalım mı?"
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "içerik yönü",
+      "q": "Yılbaşına doğru 'yılbaşı sofrası' temalı bi mini seri (şampanyalı/köpüklü kokteyller) yapalım mı, yoksa klasik sırayla mı devam edelim?"
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "yeni format",
+      "q": "Haftada bir, kapaktaki zıtlığı soru olarak soran (\"Sence Manhattan'ı kim icat etti?\") bir anket story'si ekleyelim mi?"
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "kokteyl seçimi",
+      "q": "Yorumlarda ya da DM'lerde en çok sorulan bi kokteyl var mı? Varsa onu sıradaki gönderilere öne alayım."
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "satış",
+      "q": "Shopier'de iki e-kitabı birlikte alana ekstra bi fiyat avantajı (paket) koyalım mı, yoksa tek tek satış mı kalsın?"
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "analiz",
+      "q": "Instagram istatistiklerinde en çok kaydedilen ya da paylaşılan gönderi hangisi? Bana söylersen o gönderinin tarzını (kanca tipi, kokteyl türü) daha sık kullanayım."
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "format dengesi",
+      "q": "Reels'ler carousel'lerden daha çok erişim alıyorsa, günlük 3 carousel'i 2'ye indirip her gün 1 Reels koyalım mı?"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "otomatik DM",
+      "q": "Yorumlara TARİF yazanlara giden otomatik DM'nin sonuna e-kitap linkini de ekleyelim mi, yoksa DM sadece tarif mi kalsın?",
+      "answer": "Enes: otomatik DM'deki tarifte e-kitap butonu zaten var (hatırladığı kadarıyla). Bu konuyu tekrar sorma."
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "yılbaşı haftası",
+      "q": "Yılbaşı haftasında (28-31 Aralık) KİTAP paylaşımlarını 'son dakika parti menüsü' gibi bi mini seriye çevirelim mi (her gün bi sürahi/punch + hazırlık planı), yoksa normal akış mı sürsün?"
+    }
+  ],
+  "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel. kk5.py (1 Aralık): backdrop_olive, backdrop_pineapple, art_sour (köpük taşan), art_martini (kaşıkla karıştırma), art_hurricane, art_egg, art_shaker, art_shake_scene, art_mixing_vs_shaker, art_olive_pick, art_book, art_coconut, art_can, art_plaque. kk5.bubble_emoji: balonun 3. satırına renkli emoji ekler (Noto Color Emoji). kk6.py (2 Aralık): backdrop_tomato, backdrop_grapes, art_caipi, art_sazerac, art_bm, art_hotsauce, art_tomato, art_remedy, art_cognac, art_dead_vine, art_paris_bar, garlic_bulb/garlic_clove. bold.py: şişe etiketindeki parlama çizgisi artık yazının altında. 2 Aralık: Enes Bloody Mary'yi beğenmedi ('daha iyi malzemesi vardır'), yerine Cuba Libre kondu; bloody-mary/v1 yayınlanmadı; Enes geliştirilip sonraki gönderilerde kullanılmasını istedi (queue_ideas başında). kk6.py'ye backdrop_cap, art_cola_glass, art_cola_bottle, art_cuba_flag eklendi. kk7.py (3 Aralık): art_paloma, art_salt_shaker, art_soda_bottle, art_grapefruit_soda, art_lime_salt, art_margarita, art_dove, art_vodka_ice, art_tomato_juice, tomato_half, pepper_grinder, art_spices, art_blv, art_peel (kıvrık portakal kabuğu), art_magazine, art_barbook, put_cover_glass/put_obj yardımcıları; GF_*/OR_* renkleri. kk8.py (4 Aralık): backdrop_ginger (zencefil kökü), backdrop_bean (dev kahve çekirdeği), art_dns (rom bulutlu highball), art_certificate (marka tescil belgesi), art_bermuda_ship, art_cordial (lime cordial + PATENT 1867), art_savoy (kitap, başlık/tarif parametreli), art_irish (kremalı Irish coffee bardağı), art_flying_boat (deniz uçağı), art_carafe, art_cream_bowl, art_jug, art_spoon; bubble_s: küçültülmüş konuşma balonu (uzun bardaklarda hareketi balonun altına sığdırmak için). 4 Aralık: Reels 4 (Şampanya Kokteyli, 4 Aralık 19:00) ve Reels 5 (Sangria, 5 Aralık 19:00) planlandı; Reels sonunda e-kitap+%20 sayfası (reel4.py/reel5.py). 'Kalabalığa Kokteyl' e-kitabı (50 tarif, 49,90 TL, 64 sayfa PDF) hazırlandı; PDF ve tarif dosyaları herkese açık depoya KONMADI. Duyuru gönderisi 5 Aralık 17:30. kk_yilbasi.py: YB_<palet>_09.jpg (9. sayfa) ve duyuru sayfaları; kitap kapağı ve örnek sayfalar pipeline/book_assets (cover_kalabalik.jpg, kk_ornek_*.png). satis/bar: 'Elinde Ne Var?' malzemeden kokteyl bulma sayfası (yayınlanmadı; Enes uzak buldu, rafa kalktı). Kalabalığa Kokteyl ürün linki: shopier.com/konusankokteyller/53810127 (duyuru, 9. sayfa, Reels kapanışı ve açıklamalarda). Kapak yılbaşı renklerinde (çam yeşili, altın, kırmızı, ışık zinciri): ebook/cover_yb.py; book_assets/cover_kalabalik.jpg. 4 Aralık: Enes yeni düzen istedi: günde 2 karusel + 2 Reels (12:30 karusel TARİF, 15:30 Reels TARİF, 18:30 karusel kitap, 21:00 Reels kitap); yorumlara TARİF yazanlara otomatik DM gidiyor (Enes'in kurulumu). Messi/ünlü fotoğrafı ya da yüz çizimi kullanılmaz; sözü yazıyla aktarılabilir. 5 Aralık – REELS HAREKET KURALI (Enes): Reels'te ekran hiç sabit durmasın, geçişler hızlı olsun; her an bir şey hareket etsin: sahne girişinde zoom-punch + vuus sesi, yazılar kayarak/pop ile gelsin (her yazıda pop sesi), şişe sağdan girip kalksın, eğilip döksün, doğrulup çıksın (bottle_pour), buzlar zıplayarak düşsün (buz sesi), bardak hafifçe sallansın, arka plan (toz/çekirdek/meyve) sürekli süzülsün, kapanışta da kıpırtı. Sahneler 1,4-2,4 sn. Örnek ve yardımcılar: reel7.py (back, slide, pop, bottle_pour, punch, background). Render sonrası ardışık kare farkıyla 'durağan kare' sayısını ölç, neredeyse sıfır olsun. Hareket yardımcıları artık reelfx.py'de (slide, pop, fade_lines, bottle_pour, punch, hook_box, Audio, render/encode, stillness); yeni Reels için örnek reel8.py (Hot Toddy). YAPAY ZEKA MESAJI + BARMEN NOTU (Enes, 5 Aralık): her 4 paylaşımda bir, yani günde 1 KİTAP paylaşımı bu formatta olur; gün gün sırayla: 6 Aralık 18:30 karusel KİTAP, 7 Aralık 21:00 Reels KİTAP, 8 Aralık 18:30 karusel, 9 Aralık 21:00 Reels ... (sıradaki: ai_next). 1) BARMEN NOTU SERİSİ: o paylaşımın kancası kitaptaki türden tek bir barmen notunun zıtlığıdır (örn. 'NANEYİ EZME.'), 5-6. sayfalar/bilgi sahnesi o notun nedenini anlatır, 7. sayfanın barmen notu da aynı not. 2) KAPANIŞ: karuselde 8. sayfa KK9_<palet>_08.jpg yerine kalabaliga-kokteyl/sayfa9/KK9AI_<palet>_08.jpg (alt yazı: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.'; yeniden üretmek: import kk; kk.TOTAL=9; kk.AI_LINE=True; kk.render(pal,'KK9AI_'+pal)); Reels'te cta_yilbasi(img, lt, ai=True). Açıklamada 'Kaydet, ...' satırından hemen önce ayrı satır olarak aynen: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.' Diğer 3 paylaşım normal. Yaptığın her AI paylaşımını posts/reels kaydında \"ai\": true ile işaretle ve ai_next'i bir sonraki güne/türe ilerlet. TARİF ÇAĞRISI (Enes, 5 Aralık – eski 'Tarifin tamamı için... otomatik olarak DM'den gelsin' ifadesinin YERİNE): TARİF paylaşımlarında (karusel ve Reels, görsel ve açıklama) 'DM' kelimesi HİÇ geçmez, çünkü insanlar o zaman DM'den yazıyor ve otomatik cevap gitmiyor. Vaat 'tarifin tamamı' değil '5 yeni tarif' (ücretsiz Evde 5 Kokteyl rehberi). Açıklamada aynen: 'Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.' (karuselde öncesinde 'Malzemeler 7. sayfada.'). Görseller: karusel 8. sayfa kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (yeni: '5 YENİ TARİF İÇİN YORUMLARA TARİF YAZ!', yorum kartı, rehber kapağı, 'yorumlara TARİF yaz, göndereyim.'); Reels kapanışı reel_cta.cta_tarif (güncellendi, DM balonu yok).",
+  "next_series_no": 28,
+  "campaign": {
+    "name": "Kalabalığa Kokteyl (yılbaşı e-kitabı)",
+    "price": "49,90 TL",
+    "tarif": 50,
+    "until": "2026-12-31",
+    "duyuru": {
+      "slot": "2026-12-05 17:30",
+      "folder": "kalabaliga-kokteyl/duyuru/v5",
+      "buffer_id": "6b12dd77545495889721ee98"
+    },
+    "rules": "31 Aralık'a kadar her gönderi 9 sayfa: 1-7 normal, 8 = KK9_<palet>_08.jpg (8/9 numaralı kitaplar sayfası), 9 = YB_<palet>_09.jpg (Kalabalığa Kokteyl, 49,90 TL). İç sayfalar n/9 (betikte import kk; kk.TOTAL = 9). Açıklamada 'Lansmana özel %20 indirimli.' satırından sonra yılbaşı paragrafı (ürün linkiyle: shopier.com/konusankokteyller/53810127). Kokteyller yılbaşına uygun seçilir. 'Yılbaşına özel' yazılır; 'yılbaşına kadar' gibi son tarih ifadesi yazılmaz.",
+    "product_url": "https://www.shopier.com/konusankokteyller/53810127",
+    "story": {
+      "slot": "2026-12-04 21:00 (hatırlatıcı)",
+      "image": "stories/kalabaliga-kokteyl.jpg",
+      "buffer_id": "6b12f24f806128bcd43cd8b0",
+      "script": "story_yb.py"
+    },
+    "reels": "Reels kapanışı: reel_cta.cta_yilbasi(img, lt) (Kalabalığa Kokteyl kapağı + SADECE 49,90 TL + ürün linki). reel5.py örnek."
   },
-  {
-   "cocktail": "Negroni",
-   "palette": "komur",
-   "folder": "negroni/v6",
-   "slot": "2026-11-27 22:00",
-   "buffer_id": "6b09a527b83ec61257dd0ace",
-   "series_no": 2
-  },
-  {
-   "cocktail": "Margarita",
-   "palette": "bordo",
-   "folder": "margarita/v5",
-   "slot": "2026-11-28 12:30",
-   "script": "pipeline/carousel/margarita.py",
-   "series_no": 3,
-   "buffer_id": "6b09c522446d2e47aaaa0a32",
-   "hook": "Ben Margarita'yım. Barmen yanlış şişeyi kullandı."
-  },
-  {
-   "cocktail": "Daiquiri",
-   "palette": "komur",
-   "folder": "daiquiri/v6",
-   "slot": "2026-11-28 21:30",
-   "script": "pipeline/carousel/daiquiri.py + dq_cover.py",
-   "series_no": 4,
-   "hook": "Adımı bir maden kasabasından aldım.",
-   "buffer_id": "6b0a80fcd7e53b12ebe8417c"
-  },
-  {
-   "cocktail": "Old Fashioned",
-   "palette": "bordo",
-   "folder": "old-fashioned/v9",
-   "slot": "2026-11-29 13:30",
-   "script": "pipeline/carousel/oldfashioned.py + of_cover.py",
-   "series_no": 5,
-   "hook": "Adımı kızgın müşteriler koydu.",
-   "buffer_id": "6b0a80fcd718580fbd691653"
-  },
-  {
-   "cocktail": "Mojito",
-   "palette": "komur",
-   "folder": "mojito/v1",
-   "slot": "2026-11-28 19:00",
-   "script": "pipeline/carousel/mj_cover2.py + mj_bold.py + mj_recipe.py (mj_art.py)",
-   "series_no": 6,
-   "hook": "Bir korsanın ilacıydım.",
-   "buffer_id": "6b0af2f479d323bf648fe9b4"
-  },
-  {
-   "cocktail": "Mai Tai",
-   "palette": "bordo",
-   "folder": "mai-tai/v2",
-   "slot": "2026-11-29 17:30",
-   "script": "pipeline/carousel/mt.py (kk3.py)",
-   "series_no": 7,
-   "hook": "Havaili sanılırım, Kaliforniya'da doğdum.",
-   "buffer_id": "6b0bd37f64285fb337707c02"
-  },
-  {
-   "cocktail": "Espresso Martini",
-   "palette": "komur",
-   "folder": "espresso-martini/v4",
-   "slot": "2026-11-29 20:30",
-   "script": "pipeline/carousel/em.py (kk3.py)",
-   "series_no": 8,
-   "hook": "Adımda Martini var, içimde yok.",
-   "buffer_id": "6b0bd3801a50ad4050a15193"
-  },
-  {
-   "cocktail": "French 75",
-   "palette": "bordo",
-   "folder": "french-75/v4",
-   "slot": "2026-11-30 12:30",
-   "script": "pipeline/carousel/f75.py + f75_cover_v4.py (kk4.py)",
-   "series_no": 9,
-   "hook": "Beni bir savaş topuna benzettiler.",
-   "buffer_id": "6b0bd3806deb6443511484f2"
-  },
-  {
-   "cocktail": "Aperol Spritz",
-   "palette": "komur",
-   "folder": "aperol-spritz/v1",
-   "slot": "2026-11-30 17:30",
-   "script": "pipeline/carousel/as_.py (kk4.py)",
-   "series_no": 10,
-   "hook": "İtalyan'ım ama adım Almanca.",
-   "buffer_id": "6b0d24b429c771e7201b16f2"
-  },
-  {
-   "cocktail": "Manhattan",
-   "palette": "bordo",
-   "folder": "manhattan/v1",
-   "slot": "2026-11-30 20:30",
-   "script": "pipeline/carousel/mn.py (kk4.py)",
-   "series_no": 11,
-   "hook": "Mucidim sanılan kadın o gece İngiltere'deydi.",
-   "buffer_id": "6b0d24b5fdca5b489443949e"
-  },
-  {
-   "cocktail": "Tom Collins",
-   "palette": "komur",
-   "folder": "tom-collins/v1",
-   "slot": "2026-12-01 12:30",
-   "script": "pipeline/carousel/tc.py (kk4.py)",
-   "series_no": 12,
-   "hook": "Var olmayan bir adamın adını taşıyorum.",
-   "buffer_id": "6b0d24b5f3fb620256aaba61"
-  },
-  {
-   "cocktail": "Whiskey Sour",
-   "palette": "bordo",
-   "folder": "whiskey-sour/v3",
-   "slot": "2026-12-01 17:30",
-   "script": "pipeline/carousel/ws.py (kk5.py)",
-   "series_no": 13,
-   "hook": "İçimde çiğ yumurta var 😱",
-   "buffer_id": "6b0e773d48bc0a8b6eee8b29",
-   "note": "Enes kancayı kendisi yazdı: 'İçimde çiğ yumurta var 😱' (emojiyle; kapakta bubble_emoji). Önceki: 'Köpüğüm kremadan değil, yumurtadan.', 'İçimde çiğ yumurta var, tadı hiç yok.'"
-  },
-  {
-   "cocktail": "Martini",
-   "palette": "komur",
-   "folder": "martini/v1",
-   "slot": "2026-12-01 20:30",
-   "script": "pipeline/carousel/mr.py (kk5.py)",
-   "series_no": 14,
-   "hook": "James Bond beni yanlış sipariş etti.",
-   "buffer_id": "6b0e773e48bc0a8b6eee8b59"
-  },
-  {
-   "cocktail": "Piña Colada",
-   "palette": "bordo",
-   "folder": "pina-colada/v1",
-   "slot": "2026-12-02 12:30",
-   "script": "pipeline/carousel/pc.py (kk5.py)",
-   "series_no": 15,
-   "hook": "İki mucidim var, ikisinin de adı Ramón.",
-   "buffer_id": "6b0e773f0da1630b29d3c891"
-  },
-  {
-   "cocktail": "Caipirinha",
-   "palette": "komur",
-   "slot": "2026-12-02 17:30",
-   "series_no": 16,
-   "hook": "İlk tarifimde sarımsak vardı.",
-   "folder": "caipirinha/v1",
-   "buffer_id": "6b0fc8ae587c7033f5a5078f"
-  },
-  {
-   "cocktail": "Sazerac",
-   "palette": "bordo",
-   "slot": "2026-12-02 20:30",
-   "series_no": 17,
-   "hook": "Adımı bir konyaktan aldım, içimde viski var.",
-   "folder": "sazerac/v1",
-   "buffer_id": "6b0fc8af9d8ac2ded170c6b1"
-  },
-  {
-   "cocktail": "Cuba Libre",
-   "palette": "komur",
-   "slot": "2026-12-03 12:30",
-   "series_no": 18,
-   "hook": "Adım 'Özgür Küba', içimde Amerikan kolası.",
-   "folder": "cuba-libre/v1",
-   "buffer_id": "6b0fe99cbdc1303b91196dd1"
-  },
-  {
-   "cocktail": "Paloma",
-   "palette": "bordo",
-   "slot": "2026-12-03 17:30",
-   "series_no": 19,
-   "hook": "Meksika'nın gözdesi Margarita değil, benim.",
-   "folder": "paloma/v1",
-   "buffer_id": "6b111977f0f85dd52c6773d6"
-  },
-  {
-   "cocktail": "Bloody Mary",
-   "palette": "komur",
-   "slot": "2026-12-03 20:30",
-   "series_no": 20,
-   "hook": "Paris'te doğdum, New York Bar'da.",
-   "folder": "bloody-mary/v2",
-   "note": "v1 taslağı yayınlanmadı; v2'de parça sayfaları yenilendi (buzlu votka, domates+domates suyu, baharat sofrası)",
-   "buffer_id": "6b1119775b599d9ceabbd051"
-  },
-  {
-   "cocktail": "Boulevardier",
-   "palette": "bordo",
-   "slot": "2026-12-04 12:30",
-   "series_no": 21,
-   "hook": "Beni barmen değil, bir dergi sahibi icat etti.",
-   "folder": "boulevardier/v1",
-   "buffer_id": "6b111978f0f85dd52c677405"
-  },
-  {
-   "cocktail": "Dark 'n' Stormy",
-   "palette": "komur",
-   "slot": "2026-12-04 17:30",
-   "series_no": 22,
-   "hook": "Adım tescilli bir marka.",
-   "folder": "dark-n-stormy/v1",
-   "buffer_id": "6b126b1bbfab66921bd149de"
-  },
-  {
-   "cocktail": "Gimlet",
-   "palette": "bordo",
-   "slot": "2026-12-04 20:30",
-   "series_no": 23,
-   "hook": "İlk tarifimde taze lime yoktu.",
-   "folder": "gimlet/v1",
-   "buffer_id": "6b126b1b8bc82fb2c613cfcb"
-  },
-  {
-   "cocktail": "Irish Coffee",
-   "palette": "komur",
-   "slot": "2026-12-05 13:30",
-   "series_no": 24,
-   "hook": "Bir barda değil, havalimanında doğdum.",
-   "folder": "irish-coffee/v1",
-   "buffer_id": "6b126b1ccdf2d3a0413919e7"
-  },
-  {
-   "cocktail": "Kir Royale",
-   "palette": "bordo",
-   "slot": "2026-12-06 12:30",
-   "series_no": 25,
-   "hook": "Adımı bir rahipten aldım.",
-   "folder": "kir-royale/v2",
-   "type": "tarif",
-   "buffer_id": "6b1461ee8f3fff7d727dbf95",
-   "not": "v2: yeni TARİF çağrısı (ücretsiz 5 yeni tarif, DM yok)"
+  "reels": [
+    {
+      "n": 1,
+      "cocktail": "Narlı Martini",
+      "hook": "(Reels 1)",
+      "file": "satis/reel-1-narli-martini.mp4"
+    },
+    {
+      "n": 2,
+      "cocktail": "Yılbaşı Nar Punch'ı",
+      "hook": "10 kişiye kokteyl",
+      "file": "satis/reel-2-yilbasi-punch.mp4"
+    },
+    {
+      "n": 3,
+      "cocktail": "Sıcak Şarap",
+      "hook": "Sıcak şarabı sakın kaynatma.",
+      "file": "satis/reel-3-sicak-sarap-v2.mp4"
+    },
+    {
+      "n": 4,
+      "cocktail": "Şampanya Kokteyli",
+      "hook": "Şampanyayı patlatarak açma.",
+      "file": "satis/reel-4-sampanya-kokteyli.mp4",
+      "slot": "2026-12-04 19:00",
+      "type": "kitap(eski kapanış)"
+    },
+    {
+      "n": 5,
+      "cocktail": "Sangria",
+      "hook": "Sangria'ya pahalı şarap koyma!",
+      "file": "satis/reel-5-sangria-v9.mp4",
+      "slot": "2026-12-05 19:00",
+      "type": "kitap",
+      "buffer_id": "6b12b841d48fee49363a0eef"
+    },
+    {
+      "n": 6,
+      "cocktail": "Tinto de Verano",
+      "hook": "Messi bir röportajında demişti: Şarabı gazozla karıştırırım.",
+      "file": "satis/reel-6-tinto-de-verano.mp4",
+      "slot": "2026-12-06 21:00",
+      "type": "kitap",
+      "buffer_id": "6b1324d1eeb274c85c08de1e"
+    },
+    {
+      "n": 7,
+      "cocktail": "White Russian",
+      "hook": "White Russian Rus değil!",
+      "file": "satis/reel-7-white-russian.mp4",
+      "slot": "2026-12-05 15:30",
+      "type": "tarif",
+      "buffer_id": "6b13bcaa440ea314296f04a5",
+      "not": "Buffer'da eski (v1) video planlı; hareketli v2 (reel-7-white-russian-v2.mp4) hazır ama Enes eski kalsın dedi. Hareket kuralı sonraki Reels'lerden itibaren."
+    },
+    {
+      "n": 8,
+      "cocktail": "Hot Toddy",
+      "hook": "Hot Toddy ilaç değil!",
+      "file": "satis/reel-8-hot-toddy-v2.mp4",
+      "slot": "2026-12-06 15:30",
+      "type": "tarif",
+      "buffer_id": "6b1461ef1835e1e9e9d97042",
+      "not": "Ücretsiz 5 yeni tarif kapanışı (v2)."
+    }
+  ],
+  "schedule": {
+    "since": "2026-12-05",
+    "daily": {
+      "12:30": "karusel – TARİF (yorumlara TARİF yaz, otomatik DM)",
+      "15:30": "Reels – TARİF",
+      "18:30": "karusel – kitap (Kalabalığa Kokteyl, 9 sayfa)",
+      "21:00": "Reels – kitap (Kalabalığa Kokteyl kapanışı)"
+    },
+    "gecis": "5 Aralık'ta eski düzenden 13:30 karusel (Irish Coffee), 17:30 duyuru karuseli, 19:00 Sangria Reels var: o gün sadece 15:30 Reels (TARİF) eklenir. 6 Aralık 21:00 Tinto de Verano Reels (kitap) planlı.",
+    "assets": "TARİF karusel 8. sayfa: kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (kk_yilbasi.tarif_page). Reels kapanışları: reel_cta.cta_tarif / reel_cta.cta_yilbasi. Reels iskeleti: reel6.py (kanca sahnesi, adımlar, bilgi sahnesi, kapanış; sesler/indir.sh).",
+    "ai_mesaji": "YAPAY ZEKA MESAJI + BARMEN NOTU (Enes, 5 Aralık): her 4 paylaşımda bir, yani günde 1 KİTAP paylaşımı bu formatta olur; gün gün sırayla: 6 Aralık 18:30 karusel KİTAP, 7 Aralık 21:00 Reels KİTAP, 8 Aralık 18:30 karusel, 9 Aralık 21:00 Reels ... (sıradaki: ai_next). 1) BARMEN NOTU SERİSİ: o paylaşımın kancası kitaptaki türden tek bir barmen notunun zıtlığıdır (örn. 'NANEYİ EZME.'), 5-6. sayfalar/bilgi sahnesi o notun nedenini anlatır, 7. sayfanın barmen notu da aynı not. 2) KAPANIŞ: karuselde 8. sayfa KK9_<palet>_08.jpg yerine kalabaliga-kokteyl/sayfa9/KK9AI_<palet>_08.jpg (alt yazı: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.'; yeniden üretmek: import kk; kk.TOTAL=9; kk.AI_LINE=True; kk.render(pal,'KK9AI_'+pal)); Reels'te cta_yilbasi(img, lt, ai=True). Açıklamada 'Kaydet, ...' satırından hemen önce ayrı satır olarak aynen: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.' Diğer 3 paylaşım normal. Yaptığın her AI paylaşımını posts/reels kaydında \"ai\": true ile işaretle ve ai_next'i bir sonraki güne/türe ilerlet.",
+    "ai_next": "2026-12-07 21:00 Reels KİTAP",
+    "tarif_cagrisi": "TARİF ÇAĞRISI (Enes, 5 Aralık – eski 'Tarifin tamamı için... otomatik olarak DM'den gelsin' ifadesinin YERİNE): TARİF paylaşımlarında (karusel ve Reels, görsel ve açıklama) 'DM' kelimesi HİÇ geçmez, çünkü insanlar o zaman DM'den yazıyor ve otomatik cevap gitmiyor. Vaat 'tarifin tamamı' değil '5 yeni tarif' (ücretsiz Evde 5 Kokteyl rehberi). Açıklamada aynen: 'Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.' (karuselde öncesinde 'Malzemeler 7. sayfada.'). Görseller: karusel 8. sayfa kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (yeni: '5 YENİ TARİF İÇİN YORUMLARA TARİF YAZ!', yorum kartı, rehber kapağı, 'yorumlara TARİF yaz, göndereyim.'); Reels kapanışı reel_cta.cta_tarif (güncellendi, DM balonu yok). (Enes: 'ücretsiz' olduğu mutlaka yazılır.)"
   }
- ],
- "next_palette": "komur",
- "queue_ideas": [
-  "Cosmopolitan",
-  "Sidecar",
-  "Brandy Alexander",
-  "Clover Club",
-  "Bellini",
-  "Mimosa",
-  "Hugo",
-  "Hemingway Daiquiri",
-  "Eggnog"
- ],
- "questions_asked": [
-  {
-   "date": "2026-11-28",
-   "topic": "satış",
-   "q": "Profilde öne çıkan hikâyelere 100 Klasik Kokteyl'den ücretsiz bi örnek sayfa koyalım mı?"
-  },
-  {
-   "date": "2026-11-29",
-   "topic": "içerik yönü",
-   "q": "Yılbaşına doğru 'yılbaşı sofrası' temalı bi mini seri (şampanyalı/köpüklü kokteyller) yapalım mı, yoksa klasik sırayla mı devam edelim?"
-  },
-  {
-   "date": "2026-11-30",
-   "topic": "yeni format",
-   "q": "Haftada bir, kapaktaki zıtlığı soru olarak soran (\"Sence Manhattan'ı kim icat etti?\") bir anket story'si ekleyelim mi?"
-  },
-  {
-   "date": "2026-12-01",
-   "topic": "kokteyl seçimi",
-   "q": "Yorumlarda ya da DM'lerde en çok sorulan bi kokteyl var mı? Varsa onu sıradaki gönderilere öne alayım."
-  },
-  {
-   "date": "2026-12-02",
-   "topic": "satış",
-   "q": "Shopier'de iki e-kitabı birlikte alana ekstra bi fiyat avantajı (paket) koyalım mı, yoksa tek tek satış mı kalsın?"
-  },
-  {
-   "date": "2026-12-03",
-   "topic": "analiz",
-   "q": "Instagram istatistiklerinde en çok kaydedilen ya da paylaşılan gönderi hangisi? Bana söylersen o gönderinin tarzını (kanca tipi, kokteyl türü) daha sık kullanayım."
-  },
-  {
-   "date": "2026-12-04",
-   "topic": "format dengesi",
-   "q": "Reels'ler carousel'lerden daha çok erişim alıyorsa, günlük 3 carousel'i 2'ye indirip her gün 1 Reels koyalım mı?"
-  },
-  {
-   "date": "2026-12-05",
-   "topic": "otomatik DM",
-   "q": "Yorumlara TARİF yazanlara giden otomatik DM'nin sonuna e-kitap linkini de ekleyelim mi, yoksa DM sadece tarif mi kalsın?",
-   "answer": "Enes: otomatik DM'deki tarifte e-kitap butonu zaten var (hatırladığı kadarıyla). Bu konuyu tekrar sorma."
-  }
- ],
- "notes": "KAPAK: kömür dq_cover2.py, bordo of_cover2.py. İÇ SAYFALAR 2-6: bold.py motoru; örnekler dq_bold.py (kömür), of_bold.py (bordo). 7. sayfa tarif kartı: negroni.py/margarita.py içindeki recipe. 8. sayfa kk.py ('Lansmana özel %20 indirim' etiketi, Enes kaldır diyene kadar). kk3.py: ortak kapak iskeleti (bubble, cover_footer, backdrop_wheel), recipe_page ve yeni çizimler (maitai, espresso, vglass, flute, cannon, alarm, pineapple, orgeat). 7. sayfa oku artık 'ÖLÇÜLER VE SIRLARIN DEVAMI →' (Enes, 29 Kasım). kk4.py (30 Kasım): art_wineglass, art_siphon, art_soldier_cap, art_coupe_cherry, art_calendar, art_invite, art_paper, art_wanted, art_collins, art_syrup, lemon_half, cherry. sheet.py: kontrol için yan yana küçük görsel. kk5.py (1 Aralık): backdrop_olive, backdrop_pineapple, art_sour (köpük taşan), art_martini (kaşıkla karıştırma), art_hurricane, art_egg, art_shaker, art_shake_scene, art_mixing_vs_shaker, art_olive_pick, art_book, art_coconut, art_can, art_plaque. kk5.bubble_emoji: balonun 3. satırına renkli emoji ekler (Noto Color Emoji). kk6.py (2 Aralık): backdrop_tomato, backdrop_grapes, art_caipi, art_sazerac, art_bm, art_hotsauce, art_tomato, art_remedy, art_cognac, art_dead_vine, art_paris_bar, garlic_bulb/garlic_clove. bold.py: şişe etiketindeki parlama çizgisi artık yazının altında. 2 Aralık: Enes Bloody Mary'yi beğenmedi ('daha iyi malzemesi vardır'), yerine Cuba Libre kondu; bloody-mary/v1 yayınlanmadı; Enes geliştirilip sonraki gönderilerde kullanılmasını istedi (queue_ideas başında). kk6.py'ye backdrop_cap, art_cola_glass, art_cola_bottle, art_cuba_flag eklendi. kk7.py (3 Aralık): art_paloma, art_salt_shaker, art_soda_bottle, art_grapefruit_soda, art_lime_salt, art_margarita, art_dove, art_vodka_ice, art_tomato_juice, tomato_half, pepper_grinder, art_spices, art_blv, art_peel (kıvrık portakal kabuğu), art_magazine, art_barbook, put_cover_glass/put_obj yardımcıları; GF_*/OR_* renkleri. kk8.py (4 Aralık): backdrop_ginger (zencefil kökü), backdrop_bean (dev kahve çekirdeği), art_dns (rom bulutlu highball), art_certificate (marka tescil belgesi), art_bermuda_ship, art_cordial (lime cordial + PATENT 1867), art_savoy (kitap, başlık/tarif parametreli), art_irish (kremalı Irish coffee bardağı), art_flying_boat (deniz uçağı), art_carafe, art_cream_bowl, art_jug, art_spoon; bubble_s: küçültülmüş konuşma balonu (uzun bardaklarda hareketi balonun altına sığdırmak için). 4 Aralık: Reels 4 (Şampanya Kokteyli, 4 Aralık 19:00) ve Reels 5 (Sangria, 5 Aralık 19:00) planlandı; Reels sonunda e-kitap+%20 sayfası (reel4.py/reel5.py). 'Kalabalığa Kokteyl' e-kitabı (50 tarif, 49,90 TL, 64 sayfa PDF) hazırlandı; PDF ve tarif dosyaları herkese açık depoya KONMADI. Duyuru gönderisi 5 Aralık 17:30. kk_yilbasi.py: YB_<palet>_09.jpg (9. sayfa) ve duyuru sayfaları; kitap kapağı ve örnek sayfalar pipeline/book_assets (cover_kalabalik.jpg, kk_ornek_*.png). satis/bar: 'Elinde Ne Var?' malzemeden kokteyl bulma sayfası (yayınlanmadı; Enes uzak buldu, rafa kalktı). Kalabalığa Kokteyl ürün linki: shopier.com/konusankokteyller/53810127 (duyuru, 9. sayfa, Reels kapanışı ve açıklamalarda). Kapak yılbaşı renklerinde (çam yeşili, altın, kırmızı, ışık zinciri): ebook/cover_yb.py; book_assets/cover_kalabalik.jpg. 4 Aralık: Enes yeni düzen istedi: günde 2 karusel + 2 Reels (12:30 karusel TARİF, 15:30 Reels TARİF, 18:30 karusel kitap, 21:00 Reels kitap); yorumlara TARİF yazanlara otomatik DM gidiyor (Enes'in kurulumu). Messi/ünlü fotoğrafı ya da yüz çizimi kullanılmaz; sözü yazıyla aktarılabilir. 5 Aralık – REELS HAREKET KURALI (Enes): Reels'te ekran hiç sabit durmasın, geçişler hızlı olsun; her an bir şey hareket etsin: sahne girişinde zoom-punch + vuus sesi, yazılar kayarak/pop ile gelsin (her yazıda pop sesi), şişe sağdan girip kalksın, eğilip döksün, doğrulup çıksın (bottle_pour), buzlar zıplayarak düşsün (buz sesi), bardak hafifçe sallansın, arka plan (toz/çekirdek/meyve) sürekli süzülsün, kapanışta da kıpırtı. Sahneler 1,4-2,4 sn. Örnek ve yardımcılar: reel7.py (back, slide, pop, bottle_pour, punch, background). Render sonrası ardışık kare farkıyla 'durağan kare' sayısını ölç, neredeyse sıfır olsun. Hareket yardımcıları artık reelfx.py'de (slide, pop, fade_lines, bottle_pour, punch, hook_box, Audio, render/encode, stillness); yeni Reels için örnek reel8.py (Hot Toddy). YAPAY ZEKA MESAJI + BARMEN NOTU (Enes, 5 Aralık): her 4 paylaşımda bir, yani günde 1 KİTAP paylaşımı bu formatta olur; gün gün sırayla: 6 Aralık 18:30 karusel KİTAP, 7 Aralık 21:00 Reels KİTAP, 8 Aralık 18:30 karusel, 9 Aralık 21:00 Reels ... (sıradaki: ai_next). 1) BARMEN NOTU SERİSİ: o paylaşımın kancası kitaptaki türden tek bir barmen notunun zıtlığıdır (örn. 'NANEYİ EZME.'), 5-6. sayfalar/bilgi sahnesi o notun nedenini anlatır, 7. sayfanın barmen notu da aynı not. 2) KAPANIŞ: karuselde 8. sayfa KK9_<palet>_08.jpg yerine kalabaliga-kokteyl/sayfa9/KK9AI_<palet>_08.jpg (alt yazı: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.'; yeniden üretmek: import kk; kk.TOTAL=9; kk.AI_LINE=True; kk.render(pal,'KK9AI_'+pal)); Reels'te cta_yilbasi(img, lt, ai=True). Açıklamada 'Kaydet, ...' satırından hemen önce ayrı satır olarak aynen: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.' Diğer 3 paylaşım normal. Yaptığın her AI paylaşımını posts/reels kaydında \"ai\": true ile işaretle ve ai_next'i bir sonraki güne/türe ilerlet. TARİF ÇAĞRISI (Enes, 5 Aralık – eski 'Tarifin tamamı için... otomatik olarak DM'den gelsin' ifadesinin YERİNE): TARİF paylaşımlarında (karusel ve Reels, görsel ve açıklama) 'DM' kelimesi HİÇ geçmez, çünkü insanlar o zaman DM'den yazıyor ve otomatik cevap gitmiyor. Vaat 'tarifin tamamı' değil '5 yeni tarif' (ücretsiz Evde 5 Kokteyl rehberi). Açıklamada aynen: 'Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.' (karuselde öncesinde 'Malzemeler 7. sayfada.'). Görseller: karusel 8. sayfa kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (yeni: '5 YENİ TARİF İÇİN YORUMLARA TARİF YAZ!', yorum kartı, rehber kapağı, 'yorumlara TARİF yaz, göndereyim.'); Reels kapanışı reel_cta.cta_tarif (güncellendi, DM balonu yok).",
- "next_series_no": 26,
- "campaign": {
-  "name": "Kalabalığa Kokteyl (yılbaşı e-kitabı)",
-  "price": "49,90 TL",
-  "tarif": 50,
-  "until": "2026-12-31",
-  "duyuru": {
-   "slot": "2026-12-05 17:30",
-   "folder": "kalabaliga-kokteyl/duyuru/v5",
-   "buffer_id": "6b12dd77545495889721ee98"
-  },
-  "rules": "31 Aralık'a kadar her gönderi 9 sayfa: 1-7 normal, 8 = KK9_<palet>_08.jpg (8/9 numaralı kitaplar sayfası), 9 = YB_<palet>_09.jpg (Kalabalığa Kokteyl, 49,90 TL). İç sayfalar n/9 (betikte import kk; kk.TOTAL = 9). Açıklamada 'Lansmana özel %20 indirimli.' satırından sonra yılbaşı paragrafı (ürün linkiyle: shopier.com/konusankokteyller/53810127). Kokteyller yılbaşına uygun seçilir. 'Yılbaşına özel' yazılır; 'yılbaşına kadar' gibi son tarih ifadesi yazılmaz.",
-  "product_url": "https://www.shopier.com/konusankokteyller/53810127",
-  "story": {
-   "slot": "2026-12-04 21:00 (hatırlatıcı)",
-   "image": "stories/kalabaliga-kokteyl.jpg",
-   "buffer_id": "6b12f24f806128bcd43cd8b0",
-   "script": "story_yb.py"
-  },
-  "reels": "Reels kapanışı: reel_cta.cta_yilbasi(img, lt) (Kalabalığa Kokteyl kapağı + SADECE 49,90 TL + ürün linki). reel5.py örnek."
- },
- "reels": [
-  {
-   "n": 1,
-   "cocktail": "Narlı Martini",
-   "hook": "(Reels 1)",
-   "file": "satis/reel-1-narli-martini.mp4"
-  },
-  {
-   "n": 2,
-   "cocktail": "Yılbaşı Nar Punch'ı",
-   "hook": "10 kişiye kokteyl",
-   "file": "satis/reel-2-yilbasi-punch.mp4"
-  },
-  {
-   "n": 3,
-   "cocktail": "Sıcak Şarap",
-   "hook": "Sıcak şarabı sakın kaynatma.",
-   "file": "satis/reel-3-sicak-sarap-v2.mp4"
-  },
-  {
-   "n": 4,
-   "cocktail": "Şampanya Kokteyli",
-   "hook": "Şampanyayı patlatarak açma.",
-   "file": "satis/reel-4-sampanya-kokteyli.mp4",
-   "slot": "2026-12-04 19:00",
-   "type": "kitap(eski kapanış)"
-  },
-  {
-   "n": 5,
-   "cocktail": "Sangria",
-   "hook": "Sangria'ya pahalı şarap koyma!",
-   "file": "satis/reel-5-sangria-v9.mp4",
-   "slot": "2026-12-05 19:00",
-   "type": "kitap",
-   "buffer_id": "6b12b841d48fee49363a0eef"
-  },
-  {
-   "n": 6,
-   "cocktail": "Tinto de Verano",
-   "hook": "Messi bir röportajında demişti: Şarabı gazozla karıştırırım.",
-   "file": "satis/reel-6-tinto-de-verano.mp4",
-   "slot": "2026-12-06 21:00",
-   "type": "kitap",
-   "buffer_id": "6b1324d1eeb274c85c08de1e"
-  },
-  {
-   "n": 7,
-   "cocktail": "White Russian",
-   "hook": "White Russian Rus değil!",
-   "file": "satis/reel-7-white-russian.mp4",
-   "slot": "2026-12-05 15:30",
-   "type": "tarif",
-   "buffer_id": "6b13bcaa440ea314296f04a5",
-   "not": "Buffer'da eski (v1) video planlı; hareketli v2 (reel-7-white-russian-v2.mp4) hazır ama Enes eski kalsın dedi. Hareket kuralı sonraki Reels'lerden itibaren."
-  },
-  {
-   "n": 8,
-   "cocktail": "Hot Toddy",
-   "hook": "Hot Toddy ilaç değil!",
-   "file": "satis/reel-8-hot-toddy-v2.mp4",
-   "slot": "2026-12-06 15:30",
-   "type": "tarif",
-   "buffer_id": "6b1461ef1835e1e9e9d97042",
-   "not": "Ücretsiz 5 yeni tarif kapanışı (v2)."
-  }
- ],
- "schedule": {
-  "since": "2026-12-05",
-  "daily": {
-   "12:30": "karusel – TARİF (yorumlara TARİF yaz, otomatik DM)",
-   "15:30": "Reels – TARİF",
-   "18:30": "karusel – kitap (Kalabalığa Kokteyl, 9 sayfa)",
-   "21:00": "Reels – kitap (Kalabalığa Kokteyl kapanışı)"
-  },
-  "gecis": "5 Aralık'ta eski düzenden 13:30 karusel (Irish Coffee), 17:30 duyuru karuseli, 19:00 Sangria Reels var: o gün sadece 15:30 Reels (TARİF) eklenir. 6 Aralık 21:00 Tinto de Verano Reels (kitap) planlı.",
-  "assets": "TARİF karusel 8. sayfa: kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (kk_yilbasi.tarif_page). Reels kapanışları: reel_cta.cta_tarif / reel_cta.cta_yilbasi. Reels iskeleti: reel6.py (kanca sahnesi, adımlar, bilgi sahnesi, kapanış; sesler/indir.sh).",
-  "ai_mesaji": "YAPAY ZEKA MESAJI + BARMEN NOTU (Enes, 5 Aralık): her 4 paylaşımda bir, yani günde 1 KİTAP paylaşımı bu formatta olur; gün gün sırayla: 6 Aralık 18:30 karusel KİTAP, 7 Aralık 21:00 Reels KİTAP, 8 Aralık 18:30 karusel, 9 Aralık 21:00 Reels ... (sıradaki: ai_next). 1) BARMEN NOTU SERİSİ: o paylaşımın kancası kitaptaki türden tek bir barmen notunun zıtlığıdır (örn. 'NANEYİ EZME.'), 5-6. sayfalar/bilgi sahnesi o notun nedenini anlatır, 7. sayfanın barmen notu da aynı not. 2) KAPANIŞ: karuselde 8. sayfa KK9_<palet>_08.jpg yerine kalabaliga-kokteyl/sayfa9/KK9AI_<palet>_08.jpg (alt yazı: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.'; yeniden üretmek: import kk; kk.TOTAL=9; kk.AI_LINE=True; kk.render(pal,'KK9AI_'+pal)); Reels'te cta_yilbasi(img, lt, ai=True). Açıklamada 'Kaydet, ...' satırından hemen önce ayrı satır olarak aynen: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.' Diğer 3 paylaşım normal. Yaptığın her AI paylaşımını posts/reels kaydında \"ai\": true ile işaretle ve ai_next'i bir sonraki güne/türe ilerlet.",
-  "ai_next": "2026-12-06 18:30 karusel KİTAP",
-  "tarif_cagrisi": "TARİF ÇAĞRISI (Enes, 5 Aralık – eski 'Tarifin tamamı için... otomatik olarak DM'den gelsin' ifadesinin YERİNE): TARİF paylaşımlarında (karusel ve Reels, görsel ve açıklama) 'DM' kelimesi HİÇ geçmez, çünkü insanlar o zaman DM'den yazıyor ve otomatik cevap gitmiyor. Vaat 'tarifin tamamı' değil '5 yeni tarif' (ücretsiz Evde 5 Kokteyl rehberi). Açıklamada aynen: 'Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.' (karuselde öncesinde 'Malzemeler 7. sayfada.'). Görseller: karusel 8. sayfa kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (yeni: '5 YENİ TARİF İÇİN YORUMLARA TARİF YAZ!', yorum kartı, rehber kapağı, 'yorumlara TARİF yaz, göndereyim.'); Reels kapanışı reel_cta.cta_tarif (güncellendi, DM balonu yok). (Enes: 'ücretsiz' olduğu mutlaka yazılır.)"
- }
 }
