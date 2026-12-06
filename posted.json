@@ -251,7 +251,7 @@
       "type": "kitap",
       "ai": true,
       "barmen_notu": "Naneyi ezme; avucunda bi şaplak at, kokusu açılsın, acılaşmasın.",
-      "buffer_id": "6b150e2a6f7991d6c521b458",
+      "buffer_id": "6b1553ac1835e1e9e94a53d6",
       "not": "v2: KISA DÜZEN (Enes, 6 Aralık); v1 (uzun düzen) Buffer'dan silindi"
     },
     {
@@ -264,7 +264,7 @@
       "script": "pipeline/carousel/sc.py (kk8.py)",
       "type": "tarif",
       "barmen_notu": "Şekeri kadehin sadece dış kenarına sür; içine düşerse içki fazla tatlanır.",
-      "buffer_id": "6b150e2b917a597feb9ad6af",
+      "buffer_id": "6b1553ad1835e1e9e94a5403",
       "not": "v2: KISA DÜZEN (Enes, 6 Aralık); v1 (uzun düzen) Buffer'dan silindi"
     }
   ],
