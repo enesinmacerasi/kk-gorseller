@@ -1,4 +1,4 @@
-"""Hugo (komur, #26, KİTAP karuseli, YAPAY ZEKA günü) – KISA DÜZEN v2 (6 sayfa): kapak, malzemeler, barmen notu, tarif, KK6AI, YB6."""
+"""Hugo (komur, #26, KİTAP karuseli, YAPAY ZEKA günü) – KISA DÜZEN v3 (5 sayfa): kapak, malzemeler, barmen notu, tarif, KK5AI (e-kitaplar + %20; Kalabalığa Kokteyl bu postta yok)."""
 import sys, shutil, os
 import kk_kisa as K; K.setup("kitap")
 from kk8 import *

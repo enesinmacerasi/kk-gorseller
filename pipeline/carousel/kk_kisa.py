@@ -1,6 +1,7 @@
-"""KISA DÜZEN (Enes, 6 Aralık): TARİF karuseli 5 sayfa, KİTAP karuseli 6 sayfa.
+"""KISA DÜZEN (Enes, 6 Aralık): TARİF ve KİTAP karuseli 5 sayfa.
 TARİF: 1 kapak · 2 malzemeler (3 parça tek sayfada) · 3 hikâye (kapaktaki zıtlığın cevabı) · 4 tarif kartı · 5 TARIF5_<palet>_05.jpg
-KİTAP: 1 kapak · 2 malzemeler · 3 hikâye · 4 tarif kartı · 5 KK6_<palet>_05.jpg (yapay zeka gününde KK6AI_) · 6 YB6_<palet>_06.jpg
+KİTAP: 1-4 aynı · 5 TEK satış sayfası: ya KK5_<palet>_05.jpg (e-kitaplar + %20; yapay zeka gününde KK5AI_) ya YB5_<palet>_05.jpg
+(Kalabalığa Kokteyl). İkisi AYNI postta olmaz (Enes). Yapay zeka günü -> kitaplar, diğer KİTAP karuselleri -> yilbasi.
 Hazır son sayfalar: kalabaliga-kokteyl/kisa/. Yeniden üretmek: python3 kk_kisa.py
 Kullanım:  import kk_kisa as K; K.setup("tarif"|"kitap")  # kk.TOTAL'ı ayarlar
            K.parts_page(P, [(art, "PROSECCO", "kuru olanı seç; ..."), ...], "HG_02.jpg")
@@ -17,7 +18,7 @@ DISC_COLS = [(242, 140, 110), (246, 196, 84), (236, 226, 200)]
 
 
 def setup(kind):
-    kk.TOTAL = 5 if kind == "tarif" else 6
+    kk.TOTAL = 5
 
 
 def wrap(d, text, f, maxw):
@@ -60,12 +61,18 @@ def story_page(P, big, art, parts, out, disc_col=(236, 226, 200), rot=0, idx=3):
     save(img, out)
 
 
-def finish(pal, kind, prefix, ai=False):
+def finish(pal, kind, prefix, ai=False, son=None):
+    """Enes, 6 Aralık: KİTAP karuselinde e-kitaplar (%20) ile Kalabalığa Kokteyl AYNI postta olmaz.
+    son="kitaplar": 5. sayfa e-kitaplar + %20 (yapay zeka gününde KK5AI_) · son="yilbasi": 5. sayfa Kalabalığa Kokteyl.
+    Varsayılan: yapay zeka günü -> kitaplar, diğer günler -> yilbasi (KİTAP karuselleri gün gün dönüşümlü olur)."""
     if kind == "tarif":
         shutil.copy(REPO + f"TARIF5_{pal}_05.jpg", f"{prefix}_05.jpg")
+        return
+    son = son or ("kitaplar" if ai else "yilbasi")
+    if son == "kitaplar":
+        shutil.copy(REPO + (f"KK5AI_{pal}_05.jpg" if ai else f"KK5_{pal}_05.jpg"), f"{prefix}_05.jpg")
     else:
-        shutil.copy(REPO + (f"KK6AI_{pal}_05.jpg" if ai else f"KK6_{pal}_05.jpg"), f"{prefix}_05.jpg")
-        shutil.copy(REPO + f"YB6_{pal}_06.jpg", f"{prefix}_06.jpg")
+        shutil.copy(REPO + f"YB5_{pal}_05.jpg", f"{prefix}_05.jpg")
 
 
 def build_endings(out=REPO):
@@ -74,11 +81,11 @@ def build_endings(out=REPO):
     os.makedirs(out, exist_ok=True)
     for pal in ("bordo", "komur"):
         Y.tarif_page(pal, out + f"TARIF5_{pal}_05.jpg", num="5/5")
-        Y.promo_page(pal, out + f"YB6_{pal}_06.jpg", num="6/6")
-        kk.TOTAL = 6; kk.BOOKS_IDX = 5
+        Y.promo_page(pal, out + f"YB5_{pal}_05.jpg", num="5/5")
+        kk.TOTAL = 5; kk.BOOKS_IDX = 5
         for ai in (False, True):
             kk.AI_LINE = ai
-            tag = "KK6AI" if ai else "KK6"
+            tag = "KK5AI" if ai else "KK5"
             kk.render(pal, "_tmp_" + tag)
             shutil.move(f"_tmp_{tag}_08.jpg", out + f"{tag}_{pal}_05.jpg")
             for i in range(1, 8):
