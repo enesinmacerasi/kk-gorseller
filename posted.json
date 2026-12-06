@@ -451,7 +451,8 @@
       "folder": "tesekkur/v2",
       "slot": "2026-12-07 20:00",
       "script": "pipeline/carousel/tesekkur.py",
-      "not": "Enes'in isteği: üç kitap aynı postta (istisna), ek post."
+      "not": "Enes'in isteği: üç kitap aynı postta (istisna), ek post.",
+      "buffer_id": "6b15e15516ab0e50cab871d6"
     }
   ]
 }
