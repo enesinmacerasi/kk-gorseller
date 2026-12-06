@@ -1,6 +1,6 @@
-"""Hugo (komur, #26, KİTAP karuseli, YAPAY ZEKA günü): kapak + 2-7, 8 = KK9AI_komur_08, 9 = YB_komur_09."""
+"""Hugo (komur, #26, KİTAP karuseli, YAPAY ZEKA günü) – KISA DÜZEN v2 (6 sayfa): kapak, malzemeler, barmen notu, tarif, KK6AI, YB6."""
 import sys, shutil, os
-import kk; kk.TOTAL = 9
+import kk_kisa as K; K.setup("kitap")
 from kk8 import *
 from mj_art import draw_leaf, art_mint, MINT, MINT_L
 P = PALETTES["komur"]
@@ -121,24 +121,25 @@ bubble_s(img, "BEN HUGO.", "NANEMİ", "SAKIN EZME.", (176, 64, 52), (96, 140, 32
 cover_footer(img, P, 26, "HUGO")
 save_cover(img, "HG_01.jpg")
 if "cover" in sys.argv: sys.exit()
-# ---- pages 2-6 ----
-CREAMD = (236, 226, 200); CORAL = (242, 140, 110); GOLDY = (246, 196, 84)
-pages = [
-    (2, "PARÇA 1/3 · PROSECCO", ["İLK PARÇAM:", "PROSECCO."], art_bubbly(label="PROSECCO", h=700), (540, 715), -8, (690, 715), CORAL,
-     [("İtalyan köpüklü şarabı; kuru olanı seç.", 0), ("Bulamazsan herhangi bi kuru köpüklü şarap olur.", 1)]),
-    (3, "PARÇA 2/3 · MÜRVER ÇİÇEĞİ", ["İKİNCİ PARÇAM:", "MÜRVER ÇİÇEĞİ."], art_elder(), (540, 715), 0, (660, 715), CREAMD,
-     [("Şurubu çiçekli, tatlı bi koku verir.", 0), ("Bulamazsan mürver çiçeği likörü kullan.", 1)]),
-    (4, "PARÇA 3/3 · TAZE NANE", ["ÜÇÜNCÜ PARÇAM:", "TAZE NANE."], art_mint(5), (540, 715), 0, (690, 715), GOLDY,
-     [("Bi avuç yaprak; yanında soda, lime ve bol buz.", 0), ("Kokusu yaprağın yüzeyinde saklı.", 1)]),
-    (5, None, ["EZERSEN,", "ACILAŞIRIM."], art_muddled(), (540, 720), 0, (700, 715), CREAMD,
-     [("Sert ezilen nane yırtılır, kararır.", 0), ("Kokusu yerine acı, ot gibi bi tat bırakır.", 1)]),
-    (6, None, ["ŞAPLAK AT,", "KOKUM AÇILSIN."], art_slap(), (540, 715), 0, (690, 715), CORAL,
-     [("Naneyi avucuna koy, öbür elinle bi kez vur.", 0), ("Yaprak yırtılmaz, kokusu bardağa geçer.", 1)]),
-]
-run_pages(P, "HG", pages)
-shutil.copy(A + "KK9AI_komur_08.jpg", "KK_komur_08.jpg")
+# ---- 2 malzemeler, 3 barmen notu, 4 tarif, 5-6 kapanış ----
+def art_both():
+    a = art_muddled(); b = art_slap()
+    b = b.resize((int(b.width * .8), int(b.height * .8)), Image.LANCZOS)
+    L = Image.new("RGBA", (a.width + b.width - 60 * S, 900 * S), (0, 0, 0, 0))
+    L.alpha_composite(a, (0, 0))
+    L.alpha_composite(b, (a.width - 60 * S, 130 * S))
+    d = ImageDraw.Draw(L)  # kırmızı çarpı: ezme
+    d.line((120 * S, 230 * S, 640 * S, 860 * S), fill=(220, 60, 50), width=34 * S)
+    d.line((640 * S, 230 * S, 120 * S, 860 * S), fill=(220, 60, 50), width=34 * S)
+    return L
+
+
+K.parts_page(P, [(art_bubbly(label="PROSECCO", h=700), "PROSECCO", "Kuru olanı seç; bulamazsan herhangi bi kuru köpüklü şarap."),
+                 (art_elder(), "MÜRVER ÇİÇEĞİ ŞURUBU", "Çiçekli, tatlı bi koku verir. Bulamazsan mürver çiçeği likörü kullan."),
+                 (art_mint(5), "TAZE NANE", "Bi avuç yaprak; yanında soda, lime ve bol buz.")], "HG_02.jpg")
+K.story_page(P, ["EZERSEN ACILAŞIRIM,", "ŞAPLAK AT."], art_both(),
+             [("Sert ezilen nane yırtılır, kararır; kokusu yerine acı, ot gibi bi tat bırakır.", 0), ("Avucuna koy, öbür elinle bi kez vur: kokusu açılır.", 1)], "HG_03.jpg", disc_col=(242, 140, 110))
 recipe_page(P, "komur", "HUGO", ["Prosecco", "Mürver çiçeği şurubu", "Soda", "Taze nane, lime dilimi", "Bol buz"],
-            "Naneyi ezme; avucunda bi şaplak at,", "kokusu açılsın, acılaşmasın.", "HG_07.jpg", "HG_08.jpg")
-os.remove("KK_komur_08.jpg")
-shutil.copy(A + "YB_komur_09.jpg", "HG_09.jpg")
+            "Naneyi ezme; avucunda bi şaplak at,", "kokusu açılsın, acılaşmasın.", "HG_04.jpg", idx=4)
+K.finish("komur", "kitap", "HG", ai=True)
 print("ok")

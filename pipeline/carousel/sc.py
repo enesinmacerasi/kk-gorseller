@@ -1,5 +1,6 @@
-"""Sidecar (bordo, #27, TARİF karuseli): kapak + 2-7, 8 = TARIF_bordo_08."""
+"""Sidecar (bordo, #27, TARİF karuseli) – KISA DÜZEN v2 (5 sayfa): kapak, malzemeler, hikâye, tarif, TARIF5."""
 import sys, shutil, os
+import kk_kisa as K; K.setup("tarif")
 from kk8 import *
 from kk4 import lemon_half, LEMON, LEMON_L, LEMON_D, art_wheel
 from kk7 import art_peel, OR_RIND, OR_PITH, ORANGE, ORANGE_L
@@ -138,23 +139,13 @@ bubble_s(img, "BEN SIDECAR.", "ADIM BİR", "MOTOSİKLET PARÇASI.", (176, 64, 52
 cover_footer(img, P, 27, "SIDECAR")
 save_cover(img, "SC_01.jpg")
 if "cover" in sys.argv: sys.exit()
-# ---- pages 2-6 ----
-CREAMD = (236, 226, 200); CORAL = P["emph_text"]; GOLDY = (246, 196, 84)
-pages = [
-    (2, "PARÇA 1/3 · KONYAK", ["İLK PARÇAM:", "KONYAK."], art_bottle((176, 96, 36), glass=(226, 214, 190), label="KONYAK", cap=(60, 40, 30), h=640), (540, 715), -8, (690, 715), GOLDY,
-     [("Üzümden yapılan, fıçıda yıllanmış bi Fransız brendisi.", 0), ("Bütçen yetmezse iyi bi brendi de olur.", 1)]),
-    (3, "PARÇA 2/3 · PORTAKAL LİKÖRÜ", ["İKİNCİ PARÇAM:", "PORTAKAL LİKÖRÜ."], art_bottle((250, 236, 214), glass=(232, 160, 70), label="TRIPLE SEC", cap=(170, 60, 40), h=640), (540, 715), 6, (660, 715), CREAMD,
-     [("Cointreau ya da herhangi bi triple sec.", 0), ("Hem tatlılığım hem portakal kokum ondan.", 1)]),
-    (4, "PARÇA 3/3 · TAZE LİMON", ["ÜÇÜNCÜ PARÇAM:", "TAZE LİMON."], art_lemons(), (540, 715), 0, (690, 715), CORAL,
-     [("Hazır limon suyu değil, taze sıkılmış.", 0), ("Ekşiliğiyle likörün tatlılığını dengeler.", 1)]),
-    (5, None, ["SIDECAR:", "MOTOSİKLET SEPETİ."], art_moto(), (540, 720), 0, (700, 715), GOLDY,
-     [("Rivayete göre 1. Dünya Savaşı'nda Paris'te bi Amerikalı yüzbaşı bara motosikletin sepetinde gelirdi.", 0), ("Bu içki onun için yapıldı.", 1)]),
-    (6, None, ["İLK TARİFİM:", "EŞİT ÜÇ PARÇA."], art_barbook2(), (540, 715), 3, (690, 715), CREAMD,
-     [("Bilinen ilk basılı tariflerim 1922'den: konyak, portakal likörü, limon, eşit eşit.", 0), ("Şekerli kenarım 1930'larda geldi.", 1)]),
-]
-run_pages(P, "SC", pages)
-shutil.copy("/home/claude/kk-gorseller/kalabaliga-kokteyl/tarif/TARIF_bordo_08.jpg", "KK_bordo_08.jpg")
+# ---- 2 malzemeler, 3 hikâye, 4 tarif, 5 TARİF çağrısı ----
+K.parts_page(P, [(art_bottle((176, 96, 36), glass=(226, 214, 190), label="KONYAK", cap=(60, 40, 30), h=640), "KONYAK", "Fıçıda yıllanmış bi üzüm brendisi. Bütçen yetmezse iyi bi brendi de olur."),
+                 (art_bottle((250, 236, 214), glass=(232, 160, 70), label="TRIPLE SEC", cap=(170, 60, 40), h=640), "PORTAKAL LİKÖRÜ", "Cointreau ya da herhangi bi triple sec."),
+                 (art_lemons(), "TAZE LİMON", "Hazır değil, taze sıkılmış; likörün tatlılığını dengeler.")], "SC_02.jpg")
+K.story_page(P, ["SIDECAR:", "MOTOSİKLET SEPETİ."], art_moto(),
+             [("Rivayete göre 1. Dünya Savaşı'nda Paris'te bi Amerikalı yüzbaşı bara motosikletin sepetinde gelirdi.", 0), ("Bu içki onun için yapıldı, adını da o sepetten aldı.", 1)], "SC_03.jpg", disc_col=(246, 196, 84))
 recipe_page(P, "bordo", "SIDECAR", ["Konyak (ya da brendi)", "Portakal likörü (triple sec)", "Taze limon suyu", "Buz", "Kenar için toz şeker"],
-            "Şekeri kadehin sadece dış kenarına sür;", "içine düşerse içki fazla tatlanır.", "SC_07.jpg", "SC_08.jpg")
-os.remove("KK_bordo_08.jpg")
+            "Şekeri kadehin sadece dış kenarına sür;", "içine düşerse içki fazla tatlanır.", "SC_04.jpg", idx=4)
+K.finish("bordo", "tarif", "SC")
 print("ok")

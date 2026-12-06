@@ -72,8 +72,8 @@ def save_cover(img, out):
     img.convert("RGB").resize((W // S, H // S), Image.LANCZOS).save(out, quality=93)
 
 
-def recipe_page(P, pal, name, items, note1, note2, out7, out8):
-    img = bg(P, 77); header(img, P, 7, "TARİF")
+def recipe_page(P, pal, name, items, note1, note2, out7, out8=None, idx=7):
+    img = bg(P, 77); header(img, P, idx, "TARİF")
 
     def recipe(n, w, h):
         d = ImageDraw.Draw(n)
@@ -107,7 +107,7 @@ def recipe_page(P, pal, name, items, note1, note2, out7, out8):
 
     card(img, P, recipe, W // 2, 730 * S, 900 * S, 1080 * S, -1.5)
     save(img, out7)
-    shutil.copy(f"KK_{pal}_08.jpg", out8)
+    if out8: shutil.copy(f"KK_{pal}_08.jpg", out8)
 
 
 def run_pages(P, prefix, pages):

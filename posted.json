@@ -246,12 +246,13 @@
       "slot": "2026-12-06 18:30",
       "series_no": 26,
       "hook": "Nanemi sakın ezme.",
-      "folder": "hugo/v1",
+      "folder": "hugo/v2",
       "script": "pipeline/carousel/hg.py (kk8.py)",
       "type": "kitap",
       "ai": true,
       "barmen_notu": "Naneyi ezme; avucunda bi şaplak at, kokusu açılsın, acılaşmasın.",
-      "buffer_id": "6b150e2a6f7991d6c521b458"
+      "buffer_id": "6b150e2a6f7991d6c521b458",
+      "not": "v2: KISA DÜZEN (Enes, 6 Aralık); v1 (uzun düzen) Buffer'dan silindi"
     },
     {
       "cocktail": "Sidecar",
@@ -259,11 +260,12 @@
       "slot": "2026-12-07 12:30",
       "series_no": 27,
       "hook": "Adım bir motosiklet parçası.",
-      "folder": "sidecar/v1",
+      "folder": "sidecar/v2",
       "script": "pipeline/carousel/sc.py (kk8.py)",
       "type": "tarif",
       "barmen_notu": "Şekeri kadehin sadece dış kenarına sür; içine düşerse içki fazla tatlanır.",
-      "buffer_id": "6b150e2b917a597feb9ad6af"
+      "buffer_id": "6b150e2b917a597feb9ad6af",
+      "not": "v2: KISA DÜZEN (Enes, 6 Aralık); v1 (uzun düzen) Buffer'dan silindi"
     }
   ],
   "next_palette": "komur",
@@ -424,6 +426,7 @@
     "assets": "TARİF karusel 8. sayfa: kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (kk_yilbasi.tarif_page). Reels kapanışları: reel_cta.cta_tarif / reel_cta.cta_yilbasi. Reels iskeleti: reel6.py (kanca sahnesi, adımlar, bilgi sahnesi, kapanış; sesler/indir.sh).",
     "ai_mesaji": "YAPAY ZEKA MESAJI + BARMEN NOTU (Enes, 5 Aralık): her 4 paylaşımda bir, yani günde 1 KİTAP paylaşımı bu formatta olur; gün gün sırayla: 6 Aralık 18:30 karusel KİTAP, 7 Aralık 21:00 Reels KİTAP, 8 Aralık 18:30 karusel, 9 Aralık 21:00 Reels ... (sıradaki: ai_next). 1) BARMEN NOTU SERİSİ: o paylaşımın kancası kitaptaki türden tek bir barmen notunun zıtlığıdır (örn. 'NANEYİ EZME.'), 5-6. sayfalar/bilgi sahnesi o notun nedenini anlatır, 7. sayfanın barmen notu da aynı not. 2) KAPANIŞ: karuselde 8. sayfa KK9_<palet>_08.jpg yerine kalabaliga-kokteyl/sayfa9/KK9AI_<palet>_08.jpg (alt yazı: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.'; yeniden üretmek: import kk; kk.TOTAL=9; kk.AI_LINE=True; kk.render(pal,'KK9AI_'+pal)); Reels'te cta_yilbasi(img, lt, ai=True). Açıklamada 'Kaydet, ...' satırından hemen önce ayrı satır olarak aynen: 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.' Diğer 3 paylaşım normal. Yaptığın her AI paylaşımını posts/reels kaydında \"ai\": true ile işaretle ve ai_next'i bir sonraki güne/türe ilerlet.",
     "ai_next": "2026-12-07 21:00 Reels KİTAP",
-    "tarif_cagrisi": "TARİF ÇAĞRISI (Enes, 5 Aralık – eski 'Tarifin tamamı için... otomatik olarak DM'den gelsin' ifadesinin YERİNE): TARİF paylaşımlarında (karusel ve Reels, görsel ve açıklama) 'DM' kelimesi HİÇ geçmez, çünkü insanlar o zaman DM'den yazıyor ve otomatik cevap gitmiyor. Vaat 'tarifin tamamı' değil '5 yeni tarif' (ücretsiz Evde 5 Kokteyl rehberi). Açıklamada aynen: 'Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.' (karuselde öncesinde 'Malzemeler 7. sayfada.'). Görseller: karusel 8. sayfa kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (yeni: '5 YENİ TARİF İÇİN YORUMLARA TARİF YAZ!', yorum kartı, rehber kapağı, 'yorumlara TARİF yaz, göndereyim.'); Reels kapanışı reel_cta.cta_tarif (güncellendi, DM balonu yok). (Enes: 'ücretsiz' olduğu mutlaka yazılır.)"
+    "tarif_cagrisi": "TARİF ÇAĞRISI (Enes, 5 Aralık – eski 'Tarifin tamamı için... otomatik olarak DM'den gelsin' ifadesinin YERİNE): TARİF paylaşımlarında (karusel ve Reels, görsel ve açıklama) 'DM' kelimesi HİÇ geçmez, çünkü insanlar o zaman DM'den yazıyor ve otomatik cevap gitmiyor. Vaat 'tarifin tamamı' değil '5 yeni tarif' (ücretsiz Evde 5 Kokteyl rehberi). Açıklamada aynen: 'Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.' (karuselde öncesinde 'Malzemeler 7. sayfada.'). Görseller: karusel 8. sayfa kalabaliga-kokteyl/tarif/TARIF_<palet>_08.jpg (yeni: '5 YENİ TARİF İÇİN YORUMLARA TARİF YAZ!', yorum kartı, rehber kapağı, 'yorumlara TARİF yaz, göndereyim.'); Reels kapanışı reel_cta.cta_tarif (güncellendi, DM balonu yok). (Enes: 'ücretsiz' olduğu mutlaka yazılır.)",
+    "kisa_duzen": "KISA DÜZEN (Enes, 6 Aralık): kaydırma süresi kısalsın diye karuseller kısaldı. TARİF karuseli 5 sayfa: 1 kapak, 2 malzemeler (3 parça tek sayfada, kk_kisa.parts_page), 3 hikâye/kapaktaki zıtlığın cevabı (kk_kisa.story_page), 4 tarif kartı (recipe_page(..., idx=4)), 5 kalabaliga-kokteyl/kisa/TARIF5_<palet>_05.jpg. KİTAP karuseli 6 sayfa: 1-4 aynı, 5 kisa/KK6_<palet>_05.jpg (yapay zeka gününde KK6AI_), 6 kisa/YB6_<palet>_06.jpg. Açıklamada 'Malzemeler 4. sayfada.' Betik başı: import kk_kisa as K; K.setup('tarif'|'kitap'); son sayfalar K.finish(pal, kind, prefix, ai=...). Örnekler: sc.py (TARİF), hg.py (KİTAP, yapay zeka)."
   }
 }

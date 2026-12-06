@@ -29,6 +29,7 @@ PALETTES = {
 }
 TOTAL = 8
 AI_LINE = False  # True: 8. sayfa altı 'Tarifi yapay zeka da verir...' (her 4 paylaşımda bir)
+BOOKS_IDX = None  # kısa düzen (6 Aralık): e-kitaplar sayfasının numarası (KİTAP karuselinde 5)
 MX = 75 * S
 INK = (34, 24, 20)
 ORG = (196, 90, 42)
@@ -195,7 +196,7 @@ def render(pal, prefix):
 
     # 8 books / coming soon
     P = PP(8)
-    img = bg(P, 8); header(img, P, 8)
+    img = bg(P, 8); header(img, P, BOOKS_IDX or 8)
     big_stack(img, P, ["E-KİTAPLARIN LİNKİ", "PROFİL AÇIKLAMASINDA"], 150 * S, 104, {1})
 
     def mkbook(path, w_, spine):
