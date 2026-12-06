@@ -250,7 +250,8 @@
       "script": "pipeline/carousel/hg.py (kk8.py)",
       "type": "kitap",
       "ai": true,
-      "barmen_notu": "Naneyi ezme; avucunda bi şaplak at, kokusu açılsın, acılaşmasın."
+      "barmen_notu": "Naneyi ezme; avucunda bi şaplak at, kokusu açılsın, acılaşmasın.",
+      "buffer_id": "6b150e2a6f7991d6c521b458"
     },
     {
       "cocktail": "Sidecar",
@@ -261,7 +262,8 @@
       "folder": "sidecar/v1",
       "script": "pipeline/carousel/sc.py (kk8.py)",
       "type": "tarif",
-      "barmen_notu": "Şekeri kadehin sadece dış kenarına sür; içine düşerse içki fazla tatlanır."
+      "barmen_notu": "Şekeri kadehin sadece dış kenarına sür; içine düşerse içki fazla tatlanır.",
+      "buffer_id": "6b150e2b917a597feb9ad6af"
     }
   ],
   "next_palette": "komur",
