@@ -429,6 +429,17 @@
    "ai": true,
    "barmen_notu": "Punch'a küp değil tek büyük blok buz (yavaş erir, sulanmaz)",
    "buffer_id": "6b16b71266b08b6acaaee4d7"
+  },
+  {
+   "n": 10,
+   "cocktail": "Bira farkı (Lager, Ale, Pilsner, Stout)",
+   "hook": "BU 4 BİRANIN FARKI NE? RENK DEĞİL, MAYA!",
+   "file": "satis/reel-10-bira-farki.mp4",
+   "script": "pipeline/carousel/reel10.py",
+   "slot": "2026-12-07 22:30",
+   "type": "ek (tarif kapanışı)",
+   "buffer_id": null,
+   "not": "Enes'in gönderdiği örnek videodan (kraft zemin, bantlı kart, 4 bardak, yırtık etiketler, soru işareti) birebir format; ek aralık."
   }
  ],
  "schedule": {
