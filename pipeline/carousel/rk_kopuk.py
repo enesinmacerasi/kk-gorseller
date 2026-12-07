@@ -1,11 +1,11 @@
-"""SIRALAMA #28 (KİTAP, 7 Aralık 18:30): YILBAŞI KÖPÜKLÜLERİ: EN HAFİFTEN EN SERTE. Son: YILBAŞI (YB5_komur)."""
+"""SIRALAMA #29 (TARİF, 8 Aralık 12:30): YILBAŞI KÖPÜKLÜLERİ: EN HAFİFTEN EN SERTE. Son: TARIF5_bordo."""
 import os, shutil
-import kk_kisa as K; K.setup("kitap")
+import kk_kisa as K; K.setup("tarif")
 import kk
 from kk_formats import *
 from kk3 import art_flute
 from kk4 import art_wineglass, art_coupe_cherry
-OUT = "/home/claude/kk-gorseller/kopukluler-hafiften-serte/v1/"
+OUT = "/home/claude/kk-gorseller/kopukluler-hafiften-serte/v2/"
 kk.TOTAL = 5
 g = [art_flute((248, 168, 60), twist=False),        # Mimosa
      art_flute((250, 196, 150), twist=False),       # Bellini
@@ -15,7 +15,7 @@ g = [art_flute((248, 168, 60), twist=False),        # Mimosa
      art_coupe_cherry((222, 170, 80))]              # Şampanya Kokteyli
 names = ["MIMOSA", "BELLINI", "SPRITZ", "KIR ROYALE", "FRENCH 75", "ŞAMPANYA KOKTEYLİ"]
 rank_cover("YILBAŞI KÖPÜKLÜLERİ:", "EN HAFİFTEN EN SERTE", "bir kadehte ne kadar alkol var?",
-           "FRENCH 75, DÜZ ŞAMPANYADAN SERT.", g, names, OUT + "01.jpg", series=28)
+           "FRENCH 75, DÜZ ŞAMPANYADAN SERT.", g, names, OUT + "01.jpg", series=29)
 M = 16.0
 rows = [(1, g[0], "MIMOSA", "YAKLAŞIK %6 ALKOL", 6.0 / M, "Yarısı portakal suyu. Şampanyanın alkolü ikiye bölünüyor, listenin en hafifi bu."),
         (2, g[1], "BELLINI", "YAKLAŞIK %8 ALKOL", 8.0 / M, "Üçte biri şeftali püresi. Buz yok, sulanmıyor; o yüzden Mimosa'dan bi tık sert."),
@@ -26,5 +26,5 @@ rows = [(1, g[0], "MIMOSA", "YAKLAŞIK %6 ALKOL", 6.0 / M, "Yarısı portakal su
 rank_page(2, rows[0:2], OUT + "02.jpg")
 rank_page(3, rows[2:4], OUT + "03.jpg")
 rank_page(4, rows[4:6], OUT + "04.jpg")
-os.chdir(OUT); K.finish("komur", "kitap", "RK", ai=False); shutil.move("RK_05.jpg", "05.jpg")
+os.chdir(OUT); K.finish("bordo", "tarif", "RK"); shutil.move("RK_05.jpg", "05.jpg")
 print("ok")

@@ -1,6 +1,6 @@
-"""SIRALAMA #29 (TARİF, 8 Aralık 12:30): KLASİKLER: EN HAFİFTEN EN SERTE. Son: TARIF5_bordo."""
+"""SIRALAMA #28 (KİTAP, 7 Aralık 18:30; Enes: ilk sıralama klasikler olsun): KLASİK KOKTEYLLER: EN HAFİFTEN EN SERTE. Son: YB5_komur."""
 import os, shutil
-import kk_kisa as K; K.setup("tarif")
+import kk_kisa as K; K.setup("kitap")
 import kk
 from kk_formats import *
 from bold import art_coupe, art_rocks
@@ -8,7 +8,7 @@ from kk4 import art_coupe_cherry
 from kk5 import art_martini
 from kk7 import art_margarita
 import mule
-OUT = "/home/claude/kk-gorseller/klasikler-hafiften-serte/v1/"
+OUT = "/home/claude/kk-gorseller/klasikler-hafiften-serte/v2/"
 kk.TOTAL = 5
 
 
@@ -23,8 +23,8 @@ import numpy as np
 g = [art_mule(), art_coupe((236, 232, 180)), art_rocks((196, 40, 36), peel=True), art_margarita(),
      art_coupe_cherry((150, 56, 30)), art_martini(spoon=False)]
 names = ["MOSCOW MULE", "DAIQUIRI", "NEGRONI", "MARGARITA", "MANHATTAN", "MARTINI"]
-rank_cover("KLASİKLER:", "EN HAFİFTEN EN SERTE", "bir bardakta ne kadar alkol var?",
-           "MARGARITA, NEGRONI'DEN SERT.", g, names, OUT + "01.jpg", series=29, extra_w=95)
+rank_cover("KLASİK KOKTEYLLER:", "EN HAFİFTEN EN SERTE", "bir bardakta ne kadar alkol var?",
+           "MARGARITA, NEGRONI'DEN SERT.", g, names, OUT + "01.jpg", series=28, extra_w=95)
 M = 32.0
 rows = [(1, g[0], "MOSCOW MULE", "YAKLAŞIK %10 ALKOL", 10.3 / M, "1 ölçü votkaya neredeyse 3 ölçü zencefilli gazoz. Bardak uzun, alkol seyrek."),
         (2, g[1], "DAIQUIRI", "YAKLAŞIK %21 ALKOL", 21.0 / M, "Rom, lime ve şeker. Çalkalarken eriyen buz bolca su katıyor; düz romun yarısı kadar sert."),
@@ -35,5 +35,5 @@ rows = [(1, g[0], "MOSCOW MULE", "YAKLAŞIK %10 ALKOL", 10.3 / M, "1 ölçü vot
 rank_page(2, rows[0:2], OUT + "02.jpg")
 rank_page(3, rows[2:4], OUT + "03.jpg")
 rank_page(4, rows[4:6], OUT + "04.jpg")
-os.chdir(OUT); K.finish("bordo", "tarif", "RK"); shutil.move("RK_05.jpg", "05.jpg")
+os.chdir(OUT); K.finish("komur", "kitap", "RK", ai=False); shutil.move("RK_05.jpg", "05.jpg")
 print("ok")
