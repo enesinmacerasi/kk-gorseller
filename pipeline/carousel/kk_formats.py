@@ -61,7 +61,7 @@ def wrap(d, text, f, maxw):
 
 
 # ---------------- 1) SIRALAMA ----------------
-def rank_cover(title1, title2, sub, hook, items, names, out, series=None):
+def rank_cover(title1, title2, sub, hook, items, names, out, series=None, extra_w=30):
     """title1 'KOKTEYLLER:' · title2 'EN HAFİFTEN EN SERTE' · sub küçük açıklama · hook zıtlık etiketi (kırmızı kutu)
     items: 4-6 çizim (sıralı) · names: alt satırdaki adlar"""
     img = paper_bg(11); d = ImageDraw.Draw(img)
@@ -80,7 +80,7 @@ def rank_cover(title1, title2, sub, hook, items, names, out, series=None):
     n = len(items); span = 960; x0 = 60 + span / n / 2
     for i, g in enumerate(items):
         x = x0 + i * span / n
-        top = cutout(img, g, x, 1150, span / n + 30, 600)
+        top = cutout(img, g, x, 1150, span / n + extra_w, 600)
         d = ImageDraw.Draw(img)
         ctext(d, x * S, (top - 78) * S, str(i + 1), F(BEBAS, 70), INKd)
     d.line((50 * S, 1160 * S, W - 50 * S, 1160 * S), fill=INKd, width=4 * S)
