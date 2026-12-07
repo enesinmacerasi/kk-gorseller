@@ -48,7 +48,7 @@ _TGX, _TGY = 300 * _k, 835 * _k
 
 def cta_yilbasi(img, lt, ai=False):
     """Reels kapanışı = final afişi; kitap sağa sola kıpır kıpır sallanır, fiyat etiketi nabız gibi atar, alt bantta YENİ E-KİTAP.
-    ai=True (her 4 paylaşımda bir): afişin üstünde 'Tarifi yapay zeka da verir. Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.'"""
+    ai=True (her 4 paylaşımda bir): afişin üstünde '10 YILLIK BAR ŞEFİNDEN' (Enes, 7 Aralık: yapay zeka kısmı kaldırıldı)"""
     k = _ease(lt / .45)
     x0 = (1080 - _pw) // 2; y0 = int(250 + (1 - k) * 160)
     sh = Image.new("RGBA", POSTER.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, int(170 * k)), (0, 0), POSTER); sh = sh.filter(ImageFilter.GaussianBlur(24))
@@ -68,12 +68,13 @@ def cta_yilbasi(img, lt, ai=False):
     if ai and lt > .5:
         d = ImageDraw.Draw(img); k = _ease((lt - .5) / .35)
         f1, f2 = B(78), FI(44)
-        l1, l2 = "TARİFİ YAPAY ZEKA DA VERİR.", "Neyin neden bozulduğunu 10 yıllık bar şefi anlatır."
+        l1, l2 = "10 YILLIK BAR ŞEFİNDEN", ""  # Enes, 7 Aralık: Reels'te yapay zeka kısmı yok, sadece bar şefi
         w1 = d.textlength(l1, font=f1)
         d.rounded_rectangle((540 - w1 / 2 - 30, 148 - (1 - k) * 60, 540 + w1 / 2 + 30, 148 + 92 - (1 - k) * 60), 26, fill=GOLD)
         d.text((540 - w1 / 2, 156 - (1 - k) * 60), l1, font=f1, fill=INK)
-        while d.textlength(l2, font=f2) > 1000: f2 = FI(f2.size - 2)
-        d.text((540 - d.textlength(l2, font=f2) / 2, 1450), l2, font=f2, fill=CREAM)
+        if l2:
+            while d.textlength(l2, font=f2) > 1000: f2 = FI(f2.size - 2)
+            d.text((540 - d.textlength(l2, font=f2) / 2, 1450), l2, font=f2, fill=CREAM)
 
 
 _CMT = {}
