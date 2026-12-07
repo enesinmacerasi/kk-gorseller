@@ -5,10 +5,10 @@ Eski: Reels 10 (ek paylaşım, Enes'in örnek videosu gibi): LAGER · ALE · PIL
 Kraft zemin, bantlı kâğıt kart, 4 bardak, yırtık kâğıt etiketler, dev soru işareti; sonra tek tek fark. 1080x1920, 30 fps.
 Bilgi: ale üst mayalanma (~15-24°C), lager alt mayalanma (~7-13°C), adı Almanca lagern (depolamak);
 pilsner bir lager türü, 1842 Plzeň (Pilsner Urquell; Wikipedia, prazdroj.cz); stout koyu bir ale, rengi kavrulmuş arpa/maltdan;
-Guinness Draught ~%4,2. Kapanış cta_tarif."""
+Guinness Draught ~%4,2. Kapanış cta_yilbasi (Enes: ek paylaşımlar çoğunlukla kitap reklamı)."""
 import sys
 from reelfx import *
-from reel_cta import cta_tarif
+from reel_cta import cta_tarif, cta_yilbasi
 _D = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel_maya.mp4"
@@ -190,7 +190,7 @@ def drift(img, lt, amt=.035):
     return z.crop(((W2 - RW) // 2, (H2 - RH) // 2, (W2 - RW) // 2 + RW, (H2 - RH) // 2 + RH))
 
 
-def text_lines(img, lines, lt, tx, y0=560, maxw=470, size=56, step=.22):
+def text_lines(img, lines, lt, tx, y0=580, maxw=470, size=56, step=.22):
     d = ImageDraw.Draw(img)
     for j, ln in enumerate(lines):
         dl = .4 + step * j
@@ -200,9 +200,17 @@ def text_lines(img, lines, lt, tx, y0=560, maxw=470, size=56, step=.22):
         d.text((tx - d.textlength(ln, font=f) / 2 + (1 - kq) * 80, y0 + j * 76), ln, font=f, fill=INKD + (int(255 * kq),))
 
 
-SC = [(0, 2.8), (2.8, 5.4), (5.4, 8.0), (8.0, 10.6), (10.6, 13.2), (13.2, 15.8), (15.8, 19.6)]
+SC = [(0, 2.8), (2.8, 5.4), (5.4, 8.0), (8.0, 10.6), (10.6, 13.2), (13.2, 15.8), (15.8, 20.4)]
 CT = 6
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
+
+
+def header_title(img, t, y=150):
+    tt = "BİRADA MAYA ÇEŞİTLERİ"; f = B(96); d = ImageDraw.Draw(img); w = d.textlength(tt, font=f)
+    L = Image.new("RGBA", (int(w + 70), 124), (0, 0, 0, 0)); ld = ImageDraw.Draw(L)
+    ld.rounded_rectangle((0, 0, L.width - 1, L.height - 1), 22, fill=INKD); ld.text((35, 10), tt, font=f, fill=(246, 234, 214))
+    L = L.rotate(-1 + .6 * math.sin(t * 2), expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(L, (int(RW / 2 - L.width / 2), int(y + 3 * math.sin(t * 3))))
 
 
 def frame(fi):
@@ -210,21 +218,23 @@ def frame(fi):
     img = background(t)
     sc, lt = scene_of(SC, t)
     if sc == 0:
-        card(img, t, 330, 1480, rot=-.6)
-        q = qmark(t); paste_c(img, q, RW / 2, 560, shadow=False)
+        card(img, t, 400, 1480, rot=-.6)
+        header_title(img, t)
+        q = qmark(t); paste_c(img, q, RW / 2, 620, shadow=False)
         ph = (t * .5) % 1
         a = pad(glass("ALE", t, yeast="top", k=1.15, ypos=max(0, .9 - 1.6 * ph))).rotate(3 * math.sin(t * 3), expand=True)
         b = pad(glass("LAGER", t, yeast="bottom", k=1.15, ypos=min(1, .1 + 1.6 * ph))).rotate(-3 * math.sin(t * 3), expand=True)
         paste_c(img, a, 280, 1010 + 10 * math.sin(t * 3)); paste_c(img, b, 800, 1010 - 10 * math.sin(t * 3))
         paste_c(img, label("ALE", 80, 2, 3), 280, 1390); paste_c(img, label("LAGER", 80, -2, 4), 800, 1390)
         d = ImageDraw.Draw(img)
-        tt = "ÜST, ALT, SICAK, SOĞUK NE DEMEK?"; f = fit(tt, B(96)); d.text((RW / 2 - d.textlength(tt, font=f) / 2, 120), tt, font=f, fill=INKD)
+        tt = "ÜST, ALT, SICAK, SOĞUK NE DEMEK?"; f = fit(tt, B(90)); d.text((RW / 2 - d.textlength(tt, font=f) / 2, 278), tt, font=f, fill=INKD)
         hook_box(img, 1520, "BİRİ YÜZER, BİRİ BATAR!", t, size=130, shake=(1.0, 1.3))
         return punch(img, lt)
-    card(img, t, 250, 1520, rot=.5 * (-1) ** sc)
+    card(img, t, 300, 1520, rot=.5 * (-1) ** sc)
+    header_title(img, t)
     if sc == 1:
         lb = label("MAYA NE YAPAR?", 110, -1.5, 7); k = back(lt / .3)
-        paste_c(img, lb.resize((max(1, int(lb.width * k)), max(1, int(lb.height * k)))), RW / 2, 400)
+        paste_c(img, lb.resize((max(1, int(lb.width * k)), max(1, int(lb.height * k)))), RW / 2, 440)
         for i in range(3):
             x = 180 + i * 90 + 8 * math.sin(t * 4 + i); paste_c(img, sugar(t + i), x - (1 - ease(lt / .4)) * 500, 650)
         paste_c(img, yeast_cell(t, 1.0).rotate(6 * math.sin(t * 4), expand=True), 820, 650)
@@ -251,7 +261,7 @@ def frame(fi):
         paste_c(img, th, gx + side * (1 - k) * 700 - 150 * side, 880)
     lb = label(ttl, 120, rot=-2 * side, seed=sc)
     if lt > .15:
-        kk_ = back((lt - .15) / .3); paste_c(img, lb.resize((max(1, int(lb.width * kk_)), max(1, int(lb.height * kk_)))), tx, 420)
+        kk_ = back((lt - .15) / .3); paste_c(img, lb.resize((max(1, int(lb.width * kk_)), max(1, int(lb.height * kk_)))), tx, 450)
     text_lines(img, lines, lt, tx)
     pop(img, 1340, tag, B(90), CREAM, lt, .6, box=ACC, rot=-2)
     return punch(drift(img, lt), lt) if sc < CT else img
@@ -262,7 +272,7 @@ def frame_all(fi):
     if sc != CT: return frame(fi)
     img = Image.new("RGBA", (RW, RH), (58, 40, 28, 255)); dd = ImageDraw.Draw(img)
     for (x, y, r, sp) in SPECK: dd.ellipse((x - r, (y + t * sp) % RH - r, x + r, (y + t * sp) % RH + r), fill=(78, 56, 40))
-    cta_tarif(img, lt)
+    cta_yilbasi(img, lt)
     for i, n in enumerate(ORDER):
         g = GL[n].resize((int(GL[n].width * .38), int(GL[n].height * .38)))
         x = (lt * 200 + i * 300) % (RW + 300) - 150

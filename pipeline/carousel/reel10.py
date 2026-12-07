@@ -2,10 +2,10 @@
 Kraft zemin, bantlı kâğıt kart, 4 bardak, yırtık kâğıt etiketler, dev soru işareti; sonra tek tek fark. 1080x1920, 30 fps.
 Bilgi: ale üst mayalanma (~15-24°C), lager alt mayalanma (~7-13°C), adı Almanca lagern (depolamak);
 pilsner bir lager türü, 1842 Plzeň (Pilsner Urquell; Wikipedia, prazdroj.cz); stout koyu bir ale, rengi kavrulmuş arpa/maltdan;
-Guinness Draught ~%4,2. Kapanış cta_tarif."""
+Guinness Draught ~%4,2. Kapanış cta_yilbasi (Enes: ek paylaşımlar çoğunlukla kitap reklamı)."""
 import sys
 from reelfx import *
-from reel_cta import cta_tarif
+from reel_cta import cta_tarif, cta_yilbasi
 _D = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel_bira.mp4"
@@ -154,7 +154,7 @@ def lineup(img, t, lt, enter=True, hl=None):
             paste_c(img, l2, XS[i], yy)
 
 
-SC = [(0, 2.6), (2.6, 5.0), (5.0, 7.4), (7.4, 9.8), (9.8, 12.2), (12.2, 14.6), (14.6, 18.4)]
+SC = [(0, 2.6), (2.6, 5.0), (5.0, 7.4), (7.4, 9.8), (9.8, 12.2), (12.2, 14.6), (14.6, 19.2)]
 CT = 6
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
 DETAIL = {
@@ -230,7 +230,7 @@ def frame(fi):
         return punch(drift(img, lt), lt)
     img = Image.new("RGBA", (RW, RH), (58, 40, 28, 255)); dd = ImageDraw.Draw(img)
     for (x, y, r, sp) in SPECK: dd.ellipse((x - r, (y + t * sp) % RH - r, x + r, (y + t * sp) % RH + r), fill=(78, 56, 40))
-    cta_tarif(img, lt)
+    cta_yilbasi(img, lt)
     for i, n in enumerate(ORDER):
         g = GL[n].resize((int(GL[n].width * .38), int(GL[n].height * .38)))
         x = (lt * 200 + i * 300) % (RW + 300) - 150
