@@ -440,6 +440,16 @@
    "type": "ek (tarif kapanışı)",
    "buffer_id": "6b16ce05d4e0b52ed9953e3e",
    "not": "Enes'in gönderdiği örnek videodan (kraft zemin, bantlı kart, 4 bardak, yırtık etiketler, soru işareti) birebir format; ek aralık."
+  },
+  {
+   "n": 11,
+   "cocktail": "Maya farkı (Reels 10 devamı)",
+   "hook": "ÜST, ALT, SICAK, SOĞUK NE DEMEK? BİRİ YÜZER, BİRİ BATAR!",
+   "file": "satis/reel-11-maya-farki.mp4",
+   "script": "pipeline/carousel/reel11.py",
+   "slot": "2026-12-08 20:00",
+   "type": "ek (tarif kapanışı)",
+   "buffer_id": null
   }
  ],
  "schedule": {
