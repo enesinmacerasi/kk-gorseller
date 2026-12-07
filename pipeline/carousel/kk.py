@@ -236,7 +236,7 @@ def render(pal, prefix):
     st = st.rotate(12, expand=True, resample=Image.BICUBIC)
     img.alpha_composite(st, (int(W - st.width - 16 * S), int(760 * S)))
     if AI_LINE:  # Enes, 5 Aralık: her 4 paylaşımda bir (KİTAP) yapay zeka mesajı
-        body(img, P, [("Tarifi yapay zeka da verir.", 0), ("Neyin neden bozulduğunu 10 yıllık bar şefi anlatır.", 1)], 1150 * S, 48)
+        body(img, P, [("Tarifler, ölçüler ve bar sırları", 0), ("10 yıllık bar şefinden.", 1)], 1150 * S, 48)  # Enes, 7 Aralık: yapay zeka kısmı kaldırıldı
     else:
         body(img, P, [("Ölçüler, yapılış, bar sırları ve evde kokteyl rehberi:", 0), ("shopier.com/konusankokteyller", 1)], 1150 * S, 48)
     save(img, f"{prefix}_08.jpg")
