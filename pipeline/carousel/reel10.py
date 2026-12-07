@@ -109,7 +109,7 @@ def qmark(t):
 
 
 rs = random.Random(3)
-SPECK = [(rs.uniform(0, RW), rs.uniform(0, RH), rs.uniform(1.5, 4), rs.uniform(10, 40)) for _ in range(260)]
+SPECK = [(rs.uniform(0, RW), rs.uniform(0, RH), rs.uniform(2, 5), rs.uniform(50, 120)) for _ in range(320)]
 HOP = hop(.95); WHEAT = wheat(.8)
 GL = {n: pad(glass(n)) for n in ORDER}
 
@@ -128,7 +128,7 @@ def card(img, t, y0=330, y1=1480, rot=0.0):
     for _ in range(500):
         x, y = rr.uniform(0, C.width), rr.uniform(0, C.height); d.point((x, y), fill=(232, 226, 212))
     C = C.rotate(rot, expand=True, resample=Image.BICUBIC, fillcolor=(0, 0, 0, 0))
-    paste_c(img, C, RW / 2, (y0 + y1) / 2 + 4 * math.sin(t * 2))
+    paste_c(img, C, RW / 2, (y0 + y1) / 2 + 12 * math.sin(t * 2.6))
     d = ImageDraw.Draw(img)
     for (x, y, a) in ((70, y0 + 10, 35), (RW - 70, y1 - 10, 35)):
         T = Image.new("RGBA", (220, 64), TAPE); T = T.rotate(a, expand=True)
@@ -166,6 +166,12 @@ DETAIL = {
 DORDER = ["ALE", "LAGER", "PILSNER", "STOUT"]
 
 
+def drift(img, lt, amt=.035):
+    k = 1 + amt * lt; W2, H2 = int(RW * k), int(RH * k)
+    z = img.resize((W2, H2), Image.BILINEAR)
+    return z.crop(((W2 - RW) // 2, (H2 - RH) // 2, (W2 - RW) // 2 + RW, (H2 - RH) // 2 + RH))
+
+
 def frame(fi):
     t = fi / FPS
     img = background(t)
@@ -186,8 +192,8 @@ def frame(fi):
         side = -1 if sc % 2 else 1
         gx = 300 if side < 0 else 780; tx = 780 if side < 0 else 300
         k = back(lt / .35)
-        g = pad(glass(n, t, yeast=ye, k=1.35)).rotate(3 * math.sin(t * 2.5), expand=True, resample=Image.BICUBIC)
-        paste_c(img, g, gx + side * (1 - k) * 700, 900)
+        g = pad(glass(n, t, yeast=ye, k=1.35)).rotate(5 * math.sin(t * 3), expand=True, resample=Image.BICUBIC)
+        paste_c(img, g, gx + side * (1 - k) * 700, 900 + 14 * math.sin(t * 3.4))
         lb = label(title, 120, rot=-2 * side, seed=sc)
         pop(img, 330, " ", B(10), INKD, lt)  # pop sesi senkronu için boş
         if lt > .15:
@@ -202,7 +208,7 @@ def frame(fi):
             x = tx - d.textlength(ln, font=f) / 2 + side * (1 - kq) * 80
             d.text((x, 560 + j * 76), ln, font=f, fill=INKD + (int(255 * kq),))
         pop(img, 1340, tag, B(90), CREAM, lt, .5, box=ACC, rot=-2)
-        return punch(img, lt)
+        return punch(drift(img, lt), lt)
     if sc == 5:
         card(img, t, 330, 1480, rot=.4)
         d = ImageDraw.Draw(img)
@@ -221,7 +227,7 @@ def frame(fi):
             d.text((x - d.textlength(s_, font=f) / 2, 1140), s_, font=f, fill=(110, 90, 70))
         d.line((540, 420, 540 + 3 * math.sin(t * 5), 1200), fill=(200, 190, 170), width=5)
         pop(img, 1330, "FARK RENKTE DEĞİL, MAYADA.", B(84), CREAM, lt, 1.0, box=ACC)
-        return punch(img, lt)
+        return punch(drift(img, lt), lt)
     img = Image.new("RGBA", (RW, RH), (58, 40, 28, 255)); dd = ImageDraw.Draw(img)
     for (x, y, r, sp) in SPECK: dd.ellipse((x - r, (y + t * sp) % RH - r, x + r, (y + t * sp) % RH + r), fill=(78, 56, 40))
     cta_tarif(img, lt)
