@@ -280,7 +280,8 @@
    "son": "kitaplar",
    "ai": true,
    "barmen_notu": "Bardağı ağzına kadar buzla doldur; az buz çabuk erir, içkini sulandırır.",
-   "kaynak": "beefeatergin.com the-gin-guide-to-ice; thedailymeal.com why-never-less-ice"
+   "kaynak": "beefeatergin.com the-gin-guide-to-ice; thedailymeal.com why-never-less-ice",
+   "buffer_id": "6b17b138e9a01f6c1caec566"
   }
  ],
  "next_palette": "komur",
@@ -479,7 +480,8 @@
    "slot": "2026-12-08 15:30",
    "type": "tarif",
    "puf": "Kavanozda buzla çalkala, buzsuz süzerek kadehe dök.",
-   "kaynak": "Wikipedia Cosmopolitan (cocktail); punchdrink.com definitive history (2019)"
+   "kaynak": "Wikipedia Cosmopolitan (cocktail); punchdrink.com definitive history (2019)",
+   "buffer_id": "6b17b1387206e7ff62157a9e"
   }
  ],
  "schedule": {
@@ -601,7 +603,8 @@
     "Margarita": "IBA 50/20/15, x1.27 -> 28/108 = %25.9"
    },
    "son": "tarif",
-   "ai": false
+   "ai": false,
+   "buffer_id": "6b17b13994f7f1d40f7e80b9"
   }
  ],
  "extra_posts": [
