@@ -651,7 +651,9 @@
    "kitap_rolleri": "Kalabalığa Kokteyl (49,90 TL) kapı kitabı; Evde Kokteyl 'ekipmanım yok' itirazı; 100 Klasik Kokteyl ana ürün.",
    "henuz_yok": "Enes, 10 Aralık: Üçlü Bar Paketi Shopier'de HENÜZ YOK -> paketten bahsetme. İade güvencesi ve video başına kupon kodu ŞİMDİLİK YOK -> yazma. Enes paketi açınca link/fiyatı verecek.",
    "not": "Videoda söylenen barmen notu kitapta da geçmeli; kitap içerikleri depoda yok, Enes PDF gönderirse eşleştir."
-  }
+  },
+  "verimlilik": "Enes, 10 Aralık: 'Minimum krediyle çalış, kaliteden ödün vermeden' (hem ElevenLabs hem Claude). ELEVENLABS: her cümle tek seferde üretilir (vo.py var olan segment dosyasını tekrar üretmez); ses denemesi/örnek üretme yok; cümleler kısa; tüketim pipeline/seslendirme/kullanim.jsonl'e otomatik yazılır (character-cost başlığı). CLAUDE: var olan çizim/betikleri yeniden kullan (yeni çizimi sadece gerekince yaz); web doğrulamasını tek arama turu + tek web-fetch ajanında topla (bütün iddialar birlikte); Reels'te önce 6-8 karelik tek önizleme sayfası (render ONLY modu), sorun yoksa tek tam render; görsel kontrolde tek birleşik küçük sayfa (sheet) oku, sayfa sayfa okuma; büyük dosyaları/uzun çıktıları okuma (head/tail, grep); Buffer'a yüklemeden önce son hâl kesin olsun ki silip yeniden planlama gerekmesin; son mesaj kısa.",
+  "eleven_kontrol": "17 Aralık'ta haftalık kontrol: kullanim.jsonl toplamı vs Starter aylık ~75 bin (ElevenLabs hesap yenilenme tarihine göre). Anahtarda user_read izni yok; kesin kalan kredi için Enes'in Usage sayfası ya da anahtara 'User: Read' izni gerekir."
  },
  "rankings": [
   {

@@ -4,9 +4,15 @@ def gen(text, out):
     if os.path.exists(out): return
     body = json.dumps({"text": text, "model_id": "eleven_v3", "language_code": "tr"})
     open("b.json", "w").write(body)
-    r = subprocess.run(["curl", "-s", "-m", "120", "-o", out, "-w", "%{http_code}", "-X", "POST", "-H", f"xi-api-key: {K}", "-H", "Content-Type: application/json",
+    r = subprocess.run(["curl", "-s", "-m", "120", "-D", out + ".h", "-o", out, "-w", "%{http_code}", "-X", "POST", "-H", f"xi-api-key: {K}", "-H", "Content-Type: application/json",
                         "--data", "@b.json", f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128"], capture_output=True, text=True)
     assert r.stdout == "200", (r.stdout, open(out, 'rb').read()[:300])
+    # kullanım kaydı (gizli bilgi yok): ElevenLabs 'character-cost' başlığı -> pipeline/seslendirme/kullanim.jsonl
+    cost = next((l.split(":", 1)[1].strip() for l in open(out + ".h") if l.lower().startswith("character-cost")), None)
+    import datetime
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "kullanim.jsonl"), "a") as lf:
+        lf.write(json.dumps({"tarih": datetime.date.today().isoformat(), "dosya": out, "karakter": len(text), "kredi": int(cost) if cost and cost.isdigit() else None}, ensure_ascii=False) + "\n")
+    os.remove(out + ".h")
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 name, video, total = sys.argv[1], sys.argv[2], float(sys.argv[3])
 bed = sys.argv[4] if len(sys.argv) > 4 else video
