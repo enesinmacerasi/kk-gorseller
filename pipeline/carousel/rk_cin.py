@@ -25,8 +25,8 @@ if __name__ == "__main__":
     M = 32.0
     rows = [(1, g[0], "CİN TONİK", "YAKLAŞIK %9 ALKOL", 9.1 / M, "Bardağın çoğu tonik; cin iyice seyrelir. Listenin en hafifi."),
             (2, g[1], "TOM COLLINS", "YAKLAŞIK %11 ALKOL", 10.9 / M, "Cin, limon, şeker ve soda. Uzun bardakta soda iyice seyreltir."),
-            (3, g[2], "FRENCH 75", "YAKLAŞIK %14 ALKOL", 14.1 / M, "Köpüklü şarap hafif gösterir ama altında 3 cl cin var."),
-            (4, g[3], "GIMLET", "YAKLAŞIK %18 ALKOL", 18.0 / M, "6 cl cine sadece lime ve şeker. Soda yok, sadece buzla çalkalanır."),
+            (3, g[2], "FRENCH 75", "YAKLAŞIK %14 ALKOL", 14.1 / M, "Köpüklü şarap hafif gösterir ama altında cin var."),
+            (4, g[3], "GIMLET", "YAKLAŞIK %18 ALKOL", 18.0 / M, "Cine sadece lime ve şeker girer. Soda yok, sadece buzla çalkalanır."),
             (5, g[4], "NEGRONI", "YAKLAŞIK %22 ALKOL", 22.5 / M, "Cin, Campari, vermut: üçü de alkollü. İçinde meyve suyu yok."),
             (6, g[5], "MARTINI", "YAKLAŞIK %31 ALKOL", 30.7 / M, "Neredeyse sadece cin, biraz da kuru vermut. Cin tonikten 3 kat sert.")]
     rank_page(2, rows[0:2], OUT + "02.jpg")
