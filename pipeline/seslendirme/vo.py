@@ -1,5 +1,5 @@
 import json, subprocess, sys, os
-K = os.environ["ELEVENLABS_API_KEY"]; VOICE = "qUGjOGoUuQBTUqwY8n0e"
+K = os.environ["ELEVENLABS_API_KEY"]; VOICE = "QAABwpMjK3YR9pYW5FDO"
 def gen(text, out):
     if os.path.exists(out): return
     body = json.dumps({"text": text, "model_id": "eleven_v3", "language_code": "tr"})

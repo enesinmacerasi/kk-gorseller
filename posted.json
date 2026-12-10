@@ -571,7 +571,7 @@
    "n": 16,
    "cocktail": "Votka greyfurt (Salty Dog)",
    "hook": "VOTKA GREYFURTA ŞEKER DEĞİL, TUZ KOY!",
-   "file": "satis/reel-16-votka-greyfurt-v3-arman.mp4",
+   "file": "satis/reel-16-votka-greyfurt-v4-recep.mp4",
    "script": "pipeline/carousel/reel16.py",
    "slot": "2026-12-10 21:00",
    "type": "kitap",
@@ -579,7 +579,7 @@
    "puf": "Tuz bardağın dış kenarına; sürahiye değil, bardaklara. 10 kişilik: 50 cl votka + 1 litre greyfurt.",
    "kaynak": "Difford's Guide 'Salty Dog'; tastingtable.com (tuz acılığı azaltır; tuzsuzu Greyhound); masterclass.com; Breslin & Beauchamp, Nature 1997 'Salt enhances flavour by suppressing bitterness'",
    "buffer_id": "6b1a935040383e059bf5be36",
-   "ses": "ElevenLabs eleven_v3, ses Arman (qUGjOGoUuQBTUqwY8n0e), language_code tr; metin pipeline/seslendirme/r16.json",
+   "ses": "ElevenLabs eleven_v3, ses Recep (QAABwpMjK3YR9pYW5FDO), language_code tr; metin pipeline/seslendirme/r16.json",
    "not_v1": "v1 (ölçülü, sessiz) Buffer'dan silindi"
   }
  ],
@@ -637,7 +637,7 @@
    "not": "8-9 Aralık paylaşımları hâlâ izlenme topluyor; karşılaştırmalar kabaca. Bir sonraki analizde 3+ günlük paylaşımları karşılaştır."
   },
   "olcu_kurali": "Enes, 10 Aralık: Ölçü VERİLMEZ (kaşık, shot, ml, oran yok; ekranda, seslendirmede, açıklamada). Malzemeler ve yapılış sırası verilir; 'ölçüler e-kitapta' denir. Amaç: ölçüyü öğrenmek için kitap alınsın.",
-  "seslendirme": "Enes, 10 Aralık: Reels'lerin HEPSİ ElevenLabs ile Türkçe seslendirilir. Model eleven_v3, ses ARMAN (voice_id qUGjOGoUuQBTUqwY8n0e, anadili Türkçe; Enes İngilizce aksanlı sesleri reddetti, 'tamamen Türkçe, vurgular da Türkçe'), language_code 'tr'. Sahne başına kısa cümle, sahne başlangıcına yerleştirilir (pipeline/seslendirme/vo.py <ad> <video> <süre> <reel_frames/audio.wav>; r15.json/r16.json örnek); müzik+efekt 0.38'e iner. Anlatım videodan uzun olmamalı (vo.py END değeri). Anahtar ELEVENLABS_API_KEY ortam değişkeninden; depoya ASLA yazılmaz. api.elevenlabs.io ağ izni Enes tarafından verildi.",
+  "seslendirme": "Enes, 10 Aralık: Reels'lerin HEPSİ ElevenLabs ile Türkçe seslendirilir. Model eleven_v3, ses RECEP (voice_id QAABwpMjK3YR9pYW5FDO, olgun ve derin, anadili Türkçe; Enes 10 Aralık akşamı Arman'dan Recep'e geçti; İngilizce aksanlı sesler reddedildi), language_code 'tr'. Sahne başına kısa cümle, sahne başlangıcına yerleştirilir (pipeline/seslendirme/vo.py <ad> <video> <süre> <reel_frames/audio.wav>; r15.json/r16.json örnek); müzik+efekt 0.38'e iner. Anlatım videodan uzun olmamalı (vo.py END değeri). Anahtar ELEVENLABS_API_KEY ortam değişkeninden; depoya ASLA yazılmaz. api.elevenlabs.io ağ izni Enes tarafından verildi.",
   "satis_plani": {
    "kaynak": "Enes'in 'Kokteyl Kitapları Satış Planı' dokümanı (claude.ai/artifact/3tSRa3S77mQ89rBgrwQxQ8), 10 Aralık",
    "ana_fikir": "Tarif bedava; satılan şey 'neden olmadı'nın cevabı: 10 yıllık bar şefinin ölçüsü, sırası ve 'burada herkes hata yapar' notu. Ölçü verilmez, ölçüler kitapta.",
