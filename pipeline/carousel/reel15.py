@@ -3,7 +3,7 @@ Bilgi: içinde çay yok, adı buzlu çaya benzeyen renginden (Wikipedia 'Long Is
 Rivayete göre 1972'de Long Island'daki Oak Beach Inn'de barmen Robert 'Rosebud' Butt buldu (Wikipedia; Tasting Table '1970'ler').
 Tarif IBA: 15'er ml votka, tekila, beyaz rom, cin, Cointreau; 25 ml limon suyu; 30 ml şeker şurubu; üstüne kola; buzlu highball, hafifçe karıştır.
 Enes, 10 Aralık: ölçü verilmez, ölçüler e-kitapta (v2)."""
-import sys
+import sys, os, json
 from reelfx import *
 from bold import art_bottle, art_wheel
 from reel_cta import cta_tarif
@@ -93,6 +93,8 @@ def background(t):
 
 SC = [(0, 2.3), (2.3, 3.9), (3.9, 5.9), (5.9, 7.6), (7.6, 9.3), (9.3, 10.9), (10.9, 12.5), (12.5, 15.9), (15.9, 19.3)]
 CT = 8
+if os.environ.get("REEL_SC"):  # tek parça seslendirmeye göre sahne zamanları (pipeline/seslendirme/tek.py)
+    SC = [tuple(x) for x in json.load(open(os.environ["REEL_SC"]))]
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
 PX = RW / 2; GX, GY = PX - 40, 1090
 RIM = (GX + 30, 745)

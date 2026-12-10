@@ -3,7 +3,7 @@ Bilgi: votka (asıl tarifte cin) + greyfurt suyu, tuzlu kenarlı bardak = Salty 
 tastingtable.com; masterclass.com). Tuz acılık algısını bastırır (Breslin & Beauchamp, Nature 1997 'Salt enhances flavour by
 suppressing bitterness'; Tasting Table: salt can help reduce bitter elements). Oran 1 votka : 2 greyfurt (Tasting Table 1,5 oz : 3 oz).
 Enes, 10 Aralık: ölçü verilmez, 10 kişilik tarif Kalabalığa Kokteyl'de (v2). Kapanış cta_yilbasi (ai=False)."""
-import sys
+import sys, os, json
 from reelfx import *
 from bold import art_bottle, art_wheel
 from reel_cta import cta_yilbasi
@@ -94,6 +94,8 @@ def background(t):
 
 SC = [(0, 2.3), (2.3, 4.0), (4.0, 5.7), (5.7, 7.2), (7.2, 8.8), (8.8, 10.5), (10.5, 13.7), (13.7, 15.7), (15.7, 20.2)]
 CT = 8
+if os.environ.get("REEL_SC"):  # tek parça seslendirmeye göre sahne zamanları (pipeline/seslendirme/tek.py)
+    SC = [tuple(x) for x in json.load(open(os.environ["REEL_SC"]))]
 TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
 PX = RW / 2; GX, GY = PX - 30, 1130
 RIM = (GX + 30, 860)
