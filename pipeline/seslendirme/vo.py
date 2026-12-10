@@ -1,5 +1,5 @@
 import json, subprocess, sys, os
-K = os.environ["ELEVENLABS_API_KEY"]; VOICE = "JBFqnCBsd6RMkjVDRZzb"
+K = os.environ["ELEVENLABS_API_KEY"]; VOICE = "qUGjOGoUuQBTUqwY8n0e"
 def gen(text, out):
     if os.path.exists(out): return
     body = json.dumps({"text": text, "model_id": "eleven_v3", "language_code": "tr"})
@@ -9,6 +9,7 @@ def gen(text, out):
     assert r.stdout == "200", (r.stdout, open(out, 'rb').read()[:300])
 def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout)
 name, video, total = sys.argv[1], sys.argv[2], float(sys.argv[3])
+bed = sys.argv[4] if len(sys.argv) > 4 else video
 segs = json.load(open(name + ".json"))
 t_prev = 0; placed = []
 for i, (start, text) in enumerate(segs):
@@ -17,8 +18,8 @@ for i, (start, text) in enumerate(segs):
     print(f"{i} start {start} placed {t:.2f} dur {d:.2f} end {t_prev:.2f}  {text}")
 print("END", round(t_prev, 2), "of", total)
 # mix: video's audio at 0.35 + narration
-inp = ["-i", video] + sum([["-i", f] for f, _ in placed], [])
-filt = "[0:a]volume=0.38[bed];" + "".join(f"[{i+1}:a]adelay={int(t*1000)}|{int(t*1000)},volume=1.0[v{i}];" for i, (_, t) in enumerate(placed))
+inp = ["-i", video, "-i", bed] + sum([["-i", f] for f, _ in placed], [])
+filt = "[1:a]volume=0.38[bed];" + "".join(f"[{i+2}:a]adelay={int(t*1000)}|{int(t*1000)},volume=1.0[v{i}];" for i, (_, t) in enumerate(placed))
 filt += "[bed]" + "".join(f"[v{i}]" for i in range(len(placed))) + f"amix=inputs={len(placed)+1}:normalize=0:duration=first,alimiter=limit=0.95[a]"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + inp + ["-filter_complex", filt, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", name + "_sesli.mp4"], check=True)
 print("ok")
