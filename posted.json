@@ -557,26 +557,30 @@
    "n": 15,
    "cocktail": "Long Island Iced Tea",
    "hook": "LONG ISLAND ICED TEA'DE BİR DAMLA BİLE ÇAY YOK!",
-   "file": "satis/reel-15-long-island.mp4",
+   "file": "satis/reel-15-long-island-v2-sesli.mp4",
    "script": "pipeline/carousel/reel15.py",
    "slot": "2026-12-10 15:30",
    "type": "tarif",
    "puf": "Kolayı en son biraz ekle, hafifçe karıştır (gazı kaçmasın).",
    "kaynak": "Wikipedia 'Long Island iced tea' (IBA 15'er ml, 25 limon, 30 şurup, kola; çay yok, renginden); tastingtable.com (çay yok; Robert Butt, Oak Beach Inn)",
-   "buffer_id": "6b1a5529563a660e27a4b08a"
+   "buffer_id": "6b1a915740383e059bf543a6",
+   "ses": "ElevenLabs eleven_v3, ses JBFqnCBsd6RMkjVDRZzb, language_code tr; metin pipeline/seslendirme/r15.json",
+   "not_v1": "v1 (ölçülü, sessiz) Buffer'dan silindi"
   },
   {
    "n": 16,
    "cocktail": "Votka greyfurt (Salty Dog)",
    "hook": "VOTKA GREYFURTA ŞEKER DEĞİL, TUZ KOY!",
-   "file": "satis/reel-16-votka-greyfurt.mp4",
+   "file": "satis/reel-16-votka-greyfurt-v2-sesli.mp4",
    "script": "pipeline/carousel/reel16.py",
    "slot": "2026-12-10 21:00",
    "type": "kitap",
    "ai": false,
    "puf": "Tuz bardağın dış kenarına; sürahiye değil, bardaklara. 10 kişilik: 50 cl votka + 1 litre greyfurt.",
    "kaynak": "Difford's Guide 'Salty Dog'; tastingtable.com (tuz acılığı azaltır; tuzsuzu Greyhound); masterclass.com; Breslin & Beauchamp, Nature 1997 'Salt enhances flavour by suppressing bitterness'",
-   "buffer_id": "6b1a552a563a660e27a4b08b"
+   "buffer_id": "6b1a9158722a9b915f1fb63f",
+   "ses": "ElevenLabs eleven_v3, ses JBFqnCBsd6RMkjVDRZzb, language_code tr; metin pipeline/seslendirme/r16.json",
+   "not_v1": "v1 (ölçülü, sessiz) Buffer'dan silindi"
   }
  ],
  "schedule": {
@@ -631,7 +635,9 @@
     "Yılbaşı için bunların kalabalık/sürahi hâli (KİTAP)"
    ],
    "not": "8-9 Aralık paylaşımları hâlâ izlenme topluyor; karşılaştırmalar kabaca. Bir sonraki analizde 3+ günlük paylaşımları karşılaştır."
-  }
+  },
+  "olcu_kurali": "Enes, 10 Aralık: Ölçü VERİLMEZ (kaşık, shot, ml, oran yok; ekranda, seslendirmede, açıklamada). Malzemeler ve yapılış sırası verilir; 'ölçüler e-kitapta' denir. Amaç: ölçüyü öğrenmek için kitap alınsın.",
+  "seslendirme": "Enes, 10 Aralık: Reels'ler ElevenLabs ile seslendirilir. Model eleven_v3, ses JBFqnCBsd6RMkjVDRZzb (Enes'in seçtiği 'v eleven v3' örneği), language_code 'tr'. Sahne başına kısa cümle (pipeline/seslendirme/vo.py, r15.json örnek); müzik+efekt 0.38'e iner. Anahtar ELEVENLABS_API_KEY ortam değişkeninden; depoya yazılmaz. api.elevenlabs.io ağ izni verildi."
  },
  "rankings": [
   {
