@@ -2,7 +2,7 @@
 Bilgi: içinde çay yok, adı buzlu çaya benzeyen renginden (Wikipedia 'Long Island iced tea'; tastingtable.com).
 Rivayete göre 1972'de Long Island'daki Oak Beach Inn'de barmen Robert 'Rosebud' Butt buldu (Wikipedia; Tasting Table '1970'ler').
 Tarif IBA: 15'er ml votka, tekila, beyaz rom, cin, Cointreau; 25 ml limon suyu; 30 ml şeker şurubu; üstüne kola; buzlu highball, hafifçe karıştır.
-Ev ölçüsü: 1'er yemek kaşığı (15 ml) içki, 2 yemek kaşığı limon, 2 yemek kaşığı şurup."""
+Enes, 10 Aralık: ölçü verilmez, ölçüler e-kitapta (v2)."""
 import sys
 from reelfx import *
 from bold import art_bottle, art_wheel
@@ -133,24 +133,24 @@ def frame(fi):
             y = 560 + 500 * ((lt % .15) / .15) ** 2
             ice(d, GX + 60 * math.sin(n * 2), y, 44, lt * 6)
     elif sc == 2:
-        steps(img, lt, "2. 1'ER YEMEK KAŞIĞI", "VOTKA, CİN, BEYAZ ROM.", 1, 130)
+        steps(img, lt, "2. VOTKA, CİN VE", "BEYAZ ROM.", 1, 150)
         paste_c(img, tall(LV["a"] * ease(lt / 1.7), CLEAR, 8, t=t), GX, GY + bob * .5)
         pours(img, ["VOTKA", "CİN", "ROM"], lt, CLEAR, 0, LV["a"])
-        pop(img, 1570, "1 YEMEK KAŞIĞI = 15 ML", B(64), INK, lt, .5, box=CREAM)
+        pop(img, 1570, "5 FARKLI İÇKİ GİRİYOR", B(64), INK, lt, .5, box=CREAM)
     elif sc == 3:
-        steps(img, lt, "3. 1'ER YEMEK KAŞIĞI", "TEKİLA, PORTAKAL LİKÖRÜ.", -1, 120)
+        steps(img, lt, "3. TEKİLA VE", "PORTAKAL LİKÖRÜ.", -1, 150)
         paste_c(img, tall(LV["a"] + (LV["b"] - LV["a"]) * ease(lt / 1.2), LEMONY, 8, t=t), GX, GY + bob * .5)
         pours(img, ["TEKİLA", "LİKÖR"], lt, (246, 200, 120), LV["a"], LV["b"], step=.65)
         pop(img, 1570, "COINTREAU YA DA TRIPLE SEC", B(64), INK, lt, .5, box=CREAM)
     elif sc == 4:
-        steps(img, lt, "4. 2 KAŞIK LİMON SUYU,", "2 KAŞIK ŞEKER ŞURUBU.", 1, 130)
+        steps(img, lt, "4. LİMON SUYU VE", "ŞEKER ŞURUBU.", 1, 150)
         paste_c(img, tall(LV["b"] + (LV["c"] - LV["b"]) * ease((lt - .4) / 1.0), LEMONY, 8, t=t), GX, GY + bob * .5)
         d = ImageDraw.Draw(img)
         if lt > .3:  # kaşıktan damlayan limon
             k = (lt * 2.2) % 1; sx = GX + 30
             d.ellipse((sx - 70, 600, sx + 30, 660), fill=(200, 200, 205)); d.line((sx + 20, 628, sx + 260, 540), fill=(200, 200, 205), width=16)
             d.ellipse((sx - 32, 670 + 300 * k, sx - 12, 700 + 300 * k), fill=LE)
-        pop(img, 1570, "ŞURUP: 1 ÖLÇÜ ŞEKER + 1 ÖLÇÜ SU", B(60), INK, lt, .6, box=CREAM)
+        pop(img, 1570, "SIR DENGEDE: ÖLÇÜLER E-KİTAPTA", B(60), INK, lt, .6, box=CREAM)
     elif sc == 5:
         steps(img, lt, "5. ÜSTÜNE", "BİRAZ KOLA.", -1, 160)
         paste_c(img, tall(LV["c"] + (LV["k"] - LV["c"]) * ease((lt - .5) / .9), TEA, 8, t=t, bubbles=True), GX, GY + bob * .5)

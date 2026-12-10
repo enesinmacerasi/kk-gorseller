@@ -2,7 +2,7 @@
 Bilgi: votka (asıl tarifte cin) + greyfurt suyu, tuzlu kenarlı bardak = Salty Dog; tuzsuzu Greyhound (Difford's Guide 'Salty Dog';
 tastingtable.com; masterclass.com). Tuz acılık algısını bastırır (Breslin & Beauchamp, Nature 1997 'Salt enhances flavour by
 suppressing bitterness'; Tasting Table: salt can help reduce bitter elements). Oran 1 votka : 2 greyfurt (Tasting Table 1,5 oz : 3 oz).
-10 kişilik sürahi: 50 cl votka + 1 litre greyfurt suyu. Kapanış cta_yilbasi (ai=False)."""
+Enes, 10 Aralık: ölçü verilmez, 10 kişilik tarif Kalabalığa Kokteyl'de (v2). Kapanış cta_yilbasi (ai=False)."""
 import sys
 from reelfx import *
 from bold import art_bottle, art_wheel
@@ -139,12 +139,12 @@ def frame(fi):
             y = 560 + 420 * ((lt % .18) / .18) ** 2
             ice(d, GX + 60 * math.sin(n * 2), y, 46, lt * 6)
     elif sc == 4:
-        steps(img, lt, "4. 1 ÖLÇÜ", "VOTKA.", 1, 170)
+        steps(img, lt, "4. ÖNCE", "VOTKA,", 1, 170)
         paste_c(img, glass(.3 * ease((lt - .5) / .9), (236, 236, 232), 6, t=t, salt=1), GX, GY + bob * .5)
         bottle_pour(img, VODKA, RIM, lt, t_in=.0, t_tilt=.3, t_back=1.3, t_out=1.5, stream=((GX + 10, GY - 120), (236, 240, 244)))
-        pop(img, 1560, "1 SHOT YETER", B(70), INK, lt, .7, box=CREAM)
+        pop(img, 1560, "SADE VOTKA, AROMASIZ", B(70), INK, lt, .7, box=CREAM)
     elif sc == 5:
-        steps(img, lt, "5. ÜSTÜNE 2 ÖLÇÜ", "GREYFURT SUYU.", -1, 160)
+        steps(img, lt, "5. ÜSTÜNE", "GREYFURT SUYU.", -1, 160)
         paste_c(img, glass(.3 + .58 * ease((lt - .5) / 1.0), GF, 6, t=t, salt=1, wedge=lt > 1.4), GX, GY + bob * .5)
         bottle_pour(img, GFB, RIM, lt, t_in=.0, t_tilt=.3, t_back=1.3, t_out=1.5, stream=((GX + 10, GY - 120), GF))
         pop(img, 1560, "ŞEKER YOK, ŞURUP YOK", B(70), INK, lt, .7, box=CREAM)
@@ -158,7 +158,7 @@ def frame(fi):
         fade_lines(img, 1235, ["Greyfurt acıdır. Biraz tuz, dildeki", "acılık hissini bastırır; meyvenin", "tatlılığı öne çıkar. Tuzlu hâlinin adı", "Salty Dog, tuzsuzu Greyhound."], lt, 1.2, step=.4)
     elif sc == 7:
         slide(img, 170, "10 KİŞİLİK SÜRAHİ:", B(140), CREAM, lt, 0, 1)
-        pop(img, 360, "50 CL VOTKA + 1 LİTRE GREYFURT", B(96), ACC, lt, .25, pulse=.02)
+        pop(img, 360, "TARİFİ KALABALIĞA KOKTEYL'DE!", B(96), ACC, lt, .25, pulse=.02)
         paste_c(img, jug(.85, t, 1.25).rotate(3 * math.sin(t * 3), expand=True, resample=Image.BICUBIC), PX - 200, 1020 + bob)
         for i in range(3):
             if lt > .5 + .25 * i:
