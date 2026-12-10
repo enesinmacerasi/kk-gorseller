@@ -23,7 +23,7 @@ if __name__ == "__main__":
     rank_cover("CİNLİ KOKTEYLLER:", "EN HAFİFTEN EN SERTE", "ardıç kokulu klasikler: bardakta ne kadar alkol var?",
                "MARTINI, CİN TONİKTEN 3 KAT SERT.", g, names, OUT + "01.jpg", series=35, extra_w=60)
     M = 32.0
-    rows = [(1, g[0], "CİN TONİK", "YAKLAŞIK %9 ALKOL", 9.1 / M, "1 ölçü cine 3 ölçü tonik. Bardağın çoğu tonik; listenin en hafifi."),
+    rows = [(1, g[0], "CİN TONİK", "YAKLAŞIK %9 ALKOL", 9.1 / M, "Bardağın çoğu tonik; cin iyice seyrelir. Listenin en hafifi."),
             (2, g[1], "TOM COLLINS", "YAKLAŞIK %11 ALKOL", 10.9 / M, "Cin, limon, şeker ve soda. Uzun bardakta soda iyice seyreltir."),
             (3, g[2], "FRENCH 75", "YAKLAŞIK %14 ALKOL", 14.1 / M, "Köpüklü şarap hafif gösterir ama altında 3 cl cin var."),
             (4, g[3], "GIMLET", "YAKLAŞIK %18 ALKOL", 18.0 / M, "6 cl cine sadece lime ve şeker. Soda yok, sadece buzla çalkalanır."),
