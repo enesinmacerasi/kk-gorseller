@@ -557,29 +557,29 @@
    "n": 15,
    "cocktail": "Long Island Iced Tea",
    "hook": "LONG ISLAND ICED TEA'DE BİR DAMLA BİLE ÇAY YOK!",
-   "file": "satis/reel-15-long-island-v2-sesli.mp4",
+   "file": "satis/reel-15-long-island-v3-arman.mp4",
    "script": "pipeline/carousel/reel15.py",
    "slot": "2026-12-10 15:30",
    "type": "tarif",
    "puf": "Kolayı en son biraz ekle, hafifçe karıştır (gazı kaçmasın).",
    "kaynak": "Wikipedia 'Long Island iced tea' (IBA 15'er ml, 25 limon, 30 şurup, kola; çay yok, renginden); tastingtable.com (çay yok; Robert Butt, Oak Beach Inn)",
-   "buffer_id": "6b1a915740383e059bf543a6",
-   "ses": "ElevenLabs eleven_v3, ses JBFqnCBsd6RMkjVDRZzb, language_code tr; metin pipeline/seslendirme/r15.json",
+   "buffer_id": "6b1a934fc8966e06c18ccccd",
+   "ses": "ElevenLabs eleven_v3, ses Arman (qUGjOGoUuQBTUqwY8n0e), language_code tr; metin pipeline/seslendirme/r15.json",
    "not_v1": "v1 (ölçülü, sessiz) Buffer'dan silindi"
   },
   {
    "n": 16,
    "cocktail": "Votka greyfurt (Salty Dog)",
    "hook": "VOTKA GREYFURTA ŞEKER DEĞİL, TUZ KOY!",
-   "file": "satis/reel-16-votka-greyfurt-v2-sesli.mp4",
+   "file": "satis/reel-16-votka-greyfurt-v3-arman.mp4",
    "script": "pipeline/carousel/reel16.py",
    "slot": "2026-12-10 21:00",
    "type": "kitap",
    "ai": false,
    "puf": "Tuz bardağın dış kenarına; sürahiye değil, bardaklara. 10 kişilik: 50 cl votka + 1 litre greyfurt.",
    "kaynak": "Difford's Guide 'Salty Dog'; tastingtable.com (tuz acılığı azaltır; tuzsuzu Greyhound); masterclass.com; Breslin & Beauchamp, Nature 1997 'Salt enhances flavour by suppressing bitterness'",
-   "buffer_id": "6b1a9158722a9b915f1fb63f",
-   "ses": "ElevenLabs eleven_v3, ses JBFqnCBsd6RMkjVDRZzb, language_code tr; metin pipeline/seslendirme/r16.json",
+   "buffer_id": "6b1a935040383e059bf5be36",
+   "ses": "ElevenLabs eleven_v3, ses Arman (qUGjOGoUuQBTUqwY8n0e), language_code tr; metin pipeline/seslendirme/r16.json",
    "not_v1": "v1 (ölçülü, sessiz) Buffer'dan silindi"
   }
  ],
@@ -637,7 +637,21 @@
    "not": "8-9 Aralık paylaşımları hâlâ izlenme topluyor; karşılaştırmalar kabaca. Bir sonraki analizde 3+ günlük paylaşımları karşılaştır."
   },
   "olcu_kurali": "Enes, 10 Aralık: Ölçü VERİLMEZ (kaşık, shot, ml, oran yok; ekranda, seslendirmede, açıklamada). Malzemeler ve yapılış sırası verilir; 'ölçüler e-kitapta' denir. Amaç: ölçüyü öğrenmek için kitap alınsın.",
-  "seslendirme": "Enes, 10 Aralık: Reels'ler ElevenLabs ile seslendirilir. Model eleven_v3, ses JBFqnCBsd6RMkjVDRZzb (Enes'in seçtiği 'v eleven v3' örneği), language_code 'tr'. Sahne başına kısa cümle (pipeline/seslendirme/vo.py, r15.json örnek); müzik+efekt 0.38'e iner. Anahtar ELEVENLABS_API_KEY ortam değişkeninden; depoya yazılmaz. api.elevenlabs.io ağ izni verildi."
+  "seslendirme": "Enes, 10 Aralık: Reels'lerin HEPSİ ElevenLabs ile Türkçe seslendirilir. Model eleven_v3, ses ARMAN (voice_id qUGjOGoUuQBTUqwY8n0e, anadili Türkçe; Enes İngilizce aksanlı sesleri reddetti, 'tamamen Türkçe, vurgular da Türkçe'), language_code 'tr'. Sahne başına kısa cümle, sahne başlangıcına yerleştirilir (pipeline/seslendirme/vo.py <ad> <video> <süre> <reel_frames/audio.wav>; r15.json/r16.json örnek); müzik+efekt 0.38'e iner. Anlatım videodan uzun olmamalı (vo.py END değeri). Anahtar ELEVENLABS_API_KEY ortam değişkeninden; depoya ASLA yazılmaz. api.elevenlabs.io ağ izni Enes tarafından verildi.",
+  "satis_plani": {
+   "kaynak": "Enes'in 'Kokteyl Kitapları Satış Planı' dokümanı (claude.ai/artifact/3tSRa3S77mQ89rBgrwQxQ8), 10 Aralık",
+   "ana_fikir": "Tarif bedava; satılan şey 'neden olmadı'nın cevabı: 10 yıllık bar şefinin ölçüsü, sırası ve 'burada herkes hata yapar' notu. Ölçü verilmez, ölçüler kitapta.",
+   "reels_yapisi": "Kanca (yaygın yanlış, zıtlık) -> Değer (bir sırrı bedava ver, tamamını değil) -> Köprü ('Bu, kitaptaki bar notlarından sadece biri; ölçüler kitapta.') -> Kapanış (tek cümle teklif + 'linki profilin açıklama kısmında' / TARİF'te TARİF çağrısı).",
+   "itirazlar": {
+    "Tarif internette bedava": "İnternet ne koyacağını söyler, neyin neden bozulduğunu söylemez.",
+    "Yapay zekaya sorarım": "Yapay zeka tarif verir, bardaki ustalığı vermez.",
+    "Evde shaker, jigger yok": "Evde Kokteyl Rehberi: kavanoz, shot bardağı, kaşıkla yap.",
+    "Pahalı": "Bir barda tek kokteyl kitaptan pahalı."
+   },
+   "kitap_rolleri": "Kalabalığa Kokteyl (49,90 TL) kapı kitabı; Evde Kokteyl 'ekipmanım yok' itirazı; 100 Klasik Kokteyl ana ürün.",
+   "henuz_yok": "Enes, 10 Aralık: Üçlü Bar Paketi Shopier'de HENÜZ YOK -> paketten bahsetme. İade güvencesi ve video başına kupon kodu ŞİMDİLİK YOK -> yazma. Enes paketi açınca link/fiyatı verecek.",
+   "not": "Videoda söylenen barmen notu kitapta da geçmeli; kitap içerikleri depoda yok, Enes PDF gönderirse eşleştir."
+  }
  },
  "rankings": [
   {
