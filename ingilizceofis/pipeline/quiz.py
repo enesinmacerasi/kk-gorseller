@@ -15,6 +15,8 @@ BEBAS = FD + "bebas-neue.ttf"; FIRA = R.FIRA; FIRA_B = R.FIRA_B
 CREAM = (246, 241, 232); TEAL = (16, 108, 110); COR = (226, 92, 66); RED = (206, 44, 44); GRN = (30, 140, 90); INK = (30, 30, 30)
 SFX = "/home/claude/sfx/"
 GAP = 2.1  # sayaç süresi (3-2-1)
+PAD = 0.35  # satırlar arası nefes
+PAD_HATA = 0.75  # öğrencinin hatalı cümlesinden sonra (buzzer + şaşkınlık)
 
 
 def F(p, s): return R.F(p, s)
@@ -30,20 +32,28 @@ def build_audio(folder, c):
     """ses_kurgu.wav'a sayaç boşluklarını ekler -> ses_quiz.wav; satır başları + sayaç başları"""
     z = json.load(open(os.path.join(folder, "zaman.json")))
     starts = z[:-1]; src = os.path.join(folder, "ses_kurgu.wav"); total = dur(src)
-    cuts = [starts[i + 1] for i in c["sayac_sonra"]]
-    parts, t0, flt, ins = [], 0.0, [], ["-i", src]
-    for k, cu in enumerate(cuts):
+    # Enes (11 Aralık): "cümleler birbirine giriyor" -> her satır arasına nefes (PAD), öğrenci hatasından sonra
+    # buzzer payı (PAD_HATA), sayaç satırlarından sonra GAP. Ses yeniden üretilmez, sadece araya sessizlik girer.
+    ins = ["-i", src]; flt = []; parts = []; t0 = 0.0; k = 0
+    gaps = {}
+    for i in range(1, len(starts)):
+        g = PAD
+        if c["satirlar"][i - 1][0] == "ogr": g = PAD_HATA
+        if (i - 1) in c["sayac_sonra"]: g = GAP
+        gaps[i] = g
+    for i in range(1, len(starts)):
+        cu = starts[i]
         flt.append(f"[0:a]atrim={t0}:{cu},asetpts=N/SR/TB[p{k}]"); parts.append(f"[p{k}]")
-        flt.append(f"anullsrc=r=44100:cl=mono,atrim=0:{GAP}[g{k}]"); parts.append(f"[g{k}]"); t0 = cu
+        flt.append(f"anullsrc=r=44100:cl=mono,atrim=0:{gaps[i]}[g{k}]"); parts.append(f"[g{k}]"); t0 = cu; k += 1
     flt.append(f"[0:a]atrim={t0}:{total},asetpts=N/SR/TB[pe]"); parts.append("[pe]")
     flt.append("".join(parts) + f"concat=n={len(parts)}:v=0:a=1[a]")
     out = os.path.join(folder, "ses_quiz.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(flt), "-map", "[a]", "-ac", "1", "-ar", "44100", out], check=True)
-    new, sayac = [], []
+    new, sayac, acc = [], [], 0.0
     for i, s in enumerate(starts):
-        shift = GAP * sum(1 for cu in cuts if s >= cu - 1e-6)
-        new.append(round(s + shift, 2))
-    for k, cu in enumerate(cuts): sayac.append(round(cu + GAP * k, 2))
+        if i: acc += gaps[i]
+        new.append(round(s + acc, 2))
+        if (i - 1) in c["sayac_sonra"] and i: sayac.append(round(s + acc - GAP, 2))
     T = round(dur(out) + 1.2, 2)
     return new, sayac, T, out
 
@@ -149,8 +159,8 @@ def render(folder, out, muzik=None):
     sfx = []  # (zaman, dosya, ses)
     for k_, s0 in enumerate(say):
         for q in range(3): sfx.append((s0 + q * GAP / 3, "tick_kisa", .6))
-    for i_ in (0, 4): sfx.append((st[i_ + 1] - 0.35, "buzz.mp3", .5))
-    for i_ in (3, 6): sfx.append((st[i_], "dogru.mp3", .55)); sfx.append((st[i_] + .05, "parilti.mp3", .35))
+    for i_ in (0, 4): sfx.append((st[i_ + 1] - PAD_HATA + 0.1, "buzz.mp3", .4))
+    for i_ in (3, 6): sfx.append((st[i_] - 0.3, "dogru.mp3", .35)); sfx.append((st[i_] - 0.25, "parilti.mp3", .25))
     for i_ in (2, 5): sfx.append((st[i_], "vuus.mp3", .35))
     for i in idxs:
         t = i / FPS
@@ -167,6 +177,7 @@ def render(folder, out, muzik=None):
             P, _ = S.person("ev", "wave", min(1, env * 1.6), look=1)
             P = P.resize((int(P.width * 2.0), int(P.height * 2.0))); img.alpha_composite(P, (W // 2 - P.width // 2 - 120, 620 + int(math.sin(t * 3) * 6)))
             bubble_big(img, "HEALTH TO YOUR HAND!", W / 2, 470, INK, 1.0)
+            title_box(img, "= ELİNİZE SAĞLIK (KELİMESİ KELİMESİNE)", 610, 1.0, 50)
         elif cur == 1:  # misafir elini kontrol ediyor: sağlık barı dolar, sonda kırmızı X
             Q, _ = S.person("misafir", "shrug", 0, look=-1)
             Q = Q.resize((int(Q.width * 1.7), int(Q.height * 1.7))); img.alpha_composite(Q, (520, 760 + int(math.sin(t * 3) * 5)))
@@ -178,7 +189,7 @@ def render(folder, out, muzik=None):
             for q in range(3):
                 kq = ease((lt - .3 - q * .25) / .2)
                 if kq > 0: d.text((690 + q * 100, 600 - 40 * kq + math.sin(t * 6 + q) * 8), "?", font=fq, fill=COR)
-            red_x(img, W / 2, 860, (lt - (st[2] - st[1] - .4)) / .2)
+            red_x(img, W / 2, 860, (lt - (st[2] - st[1] - .5)) / .2)
             title_box(img, "HEALTH TO YOUR HAND", 180, 1.0, 92)
         elif cur in (2, 5):  # hoca soruyu soruyor
             lab = "ELİNİZE SAĞLIK" if cur == 2 else "GEÇMİŞ OLSUN"
@@ -216,6 +227,7 @@ def render(folder, out, muzik=None):
             P, _ = S.person("ev", "wave", min(1, env * 1.6), look=1)
             P = P.resize((int(P.width * 1.6), int(P.height * 1.6))); img.alpha_composite(P, (40, 760))
             bubble_big(img, "LET IT PASS!", W / 2, 470, INK, lt / .2)
+            title_box(img, "= GEÇMİŞ OLSUN (KELİMESİ KELİMESİNE)", 610, 1.0, 50)
             red_x(img, W / 2, 470, (lt - (st[5] - st[4] - .4)) / .2)
         # minik marka
         d = ImageDraw.Draw(img); fm = F(BEBAS, 40); d.text((W - 60 - d.textlength("İNGİLİZCEOFİS", font=fm), H - 360), "İNGİLİZCEOFİS", font=fm, fill=(255, 255, 255, 140))
