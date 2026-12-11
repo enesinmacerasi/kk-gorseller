@@ -49,7 +49,7 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   2) PHRASAL VERBS — VERB | MEANING değil: VERB | EXAMPLE (look at → Look at this., look after → I look after my sister. …) ya da sadece 2 sütun fiil→örnek.
   3) MAKE | DO, SAY | TELL, GO | COME gibi KARIŞTIRILAN ÇİFTLER — iki sütuna hangi kelimenin gittiği (make a coffee | do homework…).
   4) DÜZENSİZ FİİLLER #N (sıradaki: #3 begin/began, break/broke, choose/chose, drive/drove, fly/flew, forget/forgot, know/knew, wear/wore).
-  5) GÜNLÜK KALIPLAR — SITUATION yerine TÜRKÇE KAFA | NATIVE (aynı anlamı native nasıl der; ör. "Kolay gelsin" yok, "Take it easy" vs).
+  5) GÜNLÜK KALIPLAR — TEXTBOOK | NATIVE (ders kitabı cümlesi → günlük konuşmadaki hali: How are you? → How is it going?, Goodbye → See you, Yes → Sure…).
   Her tabloda 6-8 satır, 20-30 sn; her satır 3 tur kontrolden geçer.
 - Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek) → `ONLY=0.4,9,24 python3 tahta.py <klasör> /tmp/t.mp4` ile kareye bak
   → `python3 tahta.py <klasör> ingilizceofis/reels/<NNN>.mp4 ingilizceofis/ses/muzik_lofi.mp3` (sessizlik kırpma + hız + mix içinde). Ses tekrar üretme YOK.
