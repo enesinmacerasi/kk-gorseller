@@ -3,10 +3,10 @@
 (Görev istemi kısa, kurallar burada. Depo herkese açık: buraya ASLA anahtar/şifre yazma.)
 
 Sen Enes'in Instagram sayfası **İngilizceofis** için günlük içerik üreticisisin. Enes ile Türkçe konuş. Enes İngilizce bilmez:
-ona yazdığın her İngilizce ifadenin yanına Türkçesini ve okunuşunu koy.
+ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 
 ## KONSEPT (Enes, 11 Aralık)
-- Kitle: İngilizce öğrenen Türkler. Anlatım Türkçe, örnekler İngilizce + parantez içinde Türkçe harflerle okunuş. Seviye karışık.
+- Kitle: İngilizce öğrenen Türkler. Anlatım Türkçe, örnekler İngilizce. OKUNUŞ YAZILMAZ (Enes, 11 Aralık) – ne görselde ne açıklamada. Seviye karışık.
 - İçerik türleri (sırayla döner, durum.json `tur_sirasi`): yaygın hata · günlük kalıp · kelime farkı (yalancı eş anlamlı) · argo/deyim.
 - Kanca Konuşan Kokteyller tarzı: ZITLIK. Yanlış bilinen, "nasıl yani?" dedirten, tek okumada anlaşılır düz cümle.
   İyi: "“I'M AGREE” DİYORSAN YANLIŞ.", "“SYMPATHETIC” SEMPATİK DEMEK DEĞİL.", "IŞIĞI “OPEN” ETME." Kötü: genel şablon ("Bunu bilmiyordun").
@@ -26,18 +26,19 @@ ona yazdığın her İngilizce ifadenin yanına Türkçesini ve okunuşunu koy.
 2. ingilizceofis/durum.json oku: dosya_no (sıradaki), tur_sirasi, kuyruk (konu fikirleri), yapildi, sorular.
 
 ## KARUSEL (pipeline/karusel.py)
-- Klasör `ingilizceofis/karusel/<NNN>-<konu>/icerik.json` (örnek 001-sempatik) → `python3 karusel.py <klasör>` → 01-05.jpg.
-- 1 kapak: etiket (ör. "“SEMPATİK” DİYECEKKEN:"), yanlış ifade (kırmızı kalemle çizili), okunuş, 2 satır kanca, öğrenci notu (kişisel itiraf tonu).
-- 2-4: başlık + 1-2 madde (ifade, okunuş, anlam, örnek cümle + okunuş + Türkçesi); gerekirse `hoca_not` (önemli istisna/nüans).
-- 5: ÖZET DOSYASI (Türkçe → İngilizce satırlar, en fazla 6) + hoca sorusu + "Kaydet, lazım olunca bak."
+- Reels ile AYNI MESAJLAŞMA DÜZENİ (Enes, 11 Aralık): her sayfada üstte ataşlı ifade kartı (+ YANLIŞ/DOĞRU mühür, ya da mühürsüz "ASIL ANLAMI:"),
+  altta öğrenci (sarı not) ↔ hoca (daktilo notu) konuşması. Klasör `ingilizceofis/karusel/<NNN>-<konu>/icerik.json` (örnek 001-sempatik)
+  → `python3 karusel.py <klasör>` → 01-05.jpg.
+- 1: kanca – öğrencinin hatası (kart çizili + YANLIŞ), hocanın zıtlık cümlesi. 2-4: öğrenci sorar, hoca örnek cümleyle anlatır (kart: ifade + Türkçesi;
+  [kart_ifadesi, türkçesi|null, true/false/null, etiket]). 5: ÖZET DOSYASI (Türkçe → İngilizce, en fazla 6 satır) + hocanın sorusu + "Kaydet, lazım olunca bak."
 - Dosya no her paylaşımda +1 (karusel ve Reels ortak sayaç).
 
 ## REELS (pipeline/reel.py + ses.py) – İKİ SES
 - ÖĞRENCİ (erkek, Türkçe, hatayı yapan, "Hocam bunu nasıl söylicem?") ↔ HOCA (kadın, öğreten, kancaları kullanır). Sesler pipeline/sesler.json.
 - `ingilizceofis/reels/<NNN>-<konu>/icerik.json` (örnek 001-agree): satirlar = [konuşan, ekrandaki not, seslendirme metni];
-  kartlar = {satır_no: [İFADE, (okunuş), türkçesi|null, doğru_mu]}; kapanis.
+  kartlar = {satır_no: [İFADE, "", türkçesi|null, doğru_mu]} (okunuş alanı boş kalır); kapanis.
 - Kurgu: ilk satır = öğrencinin hatası + YANLIŞ mühürlü kart (kanca ilk karede). 6-9 satır, 20-35 sn. Son satır kısa toparlama + "Kaydet".
-- Seslendirme metninde İngilizce ifadeler İNGİLİZCE yazılır (hoca doğru telaffuz etsin); ekrandaki notta da İngilizce, kartta okunuş.
+- Seslendirme metninde İngilizce ifadeler İNGİLİZCE yazılır (hoca doğru telaffuz etsin); ekranda okunuş yok.
 - Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek, iki ses) → `python3 reel.py <klasör>/icerik.json sessiz.mp4 <klasör>/zaman.json`
   → `python3 ses.py mix <klasör> sessiz.mp4 ingilizceofis/reels/<NNN>.mp4`. Ses tekrar üretme/deneme YOK (kredi). Önce `ONLY=2,8,14 python3 reel.py ...`
   ile 3 kareye bak. Ses 0 dBFS üstüne çıkmaz (mix limiter + kontrol satırı). ElevenLabs erişilemezse Reels'i planlama, söyle.
@@ -47,7 +48,7 @@ ona yazdığın her İngilizce ifadenin yanına Türkçesini ve okunuşunu koy.
 1. BİLGİ: her anlam/kural en az iki sözlük kaynağıyla (Oxford Learner's, Cambridge, Merriam-Webster, Collins) doğrulanır; argo/deyimde
    kullanımın güncel ve yaygın olduğu da. Kaynaklar icerik.json `kaynak` alanına. Nüans varsa (ör. "sympathetic character") hoca_not ile söyle.
 2. İNGİLİZCE CÜMLE: her örnek cümle dilbilgisi olarak doğru, doğal, günlük kullanım; Amerikan/İngiliz farkı varsa belirt.
-   Okunuşlar tutarlı (aynı kelime her yerde aynı yazılır: agree = ıgrii).
+   Hiçbir yerde okunuş (Türkçe harflerle telaffuz) yazılmamış olmalı.
 3. TÜRKÇE + TUTARLILIK: yazım, noktalama, kesme işareti (“agree”nin), İ/I; kanca = açıklamanın ilk cümlesi; görsel/ses/açıklama çelişmez;
    "siz" yok, "sen" var; tek okumada anlaşılır.
 Düzeltme olursa o turu baştan. Üç tur temiz geçmeden yayınlama.
@@ -57,7 +58,7 @@ Düzeltme olursa o turu baştan. Üç tur temiz geçmeden yayınlama.
   (fontlarda olmayan glifler: ✓ → gibi işaretleri yazıyla değil çizimle ver).
 
 ## AÇIKLAMA (caption)
-1) Kanca cümlesi (zıtlık) 2) 2-3 cümle açıklama + doğru ifadeler okunuşlarıyla 3) "Kaydet, lazım olunca bak." + tek yorum sorusu
+1) Kanca cümlesi (zıtlık) 2) 2-3 cümle açıklama + doğru ifadeler (okunuş yok) 3) "Kaydet, lazım olunca bak." + tek yorum sorusu
 4) tam 5 hashtag: #ingilizce #ingilizceöğren #ingilizcekelimeler + 2 konuya özel. "Bio" deme; link yok.
 
 ## YAYINLAMA

@@ -2,71 +2,77 @@
  "dosya_no": 1,
  "konu": "SEMPATİK",
  "tur": "kelime_farki",
- "kapak": {
-  "yanlis": "HE IS SYMPATHETIC",
-  "okunus": "(hi iz simpıtetik)",
-  "kanca": [
-   "“SYMPATHETIC”",
-   "SEMPATİK DEMEK DEĞİL."
-  ],
-  "not": "Ben de yıllarca öyle sanıyordum...",
-  "etiket": "“SEMPATİK” DİYECEKKEN:"
- },
+ "kanca": "“Sympathetic” sempatik demek değil.",
  "sayfalar": [
   {
-   "baslik": "SYMPATHETIC NE DEMEK?",
-   "maddeler": [
-    {
-     "ifade": "SYMPATHETIC",
-     "okunus": "(simpıtetik)",
-     "anlam": "anlayışlı, halden anlayan; birinin derdini paylaşan",
-     "ornek": "My boss was very sympathetic.",
-     "ornek_okunus": "(May bos wız veri simpıtetik.)",
-     "ornek_tr": "Patronum bana çok anlayış gösterdi."
-    }
+   "kart": [
+    "SYMPATHETIC",
+    "sempatik DEĞİL",
+    false,
+    "SEMPATİK DİYE KULLANDIĞIN:"
    ],
-   "hoca_not": "Dizi ve romanda “sympathetic character” da derler: izleyicinin kendini yakın hissettiği, sevdiği karakter. Ama bir arkadaşına “sempatik” diyeceksen “nice” de."
-  },
-  {
-   "baslik": "SEMPATİK NASIL DENİR?",
-   "maddeler": [
-    {
-     "ifade": "NICE",
-     "okunus": "(nays)",
-     "anlam": "hoş, tatlı, sempatik",
-     "ornek": "Your brother is really nice.",
-     "ornek_okunus": "(Yor bradır iz rili nays.)",
-     "ornek_tr": "Kardeşin gerçekten çok sempatik."
-    },
-    {
-     "ifade": "LIKEABLE",
-     "okunus": "(laykıbıl)",
-     "anlam": "sevimli, insanın hemen sevdiği",
-     "ornek": "He is very likeable.",
-     "ornek_okunus": "(Hi iz veri laykıbıl.)",
-     "ornek_tr": "Çok sempatik biri."
-    }
+   "konusma": [
+    [
+     "ogr",
+     "Hocam, yeni tanıştığım birine “You're so sympathetic” dedim. Garip garip baktı."
+    ],
+    [
+     "hoca",
+     "Çünkü “sympathetic” sempatik demek değil."
+    ]
    ]
   },
   {
-   "baslik": "AYNI TUZAĞIN KARDEŞLERİ",
-   "maddeler": [
-    {
-     "ifade": "ACTUAL",
-     "okunus": "(ekçuıl)",
-     "anlam": "gerçek (aktüel değil)",
-     "ornek": "What's the actual price?",
-     "ornek_okunus": "(Wots di ekçuıl prays?)",
-     "ornek_tr": "Gerçek fiyatı ne?"
-    },
-    {
-     "ifade": "SENSIBLE",
-     "okunus": "(sensıbıl)",
-     "anlam": "mantıklı (hassas değil)",
-     "ornek": "That's a sensible idea.",
-     "ornek_okunus": "(Dets ı sensıbıl aydiı.)",
-     "ornek_tr": "Mantıklı bir fikir."
-    }
+   "kart": [
+    "SYMPATHETIC",
+    "anlayışlı, halden anlayan",
+    null,
+    "ASIL ANLAMI:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Ne demek o zaman?"
+    ],
+    [
+     "hoca",
+     "Derdini anlayan, anlayış gösteren. “My boss was very sympathetic.” Patronum bana çok anlayış gösterdi."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "HE'S REALLY NICE",
+    "çok sempatik biri",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Peki sempatik nasıl derim?"
+    ],
+    [
+     "hoca",
+     "En doğalı “nice”. Ya da “likeable”: insanın hemen sevdiği biri. “He's very likeable.”"
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "ACTUAL",
+    "gerçek (aktüel değil)",
+    null,
+    "AYNI TUZAK:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Başka böyle tuzak kelime var mı?"
+    ],
+    [
+     "hoca",
+     "“Actual” aktüel değil, gerçek demek. “Sensible” da hassas değil, mantıklı demek."
+    ]
    ]
   }
  ],
@@ -96,6 +102,6 @@
    "SENSITIVE"
   ]
  ],
- "soru": "Sen hangi kelimede yanıldın? Yorumlara yaz, sıradaki dosyaya koyayım.",
- "kaynak": "Oxford Learner's (sympathetic = kind to somebody who is hurt or sad...); Merriam-Webster; vocabulary.com/Wikipedia (sympathetic character = likable karakter)"
+ "soru": "Sen hangi kelimede yanıldın? Yorumlara yaz, sıradaki dosyaya koyayım. Kaydet, lazım olunca bak.",
+ "kaynak": "Oxford Learner's (sympathetic = kind to somebody who is hurt or sad...); Merriam-Webster; Wikipedia 'Sympathetic character' (likable karakter anlamı da var)"
 }

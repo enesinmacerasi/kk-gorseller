@@ -142,23 +142,25 @@ def bubble(kind, text):
     return shadowed(P, 8, 10, 10, 60), left
 
 
-def card(main, ok, tr, good):
+def card(main, ok, tr, good, etiket=None):
     w, h = 940, 520
     P = paper(w, h, (253, 251, 245), len(main), lines=False); d = ImageDraw.Draw(P)
     # form çizgileri + kenar boşluğu
     d.line((90, 0, 90, h), fill=(232, 160, 150), width=3)
     for y in range(110, h, 70): d.line((0, y, w, y), fill=(214, 226, 232), width=2)
-    d.text((110, 26), "DOĞRU İFADE:" if good else "SÖYLEDİĞİN:", font=F(TYPE, 34), fill=MUTE)
+    d.text((110, 26), etiket or ("DOĞRU İFADE:" if good else "SÖYLEDİĞİN:"), font=F(TYPE, 34), fill=MUTE)
     fs = 120
     while d.textlength(main, font=F(TYPE_B, fs)) > w - 260: fs -= 4
     fm = F(TYPE_B, fs); x = 110; y0 = 100
     d.text((x, y0), main, font=fm, fill=INK)
-    if not good:  # kırmızı kalemle titrek üstü çizik
+    if good is False:  # kırmızı kalemle titrek üstü çizik
         tw = d.textlength(main, font=fm); yy = y0 + fs * .55
         jline(d, [(x - 15, yy + 6), (x + tw + 20, yy - 8)], RED, 10, seed=3, amp=3)
         jline(d, [(x - 10, yy + 22), (x + tw + 10, yy + 4)], RED, 7, seed=7, amp=3)
-    d.text((x, y0 + fs + 30), ok, font=F(HAND, 64), fill=COR)
-    if tr: d.text((x, y0 + fs + 120), "= " + tr, font=F(TYPE, 48), fill=(70, 70, 70))
+    # okunuş YAZILMAZ (Enes, 11 Aralık); kartta sadece ifade + Türkçesi (el yazısı, mercan)
+    if tr:
+        ft = F(HAND, 66)
+        for i, ln in enumerate(wrap(d, "= " + tr, ft, w - 160)[:2]): d.text((x, y0 + fs + 40 + i * 80), ln, font=ft, fill=COR)
     # ataş
     clip = Image.new("RGBA", (70, 170), (0, 0, 0, 0)); cd = ImageDraw.Draw(clip)
     cd.rounded_rectangle((8, 8, 62, 160), 27, outline=(150, 150, 156), width=7); cd.rounded_rectangle((22, 30, 48, 120), 13, outline=(150, 150, 156), width=6)
