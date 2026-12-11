@@ -703,7 +703,8 @@
    "not": "Videoda söylenen barmen notu kitapta da geçmeli; kitap içerikleri depoda yok, Enes PDF gönderirse eşleştir."
   },
   "verimlilik": "Enes, 10 Aralık: 'Minimum krediyle çalış, kaliteden ödün vermeden' (hem ElevenLabs hem Claude). ELEVENLABS: anlatım tek parça ve tek seferde üretilir (tek.py var olan mp3'ü tekrar üretmez); ses denemesi/örnek üretme yok; anlatım kısaltılmaz (Enes: 'konuşsun, o kadar kredi yemez'); tüketim pipeline/seslendirme/kullanim.jsonl'e otomatik yazılır (character-cost başlığı). CLAUDE: var olan çizim/betikleri yeniden kullan (yeni çizimi sadece gerekince yaz); web doğrulamasını tek arama turu + tek web-fetch ajanında topla (bütün iddialar birlikte); Reels'te önce 6-8 karelik tek önizleme sayfası (render ONLY modu), sorun yoksa tek tam render; görsel kontrolde tek birleşik küçük sayfa (sheet) oku, sayfa sayfa okuma; büyük dosyaları/uzun çıktıları okuma (head/tail, grep); Buffer'a yüklemeden önce son hâl kesin olsun ki silip yeniden planlama gerekmesin; son mesaj kısa.",
-  "eleven_kontrol": "17 Aralık'ta haftalık kontrol: kullanim.jsonl toplamı vs Starter aylık ~75 bin (ElevenLabs hesap yenilenme tarihine göre). Anahtarda user_read izni yok; kesin kalan kredi için Enes'in Usage sayfası ya da anahtara 'User: Read' izni gerekir."
+  "eleven_kontrol": "17 Aralık'ta haftalık kontrol: kullanim.jsonl toplamı vs Starter aylık ~75 bin (ElevenLabs hesap yenilenme tarihine göre). Anahtarda user_read izni yok; kesin kalan kredi için Enes'in Usage sayfası ya da anahtara 'User: Read' izni gerekir.",
+  "belgesel": "Enes, 11 Aralık: kafein örneği gibi BELGESEL Reels haftada 2, ek slot Salı ve Cuma 20:00; kapanış konuya göre tek CTA (yılbaşı konusu -> Kalabalığa Kokteyl, değilse e-kitaplar %20). Ayrıntı TALIMAT.md 'BELGESEL REELS'."
  },
  "rankings": [
   {

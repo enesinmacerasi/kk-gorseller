@@ -16,7 +16,7 @@ Tarif bedava, satılan şey "neden olmadı"nın cevabı: 10 yıllık bar şefini
 - 15:30 REELS – TARİF (sesli; kapanış reel_cta.cta_tarif)
 - 18:30 KARUSEL – KİTAP (5 sayfa, VS ya da SIRALAMA/DERGİ; sonda TEK satış sayfası: ya e-kitaplar + %20 ya Kalabalığa Kokteyl, ikisi aynı postta ASLA olmaz)
 - 21:00 REELS – KİTAP (sesli; kapanış reel_cta.cta_yilbasi)
-Her çalışmada hazırlayıp Buffer'da otomatik planla: BUGÜN 15:30 Reels (TARİF), BUGÜN 18:30 karusel (KİTAP), BUGÜN 21:00 Reels (KİTAP), YARIN 12:30 karusel (TARİF). Önce Buffer'da (org "My organization" 6b0993a81a97249ef3c94514, Instagram kanalı 6b0994458541f09ecbc247b0) list_posts ile o günün planlı paylaşımlarına bak: aynı slota ikinci paylaşım koyma; bir türden (karusel-TARİF, Reels-TARİF, karusel-KİTAP, Reels-KİTAP) o gün zaten varsa o türü tekrar ekleme. Buffer en fazla 10 planlı paylaşım; aşacaksan en geç saatliyi sonraki çalışmaya bırak ve söyle. Hazır ama planlanmamış Reels (posted.json reels'te slot'u boş, ölçüsüz, sesli) varsa ve kokteyli çakışmıyorsa önce onu kullan.
+Her çalışmada hazırlayıp Buffer'da otomatik planla: BUGÜN 15:30 Reels (TARİF), BUGÜN 18:30 karusel (KİTAP), BUGÜN 21:00 Reels (KİTAP), YARIN 12:30 karusel (TARİF); Salı ve Cuma ayrıca BUGÜN 20:00 BELGESEL Reels (aşağıda). Önce Buffer'da (org "My organization" 6b0993a81a97249ef3c94514, Instagram kanalı 6b0994458541f09ecbc247b0) list_posts ile o günün planlı paylaşımlarına bak: aynı slota ikinci paylaşım koyma; bir türden (karusel-TARİF, Reels-TARİF, karusel-KİTAP, Reels-KİTAP) o gün zaten varsa o türü tekrar ekleme. Buffer en fazla 10 planlı paylaşım; aşacaksan en geç saatliyi sonraki çalışmaya bırak ve söyle. Hazır ama planlanmamış Reels (posted.json reels'te slot'u boş, ölçüsüz, sesli) varsa ve kokteyli çakışmıyorsa önce onu kullan.
 
 ## KURULUM
 1. Depoyu ekle (add_repo enesinmacerasi/kk-gorseller, push) ve klonla. `bash pipeline/setup.sh` (betikler /home/claude/carousel, fontlar, kitap görselleri), `bash sesler/indir.sh`.
@@ -76,7 +76,8 @@ TARİF paylaşımlarında (görsel, seslendirme, açıklama) "DM" kelimesi HİÇ
 - Bilim/doğa/tarih kökenli "aslında öyle değil" hikâyesi (ör. kafein bitkinin böcek zehri; hops/ardıç/kınakına neden acı; şampanyanın kabarcığı bir hataydı). Kanca ilk cümlede zıtlık; iki bağımsız kaynakla doğrulanır.
 - Görsel dil: sakin, minimal vektör animasyon; kâğıt dokulu krem/kahve/yeşil soluk palet, vinyet; yavaş büyüyen dallar, uçuşan tanecikler, yumuşak geçişler (zoom-punch/vuus/pop YOK; ekran yine hep hafif hareketli). Yazı: üst üçte birde küçük, tek satırlık altyazı, kelime kelime koyulaşan (karaoke) Fira Sans; büyük başlık yok.
 - Ses: tek parça, sakin belgesel anlatımı (Recep), 35-45 sn; hafif ambiyans müziği. Ölçü yok.
-- Kapanış tek ve yumuşak: son sahne hikâyeyi bağlayan bir cümle + küçük "10 yıllık bar şefinden: e-kitaplar profilde" ya da konuya göre tek CTA (TEK CTA kuralı).
+- SIKLIK (Enes, 11 Aralık): haftada 2, EK slot Salı ve Cuma 20:00 (günlük 4 paylaşım aynen kalır). Salı/Cuma çalışmalarında o günün 20:00 BELGESEL Reels'ini de hazırla ve planla; posted.json reels'te type "belgesel".
+- Kapanış: hikâyeyi bağlayan son cümleden sonra konuya göre TEK CTA: yılbaşı/kalabalık/parti konusu -> cta_yilbasi + YILBAŞI paragrafı; değilse e-kitaplar + lansmana özel %20 (reel19.py cta_kitaplar) + İNDİRİM paragrafı. İkisi birlikte asla.
 
 ## STORY (Pzt, Çar, Cuma) – ENES'İN ONAYI OLMADAN PLANLAMA
 - Siyah çerçeve stories/cerceve-komur.jpg; Enes 18:30 karuselini "Story'ne ekle" ile yerleştirir. Buffer'a ekleme; son mesajda çerçeveyi gönder, paylaşımı, önerilen saati (19:30) ve müziği (1 + yedek) yaz, "Bu story'yi planlayayım mı?" diye sor.
