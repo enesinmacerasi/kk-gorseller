@@ -1,0 +1,225 @@
+{
+ "format": "kelime",
+ "dosya_no": 8,
+ "konu": "HER GÜN SÖYLEDİĞİN 10 KALIP",
+ "kanca_ekran": "İNGİLİZCESİNİ BİLİYOR MUSUN?",
+ "ust": "HER GÜN SÖYLEDİĞİN 10 KALIP",
+ "birim": "10 KALIP",
+ "sure": 2,
+ "soru": "İngilizcesi ne?",
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunları her gün Türkçe söylüyorsun. İngilizcesini biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Aynen.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Exactly.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Haklısın.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "You're right.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bir dakika.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hold on.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Acele et.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hurry up.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sakin ol.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Calm down.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Boş ver.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Forget it.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şaka yapıyorum.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "I'm kidding.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Emin misin?",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Are you sure?",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bence de.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "I think so too.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ne demek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Don't mention it.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaç tanesini bildin? Kaydet, yarın kullan."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Aynen",
+   "Exactly"
+  ],
+  [
+   "Haklısın",
+   "You're right"
+  ],
+  [
+   "Bir dakika",
+   "Hold on"
+  ],
+  [
+   "Acele et",
+   "Hurry up"
+  ],
+  [
+   "Sakin ol",
+   "Calm down"
+  ],
+  [
+   "Boş ver",
+   "Forget it"
+  ],
+  [
+   "Şaka yapıyorum",
+   "I'm kidding"
+  ],
+  [
+   "Emin misin?",
+   "Are you sure?"
+  ],
+  [
+   "Bence de",
+   "I think so too"
+  ],
+  [
+   "Ne demek",
+   "Don't mention it"
+  ]
+ ],
+ "kaynak": "Enes'in önerisi instagram.com/reel/DdqU2e4OG9J (Türkçe kalıp → İngilizce, film sahneleriyle) – film klibi yok (telif), tahta formatı; kalıplar referanstakilerden (neyse, fark etmez, kesinlikle, haber ver) farklı; anlamlar Cambridge ile kontrol. 'Ne demek' = teşekküre cevap anlamında."
+}

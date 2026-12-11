@@ -94,7 +94,8 @@ def render(folder, out, muzik=None):
     BG = wall()
     fBig = F(HAND, 128); fAns = F(HAND, 100); fQ = F(FIRA, 36)
     # alt liste: 2 sütun x 10
-    LY0, LH = 905, 54; colw = (BX1 - BX0 - 80) / 2
+    LY0, LH = 905, 54; NC = 1 if n <= 10 else 2; colw = (BX1 - BX0 - 80) / NC
+    SORU = c.get("soru", "Türkçesi ne?"); MAXW = BX1 - BX0 - 70
     fL = F(HAND, 34)
     dd = ImageDraw.Draw(Image.new("RGB", (4, 4)))
     while max(dd.textlength(e + "  " + t, font=fL) for e, t in WD) > colw - 10: fL = F(HAND, fL.size - 1)
@@ -127,6 +128,8 @@ def render(folder, out, muzik=None):
             if t < vis_end + 0.25:
                 fade = 1 - ease((t - vis_end) / .25) if t > vis_end else 1
                 k = KX.back((t - e0 + .05) / .3)
+                fBig = F(HAND, 128)
+                while dd.textlength(en, font=fBig) > MAXW: fBig = F(HAND, fBig.size - 4)
                 L = Image.new("RGBA", (W, 260), (0, 0, 0, 0)); glow_text(L, (BCX - dd.textlength(en, font=fBig) / 2, 40), en, fBig, GRN)
                 if k != 1 or fade < 1:
                     sc = max(.05, k); L2 = L.resize((max(1, int(W * sc)), max(1, int(260 * sc))), Image.LANCZOS)
@@ -135,13 +138,15 @@ def render(folder, out, muzik=None):
                 else:
                     img.alpha_composite(L, (0, BY0 + 130))
                 d = ImageDraw.Draw(img)
-                lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(lay).text((BCX - dd.textlength("Türkçesi ne?", font=fQ) / 2, BY0 + 345), "Türkçesi ne?", font=fQ, fill=(220, 215, 205, int(255 * fade)))
+                lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(lay).text((BCX - dd.textlength(SORU, font=fQ) / 2, BY0 + 345), SORU, font=fQ, fill=(220, 215, 205, int(255 * fade)))
                 img.alpha_composite(lay); d = ImageDraw.Draw(img)
                 if e1 <= t < t0:
                     q = t - e1; num = int(SR_) - int(min(SR_ - .001, q)); frac = 1 - (q % 1)
                     ring(img, BCX, BY0 + 520, num, frac)
                 elif t >= t0:
                     rv = min(1, (t - t0 + .05) / max(.35, (t1 - t0) * .9))
+                    fAns = F(HAND, 100)
+                    while dd.textlength(tr, font=fAns) > MAXW: fAns = F(HAND, fAns.size - 4)
                     tw = dd.textlength(tr, font=fAns); x0 = BCX - tw / 2
                     lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
                     xe = glow_text(lay, (x0, BY0 + 450), tr, fAns, PNK, rv)
@@ -170,7 +175,9 @@ def render(folder, out, muzik=None):
         # KK başlıkları
         if t < 3.2:
             KX.slide(img, 40, c["ust"], KX.B(104), KX.CREAM, t, 0, 1)
-            KX.hook_box(img, 165, c["kanca_ekran"], t, size=112, shake=(0.5, 0.8))
+            hs = 112
+            while KX._D.textlength(c["kanca_ekran"], font=KX.B(hs)) > 900: hs -= 4
+            KX.hook_box(img, 165, c["kanca_ekran"], t, size=hs, shake=(0.5, 0.8))
         else:
             KX.slide(img, 70, c["ust"], KX.B(96), KX.CREAM, t - 3.2, 0, -1)
         if outro and t >= outro[0][0] - 0.3:
