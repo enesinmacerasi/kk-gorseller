@@ -26,7 +26,7 @@ def chunks_of(src):
     return ch
 
 
-def audio(folder, n, SAYIM=SAYIM):
+def audio(folder, n, SAYIM=SAYIM, drop=None, sira=None):
     """giriş parçaları + 2n kelime parçası + kapanış; EN->TR arası tam SAYIM sn (geri sayım)"""
     src = os.path.join(folder, "ses.mp3"); ch = chunks_of(src)
     n_intro = int(os.environ.get("N_INTRO", "0")) or None
@@ -38,6 +38,13 @@ def audio(folder, n, SAYIM=SAYIM):
         n_intro = sum(1 for a, b in ch if (a + b) / 2 < t1 - 0.1)
     n_out = len(ch) - n_intro - 2 * n
     assert n_out >= 1, (len(ch), n_intro, n)
+    # sesi yeniden üretmeden düzenleme (kredi yok): giriş parçası atla, kelime sırasını değiştir
+    if drop or sira:
+        intro_c = [x for j, x in enumerate(ch[:n_intro]) if j not in (drop or [])]
+        pairs = [ch[n_intro + 2 * i: n_intro + 2 * i + 2] for i in range(n)]
+        if sira: pairs = [pairs[i] for i in sira]
+        ch = intro_c + [x for pr in pairs for x in pr] + ch[n_intro + 2 * n:]
+        n_intro = len(intro_c)
     plan, t = [], 0.0
     items, newt = [], []
     for i, (a, b) in enumerate(ch):
@@ -76,8 +83,9 @@ def ctext(d, cx, y, s, f, fill):
 
 def render(folder, out, muzik=None):
     c = json.load(open(os.path.join(folder, "icerik.json")))
-    WD = c["kelimeler"]; n = len(WD)
-    SR_ = float(c.get("sure", SAYIM)); audio_p, intro, words, outro, AT = audio(folder, n, SR_)
+    WD = c["kelimeler"]; n = len(WD); sira = c.get("sira")
+    if sira: WD = [WD[i] for i in sira]
+    SR_ = float(c.get("sure", SAYIM)); audio_p, intro, words, outro, AT = audio(folder, n, SR_, c.get("giris_atla"), sira)
     TT = round(AT + 1.2, 2)
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", audio_p, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
     a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; hop = 16000 // FPS

@@ -48,6 +48,9 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   İlk cümle örnekleri (konuya göre değiştir, aynısını tekrar etme): "Ben yazmadan önce söyle, kaçını biliyorsun?", "Bunların yarısını herkes yanlış söylüyor.",
   "Sen de böyle diyorsan dur.", "Üç saniye ver, cevabı benden önce bul." Kanca metni her videoda farklı olsun.
   İki Reels arası en az 3 saat (slotlar 16:00 ve 19:00).
+- KELİME TESTİ FORMATI (pipeline/kelime.py, örnek reels/006-20kelime, 007-30fiil): "N kelime/fiil, her birine 2 saniye" (Enes: süre 2 sn).
+  Sıralama: EN KOLAY kelimeler başa (angry, hungry, tired…) ki izleyici "biliyorum" deyip devam etsin; zorlar sona. Kelime sırası/giriş cümlesi
+  sonradan değişirse ses yeniden üretilmez: icerik.json "sira" (yeni sıra = eski indeksler) ve "giris_atla" (atlanacak giriş parçası) kullanılır.
 - KONU ÇEŞİTLİLİĞİ (Enes, 11 Aralık: "hep düzensiz fiillerden gitmeyelim"): aynı seri ARKA ARKAYA iki Reels olmaz; düzensiz fiiller
   en fazla 4 Reels'te 1. Sıra durum.json `reels_seri_sirasi`ndan döner, son yapılanı `yapildi`dan bak. Seriler (iki sütun da İngilizce, satırın 3. alanı Türkçe anlam):
   1) SIK HATALAR — WRONG | RIGHT (I am agree → I agree, I am boring → I am bored, I said him → I told him, I go to home → I go home,
