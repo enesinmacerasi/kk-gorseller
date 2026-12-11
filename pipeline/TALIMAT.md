@@ -72,6 +72,12 @@ TARİF paylaşımlarında (görsel, seslendirme, açıklama) "DM" kelimesi HİÇ
 - Buffer: metadata.instagram {type:"reel", shouldShareToFeed:true}, video raw URL, thumbnailOffset 500.
 - Açıklama: 1) kanca 2) 2-4 cümle bilgi + malzemeler/yapılış (ölçüsüz) + "Ölçüler ve püf noktaları e-kitapta." 3) TARİF: TARİF cümlesi; KİTAP: YILBAŞI paragrafı 4) "Kaydet, ..." (+ KİTAP'ta yorum sorusu, uygunsa "X seven arkadaşına gönder") 5) tam 5 hashtag.
 
+## BELGESEL REELS (Enes, 11 Aralık; örnek: "Kafein kahvenin bize hediyesi değildi" Reels'i, 42 sn)
+- Bilim/doğa/tarih kökenli "aslında öyle değil" hikâyesi (ör. kafein bitkinin böcek zehri; hops/ardıç/kınakına neden acı; şampanyanın kabarcığı bir hataydı). Kanca ilk cümlede zıtlık; iki bağımsız kaynakla doğrulanır.
+- Görsel dil: sakin, minimal vektör animasyon; kâğıt dokulu krem/kahve/yeşil soluk palet, vinyet; yavaş büyüyen dallar, uçuşan tanecikler, yumuşak geçişler (zoom-punch/vuus/pop YOK; ekran yine hep hafif hareketli). Yazı: üst üçte birde küçük, tek satırlık altyazı, kelime kelime koyulaşan (karaoke) Fira Sans; büyük başlık yok.
+- Ses: tek parça, sakin belgesel anlatımı (Recep), 35-45 sn; hafif ambiyans müziği. Ölçü yok.
+- Kapanış tek ve yumuşak: son sahne hikâyeyi bağlayan bir cümle + küçük "10 yıllık bar şefinden: e-kitaplar profilde" ya da konuya göre tek CTA (TEK CTA kuralı).
+
 ## STORY (Pzt, Çar, Cuma) – ENES'İN ONAYI OLMADAN PLANLAMA
 - Siyah çerçeve stories/cerceve-komur.jpg; Enes 18:30 karuselini "Story'ne ekle" ile yerleştirir. Buffer'a ekleme; son mesajda çerçeveyi gönder, paylaşımı, önerilen saati (19:30) ve müziği (1 + yedek) yaz, "Bu story'yi planlayayım mı?" diye sor.
 - Onay gelirse Buffer create_post: schedulingType "notification", customScheduled, görsel çerçeve raw URL, metadata.instagram {type:"story", shouldShareToFeed:false, link: Kalabalığa Kokteyl linki (KİTAPLAR sonluysa shopier.com/konusankokteyller)}, text: adımlar + link çıkartması + müzik. Buffer uygulaması bildirimleri açık olmalı; hatırlat.
