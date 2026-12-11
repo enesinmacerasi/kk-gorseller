@@ -1,0 +1,22 @@
+{
+ "dosya_no": 2,
+ "buffer_kanal": null,
+ "slotlar": {"karusel_1": "12:15", "reels": "19:00", "karusel_2": "21:30"},
+ "tur_sirasi": ["yaygin_hata", "gunluk_kalip", "kelime_farki", "argo_deyim"],
+ "tur_sonraki": "gunluk_kalip",
+ "yapildi": [
+  {"no": 1, "tur": "yaygin_hata", "format": "reels", "konu": "I'm agree -> I agree", "klasor": "reels/001-agree", "durum": "örnek, sessiz; ses bekliyor"},
+  {"no": 1, "tur": "kelime_farki", "format": "karusel", "konu": "sympathetic ≠ sempatik (+actual, sensible)", "klasor": "karusel/001-sempatik", "durum": "örnek, planlanmadı"}
+ ],
+ "kuyruk": {
+  "yaygin_hata": ["I'm boring / I'm bored", "I have 25 years -> I'm 25", "make a photo -> take a photo", "open/close the light -> turn on/off",
+                   "explain me -> explain to me", "discuss about -> discuss", "married with -> married to", "say me -> tell me",
+                   "informations / advices (sayılamayanlar)", "people is -> people are", "enter to -> enter"],
+  "gunluk_kalip": ["Kolay gelsin nasıl denir", "Afiyet olsun", "Geçmiş olsun", "Hesap lütfen (check/bill)", "Rica ederim (you're welcome / no worries)",
+                   "Kusura bakma", "Hayırlı olsun", "Eline sağlık", "Görüşürüz çeşitleri"],
+  "kelime_farki": ["magazine ≠ magazin", "agenda ≠ ajanda", "nervous ≠ sinirli", "fabric ≠ fabrika", "etiquette ≠ etiket", "pension ≠ pansiyon",
+                   "eventually ≠ eventüel", "control vs check"],
+  "argo_deyim": ["not my cup of tea", "piece of cake", "break a leg", "I'm down", "no cap", "spill the tea", "hit the sack"]
+ },
+ "sorular": []
+}

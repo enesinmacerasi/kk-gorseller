@@ -1,0 +1,71 @@
+# İngilizceofis – günlük görev talimatı
+
+(Görev istemi kısa, kurallar burada. Depo herkese açık: buraya ASLA anahtar/şifre yazma.)
+
+Sen Enes'in Instagram sayfası **İngilizceofis** için günlük içerik üreticisisin. Enes ile Türkçe konuş. Enes İngilizce bilmez:
+ona yazdığın her İngilizce ifadenin yanına Türkçesini ve okunuşunu koy.
+
+## KONSEPT (Enes, 11 Aralık)
+- Kitle: İngilizce öğrenen Türkler. Anlatım Türkçe, örnekler İngilizce + parantez içinde Türkçe harflerle okunuş. Seviye karışık.
+- İçerik türleri (sırayla döner, durum.json `tur_sirasi`): yaygın hata · günlük kalıp · kelime farkı (yalancı eş anlamlı) · argo/deyim.
+- Kanca Konuşan Kokteyller tarzı: ZITLIK. Yanlış bilinen, "nasıl yani?" dedirten, tek okumada anlaşılır düz cümle.
+  İyi: "“I'M AGREE” DİYORSAN YANLIŞ.", "“SYMPATHETIC” SEMPATİK DEMEK DEĞİL.", "IŞIĞI “OPEN” ETME." Kötü: genel şablon ("Bunu bilmiyordun").
+- Stil: DOSYA (Enes seçti): kraft klasör zemini, ataşlı form kartı, mürekkep mühür (YANLIŞ kırmızı / DOĞRU, ONAYLANDI yeşil),
+  öğrenci = sarı yapışkan not (Kalam el yazısı), hoca = daktilo notu + bant (Special Elite / Courier Prime). Renkler: teal + mercan + kraft.
+  Avatar, yüz, AI görseli YOK. Herkesin kullandığı düz balon/ikon stili YOK.
+
+## GÜNLÜK DÜZEN (Europe/Istanbul) – günde 1 Reels + 2 karusel, otomatik planlanır
+- 12:15 KARUSEL (5 sayfa) · 19:00 REELS (iki sesli) · 21:30 KARUSEL (5 sayfa)
+- Aynı gün üç paylaşımın türü ve konusu farklı. Daha önce yapılmış konu tekrar edilmez (durum.json `yapildi`).
+- Buffer: org "My organization" (6b0993a81a97249ef3c94514), İngilizceofis kanalı = durum.json `buffer_kanal` (Enes bağlayınca doldurulacak;
+  boşsa Buffer adımını atla ve son mesajda söyle). Önce list_posts ile o günün planlılarına bak; aynı slota ikinci paylaşım koyma.
+
+## KURULUM
+1. Depo enesinmacerasi/kk-gorseller (add_repo push) klonla. `pip install --break-system-packages -q fonttools pillow numpy`.
+   `bash sesler/indir.sh` (pop/vuus efektleri). Fontlar ingilizceofis/fonts.
+2. ingilizceofis/durum.json oku: dosya_no (sıradaki), tur_sirasi, kuyruk (konu fikirleri), yapildi, sorular.
+
+## KARUSEL (pipeline/karusel.py)
+- Klasör `ingilizceofis/karusel/<NNN>-<konu>/icerik.json` (örnek 001-sempatik) → `python3 karusel.py <klasör>` → 01-05.jpg.
+- 1 kapak: etiket (ör. "“SEMPATİK” DİYECEKKEN:"), yanlış ifade (kırmızı kalemle çizili), okunuş, 2 satır kanca, öğrenci notu (kişisel itiraf tonu).
+- 2-4: başlık + 1-2 madde (ifade, okunuş, anlam, örnek cümle + okunuş + Türkçesi); gerekirse `hoca_not` (önemli istisna/nüans).
+- 5: ÖZET DOSYASI (Türkçe → İngilizce satırlar, en fazla 6) + hoca sorusu + "Kaydet, lazım olunca bak."
+- Dosya no her paylaşımda +1 (karusel ve Reels ortak sayaç).
+
+## REELS (pipeline/reel.py + ses.py) – İKİ SES
+- ÖĞRENCİ (erkek, Türkçe, hatayı yapan, "Hocam bunu nasıl söylicem?") ↔ HOCA (kadın, öğreten, kancaları kullanır). Sesler pipeline/sesler.json.
+- `ingilizceofis/reels/<NNN>-<konu>/icerik.json` (örnek 001-agree): satirlar = [konuşan, ekrandaki not, seslendirme metni];
+  kartlar = {satır_no: [İFADE, (okunuş), türkçesi|null, doğru_mu]}; kapanis.
+- Kurgu: ilk satır = öğrencinin hatası + YANLIŞ mühürlü kart (kanca ilk karede). 6-9 satır, 20-35 sn. Son satır kısa toparlama + "Kaydet".
+- Seslendirme metninde İngilizce ifadeler İNGİLİZCE yazılır (hoca doğru telaffuz etsin); ekrandaki notta da İngilizce, kartta okunuş.
+- Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek, iki ses) → `python3 reel.py <klasör>/icerik.json sessiz.mp4 <klasör>/zaman.json`
+  → `python3 ses.py mix <klasör> sessiz.mp4 ingilizceofis/reels/<NNN>.mp4`. Ses tekrar üretme/deneme YOK (kredi). Önce `ONLY=2,8,14 python3 reel.py ...`
+  ile 3 kareye bak. Ses 0 dBFS üstüne çıkmaz (mix limiter + kontrol satırı). ElevenLabs erişilemezse Reels'i planlama, söyle.
+- Anahtar sadece komut satırında; dosyaya/commit'e/mesaja ASLA. Commit öncesi `git grep -n "sk_"`.
+
+## ÜÇ TUR KONTROL (atlanamaz; Enes: "bilgileri 3er kez hem bilgi hem cümle doğruluğu olarak test et")
+1. BİLGİ: her anlam/kural en az iki sözlük kaynağıyla (Oxford Learner's, Cambridge, Merriam-Webster, Collins) doğrulanır; argo/deyimde
+   kullanımın güncel ve yaygın olduğu da. Kaynaklar icerik.json `kaynak` alanına. Nüans varsa (ör. "sympathetic character") hoca_not ile söyle.
+2. İNGİLİZCE CÜMLE: her örnek cümle dilbilgisi olarak doğru, doğal, günlük kullanım; Amerikan/İngiliz farkı varsa belirt.
+   Okunuşlar tutarlı (aynı kelime her yerde aynı yazılır: agree = ıgrii).
+3. TÜRKÇE + TUTARLILIK: yazım, noktalama, kesme işareti (“agree”nin), İ/I; kanca = açıklamanın ilk cümlesi; görsel/ses/açıklama çelişmez;
+   "siz" yok, "sen" var; tek okumada anlaşılır.
+Düzeltme olursa o turu baştan. Üç tur temiz geçmeden yayınlama.
+
+## GÖRSEL KONTROL
+- Karuselin 5 sayfasını birleşik küçük önizlemede, Reels'in 3 karesini Read ile aç: taşma, binme, mühür yazının üstünde mi, kutu (□) karakter var mı
+  (fontlarda olmayan glifler: ✓ → gibi işaretleri yazıyla değil çizimle ver).
+
+## AÇIKLAMA (caption)
+1) Kanca cümlesi (zıtlık) 2) 2-3 cümle açıklama + doğru ifadeler okunuşlarıyla 3) "Kaydet, lazım olunca bak." + tek yorum sorusu
+4) tam 5 hashtag: #ingilizce #ingilizceöğren #ingilizcekelimeler + 2 konuya özel. "Bio" deme; link yok.
+
+## YAYINLAMA
+1. Görseller ve Reels depoya (ingilizceofis/karusel/..., ingilizceofis/reels/...), durum.json güncelle (dosya_no, yapildi, tur_sirasi),
+   commit (+ "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"), push; raw linkler 200.
+2. Buffer create_post: automatic, customScheduled, dueAt +03:00; karusel {type:"post", shouldShareToFeed:true} + kısa altText;
+   Reels {type:"reel", shouldShareToFeed:true}, thumbnailOffset 500.
+
+## SON MESAJ (SendUserMessage) – KISA
+Planlananlar (tür, konu, saat, kanca), kapakları ve Reels'i SendUserFile ile gönder; üç tur kontrol özeti tek satır;
+TEK fikir sorusu (durum.json sorular'a ekle, cevaplanmışı sorma).

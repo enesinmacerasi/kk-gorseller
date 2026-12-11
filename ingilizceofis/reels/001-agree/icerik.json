@@ -1,0 +1,23 @@
+{
+ "dosya_no": 1,
+ "konu": "AGREE",
+ "tur": "yaygin_hata",
+ "kanca": "Toplantıda “I'm agree” dedim, herkes güldü.",
+ "satirlar": [
+  ["ogr", "Hocam, toplantıda “I'm agree” dedim. Herkes güldü.", "Hocam, toplantıda “I'm agree” dedim. Herkes güldü. Neden ya?"],
+  ["hoca", "Çünkü İngilizcede öyle bir cümle yok.", "Çünkü İngilizcede öyle bir cümle yok."],
+  ["hoca", "“Agree” zaten “katılıyorum” demek. Önüne “am” gelmez.", "“Agree” zaten “katılıyorum” demek. Önüne “am” gelmez. Sadece: I agree."],
+  ["ogr", "Peki katılmıyorsam?", "Peki katılmıyorsam?"],
+  ["hoca", "“I don't agree.” “I'm not agree” da yanlış.", "I don't agree. “I'm not agree” da yanlış."],
+  ["ogr", "Çok katılıyorsam?", "Peki çok katılıyorsam?"],
+  ["hoca", "“I totally agree.”", "I totally agree."],
+  ["hoca", "“Agree”nin önüne “am” koyma. Kaydet, toplantıda lazım olur.", "Kısacası, “agree”nin önüne “am” koyma. Kaydet, toplantıda lazım olur."]
+ ],
+ "kartlar": {
+  "0": ["I'M AGREE", "(aym ıgrii)", null, false],
+  "2": ["I AGREE", "(ay ıgrii)", "katılıyorum", true],
+  "4": ["I DON'T AGREE", "(ay dont ıgrii)", "katılmıyorum", true],
+  "6": ["I TOTALLY AGREE", "(ay totıli ıgrii)", "kesinlikle katılıyorum", true]
+ },
+ "kapanis": "KAYDET · TOPLANTIDA LAZIM OLUR"
+}
