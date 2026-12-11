@@ -40,6 +40,7 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   VURGU = o satırda kart ile sohbet arasındaki aksiyon alanında kelime kelime fırlayan 2-4 kelimelik büyük yazı (ör. "HERKES GÜLDÜ!",
   "KATILMIYORSAM?", "AM KOYMA!"); HER satırda olmalı (Enes: sabit ekran olmasın, ölü saniye olmasın).
   kartlar = {satır_no: [İFADE, "", türkçesi|null, doğru_mu]} (okunuş alanı boş kalır); kapanis.
+- Yerleşim (Enes, 11 Aralık): Instagram'ın alt yazı/kanal adı alanı (alt ~450 px) ve sağdaki ikonlar içeriği kapatır; balonlar ve kapanış ortada kalır (reel.py ayarlı).
 - Kurgu: ilk satır = öğrencinin hatası + YANLIŞ mühürlü kart (kanca ilk karede). 6-9 satır, hedef 15-20 sn (en fazla ~21). 'Yazıyor…' beklemesi YOK, mesajlar arka arkaya gelir. Son satır kısa toparlama + "Kaydet".
 - Seslendirme metninde İngilizce ifadeler İNGİLİZCE yazılır (hoca doğru telaffuz etsin); ekranda okunuş yok.
 - Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek, iki ses) → `python3 ses.py sikistir <klasör> 1.25` (Enes: 'pat pat', 15-20 sn: aralar 0,12 sn'ye iner, ses 1,25x; sesi yeniden ÜRETMEZ)

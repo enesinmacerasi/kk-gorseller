@@ -274,7 +274,7 @@ def render(out):
         ck = max([c for c in ckeys if starts[c] <= t] or [ckeys[0]])
         prev = [c for c in ckeys if c < ck]
         u = (t - starts[ck]) / 0.18
-        cx, cy = W // 2, 560
+        cx, cy = W // 2, 500
         if prev and u < 1:
             P = CARD[prev[-1]]; e_ = ease(u)
             P2 = P.rotate(-8 * e_, expand=True, resample=Image.BICUBIC)
@@ -293,7 +293,7 @@ def render(out):
             sc2 = 1.0 + max(0, 1 - ks) * 1.3
             S2 = S_.resize((int(S_.width * sc2), int(S_.height * sc2)), Image.BICUBIC)
             S2.putalpha(S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5))))
-            img.alpha_composite(S2, (int(W - 190 - S2.width / 2), int(345 - S2.height / 2)))
+            img.alpha_composite(S2, (int(W - 230 - S2.width / 2), int(290 - S2.height / 2)))
             if 1 <= ks < 2.2:  # mühür çarpınca ekran sarsılır
                 a_ = 14 * (2.2 - ks) / 1.2; shake = (int(a_ * math.sin(ks * 40)), int(a_ * math.cos(ks * 33)))
         # ---- sohbet: yazıyor... balonu + son balonlar + konuşan avatar büyür/dalga ----
@@ -302,7 +302,7 @@ def render(out):
         if nxt is not None and LINES[nxt][0] != LINES[cur][0] or (nxt is not None and starts[nxt] - starts[cur] > 1.2):
             pass
         shown = [j for j in range(len(LINES)) if starts[j] <= t][-2:]
-        y = 1790
+        y = 1440  # Instagram alt yazı/kanal adı alanının üstü (Enes: balonlar ortada)
         if nxt is not None:
             P, left = typing_pill(LINES[nxt][0], t)
             k = ease((0.45 - (starts[nxt] - t)) / 0.15)
@@ -316,7 +316,7 @@ def render(out):
         for j in reversed(shown):
             L, left, axy = BUB[j]
             k = ease((t - starts[j]) / 0.12)
-            if y - L.height < 1130: break
+            if y - L.height < 950: break
             if j == cur and speaking:  # karaoke: kelimeler konuşulurken yanar
                 frac = max(0, min(1, (t - starts[j]) / max(0.5, ends[j] - starts[j])))
                 nv = max(1, int(round(frac * NW[j] + 0.5)))
@@ -324,7 +324,7 @@ def render(out):
                 if key not in KCACHE: KCACHE[key] = bubble(LINES[j][0], LINES[j][1], with_av=False, nvis=nv)[0]
                 L = KCACHE[key]
             yy = y - L.height + int((1 - k) * 90)
-            x = 50 if left else W - 50 - L.width
+            x = 50 if left else W - 120 - L.width
             Lb = L
             if k < 1:
                 s_ = 0.85 + 0.15 * k + 0.05 * math.sin(k * math.pi)
@@ -361,7 +361,7 @@ def render(out):
             tot = sum(dd0.textlength(w_ + " ", font=fnt) for w_ in ws)
             if tot > W - 100:
                 fnt = F(BEBAS, int(fsz * (W - 100) / tot)); tot = W - 100
-            xx = (W - tot) / 2; base_y = 1110
+            xx = (W - tot) / 2; base_y = 860
             for wi_, w_ in enumerate(ws):
                 tw_ = (wi_ / len(ws)) * span * 0.6
                 k_ = (lt - tw_) / 0.14
@@ -382,7 +382,7 @@ def render(out):
         if speaking and env > 0.35 and rr_.random() < 0.35:
             left_ = LINES[cur][0] == "ogr"
             ch = "?" if LINES[cur][1].rstrip().endswith("?") or LINES[cur][0] == "ogr" else rr_.choice(["!", "•", "✓"])
-            PRT.append((t, rr_.uniform(80, 260) if left_ else W - rr_.uniform(80, 260), 1560, rr_.uniform(-60, 60), rr_.uniform(-260, -180), ch,
+            PRT.append((t, rr_.uniform(80, 260) if left_ else W - rr_.uniform(150, 330), 1250, rr_.uniform(-60, 60), rr_.uniform(-260, -180), ch,
                         COR if left_ else TEAL, rr_.randint(40, 70)))
         PRT[:] = [p for p in PRT if t - p[0] < 1.6]
         dd = ImageDraw.Draw(img)
@@ -396,11 +396,13 @@ def render(out):
             else:
                 dd.text((px, py), ch, font=F(FIRA_B, sz), fill=col + (al,))
         d = ImageDraw.Draw(img)
-        if t > starts[-1] + 0.4 and t > T - 2.2:
-            k = ease((t - (T - 2.2)) / 0.4)
-            d.rectangle((0, 1770 + int((1 - k) * 150), W, H), fill=TEAL)
-            msg = META.get("kapanis", "KAYDET")
-            fm = F(BEBAS, 72); d.text(((W - d.textlength(msg, font=fm)) / 2, 1805 + int((1 - k) * 150)), msg, font=fm, fill=(250, 246, 238))
+        if t > starts[-1] + 0.4 and t > T - 2.2:  # kapanış bandı ortada (altta Instagram yazısı kapatıyordu)
+            k = ease((t - (T - 2.2)) / 0.3)
+            msg = META.get("kapanis", "KAYDET"); fm = F(BEBAS, 76)
+            bw_ = d.textlength(msg, font=fm) + 90
+            bx_ = (W - bw_) / 2 - (1 - k) * W
+            d.rounded_rectangle((bx_, 1480, bx_ + bw_, 1590), 30, fill=TEAL)
+            d.text((bx_ + 45, 1494), msg, font=fm, fill=(250, 246, 238))
         if shake != (0, 0):
             img2 = Image.new("RGBA", img.size, CREAM + (255,)); img2.alpha_composite(img, shake); img = img2
         # kamera: her satırda "punch-in" (1.00 ↔ 1.05) + sürekli yavaş yakınlaşma
