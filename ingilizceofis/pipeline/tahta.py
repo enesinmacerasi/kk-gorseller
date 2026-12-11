@@ -6,16 +6,14 @@ analiziyle konuşma parçaları bulunur, aralar kısaltılır, hafif hızlanır.
 Kullanım: python3 tahta.py <klasör> <cikti.mp4> [muzik.mp3]"""
 import json, math, os, re, subprocess, sys, random
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import reel as R
-sys.path.insert(0, '/home/claude/kk-gorseller/pipeline/carousel')
-import reelfx as KX
 ACC = (255, 196, 90); KRED = (214, 34, 44)
 
 W, H, FPS = 1080, 1920, 30
 FD = R.FD
 BEBAS = FD + "bebas-neue.ttf"; HAND = FD + "Kalam-Bold.ttf"; FIRA = R.FIRA; FIRA_B = R.FIRA_B
-SFX = "/home/claude/sfx/"
+SFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ses") + "/"
 GRN = (120, 240, 140); PNK = (255, 90, 190); WHT = (235, 235, 230)
 OUTL = (40, 30, 28); SKIN = (240, 196, 160); HAIR = (60, 36, 28)
 MAXGAP_ARA = 0.55   # present ile past arası: izleyici tahmin etsin
@@ -60,6 +58,55 @@ def audio(folder, n_pairs):
     intro = newt[:n_intro]; pairs = [(newt[n_intro + 2 * i], newt[n_intro + 2 * i + 1]) for i in range(n_pairs)]
     outro = newt[n_intro + 2 * n_pairs:]
     return out, intro, pairs, outro, dur(out)
+
+
+class KX:
+    """Konuşan Kokteyller reelfx başlık dili (slide / pop / hook_box) – bağımsız kopya, KK kurulumuna gerek yok."""
+    CREAM = (246, 234, 214); INK = (34, 24, 20); RW = W
+    B = staticmethod(lambda s: ImageFont.truetype(R.FD + "bebas-neue.ttf", s))
+    _D = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+
+    @staticmethod
+    def back(t):
+        t = max(0, min(1, t)); c = 1.9
+        return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
+
+    @staticmethod
+    def fit(t, f, maxw=1000):
+        while KX._D.textlength(t, font=f) > maxw: f = KX.B(f.size - 4)
+        return f
+
+    @staticmethod
+    def text_layer(t, f, col, box=None):
+        w = int(KX._D.textlength(t, font=f)); pad = 34 if box else 6; vp = 14 if box else 4
+        L = Image.new("RGBA", (w + 2 * pad, int(f.size * 1.25) + 2 * vp), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+        if box: d.rounded_rectangle((0, 0, L.width - 1, L.height - 1), 36, fill=box)
+        d.text((pad, vp), t, font=f, fill=col)
+        return L
+
+    @staticmethod
+    def slide(img, y, t, f, col, lt, delay=0.0, side=1, box=None):
+        if lt < delay: return
+        L = KX.text_layer(t, KX.fit(t, f, 960 if box else 1000), col, box)
+        k = KX.back((lt - delay) / .35)
+        img.alpha_composite(L, (int(W / 2 - L.width / 2 + side * (1 - k) * 900), int(y + 4 * math.sin((lt - delay) * 5))))
+
+    @staticmethod
+    def pop(img, cy, t, f, col, lt, delay=0.0, box=None, pulse=.03):
+        if lt < delay: return
+        L = KX.text_layer(t, KX.fit(t, f, 960), col, box)
+        k = max(.05, KX.back((lt - delay) / .3) * (1 + pulse * math.sin((lt - delay) * 8)))
+        L = L.resize((max(1, int(L.width * k)), max(1, int(L.height * k))), Image.LANCZOS)
+        img.alpha_composite(L, (int(W / 2 - L.width / 2), int(cy - L.height / 2)))
+
+    @staticmethod
+    def hook_box(img, y, text, t, size=230, fill=(214, 34, 44), col=(246, 234, 214), shake=(0.9, 1.2)):
+        f = KX.B(int(size * (1 + .06 * math.sin(t * 9)))); w = KX._D.textlength(text, font=f)
+        box = Image.new("RGBA", (int(w + 90), f.size + 50), (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
+        bd.rounded_rectangle((0, 0, box.width - 1, box.height - 1), 30, fill=fill); bd.text((45, 8), text, font=f, fill=col)
+        box = box.rotate(-3 + 2 * math.sin(t * 6), expand=True, resample=Image.BICUBIC)
+        sh = 14 * math.sin(t * 40) if shake[0] < t < shake[1] else 0
+        img.alpha_composite(box, (int(W / 2 - box.width / 2 + sh), y))
 
 
 # ---------- sahne ----------

@@ -34,7 +34,20 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   [kart_ifadesi, türkçesi|null, true/false/null, etiket]). 5: ÖZET DOSYASI (Türkçe → İngilizce, en fazla 6 satır) + hocanın sorusu + "Kaydet, lazım olunca bak."
 - Dosya no her paylaşımda +1 (karusel ve Reels ortak sayaç).
 
-## REELS (pipeline/reel.py + ses.py) – İKİ SES
+## REELS = TAHTA FORMATI (Enes, 11 Aralık 16:13 onayladı ve paylattı – TEK GEÇERLİ REELS FORMATI; aşağıdaki sohbet/sahne bölümleri ESKİ, kullanma)
+- Referans: instagram.com/reel/De7GTjyiS65 (öğretmen siyah tahtada tabloyu canlı doldurur). Bizde animasyon KIZ öğretmen (hoca sesi, tek ses).
+- Örnek: reels/004-duzensiz/icerik.json → format "tahta", kanca_ekran (ör. "KAÇINI BİLİYORSUN?"), seri ("DÜZENSİZ FİİLLER #N"),
+  basliklar (2 sütun, ör. PRESENT/PAST; başka konuda ör. WRONG/RIGHT, TÜRKÇE/İNGİLİZCE değil!: iki İngilizce sütun ya da yanlış/doğru),
+  satirlar: ilk satır hoca girişi ("Ben yazmadan önce sen söyle."), sonra 8 satır ["hoca","","I eat. I ate.",["I eat","I ate","yemek"]]
+  (seslendirme: önce sol, nokta, sonra sağ – arada izleyici tahmin eder), son satır kısa kapanış ("Kaçını bildin? Kaydet.").
+- Başlıklar Konuşan Kokteyller dilinde (Enes: YF kutusu DEĞİL): krem Bebas üst satır kayarak, kırmızı eğik nabız kutusu kanca, sarı "BÖLÜM N" etiketi,
+  tahtada sarı Bebas sütun başlıkları; tahtada sol yeşil, cevap pembe neon el yazısıyla yazılır + kalem sesi; müzik lo-fi (ses/muzik_lofi.mp3) kısılarak.
+- Seriler dönüşümlü: düzensiz fiiller #2.. (go/went, take/took, make/made, give/gave, write/wrote, speak/spoke, sell/sold, find/found…),
+  phrasal verbs (look at/after/up/for…), sık hata tablosu (WRONG | RIGHT), kalıp tablosu. Her tabloda 6-8 satır, 20-30 sn.
+- Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek) → `ONLY=0.4,9,24 python3 tahta.py <klasör> /tmp/t.mp4` ile kareye bak
+  → `python3 tahta.py <klasör> ingilizceofis/reels/<NNN>.mp4 ingilizceofis/ses/muzik_lofi.mp3` (sessizlik kırpma + hız + mix içinde). Ses tekrar üretme YOK.
+
+## (ESKİ) REELS (pipeline/reel.py + ses.py) – İKİ SES
 - ÖĞRENCİ (erkek, Türkçe, hatayı yapan, "Hocam bunu nasıl söylicem?") ↔ HOCA (kadın, öğreten, kancaları kullanır). Sesler pipeline/sesler.json.
 - `ingilizceofis/reels/<NNN>-<konu>/icerik.json` (örnek 001-agree): satirlar = [konuşan, ekrandaki balon, seslendirme metni, VURGU];
   VURGU = o satırda kart ile sohbet arasındaki aksiyon alanında kelime kelime fırlayan 2-4 kelimelik büyük yazı (ör. "HERKES GÜLDÜ!",
@@ -50,7 +63,7 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - Anahtar sadece komut satırında; dosyaya/commit'e/mesaja ASLA. Commit öncesi `git grep -n "sk_"`.
 
 
-## REELS SADE DÜZEN + SAHNE (Enes, 11 Aralık – en güncel, öncekilerle çelişirse bu geçerli)
+## (ESKİ) REELS SADE DÜZEN + SAHNE
 - "Ekran kaotik olmasın, göz yorulmasın, en sade şekilde en yüksek anlam": üstte TEK büyük vektörel sahne paneli (pipeline/sahne.py;
   olay örgüsü: misafir gelir, ikram, arkadaş, kafe…), altında SADECE o an konuşan tek sohbet balonu. Üst şerit, mühür, parçacık,
   vurgu kelimeleri, zoom, sarsıntı YOK. Doğru/yanlış sahne balonunun rengiyle (yeşil/kırmızı + üstü çizili) anlatılır; Türkçesi mercan hap.

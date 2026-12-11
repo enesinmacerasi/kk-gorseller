@@ -1,5 +1,5 @@
 {
- "dosya_no": 3,
+ "dosya_no": 4,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -39,6 +39,14 @@
    "konu": "Are you drink coffee -> Would you like / Do you want / I'd like",
    "klasor": "reels/002-coffee",
    "durum": "planlandı 2026-12-11 15:30"
+  },
+  {
+   "no": "004",
+   "tur": "reels",
+   "format": "tahta",
+   "konu": "düzensiz fiiller #1 (eat, drink, buy, think, bring, catch, teach, see)",
+   "tarih": "2026-12-11",
+   "durum": "paylaşıldı"
   }
  ],
  "kuyruk": {
@@ -90,5 +98,7 @@
  "fikirler": [
   "İlayda: oda betimleme (aynı oda, ses 'önünde/arkasında' der, izleyici hangisi olduğunu bulur) – in front of / behind / next to / between",
   "İlayda: phrasal verb serisi – look at / look after / look up / look over / look for"
- ]
+ ],
+ "reels_format": "tahta",
+ "muzik": "/home/claude/muz/m764.mp3"
 }
