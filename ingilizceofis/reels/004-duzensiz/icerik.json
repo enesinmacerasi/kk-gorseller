@@ -1,0 +1,22 @@
+{
+ "format": "tahta",
+ "dosya_no": 4,
+ "konu": "DÜZENSİZ FİİLLER 1",
+ "kanca_ekran": "KAÇINI BİLİYORSUN?",
+ "seri": "DÜZENSİZ FİİLLER #1",
+ "basliklar": ["PRESENT", "PAST"],
+ "satirlar": [
+  ["hoca", "", "Düzensiz fiiller. Ben yazmadan önce sen söyle."],
+  ["hoca", "", "I eat. I ate.", ["I eat", "I ate", "yemek"]],
+  ["hoca", "", "I drink. I drank.", ["I drink", "I drank", "içmek"]],
+  ["hoca", "", "I buy. I bought.", ["I buy", "I bought", "satın almak"]],
+  ["hoca", "", "I think. I thought.", ["I think", "I thought", "düşünmek"]],
+  ["hoca", "", "I bring. I brought.", ["I bring", "I brought", "getirmek"]],
+  ["hoca", "", "I catch. I caught.", ["I catch", "I caught", "yakalamak"]],
+  ["hoca", "", "I teach. I taught.", ["I teach", "I taught", "öğretmek"]],
+  ["hoca", "", "I see. I saw.", ["I see", "I saw", "görmek"]],
+  ["hoca", "", "Kaçını bildin? Yorumlara yaz, kaydet."]
+ ],
+ "kaynak": "Oxford/Cambridge düzensiz fiil listeleri: eat-ate, drink-drank, buy-bought, think-thought, bring-brought, catch-caught, teach-taught, see-saw",
+ "fikir": "Enes'in referansı: instagram.com/reel/De7GTjyiS65 (tahtada Present|Past tablosunu canlı dolduran öğretmen) — erkek yerine animasyon kız öğretmen"
+}
