@@ -1,0 +1,17 @@
+{
+ "format": "turkce_kafa_quiz",
+ "dosya_no": 3,
+ "konu": "ELİNİZE SAĞLIK / GEÇMİŞ OLSUN",
+ "kanca_ekran": "BUNU YEMEKTEN SONRA DEME",
+ "satirlar": [
+  ["ogr", "Health to your hand!", "Health to your hand!"],
+  ["hoca", "", "Yemekten sonra bunu dersen, yabancı arkadaşın elini kontrol eder."],
+  ["hoca", "", "Üç saniyen var. Elinize sağlık, İngilizce nasıl denir?"],
+  ["hoca", "", "That was delicious! İngilizcede yapanı değil, yemeği övüyorsun."],
+  ["ogr", "Let it pass!", "Let it pass!"],
+  ["hoca", "", "Hasta arkadaşına sakın böyle deme. Geçmiş olsun nasıl denir? Üç saniye."],
+  ["hoca", "", "Get well soon! Her gün bir kalıp. Kaydet, sıradaki dosyada görüşürüz."]
+ ],
+ "sayac_sonra": [2, 5],
+ "kaynak": "Elinize sağlık'ın birebir karşılığı yok; İngilizcede yemeği övmek (That was delicious / That was amazing, thank you) kullanılır. Geçmiş olsun (hastalık) = Get well soon (Cambridge: said to someone who is ill)."
+}
