@@ -1,0 +1,25 @@
+{
+ "dosya_no": 2,
+ "konu": "COFFEE",
+ "tur": "gunluk_kalip",
+ "fikir": "İlayda (11 Aralık): insanlar 'kahve içer misin' için 'are you drink coffee' diyor; ikram/sipariş kalıpları",
+ "kanca": "Misafire “Are you drink coffee?” dedim, garip baktı.",
+ "satirlar": [
+  ["ogr", "Hocam, misafire “Are you drink coffee?” dedim. Garip garip baktı.", "Hocam, misafire “Are you drink coffee?” dedim. Garip garip baktı.", "GARİP BAKTI!"],
+  ["hoca", "Çünkü öyle bir cümle yok. “Do you drink coffee?” olur, o da “genelde kahve içer misin?” demek.", "Çünkü öyle bir cümle yok. Do you drink coffee? olur, o da genelde kahve içer misin demek.", "ÖYLE CÜMLE YOK"],
+  ["hoca", "Kahve ikram ediyorsan: “Would you like some coffee?”", "Kahve ikram ediyorsan: Would you like some coffee?", "İKRAM EDERKEN"],
+  ["ogr", "Daha samimi nasıl derim?", "Peki daha samimi nasıl derim?", "SAMİMİSİ?"],
+  ["hoca", "“Do you want some coffee?” Arkadaşına böyle sorarsın.", "Do you want some coffee? Arkadaşına böyle sorarsın.", "ARKADAŞINA"],
+  ["ogr", "Kafede sipariş verirken?", "Kafede sipariş verirken?", "SİPARİŞ?"],
+  ["hoca", "“I'd like a coffee, please.” Kibar ve net.", "I'd like a coffee, please. Kibar ve net.", "KİBAR VE NET"],
+  ["hoca", "Sana sorulursa: “Yes, please” ya da “No, thanks.” Kaydet, misafir gelince lazım olur.", "Sana sorulursa: Yes, please. Ya da: No, thanks. Kaydet, misafir gelince lazım olur.", "YES, PLEASE!"]
+ ],
+ "kartlar": {
+  "0": ["ARE YOU DRINK COFFEE?", "", null, false],
+  "2": ["WOULD YOU LIKE SOME COFFEE?", "", "kahve ister misin? (kibar)", true],
+  "4": ["DO YOU WANT SOME COFFEE?", "", "kahve ister misin? (samimi)", true],
+  "6": ["I'D LIKE A COFFEE, PLEASE", "", "bir kahve alayım, lütfen", true]
+ },
+ "kapanis": "KAYDET · MİSAFİR GELİNCE LAZIM",
+ "kaynak": "Cambridge/Oxford Learner's: 'Would you like...?' kibar teklif; 'Do you drink...?' alışkanlık sorusu; 'I'd like...' kibar istek"
+}

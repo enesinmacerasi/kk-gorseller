@@ -46,7 +46,7 @@ def dur(f):
 def uret(folder):
     V = json.load(open(os.path.join(HERE, "sesler.json")))
     c = json.load(open(os.path.join(folder, "icerik.json")))
-    inputs = [{"text": t3, "voice_id": V[k]} for k, _, t3 in c["satirlar"]]
+    inputs = [{"text": r[2], "voice_id": V[r[0]]} for r in c["satirlar"]]
     out = os.path.join(folder, "ses.mp3")
     if os.path.exists(out):
         print("ses zaten var, yeniden üretilmedi (kredi)"); return

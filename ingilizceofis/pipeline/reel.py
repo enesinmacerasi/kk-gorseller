@@ -178,9 +178,18 @@ def card(main, ok, tr, good, etiket=None):
     fm = F(BEBAS, fs); fe = F(FIRA, 34); ft = F(FIRA, 54)
     parts = []
     if etiket: parts.append(("e", etiket, fe, MUTE))
-    parts.append(("m", main, fm, INK))
+    if fs < 135 and " " in main:  # uzun ifade: iki satıra böl, daha büyük yaz
+        ws = main.split(); best = None
+        for i in range(1, len(ws)):
+            a_, b_ = " ".join(ws[:i]), " ".join(ws[i:])
+            w_ = max(d.textlength(a_, font=F(BEBAS, 100)), d.textlength(b_, font=F(BEBAS, 100)))
+            if best is None or w_ < best[0]: best = (w_, a_, b_)
+        fs = min(145, int(100 * 860 / best[0])); fm = F(BEBAS, fs)
+        parts.append(("m2", best[1], fm, INK)); parts.append(("m", best[2], fm, INK))
+    else:
+        parts.append(("m", main, fm, INK))
     if tr: parts.append(("t", "= " + tr, ft, MUTE))
-    gap = {"e": 26, "m": 34, "t": 0}
+    gap = {"e": 26, "m2": 18, "m": 34, "t": 0}
     hs = [d.textbbox((0, 0), p[1], font=p[2]) for p in parts]
     total = sum(bb[3] - bb[1] for bb in hs) + sum(gap[p[0]] for p in parts[:-1])
     y = (460 - total) / 2
@@ -188,7 +197,7 @@ def card(main, ok, tr, good, etiket=None):
         k, txt, f, colr = p
         x = (950 - d.textlength(txt, font=f)) / 2
         d.text((x, y - bb[1]), txt, font=f, fill=colr)
-        if k == "m" and good is False:
+        if k in ("m", "m2") and good is False:
             yy = y + (bb[3] - bb[1]) * .5; d.line((x - 20, yy, x + d.textlength(txt, font=f) + 20, yy), fill=RED, width=14)
         y += (bb[3] - bb[1]) + gap[k]
     return L
@@ -301,7 +310,7 @@ def render(out):
             sc2 = 1.0 + max(0, 1 - ks) * 1.3
             S2 = S_.resize((int(S_.width * sc2), int(S_.height * sc2)), Image.BICUBIC)
             S2.putalpha(S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5))))
-            img.alpha_composite(S2, (int(W - 230 - S2.width / 2), int(290 - S2.height / 2)))
+            img.alpha_composite(S2, (int(W - 170 - S2.width / 2), int(720 - S2.height / 2)))
             if 1 <= ks < 2.2:  # mühür çarpınca ekran sarsılır
                 a_ = 14 * (2.2 - ks) / 1.2; shake = (int(a_ * math.sin(ks * 40)), int(a_ * math.cos(ks * 33)))
         # ---- sohbet: yazıyor... balonu + son balonlar + konuşan avatar büyür/dalga ----

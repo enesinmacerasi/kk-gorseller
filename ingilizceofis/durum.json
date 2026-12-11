@@ -1,5 +1,5 @@
 {
- "dosya_no": 2,
+ "dosya_no": 3,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -31,6 +31,14 @@
    "konu": "sympathetic ≠ sempatik (+actual, sensible)",
    "klasor": "karusel/001-sempatik",
    "durum": "planlandı 2026-12-11 21:30"
+  },
+  {
+   "no": 2,
+   "tur": "gunluk_kalip",
+   "format": "reels",
+   "konu": "Are you drink coffee -> Would you like / Do you want / I'd like",
+   "klasor": "reels/002-coffee",
+   "durum": "planlandı 2026-12-11 15:30"
   }
  ],
  "kuyruk": {
@@ -78,5 +86,9 @@
    "hit the sack"
   ]
  },
- "sorular": []
+ "sorular": [],
+ "fikirler": [
+  "İlayda: oda betimleme (aynı oda, ses 'önünde/arkasında' der, izleyici hangisi olduğunu bulur) – in front of / behind / next to / between",
+  "İlayda: phrasal verb serisi – look at / look after / look up / look over / look for"
+ ]
 }
