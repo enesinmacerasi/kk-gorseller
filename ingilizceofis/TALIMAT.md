@@ -10,9 +10,10 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - İçerik türleri (sırayla döner, durum.json `tur_sirasi`): yaygın hata · günlük kalıp · kelime farkı (yalancı eş anlamlı) · argo/deyim.
 - Kanca Konuşan Kokteyller tarzı: ZITLIK. Yanlış bilinen, "nasıl yani?" dedirten, tek okumada anlaşılır düz cümle.
   İyi: "“I'M AGREE” DİYORSAN YANLIŞ.", "“SYMPATHETIC” SEMPATİK DEMEK DEĞİL.", "IŞIĞI “OPEN” ETME." Kötü: genel şablon ("Bunu bilmiyordun").
-- Stil: DOSYA (Enes seçti): kraft klasör zemini, ataşlı form kartı, mürekkep mühür (YANLIŞ kırmızı / DOĞRU, ONAYLANDI yeşil),
-  öğrenci = sarı yapışkan not (Kalam el yazısı), hoca = daktilo notu + bant (Special Elite / Courier Prime). Renkler: teal + mercan + kraft.
-  Avatar, yüz, AI görseli YOK. Herkesin kullandığı düz balon/ikon stili YOK.
+- Stil: SOHBET (Enes, 11 Aralık: "ilk sessiz önizlemedeki mesajlaşma stili"): krem noktalı zemin, teal üst şerit "İNGİLİZCEOFİS",
+  ortada büyük ifade kartı (Bebas; yanlışsa kırmızı çerçeve + üstü çizili, doğruysa yeşil) + YANLIŞ/DOĞRU mühür, altta mesajlaşma balonları:
+  öğrenci solda beyaz balon, hoca sağda teal balon, el çizimi karakter avatarları (öğrenci: dağınık saç, hardal kapüşonlu, şaşkın;
+  hoca: topuz, yuvarlak gözlük, mercan hırka). Reels ve karusel aynı stil. AI görseli YOK.
 
 ## GÜNLÜK DÜZEN (Europe/Istanbul) – günde 1 Reels + 2 karusel, otomatik planlanır
 - 12:15 KARUSEL (5 sayfa) · 19:00 REELS (iki sesli) · 21:30 KARUSEL (5 sayfa)
@@ -26,8 +27,8 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 2. ingilizceofis/durum.json oku: dosya_no (sıradaki), tur_sirasi, kuyruk (konu fikirleri), yapildi, sorular.
 
 ## KARUSEL (pipeline/karusel.py)
-- Reels ile AYNI MESAJLAŞMA DÜZENİ (Enes, 11 Aralık): her sayfada üstte ataşlı ifade kartı (+ YANLIŞ/DOĞRU mühür, ya da mühürsüz "ASIL ANLAMI:"),
-  altta öğrenci (sarı not) ↔ hoca (daktilo notu) konuşması. Klasör `ingilizceofis/karusel/<NNN>-<konu>/icerik.json` (örnek 001-sempatik)
+- Reels ile AYNI SOHBET DÜZENİ: her sayfada üstte ifade kartı (+ YANLIŞ/DOĞRU mühür, ya da mühürsüz teal "ASIL ANLAMI:"),
+  altta öğrenci ↔ hoca mesajlaşması. Klasör `ingilizceofis/karusel/<NNN>-<konu>/icerik.json` (örnek 001-sempatik)
   → `python3 karusel.py <klasör>` → 01-05.jpg.
 - 1: kanca – öğrencinin hatası (kart çizili + YANLIŞ), hocanın zıtlık cümlesi. 2-4: öğrenci sorar, hoca örnek cümleyle anlatır (kart: ifade + Türkçesi;
   [kart_ifadesi, türkçesi|null, true/false/null, etiket]). 5: ÖZET DOSYASI (Türkçe → İngilizce, en fazla 6 satır) + hocanın sorusu + "Kaydet, lazım olunca bak."

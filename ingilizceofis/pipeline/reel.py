@@ -1,5 +1,5 @@
-"""İngilizceofis REELS motoru – DOSYA stili (Enes, 11 Aralık): kraft klasör zemini, ataşlı form kartı, mürekkep mühür (YANLIŞ/DOĞRU),
-öğrenci = sarı yapışkan not (el yazısı), hoca = daktilo notu + bant. İçerik JSON'dan; zamanlar ses.py'nin çıkardığı zaman.json'dan."""
+"""İngilizceofis REELS motoru – SOHBET stili (Enes, 11 Aralık): krem zemin, teal şerit, ifade kartı + YANLIŞ/DOĞRU mühür,
+öğrenci (sol, beyaz balon) ↔ hoca (sağ, teal balon), el çizimi avatarlar. İçerik JSON'dan; zamanlar ses.py'nin çıkardığı zaman.json'dan."""
 import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -10,7 +10,7 @@ TYPE = FD + "SpecialElite.ttf"; TYPE_B = FD + "CourierPrime-Bold.ttf"; HAND = FD
 import random, numpy as np
 GF = "/usr/share/fonts/truetype/google-fonts/ofl/firasans/"
 FIRA, FIRA_B, FIRA_I = GF + "FiraSans-SemiBold.ttf", GF + "FiraSans-Black.ttf", GF + "FiraSans-Italic.ttf"
-BG = (214, 186, 140); TEAL = (16, 108, 110); TEAL_L = (214, 234, 230); COR = (226, 92, 66)
+BG = (246, 241, 232); TEAL = (16, 108, 110); TEAL_L = (214, 234, 230); COR = (226, 92, 66)
 INK = (34, 34, 34); MUTE = (120, 112, 104); RED = (206, 44, 44); GRN = (30, 140, 90)
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -89,104 +89,110 @@ def shadowed(L, dx=10, dy=14, blur=12, op=70):
     S_ = S_.filter(ImageFilter.GaussianBlur(blur)); S_.alpha_composite(L, (pad, pad)); return S_
 
 
-def avatar(kind, r=62):
-    """sade çizim avatar: daire + baş/omuz silüeti (yüz yok)"""
-    L = Image.new("RGBA", (r * 2 * 2, r * 2 * 2), (0, 0, 0, 0)); d = ImageDraw.Draw(L); R = r * 2
-    col = (240, 200, 160) if kind == "ogr" else TEAL
-    d.ellipse((0, 0, 2 * R, 2 * R), fill=col)
-    body = (40, 52, 70) if kind == "ogr" else (250, 244, 234)
-    skin = (226, 176, 132)
-    d.ellipse((R * .55, R * 1.35, R * 1.45, R * 2.4), fill=body)
-    d.ellipse((R * .68, R * .45, R * 1.32, R * 1.12), fill=skin)
-    hair = (54, 38, 30)
+# ================= SOHBET STİLİ (Enes, 11 Aralık: ilk sessiz önizlemedeki mesajlaşma düzeni) =================
+CREAM = (246, 241, 232); DOT = (232, 224, 210); FIRA_B2 = FIRA_B
+OUTL = (52, 38, 30)
+
+
+def avatar(kind, r=66):
+    """karakterli el çizimi avatarlar (4x çizilip küçültülür): öğrenci = dağınık saç, hardal kapüşonlu, şaşkın ağız;
+    hoca = topuz saç, yuvarlak gözlük, mercan hırka, küpe, hafif gülümseme"""
+    K = 4; R2 = r * K; S2 = 2 * R2
+    L = Image.new("RGBA", (S2, S2), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    def e(x0, y0, x1, y1, **kw): d.ellipse((x0 * S2, y0 * S2, x1 * S2, y1 * S2), **kw)
+    lw = int(0.018 * S2)
+    skin = (236, 186, 142)
     if kind == "ogr":
-        d.chord((R * .66, R * .38, R * 1.34, R * .95), 180, 360, fill=hair)
+        e(0, 0, 1, 1, fill=(244, 170, 96))
+        d.rounded_rectangle((.2 * S2, .74 * S2, .8 * S2, 1.3 * S2), int(.2 * S2), fill=(222, 170, 52), outline=OUTL, width=lw)  # kapüşonlu
+        d.line((.44 * S2, .8 * S2, .42 * S2, .95 * S2), fill=(250, 244, 230), width=lw); d.line((.56 * S2, .8 * S2, .58 * S2, .95 * S2), fill=(250, 244, 230), width=lw)
+        d.rectangle((.43 * S2, .62 * S2, .57 * S2, .78 * S2), fill=skin)  # boyun
+        e(.27, .24, .73, .74, fill=skin, outline=OUTL, width=lw)
+        rr = random.Random(3)
+        for i in range(9):  # dağınık saç tutamları
+            cx = .3 + i * .05; e(cx - .07, .14 + rr.uniform(-.02, .03), cx + .08, .36, fill=(46, 32, 26))
+        e(.36, .47, .41, .52, fill=OUTL); e(.59, .47, .64, .52, fill=OUTL)  # gözler
+        d.line((.34 * S2, .435 * S2, .42 * S2, .395 * S2), fill=OUTL, width=lw); d.line((.58 * S2, .395 * S2, .66 * S2, .435 * S2), fill=OUTL, width=lw)
+        e(.46, .59, .54, .66, fill=(150, 60, 50))  # şaşkın "o" ağız
+        e(.7, .2, .82, .32, fill=(255, 255, 255), outline=OUTL, width=lw)  # soru balonu
+        d.text((.735 * S2, .19 * S2), "?", font=F(FIRA_B, int(.1 * S2)), fill=(214, 70, 50))
     else:
-        d.chord((R * .6, R * .36, R * 1.4, R * 1.0), 180, 360, fill=hair)
-        d.rectangle((R * .6, R * .66, R * .74, R * 1.25), fill=hair); d.rectangle((R * 1.26, R * .66, R * 1.4, R * 1.25), fill=hair)
-    m = Image.new("L", L.size, 0); ImageDraw.Draw(m).ellipse((0, 0, 2 * R, 2 * R), fill=255)
-    L.putalpha(Image.composite(L.getchannel("A"), m, m))
+        e(0, 0, 1, 1, fill=TEAL)
+        d.rounded_rectangle((.18 * S2, .74 * S2, .82 * S2, 1.3 * S2), int(.2 * S2), fill=(232, 110, 86), outline=OUTL, width=lw)  # hırka
+        d.polygon([(.42 * S2, .74 * S2), (.5 * S2, .9 * S2), (.58 * S2, .74 * S2)], fill=(250, 244, 230))
+        d.rectangle((.43 * S2, .62 * S2, .57 * S2, .78 * S2), fill=skin)
+        HAIR = (110, 52, 36)
+        e(.22, .22, .78, .78, fill=HAIR)
+        e(.29, .27, .71, .75, fill=skin, outline=OUTL, width=lw)
+        e(.39, .06, .61, .26, fill=HAIR, outline=OUTL, width=lw)  # topuz
+        d.chord((.27 * S2, .22 * S2, .73 * S2, .55 * S2), 180, 360, fill=HAIR)
+        for cx in (.39, .61):  # yuvarlak gözlük
+            e(cx - .075, .44, cx + .075, .56, outline=OUTL, width=lw)
+            e(cx - .018, .485, cx + .018, .52, fill=OUTL)
+        d.line((.465 * S2, .49 * S2, .535 * S2, .49 * S2), fill=OUTL, width=lw)
+        d.arc((.42 * S2, .56 * S2, .58 * S2, .67 * S2), 20, 160, fill=OUTL, width=lw)  # gülümseme
+        e(.255, .6, .29, .635, fill=(246, 200, 80)); e(.71, .6, .745, .635, fill=(246, 200, 80))  # küpe
+    m = Image.new("L", L.size, 0); ImageDraw.Draw(m).ellipse((0, 0, S2 - 1, S2 - 1), fill=255)
+    a = Image.composite(L.getchannel("A"), m, m); L.putalpha(a)
+    ImageDraw.Draw(L).ellipse((lw // 2, lw // 2, S2 - lw // 2, S2 - lw // 2), outline=OUTL, width=lw)
     return L.resize((2 * r, 2 * r), Image.LANCZOS)
 
 
-
+AV = {}
 NAME = {"ogr": "Öğrenci", "hoca": "Hoca"}
 
 
 def bubble(kind, text):
-    """öğrenci: elle yazılmış sarı yapışkan not · hoca: daktiloyla yazılmış resmî not + bant"""
-    left = kind == "ogr"
-    f = F(HAND, 50) if left else F(TYPE, 44)
-    d0 = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-    lines = wrap(d0, text, f, 700)
+    if not AV: AV.update({"ogr": avatar("ogr"), "hoca": avatar("hoca")})
+    f = F(FIRA, 44); d0 = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    lines = wrap(d0, text, f, 640)
     tw = max(d0.textlength(l, font=f) for l in lines)
-    lh = 64 if left else 58
-    bw, bh = int(tw + 80), lh * len(lines) + 110
-    seed = hash(text) % 1000
-    if left:
-        P = paper(bw, bh, (255, 230, 120), seed)
-        d = ImageDraw.Draw(P)
-        d.text((40, 16), "Öğrenci:", font=F(HAND, 38), fill=(150, 110, 40))
-        for i, l in enumerate(lines): d.text((40, 66 + i * lh), l, font=f, fill=(40, 40, 70))
-        rot = random.Random(seed).uniform(-2.5, -0.8)
-    else:
-        P = paper(bw, bh, (252, 250, 244), seed, torn=True)
-        d = ImageDraw.Draw(P)
-        d.text((40, 22), "HOCA:", font=F(TYPE_B, 36), fill=TEAL)
-        for i, l in enumerate(lines): d.text((40, 72 + i * lh), l, font=f, fill=(30, 30, 30))
-        rot = random.Random(seed).uniform(0.8, 2.2)
-    P = P.rotate(rot, expand=True, resample=Image.BICUBIC)
-    if not left:
-        t = tape(140, 44, -8); P2 = Image.new("RGBA", (P.width, P.height + 24), (0, 0, 0, 0)); P2.alpha_composite(P, (0, 24))
-        P2.alpha_composite(t, (P.width // 2 - t.width // 2, 0)); P = P2
-    return shadowed(P, 8, 10, 10, 60), left
+    bw, bh = int(tw + 64), 58 * len(lines) + 44
+    L = Image.new("RGBA", (bw + 175, max(bh, 140) + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    left = kind == "ogr"
+    bx = 155 if left else 0
+    fill = (255, 255, 255) if left else TEAL
+    tc = INK if left else (250, 246, 238)
+    d.rounded_rectangle((bx + 6, 8, bx + bw + 6, bh + 8), 34, fill=(0, 0, 0, 30))
+    d.rounded_rectangle((bx, 0, bx + bw, bh), 34, fill=fill)
+    for i, l in enumerate(lines):
+        d.text((bx + 32, 20 + i * 58), l, font=f, fill=tc)
+    av = AV[kind]
+    L.alpha_composite(av, (0 if left else bw + 30, max(0, bh - 132)))
+    return L, left
 
 
 def card(main, ok, tr, good, etiket=None):
-    w, h = 940, 520
-    P = paper(w, h, (253, 251, 245), len(main), lines=False); d = ImageDraw.Draw(P)
-    # form çizgileri + kenar boşluğu
-    d.line((90, 0, 90, h), fill=(232, 160, 150), width=3)
-    for y in range(110, h, 70): d.line((0, y, w, y), fill=(214, 226, 232), width=2)
-    d.text((110, 26), etiket or ("DOĞRU İFADE:" if good else "SÖYLEDİĞİN:"), font=F(TYPE, 34), fill=MUTE)
-    fs = 120
-    while d.textlength(main, font=F(TYPE_B, fs)) > w - 260: fs -= 4
-    fm = F(TYPE_B, fs); x = 110; y0 = 100
+    L = Image.new("RGBA", (960, 470), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    col = GRN if good else (RED if good is False else TEAL)
+    d.rounded_rectangle((0, 10, 960, 470), 40, fill=(0, 0, 0, 28))
+    d.rounded_rectangle((0, 0, 950, 460), 40, fill=(255, 252, 246), outline=col, width=8)
+    if etiket:
+        fe = F(FIRA, 34); d.text(((950 - d.textlength(etiket, font=fe)) / 2, 34), etiket, font=fe, fill=MUTE)
+    fs = 190
+    while d.textlength(main, font=F(BEBAS, fs)) > 860: fs -= 6
+    fm = F(BEBAS, fs); x = (950 - d.textlength(main, font=fm)) / 2
+    y0 = 80 if etiket else 60
     d.text((x, y0), main, font=fm, fill=INK)
-    if good is False:  # kırmızı kalemle titrek üstü çizik
-        tw = d.textlength(main, font=fm); yy = y0 + fs * .55
-        jline(d, [(x - 15, yy + 6), (x + tw + 20, yy - 8)], RED, 10, seed=3, amp=3)
-        jline(d, [(x - 10, yy + 22), (x + tw + 10, yy + 4)], RED, 7, seed=7, amp=3)
-    # okunuş YAZILMAZ (Enes, 11 Aralık); kartta sadece ifade + Türkçesi (el yazısı, mercan)
+    if good is False:
+        y = y0 + fs * .52; d.line((x - 20, y, x + d.textlength(main, font=fm) + 20, y), fill=RED, width=14)
     if tr:
-        ft = F(HAND, 66)
-        for i, ln in enumerate(wrap(d, "= " + tr, ft, w - 160)[:2]): d.text((x, y0 + fs + 40 + i * 80), ln, font=ft, fill=COR)
-    # ataş
-    clip = Image.new("RGBA", (70, 170), (0, 0, 0, 0)); cd = ImageDraw.Draw(clip)
-    cd.rounded_rectangle((8, 8, 62, 160), 27, outline=(150, 150, 156), width=7); cd.rounded_rectangle((22, 30, 48, 120), 13, outline=(150, 150, 156), width=6)
-    P.alpha_composite(clip, (w - 140, -10))
-    P = P.rotate(-1.5 if good else 1.5, expand=True, resample=Image.BICUBIC)
-    return shadowed(P, 12, 16, 14, 80)
+        ft = F(FIRA, 54); t = "= " + tr; d.text(((950 - d.textlength(t, font=ft)) / 2, y0 + fs + 20), t, font=ft, fill=MUTE)
+    return L
 
 
 def stamp(word, col):
     f = F(BEBAS, 120); d0 = ImageDraw.Draw(Image.new("RGB", (10, 10))); tw = d0.textlength(word, font=f)
-    L = Image.new("RGBA", (int(tw + 100), 200), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
-    d.rounded_rectangle((8, 8, L.width - 8, 192), 20, outline=col, width=12)
-    d.rounded_rectangle((24, 24, L.width - 24, 176), 12, outline=col, width=4)
-    d.text((50, 30), word, font=f, fill=col)
-    a = np.asarray(L).copy(); rs = np.random.RandomState(len(word))
-    m = rs.rand(*a.shape[:2]); blot = np.asarray(Image.fromarray((rs.rand(a.shape[0] // 8 + 1, a.shape[1] // 8 + 1) * 255).astype(np.uint8)).resize((a.shape[1], a.shape[0]), Image.BICUBIC)) / 255
-    keep = (m > 0.22) & (blot > 0.25)
-    a[..., 3] = (a[..., 3] * keep * 0.88).astype(np.uint8)
-    return Image.fromarray(a).rotate(-12, expand=True, resample=Image.BICUBIC)
+    L = Image.new("RGBA", (int(tw + 90), 190), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((6, 6, L.width - 6, 184), 26, outline=col, width=12)
+    d.text((45, 22), word, font=f, fill=col)
+    return L.rotate(-12, expand=True, resample=Image.BICUBIC)
 
 
 def ease(x): x = max(0, min(1, x)); return 1 - (1 - x) ** 3
 
 
 def pop(L, k):
-    """büyüyerek gelen (overshoot)"""
     k = max(0, min(1, k)); s = 0.6 + 0.4 * ease(k) + 0.08 * math.sin(k * math.pi) if k < 1 else 1
     return L.resize((max(1, int(L.width * s)), max(1, int(L.height * s))), Image.BICUBIC), s
 
@@ -195,25 +201,15 @@ _BASE = None
 
 
 def base_frame(t, T):
-    global _BASE
-    if _BASE is None:
-        B = Image.new("RGBA", (W, H), BG + (255,))
-        B = grain(B, 14, 5); d = ImageDraw.Draw(B)
-        # klasör kağıdı lifleri
-        rr = random.Random(2)
-        for _ in range(500):
-            x, y = rr.uniform(0, W), rr.uniform(0, H); L_ = rr.uniform(8, 30); a = rr.uniform(0, 3.14)
-            d.line((x, y, x + L_ * math.cos(a), y + L_ * math.sin(a)), fill=(196, 166, 120), width=2)
-        # dosya sekmesi + etiket
-        d.rounded_rectangle((40, 30, 700, 190), 18, fill=(228, 204, 160))
-        lab = paper(600, 110, (252, 250, 244), 9); ld = ImageDraw.Draw(lab)
-        ld.text((24, 14), "İNGİLİZCEOFİS", font=F(TYPE_B, 52), fill=TEAL)
-        ld.text((24, 70), f"DOSYA NO: {META.get('dosya_no', 1):03d} · KONU: {META.get('konu', '')}", font=F(TYPE, 28), fill=MUTE)
-        B.alpha_composite(lab, (70, 55))
-        _BASE = B
-    img = _BASE.copy()
-    d = ImageDraw.Draw(img)
-    d.rectangle((0, H - 14, int(W * min(1, t / T)), H), fill=TEAL)
+    img = Image.new("RGBA", (W, H), CREAM + (255,)); d = ImageDraw.Draw(img)
+    off = (t * 18) % 60
+    for y in range(-60, H, 60):
+        for x in range(-60, W, 60):
+            d.ellipse((x + off - 3, y + off - 3, x + off + 3, y + off + 3), fill=DOT)
+    d.rectangle((0, 0, W, 150), fill=TEAL)
+    d.text((60, 40), "İNGİLİZCEOFİS", font=F(BEBAS, 76), fill=(250, 246, 238))
+    tag = f"DOSYA #{META.get('dosya_no', 1)}"; ft = F(BEBAS, 52); d.text((W - 60 - d.textlength(tag, font=ft), 52), tag, font=ft, fill=(255, 210, 190))
+    d.rectangle((0, 150, int(W * min(1, t / T)), 162), fill=COR)
     return img
 
 
@@ -237,7 +233,7 @@ def render(out):
         if cur < len(LINES) - 1 or True:
             k = (t - starts[ck]) / 0.35
             L, s = pop(CARD[ck], k)
-            cx, cy = W // 2, 540
+            cx, cy = W // 2, 560
             wob = math.sin(t * 2.2) * 4
             img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2 + 235 * s - 235 + wob)))
             good = CARDS[ck][3]
@@ -248,28 +244,28 @@ def render(out):
                 S2 = S_.resize((int(S_.width * sc), int(S_.height * sc)), Image.BICUBIC)
                 a = S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5)))
                 S2.putalpha(a)
-                img.alpha_composite(S2, (int(W - 200 - S2.width / 2), int(800 - S2.height / 2)))
+                img.alpha_composite(S2, (int(W - 190 - S2.width / 2), int(345 - S2.height / 2)))
         # sohbet: son 3 balon, aşağıdan yukarı kayar
         shown = [j for j in range(len(LINES)) if starts[j] <= t][-3:]
         y = 1720
         for j in reversed(shown):
             L, left = BUB[j]
             k = ease((t - starts[j]) / 0.3)
-            if y - L.height < 880: break
+            if y - L.height < 860: break
             yy = y - L.height + int((1 - k) * 80)
-            x = 20 if left else W - 20 - L.width
+            x = 50 if left else W - 50 - L.width
             if k < 1:
                 L = L.copy(); L.putalpha(L.getchannel("A").point(lambda v: int(v * k)))
             img.alpha_composite(L, (x, yy))
-            y -= L.height - 10
+            y -= L.height + 10
         # isim etiketi kim konuşuyor
         d = ImageDraw.Draw(img)
         # kapanış: mühür logosu
         if t > starts[-1] + 0.4:
             k = ease((t - starts[-1] - 0.4) / 0.4)
-            d.rectangle((0, 1770, W, H - 14), fill=TEAL)
+            d.rectangle((0, 1770, W, H), fill=TEAL)
             msg = META.get("kapanis", "KAYDET")
-            fm = F(TYPE_B, 52); d.text(((W - d.textlength(msg, font=fm)) / 2, 1810 + int((1 - k) * 40)), msg, font=fm, fill=(250, 246, 238))
+            fm = F(BEBAS, 72); d.text(((W - d.textlength(msg, font=fm)) / 2, 1805 + int((1 - k) * 60)), msg, font=fm, fill=(250, 246, 238))
         img.convert("RGB").save(os.path.join(fr, f"{i:05d}.jpg"), quality=90)
     if only:
         print("önizleme", [os.path.join(fr, f"{i:05d}.jpg") for i in idxs]); return
