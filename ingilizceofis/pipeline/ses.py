@@ -109,7 +109,7 @@ def sikistir(folder, hiz=1.2, max_es=0.12):
     print("kırpılmış+hızlı ses", round(dur(outp), 2), "sn · video", new[-1], "sn · satır başları", new[:-1])
 
 
-def mix(folder, video, outp):
+def mix(folder, video, outp, muzik=None):
     z = json.load(open(os.path.join(folder, "zaman.json"))); c = json.load(open(os.path.join(folder, "icerik.json")))
     sk = os.path.join(folder, "ses_kurgu.wav")
     ins = ["-i", video, "-i", sk if os.path.exists(sk) else os.path.join(folder, "ses.mp3")]
@@ -120,6 +120,12 @@ def mix(folder, video, outp):
         p = os.path.join(SFX, f)
         if not os.path.exists(p): continue
         ins += ["-i", p]; d = int(t * 1000); flt.append(f"[{k}:a]adelay={d}|{d},volume={vol}[a{k}]"); lab.append(f"[a{k}]"); k += 1
+    if muzik and os.path.exists(muzik):
+        # müzik (Enes: 'aura'): ses konuşurken kısılır (sidechain), başta/sonda yumuşak geçiş
+        ins += ["-i", muzik]; mi = k; k += 1
+        flt[0] = flt[0].replace("[v]", "[v0]") + ";[v0]asplit=2[v][vsc]"
+        flt.append(f"[{mi}:a]atrim=0:{z[-1]},asetpts=N/SR/TB,volume=0.32,afade=t=in:d=0.6,afade=t=out:st={max(0, z[-1]-1.2)}:d=1.2[m0]")
+        flt.append("[m0][vsc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[m]"); lab.append("[m]")
     flt.append("".join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=longest,apad,atrim=0:{z[-1]},"
                "loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=0.79:level=false[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(flt), "-map", "0:v", "-map", "[a]",
@@ -134,5 +140,5 @@ if __name__ == "__main__":
     a = sys.argv
     if a[1] == "sesler": list_voices()
     elif a[1] == "uret": uret(a[2])
-    elif a[1] == "mix": mix(a[2], a[3], a[4])
+    elif a[1] == "mix": mix(a[2], a[3], a[4], a[5] if len(a) > 5 else None)
     elif a[1] == "sikistir": sikistir(a[2], float(a[3]) if len(a) > 3 else 1.2)

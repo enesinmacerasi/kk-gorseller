@@ -276,6 +276,10 @@ def render(out):
     ckeys = sorted(CARDS)
     ST_BAD, ST_OK = stamp("YANLIŞ", RED), stamp("DOĞRU", GRN)
     ENV = envelope(T)
+    import sahne as S_
+    S_.FD = FD
+    SAHNE_IDX = [j for j, r in enumerate(META['satirlar']) if len(r) > 4 and r[4]]
+    SAHNE = bool(SAHNE_IDX)
     fr = "/tmp/ofis_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))
     n = int(T * FPS) + 1
@@ -287,32 +291,70 @@ def render(out):
         cur = max([j for j, s in enumerate(starts) if s <= t] or [0])
         speaking = t < (starts[cur + 1] if cur + 1 < len(starts) else T - 0.9)
         env = ENV[min(i, len(ENV) - 1)] if speaking else 0
-        # ---- kart: canlı (nefes alır), değişirken eskisi kayarak çıkar, yenisi zıplar ----
-        ck = max([c for c in ckeys if starts[c] <= t] or [ckeys[0]])
-        prev = [c for c in ckeys if c < ck]
-        u = (t - starts[ck]) / 0.18
-        cx, cy = W // 2, 500
-        if prev and u < 1:
-            P = CARD[prev[-1]]; e_ = ease(u)
-            P2 = P.rotate(-8 * e_, expand=True, resample=Image.BICUBIC)
-            img.alpha_composite(P2, (int(cx - P2.width / 2 - e_ * 1100), int(cy - P2.height / 2 + e_ * 60)))
-        L, sc = pop(CARD[ck], (t - starts[ck] - (0.06 if prev else 0)) / 0.2)
-        breathe = 1 + 0.018 * math.sin(t * 1.6) + 0.025 * max(0, 1 - (t - starts[cur]) / 0.25)  # her yeni satırda küçük vuruş
-        L = L.resize((int(L.width * breathe), int(L.height * breathe)), Image.BICUBIC)
-        rot = math.sin(t * 1.1) * 0.8
-        L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
-        img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2 + math.sin(t * 2.2) * 6)))
-        good = CARDS[ck][3]
-        ks = (t - starts[ck] - 0.25) / 0.12
         shake = (0, 0)
-        if ks > 0 and good is not None:
-            S_ = ST_OK if good else ST_BAD
-            sc2 = 1.0 + max(0, 1 - ks) * 1.3
-            S2 = S_.resize((int(S_.width * sc2), int(S_.height * sc2)), Image.BICUBIC)
-            S2.putalpha(S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5))))
-            img.alpha_composite(S2, (int(W - 170 - S2.width / 2), int(720 - S2.height / 2)))
-            if 1 <= ks < 2.2:  # mühür çarpınca ekran sarsılır
-                a_ = 14 * (2.2 - ks) / 1.2; shake = (int(a_ * math.sin(ks * 40)), int(a_ * math.cos(ks * 33)))
+        if SAHNE:  # ---- SAHNE: üst panelde olay örgüsü (Enes, 11 Aralık) ----
+            sj = max([j for j in SAHNE_IDX if starts[j] <= t] or [SAHNE_IDX[0]])
+            sc = META["satirlar"][sj][4]; lt = t - starts[sj]
+            who = {"ogr": "ev", "hoca": None}.get(LINES[cur][0]) if sc.get("konusan") is None else sc.get("konusan")
+            Pn, anc = S_.render_scene(sc, lt, t, env if speaking else 0, sc.get("konusan", "ev"))
+            Pn = Pn.copy(); pd = ImageDraw.Draw(Pn)
+            if sc.get("tr") and lt > 0.35:
+                ft_ = F(FIRA_B, 44); tt = "= " + sc["tr"]; tw_ = pd.textlength(tt, font=ft_)
+                kx = ease((lt - .35) / .25)
+                pd.rounded_rectangle(((S_.PW - tw_) / 2 - 30, 690 + (1 - kx) * 60, (S_.PW + tw_) / 2 + 30, 770 + (1 - kx) * 60), 30, fill=COR)
+                pd.text(((S_.PW - tw_) / 2, 704 + (1 - kx) * 60), tt, font=ft_, fill=(255, 250, 240))
+            msk = Image.new("L", Pn.size, 0); ImageDraw.Draw(msk).rounded_rectangle((0, 0, S_.PW, S_.PH), 44, fill=255)
+            Pn.putalpha(msk)
+            prev_ = [j for j in SAHNE_IDX if j < sj]
+            u = (t - starts[sj]) / 0.22; ox = 0
+            if prev_ and u < 1 and META["satirlar"][prev_[-1]][4].get("tip") != sc.get("tip"): ox = int((1 - ease(u)) * 900)
+            img.alpha_composite(Image.new("RGBA", (S_.PW, S_.PH), (0, 0, 0, 0)), (0, 0))
+            sh_ = Image.new("RGBA", (S_.PW + 40, S_.PH + 40), (0, 0, 0, 0)); ImageDraw.Draw(sh_).rounded_rectangle((20, 26, S_.PW + 20, S_.PH + 26), 44, fill=(0, 0, 0, 40))
+            img.alpha_composite(sh_, (20 + ox, 158)); img.alpha_composite(Pn, (40 + ox, 170))
+            ImageDraw.Draw(img).rounded_rectangle((40 + ox, 170, 40 + ox + S_.PW, 170 + S_.PH), 44, outline=(52, 38, 30), width=6)
+            dg = sc.get("dogru")
+            ks = (lt - 0.45) / 0.12
+            if anc and ks > 0 and dg is not None:
+                Sx = ST_OK if dg else ST_BAD; sc2 = 1.0 + max(0, 1 - ks) * 1.3
+                S2 = Sx.resize((int(Sx.width * sc2 * .75), int(Sx.height * sc2 * .75)), Image.BICUBIC)
+                S2.putalpha(S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5))))
+                img.alpha_composite(S2, (int(40 + S_.PW - S2.width + 20), int(170 + S_.PH - S2.height - 120)))  # panelin sağ alt köşesi
+                if 1 <= ks < 2.2: a_ = 14 * (2.2 - ks) / 1.2; shake = (int(a_ * math.sin(ks * 40)), int(a_ * math.cos(ks * 33)))
+            hk = META.get("kanca_ekran")
+            if hk and t < 2.8:  # kanca başlığı: beyaz kutu, siyah kalın büyük harf, tırnak içinde
+                fk = F(BEBAS, 84); txt = "“" + hk + "”"; tw_ = ImageDraw.Draw(img).textlength(txt, font=fk)
+                kk_ = ease(t / 0.2) * (1 - ease((t - 2.5) / 0.3)); yy_ = 860 + (1 - kk_) * 40
+                lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+                ld.rounded_rectangle(((W - tw_) / 2 - 36, yy_, (W + tw_) / 2 + 36, yy_ + 112), 28, fill=(255, 255, 255, int(255 * kk_)))
+                ld.text(((W - tw_) / 2, yy_ + 12), txt, font=fk, fill=(20, 20, 20, int(255 * kk_)))
+                img.alpha_composite(lay)
+        else:
+            # ---- kart: canlı (nefes alır), değişirken eskisi kayarak çıkar, yenisi zıplar ----
+            ck = max([c for c in ckeys if starts[c] <= t] or [ckeys[0]])
+            prev = [c for c in ckeys if c < ck]
+            u = (t - starts[ck]) / 0.18
+            cx, cy = W // 2, 500
+            if prev and u < 1:
+                P = CARD[prev[-1]]; e_ = ease(u)
+                P2 = P.rotate(-8 * e_, expand=True, resample=Image.BICUBIC)
+                img.alpha_composite(P2, (int(cx - P2.width / 2 - e_ * 1100), int(cy - P2.height / 2 + e_ * 60)))
+            L, sc = pop(CARD[ck], (t - starts[ck] - (0.06 if prev else 0)) / 0.2)
+            breathe = 1 + 0.018 * math.sin(t * 1.6) + 0.025 * max(0, 1 - (t - starts[cur]) / 0.25)  # her yeni satırda küçük vuruş
+            L = L.resize((int(L.width * breathe), int(L.height * breathe)), Image.BICUBIC)
+            rot = math.sin(t * 1.1) * 0.8
+            L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
+            img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2 + math.sin(t * 2.2) * 6)))
+            good = CARDS[ck][3]
+            ks = (t - starts[ck] - 0.25) / 0.12
+            shake = (0, 0)
+            if ks > 0 and good is not None:
+                S_ = ST_OK if good else ST_BAD
+                sc2 = 1.0 + max(0, 1 - ks) * 1.3
+                S2 = S_.resize((int(S_.width * sc2), int(S_.height * sc2)), Image.BICUBIC)
+                S2.putalpha(S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5))))
+                img.alpha_composite(S2, (int(W - 170 - S2.width / 2), int(720 - S2.height / 2)))
+                if 1 <= ks < 2.2:  # mühür çarpınca ekran sarsılır
+                    a_ = 14 * (2.2 - ks) / 1.2; shake = (int(a_ * math.sin(ks * 40)), int(a_ * math.cos(ks * 33)))
         # ---- sohbet: yazıyor... balonu + son balonlar + konuşan avatar büyür/dalga ----
         stack = []
         nxt = None  # Enes: 'yazıyor' beklemesi yok, mesajlar pat pat gelir
@@ -333,7 +375,7 @@ def render(out):
         for j in reversed(shown):
             L, left, axy = BUB[j]
             k = ease((t - starts[j]) / 0.12)
-            if y - L.height < 950: break
+            if y - L.height < (1000 if SAHNE else 950): break
             if j == cur and speaking:  # karaoke: kelimeler konuşulurken yanar
                 frac = max(0, min(1, (t - starts[j]) / max(0.5, ends[j] - starts[j])))
                 nv = max(1, int(round(frac * NW[j] + 0.5)))
@@ -370,7 +412,7 @@ def render(out):
                     img.alpha_composite(lay)
             y -= L.height + 10
         # ---- AKSİYON ALANI (kart ile sohbet arası): vurgu kelimeleri tek tek fırlar ----
-        vz = VURGU[cur]
+        vz = VURGU[cur] if not SAHNE else None
         if vz and t < T - 2.2:
             ws = vz.split(); lt = t - starts[cur]; span = max(0.6, (ends[cur] - starts[cur]) * 0.8)
             fsz = 150 if len(vz) < 14 else (120 if len(vz) < 20 else 96)
