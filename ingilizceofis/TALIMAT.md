@@ -15,9 +15,9 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   öğrenci solda beyaz balon, hoca sağda teal balon, el çizimi karakter avatarları (öğrenci: dağınık saç, hardal kapüşonlu, şaşkın;
   hoca: topuz, yuvarlak gözlük, mercan hırka). Reels ve karusel aynı stil. AI görseli YOK.
 
-## GÜNLÜK DÜZEN (Europe/Istanbul) – günde 1 Reels + 2 karusel, otomatik planlanır
-- 12:15 KARUSEL (5 sayfa) · 19:00 REELS (iki sesli) · 21:30 KARUSEL (5 sayfa)
-- Aynı gün üç paylaşımın türü ve konusu farklı. Daha önce yapılmış konu tekrar edilmez (durum.json `yapildi`).
+## GÜNLÜK DÜZEN (Europe/Istanbul) – günde 2 Reels + 2 karusel (Enes, 11 Aralık), otomatik planlanır
+- 12:15 KARUSEL · 16:00 REELS · 19:00 REELS · 21:30 KARUSEL
+- Aynı gün dört paylaşımın konusu farklı; iki Reels farklı türden. Daha önce yapılmış konu tekrar edilmez (durum.json `yapildi`).
 - Buffer: org "My organization" (6b0993a81a97249ef3c94514), İngilizceofis kanalı = durum.json `buffer_kanal` (Enes bağlayınca doldurulacak;
   boşsa Buffer adımını atla ve son mesajda söyle). Önce list_posts ile o günün planlılarına bak; aynı slota ikinci paylaşım koyma.
 
