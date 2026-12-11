@@ -26,7 +26,7 @@ def chunks_of(src):
     return ch
 
 
-def audio(folder, n, SAYIM=SAYIM, drop=None, sira=None):
+def audio(folder, n, SAYIM=SAYIM, drop=None, sira=None, qn=1):
     """giriş parçaları + 2n kelime parçası + kapanış; EN->TR arası tam SAYIM sn (geri sayım)"""
     src = os.path.join(folder, "ses.mp3"); ch = chunks_of(src)
     n_intro = int(os.environ.get("N_INTRO", "0")) or None
@@ -36,6 +36,12 @@ def audio(folder, n, SAYIM=SAYIM, drop=None, sira=None):
         z = json.load(open(os.path.join(folder, "zaman.json")))
         t1 = z["starts"][1] if isinstance(z, dict) else z[1]
         n_intro = sum(1 for a, b in ch if (a + b) / 2 < t1 - 0.1)
+    if qn > 1:  # soru satırı birden çok parçaya bölündüyse (ör. "Key ya da lock?") tek parçada birleştir
+        body = ch[n_intro:n_intro + n * (qn + 1)]; merged = []
+        for i in range(n):
+            g = body[i * (qn + 1): (i + 1) * (qn + 1)]
+            merged += [(g[0][0], g[qn - 1][1]), g[qn]]
+        ch = ch[:n_intro] + merged + ch[n_intro + n * (qn + 1):]
     n_out = len(ch) - n_intro - 2 * n
     assert n_out >= 1, (len(ch), n_intro, n)
     # sesi yeniden üretmeden düzenleme (kredi yok): giriş parçası atla, kelime sırasını değiştir
@@ -81,11 +87,96 @@ def ctext(d, cx, y, s, f, fill):
     d.text((cx - d.textlength(s, font=f) / 2, y), s, font=f, fill=fill)
 
 
+# ---------- SEÇİM modu (Enes 11 Ara 21:45, 'Kaktüs: Kelime Ezberle' referansı: resim + iki şık) ----------
+CHALK = (246, 234, 214)
+
+
+def _glow_layer(L):
+    from PIL import ImageFilter
+    G = L.filter(ImageFilter.GaussianBlur(7)); out = Image.new("RGBA", L.size, (0, 0, 0, 0))
+    out.alpha_composite(G); out.alpha_composite(L); return out
+
+
+def nesne(ad, sz=300):
+    """tahtaya tebeşir/neon çizgiyle çizilmiş nesne (2x çizip küçültür)"""
+    K = 2; S = sz * K; L = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(L); w = 9 * K; c = CHALK
+    def P(*a): return [v * K for v in a]
+    if ad == "anahtar":
+        d.ellipse(P(30, 100, 130, 200), outline=c, width=w); d.ellipse(P(62, 132, 98, 168), outline=c, width=w)
+        d.line(P(130, 150, 270, 150), fill=c, width=w)
+        for x in (205, 240): d.line(P(x, 150, x, 190), fill=c, width=w)
+        d.line(P(262, 150, 262, 180), fill=c, width=w)
+    elif ad == "ampul":
+        d.ellipse(P(80, 30, 220, 170), outline=c, width=w)
+        d.line(P(115, 160, 125, 205), fill=c, width=w); d.line(P(185, 160, 175, 205), fill=c, width=w)
+        for y in (210, 232, 254): d.line(P(120, y, 180, y), fill=c, width=w)
+        d.line(P(135, 275, 165, 275), fill=c, width=w)
+        d.line(P(130, 120, 150, 90, 170, 120), fill=(255, 210, 90), width=w, joint="curve")
+        for a in range(-60, 241, 50):
+            r1, r2 = 88, 112; ca, sa = math.cos(math.radians(a)), math.sin(math.radians(a))
+            d.line(P(150 + r1 * ca, 100 - r1 * sa, 150 + r2 * ca, 100 - r2 * sa), fill=(255, 210, 90), width=w // 2 + 2)
+    elif ad == "tava":
+        d.ellipse(P(20, 90, 190, 210), outline=c, width=w); d.ellipse(P(45, 112, 165, 188), outline=(120, 120, 120), width=w // 2)
+        d.rounded_rectangle(P(185, 135, 290, 165), 14 * K, outline=c, width=w)
+    elif ad == "musluk":
+        d.line(P(70, 280, 70, 120), fill=c, width=w); d.line(P(110, 280, 110, 150), fill=c, width=w)
+        d.arc(P(70, 60, 250, 240), 180, 270, fill=c, width=w); d.arc(P(110, 100, 210, 200), 180, 270, fill=c, width=w)
+        d.line(P(160, 60, 230, 60), fill=c, width=w); d.line(P(160, 100, 210, 100), fill=c, width=w)
+        d.line(P(230, 60, 230, 130), fill=c, width=w); d.line(P(210, 100, 210, 130), fill=c, width=w); d.line(P(210, 130, 230, 130), fill=c, width=w)
+        d.line(P(90, 120, 90, 40), fill=c, width=w); d.line(P(55, 40, 125, 40), fill=c, width=w)
+        for y in (165, 205, 245): d.ellipse(P(212, y, 228, y + 22), fill=(120, 200, 255))
+    elif ad == "yastik":
+        d.rounded_rectangle(P(30, 90, 270, 220), 50 * K, outline=c, width=w)
+        for (x, y) in ((30, 90), (270, 90), (30, 220), (270, 220)): d.ellipse(P(x - 12, y - 12, x + 12, y + 12), fill=c)
+        d.arc(P(60, 110, 240, 200), 200, 340, fill=(160, 160, 160), width=w // 2)
+        d.text(P(225, 30), "z", font=F(HAND, 50 * K), fill=(150, 180, 255)); d.text(P(250, 0), "z", font=F(HAND, 36 * K), fill=(150, 180, 255))
+    return _glow_layer(L.resize((sz, sz), Image.LANCZOS))
+
+
+_NES = {}
+
+
+def secim_kare(img, w, t, e0, e1, t0, t1, vis_end, SR_):
+    tr, cevap, opts, ad = w[0], w[1], w[2], w[3]
+    fade = 1 - ease((t - vis_end) / .25) if t > vis_end else 1
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    if ad not in _NES: _NES[ad] = nesne(ad)
+    k = max(.05, KX.back((t - e0 + .05) / .3)); N_ = _NES[ad]
+    if k != 1: N_ = N_.resize((max(1, int(300 * k)), max(1, int(300 * k))), Image.LANCZOS)
+    cx, cy = BCX - 70, BY0 + 280 + 10 * math.sin(t * 2.2)
+    lay.alpha_composite(N_, (int(cx - N_.width / 2), int(cy - N_.height / 2)))
+    fq = F(FIRA, 40); d.text((cx - d.textlength(tr, font=fq) / 2, BY0 + 445), tr, font=fq, fill=(220, 215, 205))
+    # şıklar
+    fo = KX.B(78); ys = BY0 + 520; ok = t >= t0; hand = None
+    for j, o in enumerate(opts):
+        x0 = BX0 + 45 + j * ((BX1 - BX0 - 90) / 2 + 0) + (10 if j else 0); x1 = x0 + (BX1 - BX0 - 100) / 2
+        dl = max(0, (t - e0) - .15 - .12 * j); kk = KX.back(dl / .3) if dl > 0 else 0
+        if kk <= 0: continue
+        yy = ys + (1 - kk) * 40
+        dogru = (o == cevap)
+        if ok and dogru: fill, tc = (60, 200, 110), (255, 255, 255)
+        elif ok: fill, tc = (90, 90, 90), (160, 160, 160)
+        else: fill, tc = CHALK, (34, 24, 20)
+        pulse = 1 + (.06 * math.sin((t - t0) * 12) * max(0, 1 - (t - t0) / .6) if ok and dogru else 0)
+        hw, hh = (x1 - x0) / 2 * pulse, 55 * pulse; mx = (x0 + x1) / 2
+        d.rounded_rectangle((mx - hw, yy + 55 - hh, mx + hw, yy + 55 + hh), 26, fill=fill)
+        d.text((mx - d.textlength(o, font=fo) / 2, yy + 55 - fo.size * .62), o, font=fo, fill=tc)
+        if ok and not dogru: d.line((mx - hw + 20, yy + 55, mx + hw - 20, yy + 55), fill=(230, 60, 60), width=8)
+        if ok and not dogru and len(w) > 4:
+            fs_ = F(FIRA, 30); s_ = o + " = " + w[4]; d.text((mx - d.textlength(s_, font=fs_) / 2, yy + 125), s_, font=fs_, fill=(200, 200, 195))
+        if ok and dogru and t < t1 + .3: hand = (mx - 20, yy + 90)
+    if fade < 1: lay.putalpha(Image.fromarray((np.asarray(lay.getchannel("A")) * fade).astype(np.uint8)))
+    img.alpha_composite(lay)
+    if e1 <= t < t0:
+        q = t - e1; num = int(SR_) - int(min(SR_ - .001, q)); ring(img, BX1 - 130, BY0 + 270, num, 1 - (q % 1))
+    return hand
+
+
 def render(folder, out, muzik=None):
     c = json.load(open(os.path.join(folder, "icerik.json")))
     WD = c["kelimeler"]; n = len(WD); sira = c.get("sira")
     if sira: WD = [WD[i] for i in sira]
-    SR_ = float(c.get("sure", SAYIM)); audio_p, intro, words, outro, AT = audio(folder, n, SR_, c.get("giris_atla"), sira)
+    SR_ = float(c.get("sure", SAYIM)); audio_p, intro, words, outro, AT = audio(folder, n, SR_, c.get("giris_atla"), sira, int(c.get("soru_parca", 1)))
     TT = round(AT + 1.2, 2)
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", audio_p, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
     a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; hop = 16000 // FPS
@@ -96,9 +187,11 @@ def render(folder, out, muzik=None):
     # alt liste: 2 sütun x 10
     LY0, LH = 905, 54; NC = 1 if n <= 10 else 2; colw = (BX1 - BX0 - 80) / NC
     SORU = c.get("soru", "Türkçesi ne?"); MAXW = BX1 - BX0 - 70
+    SECIM = c.get("format") == "secim"
+    if SECIM: LY0 = 1040
     fL = F(HAND, 34)
     dd = ImageDraw.Draw(Image.new("RGB", (4, 4)))
-    while max(dd.textlength(e + "  " + t, font=fL) for e, t in WD) > colw - 10: fL = F(HAND, fL.size - 1)
+    while max(dd.textlength(w[0] + "  " + w[1], font=fL) for w in WD) > colw - 10: fL = F(HAND, fL.size - 1)
     fr = "/tmp/kelime_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))
     N = int(TT * FPS); only = [float(x) for x in os.environ.get("ONLY", "").split(",") if x]
@@ -123,9 +216,11 @@ def render(folder, out, muzik=None):
         if pr > 0: d.rounded_rectangle((bx0, by, bx0 + (bx1 - bx0) * pr, by + 14), 7, fill=ACC)
         hand = None
         if cur >= 0 and cur < n:
-            en, tr = WD[cur]; (e0, e1), (t0, t1) = words[cur]
+            en, tr = WD[cur][:2]; (e0, e1), (t0, t1) = words[cur]
             vis_end = t1 + 0.6
-            if t < vis_end + 0.25:
+            if SECIM and t < vis_end + 0.25:
+                hand = secim_kare(img, WD[cur], t, e0, e1, t0, t1, vis_end, SR_) or hand; d = ImageDraw.Draw(img)
+            elif t < vis_end + 0.25:
                 fade = 1 - ease((t - vis_end) / .25) if t > vis_end else 1
                 k = KX.back((t - e0 + .05) / .3)
                 fBig = F(HAND, 128)
@@ -162,7 +257,7 @@ def render(folder, out, muzik=None):
         # ayraç + biriken liste
         d.line((BX0 + 40, LY0 - 30, BX1 - 40, LY0 - 30), fill=(90, 90, 94), width=3)
         for j in range(max(0, done - 20), done):  # 20'den fazlaysa son 20
-            en, tr = WD[j]; col, row = divmod(j - max(0, done - 20), 10)
+            en, tr = WD[j][:2]; col, row = divmod(j - max(0, done - 20), 10)
             x = BX0 + 45 + col * (colw + 10); y = LY0 + row * LH
             ka = ease((t - words[j][1][1] - .6) / .3)
             lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)

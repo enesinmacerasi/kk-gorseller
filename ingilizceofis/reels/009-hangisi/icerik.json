@@ -1,0 +1,155 @@
+{
+ "format": "secim",
+ "dosya_no": 9,
+ "konu": "BUNUN İNGİLİZCESİ NE? (5 soru, 2 şık)",
+ "kanca_ekran": "BUNUN İNGİLİZCESİ NE?",
+ "ust": "İKİSİNDEN BİRİ DOĞRU",
+ "birim": "5 SORU",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunun İngilizcesi ne? İki şık, iki saniye."
+  ],
+  [
+   "hoca",
+   "",
+   "Key ya da lock?",
+   {
+    "rol": "soru"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Key.",
+   {
+    "rol": "cevap"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Lamp ya da bulb?",
+   {
+    "rol": "soru"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bulb.",
+   {
+    "rol": "cevap"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pan ya da pot?",
+   {
+    "rol": "soru"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pan.",
+   {
+    "rol": "cevap"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sink ya da tap?",
+   {
+    "rol": "soru"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tap.",
+   {
+    "rol": "cevap"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cushion ya da pillow?",
+   {
+    "rol": "soru"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pillow.",
+   {
+    "rol": "cevap"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hangisinde takıldın? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "anahtar",
+   "key",
+   [
+    "key",
+    "lock"
+   ],
+   "anahtar",
+   "kilit"
+  ],
+  [
+   "ampul",
+   "bulb",
+   [
+    "lamp",
+    "bulb"
+   ],
+   "ampul",
+   "lamba"
+  ],
+  [
+   "tava",
+   "pan",
+   [
+    "pan",
+    "pot"
+   ],
+   "tava",
+   "tencere"
+  ],
+  [
+   "musluk",
+   "tap",
+   [
+    "sink",
+    "tap"
+   ],
+   "musluk",
+   "lavabo"
+  ],
+  [
+   "yastık",
+   "pillow",
+   [
+    "cushion",
+    "pillow"
+   ],
+   "yastik",
+   "kırlent"
+  ]
+ ],
+ "kaynak": "Enes'in referansı instagram.com/reel/DgpDxI-j7Zx (Kaktüs: resim + iki şık) – nesneler/şıklar farklı (onlarda socket/plug, ladder/stairs, wax/candle). Anlamlar Cambridge: tap=musluk (ABD'de faucet), pillow=yatak yastığı, cushion=kırlent, bulb=ampul, lamp=lamba, pot=tencere, pan=tava.",
+ "soru_parca": 3
+}
