@@ -691,7 +691,7 @@
   "satis_plani": {
    "kaynak": "Enes'in 'Kokteyl Kitapları Satış Planı' dokümanı (claude.ai/artifact/3tSRa3S77mQ89rBgrwQxQ8), 10 Aralık",
    "ana_fikir": "Tarif bedava; satılan şey 'neden olmadı'nın cevabı: 10 yıllık bar şefinin ölçüsü, sırası ve 'burada herkes hata yapar' notu. Ölçü verilmez, ölçüler kitapta.",
-   "reels_yapisi": "Kanca (yaygın yanlış, zıtlık) -> Değer (bir sırrı bedava ver, tamamını değil) -> Köprü ('Bu, kitaptaki bar notlarından sadece biri; ölçüler kitapta.') -> Kapanış (tek cümle teklif + 'linki profilin açıklama kısmında' / TARİF'te TARİF çağrısı).",
+   "reels_yapisi": "Kanca (yaygın yanlış, zıtlık) -> Değer (bir sırrı bedava ver, tamamını değil) -> Kapanış (tek teklif + 'linki profilin açıklama kısmında' / TARİF'te TARİF çağrısı). Enes, 11 Aralık: ayrı köprü sahnesi ('kitaptaki bar notlarından sadece biri; ölçüler kitapta') fazlalık, iki CTA olmasın; 'ölçüler e-kitapta' sadece açıklamada.",
    "itirazlar": {
     "Tarif internette bedava": "İnternet ne koyacağını söyler, neyin neden bozulduğunu söylemez.",
     "Yapay zekaya sorarım": "Yapay zeka tarif verir, bardaki ustalığı vermez.",
