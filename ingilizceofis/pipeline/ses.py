@@ -12,7 +12,7 @@ import base64, json, os, subprocess, sys, urllib.request, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL = "eleven_v3"
 LEAD = 0.25          # ses videonun 0,25. saniyesinde başlar
-TAIL = 2.2           # son cümleden sonra kapanış bandı süresi
+TAIL = 0.9           # son cümleden sonra kapanış bandı süresi
 SFX = os.path.join(HERE, "..", "..", "sesler")
 
 
@@ -74,9 +74,45 @@ def uret(folder):
     print("ses", round(total, 2), "sn · video", z[-1], "sn · satır başları", z[:-1])
 
 
+def sikistir(folder, hiz=1.2, max_es=0.12):
+    """Enes (11 Aralık): "mesajlar pat pat gelsin", 15-20 sn. Sesi YENİDEN ÜRETMEDEN: cümle aralarındaki ve içindeki
+    0,15 sn'den uzun sessizlikleri max_es'e indirir, sonra perdeyi bozmadan hız (atempo) uygular. ses_kurgu.wav + zaman.json
+    (orijinal zaman zaman_ham.json olarak saklanır)."""
+    import re
+    src = os.path.join(folder, "ses.mp3"); zp = os.path.join(folder, "zaman.json"); zh = os.path.join(folder, "zaman_ham.json")
+    if not os.path.exists(zh): os.replace(zp, zh)
+    z = json.load(open(zh)); total = dur(src)
+    r = subprocess.run(["ffmpeg", "-i", src, "-af", "silencedetect=n=-38dB:d=0.15", "-f", "null", "-"], capture_output=True, text=True).stderr
+    st = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", r)]; en = [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", r)]
+    sil = [(a, b) for a, b in zip(st, en)]
+    # konuşma parçaları (her sessizlikten max_es/2 kenar payı bırak)
+    keep, cur = [], 0.0
+    for a, b in sil:
+        a2 = max(cur, a + max_es / 2); 
+        if a2 > cur: keep.append((cur, a2))
+        cur = max(cur, b - max_es / 2)
+    keep.append((cur, total))
+    def mapt(t):  # orijinal ses zamanı -> kırpılmış ses zamanı
+        out = 0.0
+        for a, b in keep:
+            if t <= a: return out
+            if t < b: return out + (t - a)
+            out += b - a
+        return out
+    sel = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in keep)
+    outp = os.path.join(folder, "ses_kurgu.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af",
+                    f"aselect='{sel}',asetpts=N/SR/TB,atempo={hiz}", "-ar", "44100", outp], check=True)
+    new = [0.0] + [round(LEAD + mapt(t - LEAD) / hiz, 2) for t in z[1:-1]]
+    new.append(round(LEAD + dur(outp) + TAIL, 2))
+    json.dump(new, open(zp, "w"))
+    print("kırpılmış+hızlı ses", round(dur(outp), 2), "sn · video", new[-1], "sn · satır başları", new[:-1])
+
+
 def mix(folder, video, outp):
     z = json.load(open(os.path.join(folder, "zaman.json"))); c = json.load(open(os.path.join(folder, "icerik.json")))
-    ins = ["-i", video, "-i", os.path.join(folder, "ses.mp3")]
+    sk = os.path.join(folder, "ses_kurgu.wav")
+    ins = ["-i", video, "-i", sk if os.path.exists(sk) else os.path.join(folder, "ses.mp3")]
     flt = [f"[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,adelay={int(LEAD*1000)}|{int(LEAD*1000)}[v]"]
     k = 2; lab = ["[v]"]
     ev = [(t, "pop.mp3", 0.35) for t in z[:-1]] + [(z[int(i)], "vuus.mp3", 0.3) for i in c["kartlar"]]
@@ -99,3 +135,4 @@ if __name__ == "__main__":
     if a[1] == "sesler": list_voices()
     elif a[1] == "uret": uret(a[2])
     elif a[1] == "mix": mix(a[2], a[3], a[4])
+    elif a[1] == "sikistir": sikistir(a[2], float(a[3]) if len(a) > 3 else 1.2)

@@ -251,7 +251,7 @@ def render(out):
     BUB = [bubble(k, s, with_av=False) for k, s in LINES]
     NW = [len(s_.split()) for _, s_ in LINES]
     KCACHE = {}
-    ends = [ (starts[j + 1] - 0.35) if j + 1 < len(starts) else T - 2.4 for j in range(len(starts))]
+    ends = [ (starts[j + 1] - 0.35) if j + 1 < len(starts) else T - 1.0 for j in range(len(starts))]
     VURGU = [(META["satirlar"][j][3] if len(META["satirlar"][j]) > 3 else None) for j in range(len(LINES))]
     import random as _rnd
     PRT = []  # parçacıklar: (doğuş, x, y, vx, vy, karakter, renk, boy)
@@ -268,25 +268,25 @@ def render(out):
         t = i / FPS
         img = base_frame(t, T)
         cur = max([j for j, s in enumerate(starts) if s <= t] or [0])
-        speaking = t < (starts[cur + 1] if cur + 1 < len(starts) else T - 2.0)
+        speaking = t < (starts[cur + 1] if cur + 1 < len(starts) else T - 0.9)
         env = ENV[min(i, len(ENV) - 1)] if speaking else 0
         # ---- kart: canlı (nefes alır), değişirken eskisi kayarak çıkar, yenisi zıplar ----
         ck = max([c for c in ckeys if starts[c] <= t] or [ckeys[0]])
         prev = [c for c in ckeys if c < ck]
-        u = (t - starts[ck]) / 0.28
+        u = (t - starts[ck]) / 0.18
         cx, cy = W // 2, 560
         if prev and u < 1:
             P = CARD[prev[-1]]; e_ = ease(u)
             P2 = P.rotate(-8 * e_, expand=True, resample=Image.BICUBIC)
             img.alpha_composite(P2, (int(cx - P2.width / 2 - e_ * 1100), int(cy - P2.height / 2 + e_ * 60)))
-        L, sc = pop(CARD[ck], (t - starts[ck] - (0.12 if prev else 0)) / 0.35)
+        L, sc = pop(CARD[ck], (t - starts[ck] - (0.06 if prev else 0)) / 0.2)
         breathe = 1 + 0.018 * math.sin(t * 1.6) + 0.025 * max(0, 1 - (t - starts[cur]) / 0.25)  # her yeni satırda küçük vuruş
         L = L.resize((int(L.width * breathe), int(L.height * breathe)), Image.BICUBIC)
         rot = math.sin(t * 1.1) * 0.8
         L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
         img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2 + math.sin(t * 2.2) * 6)))
         good = CARDS[ck][3]
-        ks = (t - starts[ck] - 0.5) / 0.16
+        ks = (t - starts[ck] - 0.25) / 0.12
         shake = (0, 0)
         if ks > 0 and good is not None:
             S_ = ST_OK if good else ST_BAD
@@ -298,7 +298,7 @@ def render(out):
                 a_ = 14 * (2.2 - ks) / 1.2; shake = (int(a_ * math.sin(ks * 40)), int(a_ * math.cos(ks * 33)))
         # ---- sohbet: yazıyor... balonu + son balonlar + konuşan avatar büyür/dalga ----
         stack = []
-        nxt = cur + 1 if cur + 1 < len(starts) and starts[cur + 1] - t < 0.45 and starts[cur + 1] > t else None
+        nxt = None  # Enes: 'yazıyor' beklemesi yok, mesajlar pat pat gelir
         if nxt is not None and LINES[nxt][0] != LINES[cur][0] or (nxt is not None and starts[nxt] - starts[cur] > 1.2):
             pass
         shown = [j for j in range(len(LINES)) if starts[j] <= t][-2:]
@@ -315,7 +315,7 @@ def render(out):
             y -= 10
         for j in reversed(shown):
             L, left, axy = BUB[j]
-            k = ease((t - starts[j]) / 0.3)
+            k = ease((t - starts[j]) / 0.12)
             if y - L.height < 1130: break
             if j == cur and speaking:  # karaoke: kelimeler konuşulurken yanar
                 frac = max(0, min(1, (t - starts[j]) / max(0.5, ends[j] - starts[j])))
@@ -364,7 +364,7 @@ def render(out):
             xx = (W - tot) / 2; base_y = 1110
             for wi_, w_ in enumerate(ws):
                 tw_ = (wi_ / len(ws)) * span * 0.6
-                k_ = (lt - tw_) / 0.22
+                k_ = (lt - tw_) / 0.14
                 wl = dd0.textlength(w_ + " ", font=fnt)
                 if k_ > 0:
                     sc_ = min(1.0, 0.3 + 0.7 * ease(k_)) + 0.18 * math.sin(min(1, k_) * math.pi)

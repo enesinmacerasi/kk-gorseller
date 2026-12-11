@@ -40,9 +40,10 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   VURGU = o satırda kart ile sohbet arasındaki aksiyon alanında kelime kelime fırlayan 2-4 kelimelik büyük yazı (ör. "HERKES GÜLDÜ!",
   "KATILMIYORSAM?", "AM KOYMA!"); HER satırda olmalı (Enes: sabit ekran olmasın, ölü saniye olmasın).
   kartlar = {satır_no: [İFADE, "", türkçesi|null, doğru_mu]} (okunuş alanı boş kalır); kapanis.
-- Kurgu: ilk satır = öğrencinin hatası + YANLIŞ mühürlü kart (kanca ilk karede). 6-9 satır, 20-35 sn. Son satır kısa toparlama + "Kaydet".
+- Kurgu: ilk satır = öğrencinin hatası + YANLIŞ mühürlü kart (kanca ilk karede). 6-9 satır, hedef 15-20 sn (en fazla ~21). 'Yazıyor…' beklemesi YOK, mesajlar arka arkaya gelir. Son satır kısa toparlama + "Kaydet".
 - Seslendirme metninde İngilizce ifadeler İNGİLİZCE yazılır (hoca doğru telaffuz etsin); ekranda okunuş yok.
-- Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek, iki ses) → `python3 reel.py <klasör>/icerik.json sessiz.mp4 <klasör>/zaman.json`
+- Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek, iki ses) → `python3 ses.py sikistir <klasör> 1.25` (Enes: 'pat pat', 15-20 sn: aralar 0,12 sn'ye iner, ses 1,25x; sesi yeniden ÜRETMEZ)
+  → `python3 reel.py <klasör>/icerik.json sessiz.mp4 <klasör>/zaman.json`
   → `python3 ses.py mix <klasör> sessiz.mp4 ingilizceofis/reels/<NNN>.mp4`. Ses tekrar üretme/deneme YOK (kredi). Önce `ONLY=2,8,14 python3 reel.py ...`
   ile 3 kareye bak. Ses 0 dBFS üstüne çıkmaz (mix limiter + kontrol satırı). ElevenLabs erişilemezse Reels'i planlama, söyle.
 - Anahtar sadece komut satırında; dosyaya/commit'e/mesaja ASLA. Commit öncesi `git grep -n "sk_"`.
