@@ -1,0 +1,462 @@
+{
+ "format": "kelime",
+ "dosya_no": 6,
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME",
+ "kanca_ekran": "KAÇINI BİLİYORSUN?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizcede her gün duyduğun yirmi kelime. Kaç tanesini biliyorsun? Her kelimeye üç saniye."
+  ],
+  [
+   "hoca",
+   "",
+   "Borrow.",
+   {
+    "en": "Borrow",
+    "tr": "ödünç almak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ödünç almak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Quiet.",
+   {
+    "en": "Quiet",
+    "tr": "sessiz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sessiz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Angry.",
+   {
+    "en": "Angry",
+    "tr": "kızgın",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kızgın.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cheap.",
+   {
+    "en": "Cheap",
+    "tr": "ucuz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ucuz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hungry.",
+   {
+    "en": "Hungry",
+    "tr": "aç",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Aç.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tired.",
+   {
+    "en": "Tired",
+    "tr": "yorgun",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yorgun.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Busy.",
+   {
+    "en": "Busy",
+    "tr": "meşgul",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Meşgul.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Empty.",
+   {
+    "en": "Empty",
+    "tr": "boş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Boş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Enough.",
+   {
+    "en": "Enough",
+    "tr": "yeterli",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yeterli.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Early.",
+   {
+    "en": "Early",
+    "tr": "erken",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Erken.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Invite.",
+   {
+    "en": "Invite",
+    "tr": "davet etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Davet etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Decide.",
+   {
+    "en": "Decide",
+    "tr": "karar vermek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Karar vermek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Explain.",
+   {
+    "en": "Explain",
+    "tr": "açıklamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Açıklamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Believe.",
+   {
+    "en": "Believe",
+    "tr": "inanmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Inanmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Remember.",
+   {
+    "en": "Remember",
+    "tr": "hatırlamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hatırlamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Worry.",
+   {
+    "en": "Worry",
+    "tr": "endişelenmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Endişelenmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Weather.",
+   {
+    "en": "Weather",
+    "tr": "hava durumu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hava durumu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kitchen.",
+   {
+    "en": "Kitchen",
+    "tr": "mutfak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mutfak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Answer.",
+   {
+    "en": "Answer",
+    "tr": "cevap",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cevap.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Late.",
+   {
+    "en": "Late",
+    "tr": "geç",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Geç.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaç tanesini bildin? Kaydet, yarın tekrar dene."
+  ]
+ ],
+ "kaynak": "Enes'in gönderdiği referans (hikayeli ENGLISH 20 kelime, 3 sn geri sayım) – kelimeler değiştirildi; anlamlar Cambridge/Tureng ile kontrol",
+ "kelimeler": [
+  [
+   "Borrow",
+   "ödünç almak"
+  ],
+  [
+   "Quiet",
+   "sessiz"
+  ],
+  [
+   "Angry",
+   "kızgın"
+  ],
+  [
+   "Cheap",
+   "ucuz"
+  ],
+  [
+   "Hungry",
+   "aç"
+  ],
+  [
+   "Tired",
+   "yorgun"
+  ],
+  [
+   "Busy",
+   "meşgul"
+  ],
+  [
+   "Empty",
+   "boş"
+  ],
+  [
+   "Enough",
+   "yeterli"
+  ],
+  [
+   "Early",
+   "erken"
+  ],
+  [
+   "Invite",
+   "davet etmek"
+  ],
+  [
+   "Decide",
+   "karar vermek"
+  ],
+  [
+   "Explain",
+   "açıklamak"
+  ],
+  [
+   "Believe",
+   "inanmak"
+  ],
+  [
+   "Remember",
+   "hatırlamak"
+  ],
+  [
+   "Worry",
+   "endişelenmek"
+  ],
+  [
+   "Weather",
+   "hava durumu"
+  ],
+  [
+   "Kitchen",
+   "mutfak"
+  ],
+  [
+   "Answer",
+   "cevap"
+  ],
+  [
+   "Late",
+   "geç"
+  ]
+ ]
+}

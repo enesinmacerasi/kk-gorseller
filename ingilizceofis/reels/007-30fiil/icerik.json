@@ -1,0 +1,624 @@
+{
+ "format": "kelime",
+ "dosya_no": 7,
+ "konu": "GÜNLÜK HAYATIN 30 FİİLİ",
+ "kanca_ekran": "KAÇINI BİLİYORSUN?",
+ "ust": "GÜNLÜK HAYATIN 30 FİİLİ",
+ "birim": "30 FİİL",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Günlük hayatta en çok kullandığın otuz fiil. Kaç tanesini biliyorsun? Her fiile sadece iki saniye."
+  ],
+  [
+   "hoca",
+   "",
+   "Open.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Açmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Close.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kapatmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Buy.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Satın almak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pay.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ödemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wait.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Beklemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Help.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yardım etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Learn.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Öğrenmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Read.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Okumak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Write.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yazmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Listen.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dinlemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Watch.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Izlemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sleep.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Uyumak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wake up.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Uyanmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cook.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yemek pişirmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Clean.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Temizlemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wash.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yıkamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Carry.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Taşımak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Run.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Koşmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Walk.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yürümek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Drive.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Araba sürmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Travel.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Seyahat etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Change.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Değiştirmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Choose.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Seçmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Win.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kazanmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Lose.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaybetmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Laugh.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gülmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cry.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ağlamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Smile.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gülümsemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sell.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Satmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Teach.",
+   {
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Öğretmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaç tanesini bildin? Kaydet, yarın tekrar dene."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Open",
+   "açmak"
+  ],
+  [
+   "Close",
+   "kapatmak"
+  ],
+  [
+   "Buy",
+   "satın almak"
+  ],
+  [
+   "Pay",
+   "ödemek"
+  ],
+  [
+   "Wait",
+   "beklemek"
+  ],
+  [
+   "Help",
+   "yardım etmek"
+  ],
+  [
+   "Learn",
+   "öğrenmek"
+  ],
+  [
+   "Read",
+   "okumak"
+  ],
+  [
+   "Write",
+   "yazmak"
+  ],
+  [
+   "Listen",
+   "dinlemek"
+  ],
+  [
+   "Watch",
+   "izlemek"
+  ],
+  [
+   "Sleep",
+   "uyumak"
+  ],
+  [
+   "Wake up",
+   "uyanmak"
+  ],
+  [
+   "Cook",
+   "yemek pişirmek"
+  ],
+  [
+   "Clean",
+   "temizlemek"
+  ],
+  [
+   "Wash",
+   "yıkamak"
+  ],
+  [
+   "Carry",
+   "taşımak"
+  ],
+  [
+   "Run",
+   "koşmak"
+  ],
+  [
+   "Walk",
+   "yürümek"
+  ],
+  [
+   "Drive",
+   "araba sürmek"
+  ],
+  [
+   "Travel",
+   "seyahat etmek"
+  ],
+  [
+   "Change",
+   "değiştirmek"
+  ],
+  [
+   "Choose",
+   "seçmek"
+  ],
+  [
+   "Win",
+   "kazanmak"
+  ],
+  [
+   "Lose",
+   "kaybetmek"
+  ],
+  [
+   "Laugh",
+   "gülmek"
+  ],
+  [
+   "Cry",
+   "ağlamak"
+  ],
+  [
+   "Smile",
+   "gülümsemek"
+  ],
+  [
+   "Sell",
+   "satmak"
+  ],
+  [
+   "Teach",
+   "öğretmek"
+  ]
+ ],
+ "kaynak": "Enes'in referansı instagram.com/reel/DgN0ULloMHT (30 fiil, 2 sn) – fiiller değiştirildi (referanstakiler have/do/come/get/make/take/know/think/look/want/need/feel/say/speak kullanılmadı); anlamlar Cambridge/Tureng ile kontrol"
+}
