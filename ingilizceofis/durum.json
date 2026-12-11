@@ -1,5 +1,5 @@
 {
- "dosya_no": 5,
+ "dosya_no": 7,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -56,6 +56,24 @@
    "konu": "düzensiz fiiller #2 (go, take, make, give, write, speak, find, sell)",
    "tarih": "2026-12-11",
    "durum": "paylaşıldı"
+  },
+  {
+   "no": "006",
+   "tur": "reels",
+   "format": "kelime",
+   "konu": "20 kelime, 2 sn",
+   "tarih": "2026-12-11 21:00",
+   "durum": "planlandı",
+   "buffer": "6b1c2df4b64bd9c0f1d7844d"
+  },
+  {
+   "no": "007",
+   "tur": "reels",
+   "format": "kelime",
+   "konu": "30 fiil, 2 sn",
+   "tarih": "2026-12-12 16:00",
+   "durum": "planlandı",
+   "buffer": "6b1c2df5493a6639d485b4f0"
   }
  ],
  "kuyruk": {
@@ -117,5 +135,8 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "sık hatalar"
+ "siradaki_reels_seri": "sık hatalar",
+ "dolu_slotlar": {
+  "2026-12-12 16:00": "007 (30 fiil) zaten planlı — o gün reels_1 ÜRETME, sadece 19:00 Reels + 2 karusel"
+ }
 }

@@ -21,6 +21,8 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - Buffer: org "My organization" (6b0993a81a97249ef3c94514), İngilizceofis kanalı = durum.json `buffer_kanal` (Enes bağlayınca doldurulacak;
   boşsa Buffer adımını atla ve son mesajda söyle). Önce list_posts ile o günün planlılarına bak; aynı slota ikinci paylaşım koyma.
 
+- Başlamadan durum.json `dolu_slotlar`a bak: o gün dolu olan slot için içerik üretme/planlama.
+
 ## KURULUM
 1. Depo enesinmacerasi/kk-gorseller (add_repo push) klonla. `pip install --break-system-packages -q fonttools pillow numpy`.
    `bash sesler/indir.sh` (pop/vuus efektleri). Fontlar ingilizceofis/fonts.
