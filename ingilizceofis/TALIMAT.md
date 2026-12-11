@@ -36,7 +36,9 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 
 ## REELS (pipeline/reel.py + ses.py) – İKİ SES
 - ÖĞRENCİ (erkek, Türkçe, hatayı yapan, "Hocam bunu nasıl söylicem?") ↔ HOCA (kadın, öğreten, kancaları kullanır). Sesler pipeline/sesler.json.
-- `ingilizceofis/reels/<NNN>-<konu>/icerik.json` (örnek 001-agree): satirlar = [konuşan, ekrandaki not, seslendirme metni];
+- `ingilizceofis/reels/<NNN>-<konu>/icerik.json` (örnek 001-agree): satirlar = [konuşan, ekrandaki balon, seslendirme metni, VURGU];
+  VURGU = o satırda kart ile sohbet arasındaki aksiyon alanında kelime kelime fırlayan 2-4 kelimelik büyük yazı (ör. "HERKES GÜLDÜ!",
+  "KATILMIYORSAM?", "AM KOYMA!"); HER satırda olmalı (Enes: sabit ekran olmasın, ölü saniye olmasın).
   kartlar = {satır_no: [İFADE, "", türkçesi|null, doğru_mu]} (okunuş alanı boş kalır); kapanis.
 - Kurgu: ilk satır = öğrencinin hatası + YANLIŞ mühürlü kart (kanca ilk karede). 6-9 satır, 20-35 sn. Son satır kısa toparlama + "Kaydet".
 - Seslendirme metninde İngilizce ifadeler İNGİLİZCE yazılır (hoca doğru telaffuz etsin); ekranda okunuş yok.
