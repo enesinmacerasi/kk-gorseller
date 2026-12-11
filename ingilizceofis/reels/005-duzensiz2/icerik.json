@@ -1,0 +1,104 @@
+{
+ "format": "tahta",
+ "dosya_no": 5,
+ "konu": "DÜZENSİZ FİİLLER 2",
+ "kanca_ekran": "KAÇINI BİLİYORSUN?",
+ "seri": "DÜZENSİZ FİİLLER #2",
+ "basliklar": [
+  "PRESENT",
+  "PAST"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Düzensiz fiiller, ikinci bölüm. Ben yazmadan önce sen söyle."
+  ],
+  [
+   "hoca",
+   "",
+   "I go. I went.",
+   [
+    "I go",
+    "I went",
+    "gitmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I take. I took.",
+   [
+    "I take",
+    "I took",
+    "almak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I make. I made.",
+   [
+    "I make",
+    "I made",
+    "yapmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I give. I gave.",
+   [
+    "I give",
+    "I gave",
+    "vermek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I write. I wrote.",
+   [
+    "I write",
+    "I wrote",
+    "yazmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I speak. I spoke.",
+   [
+    "I speak",
+    "I spoke",
+    "konuşmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I find. I found.",
+   [
+    "I find",
+    "I found",
+    "bulmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I sell. I sold.",
+   [
+    "I sell",
+    "I sold",
+    "satmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet, yarın tekrar bak."
+  ]
+ ],
+ "kaynak": "Cambridge/Oxford düzensiz fiil listeleri: go-went, take-took, make-made, give-gave, write-wrote, speak-spoke, find-found, sell-sold"
+}
