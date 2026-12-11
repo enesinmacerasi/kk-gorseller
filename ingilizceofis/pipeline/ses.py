@@ -11,7 +11,7 @@ import base64, json, os, subprocess, sys, urllib.request, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL = "eleven_v3"
-LEAD = 0.25          # ses videonun 0,25. saniyesinde başlar
+LEAD = 0.0           # Enes: video konuşmayla başlar, önde efekt/sessizlik yok
 TAIL = 0.9           # son cümleden sonra kapanış bandı süresi
 SFX = os.path.join(HERE, "..", "..", "sesler")
 
@@ -115,7 +115,7 @@ def mix(folder, video, outp, muzik=None):
     ins = ["-i", video, "-i", sk if os.path.exists(sk) else os.path.join(folder, "ses.mp3")]
     flt = [f"[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,adelay={int(LEAD*1000)}|{int(LEAD*1000)}[v]"]
     k = 2; lab = ["[v]"]
-    ev = [(t, "pop.mp3", 0.35) for t in z[:-1]] + [(z[int(i)], "vuus.mp3", 0.3) for i in c["kartlar"]]
+    ev = [(t, "pop.mp3", 0.25) for t in z[1:-1]] + [(z[int(i)], "vuus.mp3", 0.25) for i in c["kartlar"] if z[int(i)] > 0.5]  # ilk saniyede efekt yok
     for t, f, vol in ev:
         p = os.path.join(SFX, f)
         if not os.path.exists(p): continue

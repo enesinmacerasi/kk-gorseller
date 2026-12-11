@@ -280,6 +280,7 @@ def render(out):
     S_.FD = FD
     SAHNE_IDX = [j for j, r in enumerate(META['satirlar']) if len(r) > 4 and r[4]]
     SAHNE = bool(SAHNE_IDX)
+    PY = 120  # sahne paneli üst kenarı (SADE düzen)
     fr = "/tmp/ofis_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))
     n = int(T * FPS) + 1
@@ -287,7 +288,7 @@ def render(out):
     idxs = [int(x * FPS) for x in only] if only else range(n)
     for i in idxs:
         t = i / FPS
-        img = base_frame(t, T)
+        img = base_frame(t, T) if not SAHNE else Image.new('RGBA', (W, H), CREAM + (255,))  # SADE: düz zemin, şerit yok
         cur = max([j for j, s in enumerate(starts) if s <= t] or [0])
         speaking = t < (starts[cur + 1] if cur + 1 < len(starts) else T - 0.9)
         env = ENV[min(i, len(ENV) - 1)] if speaking else 0
@@ -295,6 +296,7 @@ def render(out):
         if SAHNE:  # ---- SAHNE: üst panelde olay örgüsü (Enes, 11 Aralık) ----
             sj = max([j for j in SAHNE_IDX if starts[j] <= t] or [SAHNE_IDX[0]])
             sc = META["satirlar"][sj][4]; lt = t - starts[sj]
+            if sj == SAHNE_IDX[0]: lt += 1.2  # ilk kare dolu başlar (kaydırmayı durdursun): kapı açık, balon ve kanca hazır
             who = {"ogr": "ev", "hoca": None}.get(LINES[cur][0]) if sc.get("konusan") is None else sc.get("konusan")
             Pn, anc = S_.render_scene(sc, lt, t, env if speaking else 0, sc.get("konusan", "ev"))
             Pn = Pn.copy(); pd = ImageDraw.Draw(Pn)
@@ -310,11 +312,11 @@ def render(out):
             if prev_ and u < 1 and META["satirlar"][prev_[-1]][4].get("tip") != sc.get("tip"): ox = int((1 - ease(u)) * 900)
             img.alpha_composite(Image.new("RGBA", (S_.PW, S_.PH), (0, 0, 0, 0)), (0, 0))
             sh_ = Image.new("RGBA", (S_.PW + 40, S_.PH + 40), (0, 0, 0, 0)); ImageDraw.Draw(sh_).rounded_rectangle((20, 26, S_.PW + 20, S_.PH + 26), 44, fill=(0, 0, 0, 40))
-            img.alpha_composite(sh_, (20 + ox, 158)); img.alpha_composite(Pn, (40 + ox, 170))
-            ImageDraw.Draw(img).rounded_rectangle((40 + ox, 170, 40 + ox + S_.PW, 170 + S_.PH), 44, outline=(52, 38, 30), width=6)
+            img.alpha_composite(sh_, (20 + ox, PY - 12)); img.alpha_composite(Pn, (40 + ox, PY))
+            ImageDraw.Draw(img).rounded_rectangle((40 + ox, PY, 40 + ox + S_.PW, PY + S_.PH), 44, outline=(52, 38, 30), width=6)
             dg = sc.get("dogru")
             ks = (lt - 0.45) / 0.12
-            if anc and ks > 0 and dg is not None:
+            if False and anc and ks > 0 and dg is not None:  # SADE: mühür yok, balon rengi yeter
                 Sx = ST_OK if dg else ST_BAD; sc2 = 1.0 + max(0, 1 - ks) * 1.3
                 S2 = Sx.resize((int(Sx.width * sc2 * .75), int(Sx.height * sc2 * .75)), Image.BICUBIC)
                 S2.putalpha(S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5))))
@@ -323,7 +325,7 @@ def render(out):
             hk = META.get("kanca_ekran")
             if hk and t < 2.8:  # kanca başlığı: beyaz kutu, siyah kalın büyük harf, tırnak içinde
                 fk = F(BEBAS, 84); txt = "“" + hk + "”"; tw_ = ImageDraw.Draw(img).textlength(txt, font=fk)
-                kk_ = ease(t / 0.2) * (1 - ease((t - 2.5) / 0.3)); yy_ = 860 + (1 - kk_) * 40
+                kk_ = 1 - ease((t - 2.5) / 0.3); yy_ = PY + S_.PH - 150 + (1 - kk_) * 40
                 lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
                 ld.rounded_rectangle(((W - tw_) / 2 - 36, yy_, (W + tw_) / 2 + 36, yy_ + 112), 28, fill=(255, 255, 255, int(255 * kk_)))
                 ld.text(((W - tw_) / 2, yy_ + 12), txt, font=fk, fill=(20, 20, 20, int(255 * kk_)))
@@ -360,8 +362,8 @@ def render(out):
         nxt = None  # Enes: 'yazıyor' beklemesi yok, mesajlar pat pat gelir
         if nxt is not None and LINES[nxt][0] != LINES[cur][0] or (nxt is not None and starts[nxt] - starts[cur] > 1.2):
             pass
-        shown = [j for j in range(len(LINES)) if starts[j] <= t][-2:]
-        y = 1440  # Instagram alt yazı/kanal adı alanının üstü (Enes: balonlar ortada)
+        shown = [j for j in range(len(LINES)) if starts[j] <= t][-(1 if SAHNE else 2):]  # SADE: sadece o anki satır
+        y = (PY + S_.PH + 40 + 260) if SAHNE else 1440  # Instagram alt yazı/kanal adı alanının üstü (Enes: balonlar ortada)
         if nxt is not None:
             P, left = typing_pill(LINES[nxt][0], t)
             k = ease((0.45 - (starts[nxt] - t)) / 0.15)
@@ -374,15 +376,15 @@ def render(out):
             y -= 10
         for j in reversed(shown):
             L, left, axy = BUB[j]
-            k = ease((t - starts[j]) / 0.12)
-            if y - L.height < (1000 if SAHNE else 950): break
+            k = 1.0 if j == 0 else ease((t - starts[j]) / 0.12)
+            if not SAHNE and y - L.height < 950: break
             if j == cur and speaking:  # karaoke: kelimeler konuşulurken yanar
                 frac = max(0, min(1, (t - starts[j]) / max(0.5, ends[j] - starts[j])))
                 nv = max(1, int(round(frac * NW[j] + 0.5)))
                 key = (j, nv)
                 if key not in KCACHE: KCACHE[key] = bubble(LINES[j][0], LINES[j][1], with_av=False, nvis=nv)[0]
                 L = KCACHE[key]
-            yy = y - L.height + int((1 - k) * 90)
+            yy = (PY + S_.PH + 30 + int((1 - k) * 40)) if SAHNE else (y - L.height + int((1 - k) * 90))
             x = 50 if left else W - 120 - L.width
             Lb = L
             if k < 1:
@@ -399,7 +401,7 @@ def render(out):
             if not active: A2.putalpha(A2.getchannel("A").point(lambda v: int(v * .8 * k)))
             ax, ay = x + axy[0] - (A2.width - av.width) // 2, yy + axy[1] - (A2.height - av.height) // 2
             img.alpha_composite(A2, (int(ax), int(ay)))
-            if active and env > 0.08:  # ses dalgaları
+            if active and env > 0.08 and not SAHNE:  # ses dalgaları
                 dd = ImageDraw.Draw(img); ccx, ccy = ax + A2.width / 2, ay + A2.height / 2
                 side = -1 if left else 1
                 for r_ in range(3):
@@ -438,7 +440,8 @@ def render(out):
                 xx += wl
         # ---- parçacıklar: konuşanın avatarından ?/!/nokta yükselir ----
         rr_ = _rnd.Random(i)
-        if speaking and env > 0.35 and rr_.random() < 0.35:
+        if SAHNE: PRT.clear()
+        if not SAHNE and speaking and env > 0.35 and rr_.random() < 0.35:
             left_ = LINES[cur][0] == "ogr"
             ch = "?" if LINES[cur][1].rstrip().endswith("?") or LINES[cur][0] == "ogr" else rr_.choice(["!", "•", "✓"])
             PRT.append((t, rr_.uniform(80, 260) if left_ else W - rr_.uniform(150, 330), 1250, rr_.uniform(-60, 60), rr_.uniform(-260, -180), ch,
@@ -460,8 +463,8 @@ def render(out):
             msg = META.get("kapanis", "KAYDET"); fm = F(BEBAS, 76)
             bw_ = d.textlength(msg, font=fm) + 90
             bx_ = (W - bw_) / 2 - (1 - k) * W
-            d.rounded_rectangle((bx_, 1480, bx_ + bw_, 1590), 30, fill=TEAL)
-            d.text((bx_ + 45, 1494), msg, font=fm, fill=(250, 246, 238))
+            KY = 1300 if SAHNE else 1480; d.rounded_rectangle((bx_, KY, bx_ + bw_, KY + 110), 30, fill=TEAL)
+            d.text((bx_ + 45, KY + 14), msg, font=fm, fill=(250, 246, 238))
         if shake != (0, 0):
             img2 = Image.new("RGBA", img.size, CREAM + (255,)); img2.alpha_composite(img, shake); img = img2
         # kamera: her satırda "punch-in" (1.00 ↔ 1.05) + sürekli yavaş yakınlaşma
@@ -469,7 +472,7 @@ def render(out):
         pz = ease((t - starts[cur]) / 0.14)
         prevz = 1.0 + (0.045 if (cur - 1) % 2 else 0.0) + 0.006 * ((starts[cur] - starts[cur - 1]) if cur else 0)
         z = prevz + (zt - prevz) * pz if cur else zt
-        if abs(z - 1) > 0.002:
+        if abs(z - 1) > 0.002 and not SAHNE:
             cw_, ch_ = W / z, H / z; fx, fy = W / 2, 0  # üst şerit sabit kalsın, zoom aşağı doğru
             x0 = min(max(0, fx - cw_ / 2), W - cw_); y0 = min(max(0, fy - ch_ / 2), H - ch_)
             img = img.crop((int(x0), int(y0), int(x0 + cw_), int(y0 + ch_))).resize((W, H), Image.BILINEAR)

@@ -49,6 +49,16 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   ile 3 kareye bak. Ses 0 dBFS üstüne çıkmaz (mix limiter + kontrol satırı). ElevenLabs erişilemezse Reels'i planlama, söyle.
 - Anahtar sadece komut satırında; dosyaya/commit'e/mesaja ASLA. Commit öncesi `git grep -n "sk_"`.
 
+
+## REELS SADE DÜZEN + SAHNE (Enes, 11 Aralık – en güncel, öncekilerle çelişirse bu geçerli)
+- "Ekran kaotik olmasın, göz yorulmasın, en sade şekilde en yüksek anlam": üstte TEK büyük vektörel sahne paneli (pipeline/sahne.py;
+  olay örgüsü: misafir gelir, ikram, arkadaş, kafe…), altında SADECE o an konuşan tek sohbet balonu. Üst şerit, mühür, parçacık,
+  vurgu kelimeleri, zoom, sarsıntı YOK. Doğru/yanlış sahne balonunun rengiyle (yeşil/kırmızı + üstü çizili) anlatılır; Türkçesi mercan hap.
+- Her satırın 5. alanı sahne: {"tip": kapi|sasirma|ikram|arkadas|kafe|cevap (yenisi sahne.py'ye eklenir), "balon": İNGİLİZCE İFADE, "dogru": true/false/null,
+  "tr": "türkçesi", "konusan": "ev"|"misafir"|"-"}. "kanca_ekran": ilk 2,5 sn sahnenin altında beyaz kutuda tırnaklı soru (ör. "MİSAFİRE BÖYLE Mİ DİYORSUN?").
+- İLK KARE DOLU başlar: konuşma 0. saniyede başlar, önde sessizlik/efekt yok (ses.py LEAD=0); kapı açık, balon ve kanca hazır.
+- Müzik: her Reels'te alttan, konuşurken kısılır (ses.py mix 4. argüman = müzik dosyası). Seçilen parça durum.json `muzik`.
+
 ## ÜÇ TUR KONTROL (atlanamaz; Enes: "bilgileri 3er kez hem bilgi hem cümle doğruluğu olarak test et")
 1. BİLGİ: her anlam/kural en az iki sözlük kaynağıyla (Oxford Learner's, Cambridge, Merriam-Webster, Collins) doğrulanır; argo/deyimde
    kullanımın güncel ve yaygın olduğu da. Kaynaklar icerik.json `kaynak` alanına. Nüans varsa (ör. "sympathetic character") hoca_not ile söyle.
