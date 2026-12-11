@@ -172,17 +172,25 @@ def card(main, ok, tr, good, etiket=None):
     col = GRN if good else (RED if good is False else TEAL)
     d.rounded_rectangle((0, 10, 960, 470), 40, fill=(0, 0, 0, 28))
     d.rounded_rectangle((0, 0, 950, 460), 40, fill=(255, 252, 246), outline=col, width=8)
-    if etiket:
-        fe = F(FIRA, 34); d.text(((950 - d.textlength(etiket, font=fe)) / 2, 34), etiket, font=fe, fill=MUTE)
+    # içerik bloğu kutunun içinde dikeyde ORTALANIR (Enes, 11 Aralık)
     fs = 190
     while d.textlength(main, font=F(BEBAS, fs)) > 860: fs -= 6
-    fm = F(BEBAS, fs); x = (950 - d.textlength(main, font=fm)) / 2
-    y0 = 80 if etiket else 60
-    d.text((x, y0), main, font=fm, fill=INK)
-    if good is False:
-        y = y0 + fs * .52; d.line((x - 20, y, x + d.textlength(main, font=fm) + 20, y), fill=RED, width=14)
-    if tr:
-        ft = F(FIRA, 54); t = "= " + tr; d.text(((950 - d.textlength(t, font=ft)) / 2, y0 + fs + 20), t, font=ft, fill=MUTE)
+    fm = F(BEBAS, fs); fe = F(FIRA, 34); ft = F(FIRA, 54)
+    parts = []
+    if etiket: parts.append(("e", etiket, fe, MUTE))
+    parts.append(("m", main, fm, INK))
+    if tr: parts.append(("t", "= " + tr, ft, MUTE))
+    gap = {"e": 26, "m": 34, "t": 0}
+    hs = [d.textbbox((0, 0), p[1], font=p[2]) for p in parts]
+    total = sum(bb[3] - bb[1] for bb in hs) + sum(gap[p[0]] for p in parts[:-1])
+    y = (460 - total) / 2
+    for p, bb in zip(parts, hs):
+        k, txt, f, colr = p
+        x = (950 - d.textlength(txt, font=f)) / 2
+        d.text((x, y - bb[1]), txt, font=f, fill=colr)
+        if k == "m" and good is False:
+            yy = y + (bb[3] - bb[1]) * .5; d.line((x - 20, yy, x + d.textlength(txt, font=f) + 20, yy), fill=RED, width=14)
+        y += (bb[3] - bb[1]) + gap[k]
     return L
 
 
