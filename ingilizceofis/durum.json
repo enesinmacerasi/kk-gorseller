@@ -1,5 +1,5 @@
 {
- "dosya_no": 4,
+ "dosya_no": 5,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -45,6 +45,15 @@
    "tur": "reels",
    "format": "tahta",
    "konu": "düzensiz fiiller #1 (eat, drink, buy, think, bring, catch, teach, see)",
+   "tarih": "2026-12-11",
+   "durum": "paylaşıldı"
+  },
+  {
+   "no": "005",
+   "tur": "reels",
+   "format": "tahta",
+   "seri": "düzensiz fiiller",
+   "konu": "düzensiz fiiller #2 (go, take, make, give, write, speak, find, sell)",
    "tarih": "2026-12-11",
    "durum": "paylaşıldı"
   }
@@ -100,5 +109,13 @@
   "İlayda: phrasal verb serisi – look at / look after / look up / look over / look for"
  ],
  "reels_format": "tahta",
- "muzik": "/home/claude/muz/m764.mp3"
+ "muzik": "/home/claude/muz/m764.mp3",
+ "reels_seri_sirasi": [
+  "sık hatalar",
+  "karıştırılan çiftler",
+  "phrasal verbs",
+  "günlük kalıplar",
+  "düzensiz fiiller"
+ ],
+ "siradaki_reels_seri": "sık hatalar"
 }

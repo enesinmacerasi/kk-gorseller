@@ -42,8 +42,15 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   (seslendirme: önce sol, nokta, sonra sağ – arada izleyici tahmin eder), son satır kısa kapanış ("Kaçını bildin? Kaydet.").
 - Başlıklar Konuşan Kokteyller dilinde (Enes: YF kutusu DEĞİL): krem Bebas üst satır kayarak, kırmızı eğik nabız kutusu kanca, sarı "BÖLÜM N" etiketi,
   tahtada sarı Bebas sütun başlıkları; tahtada sol yeşil, cevap pembe neon el yazısıyla yazılır + kalem sesi; müzik lo-fi (ses/muzik_lofi.mp3) kısılarak.
-- Seriler dönüşümlü: düzensiz fiiller #2.. (go/went, take/took, make/made, give/gave, write/wrote, speak/spoke, sell/sold, find/found…),
-  phrasal verbs (look at/after/up/for…), sık hata tablosu (WRONG | RIGHT), kalıp tablosu. Her tabloda 6-8 satır, 20-30 sn.
+- KONU ÇEŞİTLİLİĞİ (Enes, 11 Aralık: "hep düzensiz fiillerden gitmeyelim"): aynı seri ARKA ARKAYA iki Reels olmaz; düzensiz fiiller
+  en fazla 4 Reels'te 1. Sıra durum.json `reels_seri_sirasi`ndan döner, son yapılanı `yapildi`dan bak. Seriler (iki sütun da İngilizce, satırın 3. alanı Türkçe anlam):
+  1) SIK HATALAR — WRONG | RIGHT (I am agree → I agree, I am boring → I am bored, I said him → I told him, I go to home → I go home,
+     I am 25 years → I am 25, He explained me → He explained it to me…); seslendirme "I am agree. I agree." (yanlışı da okur, sonra doğru).
+  2) PHRASAL VERBS — VERB | MEANING değil: VERB | EXAMPLE (look at → Look at this., look after → I look after my sister. …) ya da sadece 2 sütun fiil→örnek.
+  3) MAKE | DO, SAY | TELL, GO | COME gibi KARIŞTIRILAN ÇİFTLER — iki sütuna hangi kelimenin gittiği (make a coffee | do homework…).
+  4) DÜZENSİZ FİİLLER #N (sıradaki: #3 begin/began, break/broke, choose/chose, drive/drove, fly/flew, forget/forgot, know/knew, wear/wore).
+  5) GÜNLÜK KALIPLAR — SITUATION yerine TÜRKÇE KAFA | NATIVE (aynı anlamı native nasıl der; ör. "Kolay gelsin" yok, "Take it easy" vs).
+  Her tabloda 6-8 satır, 20-30 sn; her satır 3 tur kontrolden geçer.
 - Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek) → `ONLY=0.4,9,24 python3 tahta.py <klasör> /tmp/t.mp4` ile kareye bak
   → `python3 tahta.py <klasör> ingilizceofis/reels/<NNN>.mp4 ingilizceofis/ses/muzik_lofi.mp3` (sessizlik kırpma + hız + mix içinde). Ses tekrar üretme YOK.
 
