@@ -7,42 +7,50 @@
   [
    "ogr",
    "Hocam, toplantıda “I'm agree” dedim. Herkes güldü.",
-   "Hocam, toplantıda “I'm agree” dedim. Herkes güldü. Neden ya?"
+   "Hocam, toplantıda “I'm agree” dedim. Herkes güldü. Neden ya?",
+   "HERKES GÜLDÜ!"
   ],
   [
    "hoca",
    "Çünkü İngilizcede öyle bir cümle yok.",
-   "Çünkü İngilizcede öyle bir cümle yok."
+   "Çünkü İngilizcede öyle bir cümle yok.",
+   "ÖYLE BİR CÜMLE YOK"
   ],
   [
    "hoca",
    "“Agree” zaten “katılıyorum” demek. Önüne “am” gelmez.",
-   "“Agree” zaten “katılıyorum” demek. Önüne “am” gelmez. Sadece: I agree."
+   "“Agree” zaten “katılıyorum” demek. Önüne “am” gelmez. Sadece: I agree.",
+   "AGREE = KATILIYORUM"
   ],
   [
    "ogr",
    "Peki katılmıyorsam?",
-   "Peki katılmıyorsam?"
+   "Peki katılmıyorsam?",
+   "KATILMIYORSAM?"
   ],
   [
    "hoca",
    "“I don't agree.” “I'm not agree” da yanlış.",
-   "I don't agree. “I'm not agree” da yanlış."
+   "I don't agree. “I'm not agree” da yanlış.",
+   "I'M NOT AGREE DA YANLIŞ"
   ],
   [
    "ogr",
    "Çok katılıyorsam?",
-   "Peki çok katılıyorsam?"
+   "Peki çok katılıyorsam?",
+   "ÇOK KATILIYORSAM?"
   ],
   [
    "hoca",
    "“I totally agree.”",
-   "I totally agree."
+   "I totally agree.",
+   "TOTALLY!"
   ],
   [
    "hoca",
    "“Agree”nin önüne “am” koyma. Kaydet, toplantıda lazım olur.",
-   "Kısacası, “agree”nin önüne “am” koyma. Kaydet, toplantıda lazım olur."
+   "Kısacası, “agree”nin önüne “am” koyma. Kaydet, toplantıda lazım olur.",
+   "AM KOYMA!"
   ]
  ],
  "kartlar": {

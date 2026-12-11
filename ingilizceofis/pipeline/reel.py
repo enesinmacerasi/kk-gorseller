@@ -142,7 +142,7 @@ AV = {}
 NAME = {"ogr": "Öğrenci", "hoca": "Hoca"}
 
 
-def bubble(kind, text, with_av=True):
+def bubble(kind, text, with_av=True, nvis=None):
     if not AV: AV.update({"ogr": avatar("ogr"), "hoca": avatar("hoca")})
     f = F(FIRA, 44); d0 = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     lines = wrap(d0, text, f, 640)
@@ -155,8 +155,13 @@ def bubble(kind, text, with_av=True):
     tc = INK if left else (250, 246, 238)
     d.rounded_rectangle((bx + 6, 8, bx + bw + 6, bh + 8), 34, fill=(0, 0, 0, 30))
     d.rounded_rectangle((bx, 0, bx + bw, bh), 34, fill=fill)
+    wi = 0
     for i, l in enumerate(lines):
-        d.text((bx + 32, 20 + i * 58), l, font=f, fill=tc)
+        xx = bx + 32
+        for w_ in l.split():
+            vis = nvis is None or wi < nvis
+            col = tc if vis else ((205, 205, 205) if left else (70, 150, 150))
+            d.text((xx, 20 + i * 58), w_, font=f, fill=col); xx += d.textlength(w_ + " ", font=f); wi += 1
     av = AV[kind]; axy = (0 if left else bw + 30, max(0, bh - 132))
     if with_av: L.alpha_composite(av, axy); return L, left
     return L, left, axy
@@ -244,6 +249,12 @@ def render(out):
     tm = times(); T = tm[-1]
     starts = tm[:-1]
     BUB = [bubble(k, s, with_av=False) for k, s in LINES]
+    NW = [len(s_.split()) for _, s_ in LINES]
+    KCACHE = {}
+    ends = [ (starts[j + 1] - 0.35) if j + 1 < len(starts) else T - 2.4 for j in range(len(starts))]
+    VURGU = [(META["satirlar"][j][3] if len(META["satirlar"][j]) > 3 else None) for j in range(len(LINES))]
+    import random as _rnd
+    PRT = []  # parçacıklar: (doğuş, x, y, vx, vy, karakter, renk, boy)
     CARD = {i: card(*v) for i, v in CARDS.items()}
     ckeys = sorted(CARDS)
     ST_BAD, ST_OK = stamp("YANLIŞ", RED), stamp("DOĞRU", GRN)
@@ -290,8 +301,8 @@ def render(out):
         nxt = cur + 1 if cur + 1 < len(starts) and starts[cur + 1] - t < 0.45 and starts[cur + 1] > t else None
         if nxt is not None and LINES[nxt][0] != LINES[cur][0] or (nxt is not None and starts[nxt] - starts[cur] > 1.2):
             pass
-        shown = [j for j in range(len(LINES)) if starts[j] <= t][-3:]
-        y = 1720
+        shown = [j for j in range(len(LINES)) if starts[j] <= t][-2:]
+        y = 1790
         if nxt is not None:
             P, left = typing_pill(LINES[nxt][0], t)
             k = ease((0.45 - (starts[nxt] - t)) / 0.15)
@@ -305,7 +316,13 @@ def render(out):
         for j in reversed(shown):
             L, left, axy = BUB[j]
             k = ease((t - starts[j]) / 0.3)
-            if y - L.height < 860: break
+            if y - L.height < 1130: break
+            if j == cur and speaking:  # karaoke: kelimeler konuşulurken yanar
+                frac = max(0, min(1, (t - starts[j]) / max(0.5, ends[j] - starts[j])))
+                nv = max(1, int(round(frac * NW[j] + 0.5)))
+                key = (j, nv)
+                if key not in KCACHE: KCACHE[key] = bubble(LINES[j][0], LINES[j][1], with_av=False, nvis=nv)[0]
+                L = KCACHE[key]
             yy = y - L.height + int((1 - k) * 90)
             x = 50 if left else W - 50 - L.width
             Lb = L
@@ -335,6 +352,49 @@ def render(out):
                     ld.arc(box, 200 if left else -20, 240 if left else 20, fill=col, width=6)
                     img.alpha_composite(lay)
             y -= L.height + 10
+        # ---- AKSİYON ALANI (kart ile sohbet arası): vurgu kelimeleri tek tek fırlar ----
+        vz = VURGU[cur]
+        if vz and t < T - 2.2:
+            ws = vz.split(); lt = t - starts[cur]; span = max(0.6, (ends[cur] - starts[cur]) * 0.8)
+            fsz = 150 if len(vz) < 14 else (120 if len(vz) < 20 else 96)
+            fnt = F(BEBAS, fsz); dd0 = ImageDraw.Draw(img)
+            tot = sum(dd0.textlength(w_ + " ", font=fnt) for w_ in ws)
+            if tot > W - 100:
+                fnt = F(BEBAS, int(fsz * (W - 100) / tot)); tot = W - 100
+            xx = (W - tot) / 2; base_y = 1110
+            for wi_, w_ in enumerate(ws):
+                tw_ = (wi_ / len(ws)) * span * 0.6
+                k_ = (lt - tw_) / 0.22
+                wl = dd0.textlength(w_ + " ", font=fnt)
+                if k_ > 0:
+                    sc_ = min(1.0, 0.3 + 0.7 * ease(k_)) + 0.18 * math.sin(min(1, k_) * math.pi)
+                    col = COR if (wi_ % 2 == 0) == (LINES[cur][0] == "ogr") else TEAL
+                    if any(c in w_ for c in "?"): col = COR
+                    Wd = Image.new("RGBA", (int(wl + 40), int(fnt.size * 1.3)), (0, 0, 0, 0))
+                    ImageDraw.Draw(Wd).text((10, 0), w_, font=fnt, fill=col + (255,))
+                    Wd = Wd.resize((max(1, int(Wd.width * sc_)), max(1, int(Wd.height * sc_))), Image.BICUBIC)
+                    Wd = Wd.rotate(math.sin(t * 3 + wi_) * 4, expand=True, resample=Image.BICUBIC)
+                    bob = math.sin(t * 4 + wi_ * 1.3) * 8
+                    img.alpha_composite(Wd, (int(xx + wl / 2 - Wd.width / 2), int(base_y - Wd.height / 2 + bob)))
+                xx += wl
+        # ---- parçacıklar: konuşanın avatarından ?/!/nokta yükselir ----
+        rr_ = _rnd.Random(i)
+        if speaking and env > 0.35 and rr_.random() < 0.35:
+            left_ = LINES[cur][0] == "ogr"
+            ch = "?" if LINES[cur][1].rstrip().endswith("?") or LINES[cur][0] == "ogr" else rr_.choice(["!", "•", "✓"])
+            PRT.append((t, rr_.uniform(80, 260) if left_ else W - rr_.uniform(80, 260), 1560, rr_.uniform(-60, 60), rr_.uniform(-260, -180), ch,
+                        COR if left_ else TEAL, rr_.randint(40, 70)))
+        PRT[:] = [p for p in PRT if t - p[0] < 1.6]
+        dd = ImageDraw.Draw(img)
+        for (t0, x0, y0, vx, vy, ch, col, sz) in PRT:
+            age = t - t0; al = int(255 * max(0, 1 - age / 1.6))
+            px, py = x0 + vx * age, y0 + vy * age + 40 * age * age
+            if ch == "✓":
+                dd.line((px - sz * .3, py, px - sz * .05, py + sz * .25, px + sz * .35, py - sz * .3), fill=col + (al,), width=8)
+            elif ch == "•":
+                dd.ellipse((px - sz * .15, py - sz * .15, px + sz * .15, py + sz * .15), fill=col + (al,))
+            else:
+                dd.text((px, py), ch, font=F(FIRA_B, sz), fill=col + (al,))
         d = ImageDraw.Draw(img)
         if t > starts[-1] + 0.4 and t > T - 2.2:
             k = ease((t - (T - 2.2)) / 0.4)
@@ -343,6 +403,15 @@ def render(out):
             fm = F(BEBAS, 72); d.text(((W - d.textlength(msg, font=fm)) / 2, 1805 + int((1 - k) * 150)), msg, font=fm, fill=(250, 246, 238))
         if shake != (0, 0):
             img2 = Image.new("RGBA", img.size, CREAM + (255,)); img2.alpha_composite(img, shake); img = img2
+        # kamera: her satırda "punch-in" (1.00 ↔ 1.05) + sürekli yavaş yakınlaşma
+        zt = 1.0 + (0.045 if cur % 2 else 0.0) + 0.006 * (t - starts[cur])
+        pz = ease((t - starts[cur]) / 0.14)
+        prevz = 1.0 + (0.045 if (cur - 1) % 2 else 0.0) + 0.006 * ((starts[cur] - starts[cur - 1]) if cur else 0)
+        z = prevz + (zt - prevz) * pz if cur else zt
+        if abs(z - 1) > 0.002:
+            cw_, ch_ = W / z, H / z; fx, fy = W / 2, 0  # üst şerit sabit kalsın, zoom aşağı doğru
+            x0 = min(max(0, fx - cw_ / 2), W - cw_); y0 = min(max(0, fy - ch_ / 2), H - ch_)
+            img = img.crop((int(x0), int(y0), int(x0 + cw_), int(y0 + ch_))).resize((W, H), Image.BILINEAR)
         img.convert("RGB").save(os.path.join(fr, f"{i:05d}.jpg"), quality=90)
     if only:
         print("önizleme", [os.path.join(fr, f"{i:05d}.jpg") for i in idxs]); return
