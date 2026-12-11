@@ -38,10 +38,16 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - Referans: instagram.com/reel/De7GTjyiS65 (öğretmen siyah tahtada tabloyu canlı doldurur). Bizde animasyon KIZ öğretmen (hoca sesi, tek ses).
 - Örnek: reels/004-duzensiz/icerik.json → format "tahta", kanca_ekran (ör. "KAÇINI BİLİYORSUN?"), seri ("DÜZENSİZ FİİLLER #N"),
   basliklar (2 sütun, ör. PRESENT/PAST; başka konuda ör. WRONG/RIGHT, TÜRKÇE/İNGİLİZCE değil!: iki İngilizce sütun ya da yanlış/doğru),
-  satirlar: ilk satır hoca girişi ("Ben yazmadan önce sen söyle."), sonra 8 satır ["hoca","","I eat. I ate.",["I eat","I ate","yemek"]]
+  satirlar: ilk satır hoca girişi = KANCA (ör. "Ben yazmadan önce söyle, kaçını biliyorsun?"; seri adı/bölüm söylenmez), sonra 8 satır ["hoca","","I eat. I ate.",["I eat","I ate","yemek"]]
   (seslendirme: önce sol, nokta, sonra sağ – arada izleyici tahmin eder), son satır kısa kapanış ("Kaçını bildin? Kaydet.").
 - Başlıklar Konuşan Kokteyller dilinde (Enes: YF kutusu DEĞİL): krem Bebas üst satır kayarak, kırmızı eğik nabız kutusu kanca, sarı "BÖLÜM N" etiketi,
   tahtada sarı Bebas sütun başlıkları; tahtada sol yeşil, cevap pembe neon el yazısıyla yazılır + kalem sesi; müzik lo-fi (ses/muzik_lofi.mp3) kısılarak.
+- KANCA KURALI (Enes, 11 Aralık – veri: "Kaçını biliyorsun?" ile açılan #1 ~1300, "Düzensiz fiiller, ikinci bölüm" diye açılan #2 ~100 izlenme):
+  İLK SÖZ ve İLK EKRAN izleyiciye meydan okur/soru sorar; "bölüm 2", "devam", "seri" gibi devam eden bir şeyin parçası olduğunu söyleyen hiçbir şey
+  ne seslendirmede ne ekranda olur (ilk kez gören kendini dışarıda hisseder). Bölüm numarası SADECE açıklama metninin sonunda.
+  İlk cümle örnekleri (konuya göre değiştir, aynısını tekrar etme): "Ben yazmadan önce söyle, kaçını biliyorsun?", "Bunların yarısını herkes yanlış söylüyor.",
+  "Sen de böyle diyorsan dur.", "Üç saniye ver, cevabı benden önce bul." Kanca metni her videoda farklı olsun.
+  İki Reels arası en az 3 saat (slotlar 16:00 ve 19:00).
 - KONU ÇEŞİTLİLİĞİ (Enes, 11 Aralık: "hep düzensiz fiillerden gitmeyelim"): aynı seri ARKA ARKAYA iki Reels olmaz; düzensiz fiiller
   en fazla 4 Reels'te 1. Sıra durum.json `reels_seri_sirasi`ndan döner, son yapılanı `yapildi`dan bak. Seriler (iki sütun da İngilizce, satırın 3. alanı Türkçe anlam):
   1) SIK HATALAR — WRONG | RIGHT (I am agree → I agree, I am boring → I am bored, I said him → I told him, I go to home → I go home,

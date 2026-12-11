@@ -259,7 +259,7 @@ def render(folder, out, muzik=None):
         else:
             lt2 = t - 3.0
             KX.slide(img, 70, c["seri"].split("#")[0].strip(), KX.B(104), KX.CREAM, lt2, 0, -1)
-            KX.pop(img, 228, "BÖLÜM " + c["seri"].split("#")[1].strip(), KX.B(56), KX.INK, lt2, .15, box=ACC)
+            # "BÖLÜM N" ekranda YOK (Enes 11 Ara: #1 1300, "ikinci bölüm" 100 izlenme)
         if outro and t >= outro[0][0]:
             lo = t - outro[0][0]
             KX.hook_box(img, 1515, "KAÇINI BİLDİN?", lo + 1.0, size=120, shake=(1.1, 1.4))
