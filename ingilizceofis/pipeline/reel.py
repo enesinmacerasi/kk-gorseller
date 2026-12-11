@@ -37,7 +37,7 @@ ZAMAN = None
 
 def times():
     if ZAMAN and os.path.exists(ZAMAN): return json.load(open(ZAMAN))
-    t = [round(i * EST_PER_LINE, 2) for i in range(len(LINES))]; return t + [t[-1] + 4.5]
+    t = [round(i * EST_PER_LINE, 2) for i in range(len(LINES))]; return t + [t[-1] + 4.0]
 
 
 def wrap(d, t, f, maxw):
@@ -142,7 +142,7 @@ AV = {}
 NAME = {"ogr": "Öğrenci", "hoca": "Hoca"}
 
 
-def bubble(kind, text):
+def bubble(kind, text, with_av=True):
     if not AV: AV.update({"ogr": avatar("ogr"), "hoca": avatar("hoca")})
     f = F(FIRA, 44); d0 = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     lines = wrap(d0, text, f, 640)
@@ -157,9 +157,9 @@ def bubble(kind, text):
     d.rounded_rectangle((bx, 0, bx + bw, bh), 34, fill=fill)
     for i, l in enumerate(lines):
         d.text((bx + 32, 20 + i * 58), l, font=f, fill=tc)
-    av = AV[kind]
-    L.alpha_composite(av, (0 if left else bw + 30, max(0, bh - 132)))
-    return L, left
+    av = AV[kind]; axy = (0 if left else bw + 30, max(0, bh - 132))
+    if with_av: L.alpha_composite(av, axy); return L, left
+    return L, left, axy
 
 
 def card(main, ok, tr, good, etiket=None):
@@ -202,7 +202,7 @@ _BASE = None
 
 def base_frame(t, T):
     img = Image.new("RGBA", (W, H), CREAM + (255,)); d = ImageDraw.Draw(img)
-    off = (t * 18) % 60
+    off = (t * 34) % 60
     for y in range(-60, H, 60):
         for x in range(-60, W, 60):
             d.ellipse((x + off - 3, y + off - 3, x + off + 3, y + off + 3), fill=DOT)
@@ -213,12 +213,41 @@ def base_frame(t, T):
     return img
 
 
+def envelope(T):
+    """konuşma zarfı: ses varsa gerçek RMS (kare başına), yoksa yapay ağız hareketi"""
+    p = os.path.join(os.path.dirname(ZAMAN), "ses.mp3") if ZAMAN else None
+    n = int(T * FPS) + 2
+    if p and os.path.exists(p):
+        import numpy as np
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                             capture_output=True).stdout
+        a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; hop = 16000 // FPS
+        lead = int(0.25 * FPS)
+        e = [0.0] * lead + [float(np.sqrt(np.mean(a[i:i + hop] ** 2) + 1e-9)) for i in range(0, len(a), hop)]
+        m = max(e) or 1; e = [min(1, v / (m * 0.6)) for v in e]
+        return (e + [0.0] * n)[:n]
+    import random as _r
+    rr = _r.Random(1); return [abs(math.sin(i / FPS * 9.5)) * (0.55 + 0.45 * rr.random()) for i in range(n)]
+
+
+def typing_pill(kind, ph):
+    L = Image.new("RGBA", (330, 150), (0, 0, 0, 0)); d = ImageDraw.Draw(L); left = kind == "ogr"
+    bx = 155 if left else 0
+    d.rounded_rectangle((bx, 20, bx + 160, 110), 40, fill=(255, 255, 255) if left else TEAL)
+    for k in range(3):
+        yy = 65 - 12 * max(0, math.sin(ph * 9 - k * 0.9))
+        d.ellipse((bx + 38 + k * 34 - 9, yy - 9, bx + 38 + k * 34 + 9, yy + 9), fill=(150, 150, 150) if left else (230, 240, 236))
+    return L, left
+
+
 def render(out):
     tm = times(); T = tm[-1]
     starts = tm[:-1]
-    BUB = [bubble(k, s) for k, s in LINES]
+    BUB = [bubble(k, s, with_av=False) for k, s in LINES]
     CARD = {i: card(*v) for i, v in CARDS.items()}
+    ckeys = sorted(CARDS)
     ST_BAD, ST_OK = stamp("YANLIŞ", RED), stamp("DOĞRU", GRN)
+    ENV = envelope(T)
     fr = "/tmp/ofis_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))
     n = int(T * FPS) + 1
@@ -228,44 +257,92 @@ def render(out):
         t = i / FPS
         img = base_frame(t, T)
         cur = max([j for j, s in enumerate(starts) if s <= t] or [0])
-        # kart: en son açılmış kart
-        ck = max([c for c in CARDS if starts[c] <= t] or [0])
-        if cur < len(LINES) - 1 or True:
-            k = (t - starts[ck]) / 0.35
-            L, s = pop(CARD[ck], k)
-            cx, cy = W // 2, 560
-            wob = math.sin(t * 2.2) * 4
-            img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2 + 235 * s - 235 + wob)))
-            good = CARDS[ck][3]
-            ks = (t - starts[ck] - 0.45) / 0.18
-            if ks > 0:
-                S_ = ST_OK if good else ST_BAD
-                sc = 1.0 + max(0, 1 - ks) * 1.2
-                S2 = S_.resize((int(S_.width * sc), int(S_.height * sc)), Image.BICUBIC)
-                a = S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5)))
-                S2.putalpha(a)
-                img.alpha_composite(S2, (int(W - 190 - S2.width / 2), int(345 - S2.height / 2)))
-        # sohbet: son 3 balon, aşağıdan yukarı kayar
+        speaking = t < (starts[cur + 1] if cur + 1 < len(starts) else T - 2.0)
+        env = ENV[min(i, len(ENV) - 1)] if speaking else 0
+        # ---- kart: canlı (nefes alır), değişirken eskisi kayarak çıkar, yenisi zıplar ----
+        ck = max([c for c in ckeys if starts[c] <= t] or [ckeys[0]])
+        prev = [c for c in ckeys if c < ck]
+        u = (t - starts[ck]) / 0.28
+        cx, cy = W // 2, 560
+        if prev and u < 1:
+            P = CARD[prev[-1]]; e_ = ease(u)
+            P2 = P.rotate(-8 * e_, expand=True, resample=Image.BICUBIC)
+            img.alpha_composite(P2, (int(cx - P2.width / 2 - e_ * 1100), int(cy - P2.height / 2 + e_ * 60)))
+        L, sc = pop(CARD[ck], (t - starts[ck] - (0.12 if prev else 0)) / 0.35)
+        breathe = 1 + 0.018 * math.sin(t * 1.6) + 0.025 * max(0, 1 - (t - starts[cur]) / 0.25)  # her yeni satırda küçük vuruş
+        L = L.resize((int(L.width * breathe), int(L.height * breathe)), Image.BICUBIC)
+        rot = math.sin(t * 1.1) * 0.8
+        L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
+        img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2 + math.sin(t * 2.2) * 6)))
+        good = CARDS[ck][3]
+        ks = (t - starts[ck] - 0.5) / 0.16
+        shake = (0, 0)
+        if ks > 0 and good is not None:
+            S_ = ST_OK if good else ST_BAD
+            sc2 = 1.0 + max(0, 1 - ks) * 1.3
+            S2 = S_.resize((int(S_.width * sc2), int(S_.height * sc2)), Image.BICUBIC)
+            S2.putalpha(S2.getchannel("A").point(lambda v: int(v * min(1, ks * 1.5))))
+            img.alpha_composite(S2, (int(W - 190 - S2.width / 2), int(345 - S2.height / 2)))
+            if 1 <= ks < 2.2:  # mühür çarpınca ekran sarsılır
+                a_ = 14 * (2.2 - ks) / 1.2; shake = (int(a_ * math.sin(ks * 40)), int(a_ * math.cos(ks * 33)))
+        # ---- sohbet: yazıyor... balonu + son balonlar + konuşan avatar büyür/dalga ----
+        stack = []
+        nxt = cur + 1 if cur + 1 < len(starts) and starts[cur + 1] - t < 0.45 and starts[cur + 1] > t else None
+        if nxt is not None and LINES[nxt][0] != LINES[cur][0] or (nxt is not None and starts[nxt] - starts[cur] > 1.2):
+            pass
         shown = [j for j in range(len(LINES)) if starts[j] <= t][-3:]
         y = 1720
+        if nxt is not None:
+            P, left = typing_pill(LINES[nxt][0], t)
+            k = ease((0.45 - (starts[nxt] - t)) / 0.15)
+            y -= int(110 * k)
+            x = 50 if left else W - 50 - P.width
+            P.putalpha(P.getchannel("A").point(lambda v: int(v * k)))
+            img.alpha_composite(P, (x, y - 20))
+            avs = AV[LINES[nxt][0]].copy(); avs.putalpha(avs.getchannel("A").point(lambda v: int(v * k * .7)))
+            img.alpha_composite(avs, (x + (0 if left else 160 + 30), y - 20 + 10))
+            y -= 10
         for j in reversed(shown):
-            L, left = BUB[j]
+            L, left, axy = BUB[j]
             k = ease((t - starts[j]) / 0.3)
             if y - L.height < 860: break
-            yy = y - L.height + int((1 - k) * 80)
+            yy = y - L.height + int((1 - k) * 90)
             x = 50 if left else W - 50 - L.width
+            Lb = L
             if k < 1:
-                L = L.copy(); L.putalpha(L.getchannel("A").point(lambda v: int(v * k)))
-            img.alpha_composite(L, (x, yy))
+                s_ = 0.85 + 0.15 * k + 0.05 * math.sin(k * math.pi)
+                Lb = L.resize((int(L.width * s_), int(L.height * s_)), Image.BICUBIC)
+                Lb.putalpha(Lb.getchannel("A").point(lambda v: int(v * k)))
+                x += (0 if left else L.width - Lb.width)
+            img.alpha_composite(Lb, (x, yy))
+            # avatar: konuşan büyür (ses zarfıyla), susan sakin
+            av = AV[LINES[j][0]]
+            active = (j == cur and speaking)
+            g = 1 + (0.16 * env if active else 0)
+            A2 = av.resize((int(av.width * g), int(av.height * g)), Image.BICUBIC)
+            if not active: A2.putalpha(A2.getchannel("A").point(lambda v: int(v * .8 * k)))
+            ax, ay = x + axy[0] - (A2.width - av.width) // 2, yy + axy[1] - (A2.height - av.height) // 2
+            img.alpha_composite(A2, (int(ax), int(ay)))
+            if active and env > 0.08:  # ses dalgaları
+                dd = ImageDraw.Draw(img); ccx, ccy = ax + A2.width / 2, ay + A2.height / 2
+                side = -1 if left else 1
+                for r_ in range(3):
+                    rad = A2.width / 2 + 14 + r_ * 16
+                    al = int(255 * env * (1 - r_ * .3))
+                    col = (226, 92, 66, al)
+                    box = (ccx - rad, ccy - rad, ccx + rad, ccy + rad)
+                    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+                    ld.arc(box, 200 if left else -20, 240 if left else 20, fill=col, width=6)
+                    img.alpha_composite(lay)
             y -= L.height + 10
-        # isim etiketi kim konuşuyor
         d = ImageDraw.Draw(img)
-        # kapanış: mühür logosu
-        if t > starts[-1] + 0.4:
-            k = ease((t - starts[-1] - 0.4) / 0.4)
-            d.rectangle((0, 1770, W, H), fill=TEAL)
+        if t > starts[-1] + 0.4 and t > T - 2.2:
+            k = ease((t - (T - 2.2)) / 0.4)
+            d.rectangle((0, 1770 + int((1 - k) * 150), W, H), fill=TEAL)
             msg = META.get("kapanis", "KAYDET")
-            fm = F(BEBAS, 72); d.text(((W - d.textlength(msg, font=fm)) / 2, 1805 + int((1 - k) * 60)), msg, font=fm, fill=(250, 246, 238))
+            fm = F(BEBAS, 72); d.text(((W - d.textlength(msg, font=fm)) / 2, 1805 + int((1 - k) * 150)), msg, font=fm, fill=(250, 246, 238))
+        if shake != (0, 0):
+            img2 = Image.new("RGBA", img.size, CREAM + (255,)); img2.alpha_composite(img, shake); img = img2
         img.convert("RGB").save(os.path.join(fr, f"{i:05d}.jpg"), quality=90)
     if only:
         print("önizleme", [os.path.join(fr, f"{i:05d}.jpg") for i in idxs]); return
