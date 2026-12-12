@@ -1,0 +1,464 @@
+{
+ "format": "kelime",
+ "dosya_no": 15,
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME #3 (karışık zorluk)",
+ "kanca_ekran": "KAÇINI GERÇEKTEN BİLİYORSUN?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME #3",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunların yarısını herkes bildiğini sanıyor. Her kelimeye iki saniye, hadi bakalım."
+  ],
+  [
+   "hoca",
+   "",
+   "Thirsty.",
+   {
+    "en": "Thirsty",
+    "tr": "susamış",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Susamış.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Stubborn.",
+   {
+    "en": "Stubborn",
+    "tr": "inatçı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Inatçı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Lazy.",
+   {
+    "en": "Lazy",
+    "tr": "tembel",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tembel.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Receipt.",
+   {
+    "en": "Receipt",
+    "tr": "fiş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fiş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Honest.",
+   {
+    "en": "Honest",
+    "tr": "dürüst",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dürüst.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Afford.",
+   {
+    "en": "Afford",
+    "tr": "gücü yetmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gücü yetmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Brave.",
+   {
+    "en": "Brave",
+    "tr": "cesur",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cesur.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Postpone.",
+   {
+    "en": "Postpone",
+    "tr": "ertelemek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ertelemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Jealous.",
+   {
+    "en": "Jealous",
+    "tr": "kıskanç",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kıskanç.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Refund.",
+   {
+    "en": "Refund",
+    "tr": "para iadesi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Para iadesi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Generous.",
+   {
+    "en": "Generous",
+    "tr": "cömert",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cömert.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ashamed.",
+   {
+    "en": "Ashamed",
+    "tr": "utanmış",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Utanmış.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Suggest.",
+   {
+    "en": "Suggest",
+    "tr": "önermek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Önermek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Polite.",
+   {
+    "en": "Polite",
+    "tr": "kibar",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kibar.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Achieve.",
+   {
+    "en": "Achieve",
+    "tr": "başarmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Başarmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Lonely.",
+   {
+    "en": "Lonely",
+    "tr": "yalnız",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yalnız.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hire.",
+   {
+    "en": "Hire",
+    "tr": "işe almak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Işe almak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rude.",
+   {
+    "en": "Rude",
+    "tr": "kaba",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaba.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Avoid.",
+   {
+    "en": "Avoid",
+    "tr": "kaçınmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçınmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Deadline.",
+   {
+    "en": "Deadline",
+    "tr": "son teslim tarihi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Son teslim tarihi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaç tanesini bildin? Skorunu yaz, kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Thirsty",
+   "susamış"
+  ],
+  [
+   "Stubborn",
+   "inatçı"
+  ],
+  [
+   "Lazy",
+   "tembel"
+  ],
+  [
+   "Receipt",
+   "fiş"
+  ],
+  [
+   "Honest",
+   "dürüst"
+  ],
+  [
+   "Afford",
+   "gücü yetmek"
+  ],
+  [
+   "Brave",
+   "cesur"
+  ],
+  [
+   "Postpone",
+   "ertelemek"
+  ],
+  [
+   "Jealous",
+   "kıskanç"
+  ],
+  [
+   "Refund",
+   "para iadesi"
+  ],
+  [
+   "Generous",
+   "cömert"
+  ],
+  [
+   "Ashamed",
+   "utanmış"
+  ],
+  [
+   "Suggest",
+   "önermek"
+  ],
+  [
+   "Polite",
+   "kibar"
+  ],
+  [
+   "Achieve",
+   "başarmak"
+  ],
+  [
+   "Lonely",
+   "yalnız"
+  ],
+  [
+   "Hire",
+   "işe almak"
+  ],
+  [
+   "Rude",
+   "kaba"
+  ],
+  [
+   "Avoid",
+   "kaçınmak"
+  ],
+  [
+   "Deadline",
+   "son teslim tarihi"
+  ]
+ ],
+ "not": "Enes 12 Ara: zorluk karışık, fazla kolay yok; seslendirmede bölüm yok, ekranda #3",
+ "kaynak": "Oxford Learner's tanımları (thirsty, stubborn, receipt, afford, postpone, jealous, generous, ashamed, achieve, lonely, hire 'to give somebody a job', deadline, polite, rude); refund/avoid/lazy/honest/brave/suggest temel anlamlar"
+}

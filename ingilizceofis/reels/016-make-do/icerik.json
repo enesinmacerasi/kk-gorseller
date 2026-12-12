@@ -1,0 +1,105 @@
+{
+ "format": "tahta",
+ "dosya_no": 16,
+ "konu": "MAKE mi DO mu?",
+ "tur": "kelime_farki",
+ "kanca_ekran": "MAKE Mİ, DO MU?",
+ "seri": "KARIŞTIRILAN ÇİFTLER #1",
+ "basliklar": [
+  "WORD",
+  "MAKE OR DO?"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunların yarısını herkes yanlış söylüyor. Make mi, do mu? Benden önce söyle."
+  ],
+  [
+   "hoca",
+   "",
+   "A mistake. Make a mistake.",
+   [
+    "a mistake",
+    "make a mistake",
+    "hata yapmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Homework. Do homework.",
+   [
+    "homework",
+    "do homework",
+    "ödev yapmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "The dishes. Do the dishes.",
+   [
+    "the dishes",
+    "do the dishes",
+    "bulaşık yıkamak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "A decision. Make a decision.",
+   [
+    "a decision",
+    "make a decision",
+    "karar vermek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Money. Make money.",
+   [
+    "money",
+    "make money",
+    "para kazanmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Your best. Do your best.",
+   [
+    "your best",
+    "do your best",
+    "elinden geleni yapmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "The shopping. Do the shopping.",
+   [
+    "the shopping",
+    "do the shopping",
+    "alışveriş yapmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "A phone call. Make a phone call.",
+   [
+    "a phone call",
+    "make a phone call",
+    "telefon etmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "Espresso English 60 do/make collocations + test-english.com A2 do vs make (+ Walton College do/make tablosu): make a mistake, do homework, do the dishes, make a decision, make money, do your best, do the shopping, make a phone call"
+}
