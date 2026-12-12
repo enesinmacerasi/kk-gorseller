@@ -679,7 +679,7 @@
    "kaynak": "foodrepublic.com 'You might be pouring a mimosa in the wrong order'; masterclass.com 'How to make the best mimosa' ('losing half of the fizz', 'Don't stir')",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r21.json; 441 karakter = 176 kredi; v2 r21b.json 482 karakter = 193 kredi",
    "caption": "Mimosa yaparken önce portakal suyunu dökme!\n\nPortakal suyu önce dökülürse, köpüklü şarap üstüne çarpınca birden köpürür, kadehten taşar ve gazın yarısı kaçar. Doğrusu: kadehi hafifçe eğ, önce soğuk köpüklü şarabı yavaşça dök, sonra taze sıkılmış soğuk portakal suyunu ekle. Karıştırma; dökerken kendiliğinden karışır. Ölçüler ve püf noktaları e-kitapta.\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, yılbaşı kahvaltısında lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #mimosa #yilbasikokteyli",
-   "buffer_id": "6b1cf894f30f22d706b14ea9",
+   "buffer_id": "6b1d1376eb81417f37fdaff9",
    "not_v2": "Enes 12 Aralık yeni düzen: kapanış TARİF -> e-kitaplar %20 (v2, satis/reel-21-mimosa-v2.mp4, ses r21b 193 kredi, atempo 1.07). v1 (TARİF) Buffer'dan silindi."
   },
   {
@@ -708,7 +708,8 @@
    "ai": true,
    "barmen_notu": "Viskiyi buzla karıştırıp soğut, soğuk sodayı buza çarptırmadan yavaşça ekle, kaşıkla sadece bir kez alttan yukarı.",
    "kaynak": "whiskyadvocate.com; punchdrink.com; talesofthecocktail.org (bkz. VS #38)",
-   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r23.json; 458 karakter = 183 kredi"
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r23.json; 458 karakter = 183 kredi",
+   "buffer_id": "6b1d1376669944ad5fc54abc"
   }
  ],
  "schedule": {

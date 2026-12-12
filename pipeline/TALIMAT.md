@@ -72,7 +72,7 @@ TARİF paylaşımlarında (görsel, seslendirme, açıklama) "DM" kelimesi HİÇ
   · Anahtar sadece komut satırında ortam değişkeni; ASLA depoya/dosyaya/commit'e/açıklamaya/mesaja yazılmaz. Commit öncesi `git grep -n "sk_"`. ElevenLabs erişilemezse Reels'i sessiz yap ve son mesajda/bildirimde söyle.
 - ffprobe ile süre/ses akışı kontrolü. Video satis/reel-<n>-<kokteyl>.mp4, betik pipeline/carousel/reel<n>.py; posted.json reels (n, kokteyl, kanca, dosya, slot, tür, ses, buffer_id).
 - Buffer: metadata.instagram {type:"reel", shouldShareToFeed:true}, video raw URL, thumbnailOffset 500.
-- Açıklama: 1) kanca 2) 2-4 cümle bilgi + malzemeler/yapılış (ölçüsüz) + "Ölçüler ve püf noktaları e-kitapta." 3) TARİF: TARİF cümlesi; KİTAP: YILBAŞI paragrafı 4) "Kaydet, ..." (+ KİTAP'ta yorum sorusu, uygunsa "X seven arkadaşına gönder") 5) tam 5 hashtag.
+- Açıklama: 1) kanca 2) 2-4 cümle bilgi + malzemeler/yapılış (ölçüsüz) + "Ölçüler ve püf noktaları e-kitapta." 3) %20 Reels: İNDİRİM paragrafı (o zaman 2'deki "Ölçüler ve püf noktaları e-kitapta." cümlesini yazma, tekrar olur); Kalabalığa Reels: YILBAŞI paragrafı 4) "Kaydet, ..." (+ KİTAP'ta yorum sorusu, uygunsa "X seven arkadaşına gönder") 5) tam 5 hashtag.
 
 ## BELGESEL REELS (Enes, 11 Aralık; örnek: "Kafein kahvenin bize hediyesi değildi" Reels'i, 42 sn)
 - Bilim/doğa/tarih kökenli "aslında öyle değil" hikâyesi (ör. kafein bitkinin böcek zehri; hops/ardıç/kınakına neden acı; şampanyanın kabarcığı bir hataydı). Kanca ilk cümlede zıtlık; iki bağımsız kaynakla doğrulanır.
