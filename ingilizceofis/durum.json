@@ -1,5 +1,5 @@
 {
- "dosya_no": 7,
+ "dosya_no": 13,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -13,7 +13,7 @@
   "kelime_farki",
   "argo_deyim"
  ],
- "tur_sonraki": "gunluk_kalip",
+ "tur_sonraki": "argo_deyim",
  "yapildi": [
   {
    "no": 1,
@@ -74,24 +74,64 @@
    "tarih": "2026-12-12 16:00",
    "durum": "planlandı",
    "buffer": "6b1c2df5493a6639d485b4f0"
+  },
+  {
+   "no": "008",
+   "tur": "reels",
+   "format": "kelime",
+   "konu": "her gün söylediğin 10 kalıp (Aynen, Haklısın, Bir dakika...)",
+   "klasor": "reels/008-gunluk-kaliplar",
+   "durum": "depoda; Buffer'da planlı/gönderilmiş kaydı yok (12 Ara kontrol)"
+  },
+  {
+   "no": "009",
+   "tur": "reels",
+   "format": "secim",
+   "konu": "resim + iki şık (key/lock, bulb, pan, tap, pillow)",
+   "klasor": "reels/009-hangisi",
+   "durum": "depoda; Buffer'da planlı/gönderilmiş kaydı yok (12 Ara kontrol)"
+  },
+  {
+   "no": "010",
+   "tur": "gunluk_kalip",
+   "format": "karusel",
+   "konu": "Kolay gelsin (easy come değil; take it easy, good luck with it, have a good one)",
+   "klasor": "karusel/010-kolay-gelsin",
+   "tarih": "2026-12-12 12:15",
+   "durum": "planlandı",
+   "buffer": "6b1cec8ae4127730e1464a56"
+  },
+  {
+   "no": "011",
+   "tur": "yaygin_hata",
+   "format": "tahta",
+   "seri": "sık hatalar",
+   "konu": "sık hatalar #1 (I'm agree, I'm boring, say me, go to home, I very like, advices, people is, married with)",
+   "klasor": "reels/011-sik-hatalar",
+   "tarih": "2026-12-12 19:00",
+   "durum": "planlandı",
+   "buffer": "6b1cec8af30f22d706ae098b"
+  },
+  {
+   "no": "012",
+   "tur": "kelime_farki",
+   "format": "karusel",
+   "konu": "nervous ≠ sinirli (angry/annoyed, short-tempered, gets on my nerves)",
+   "klasor": "karusel/012-nervous",
+   "tarih": "2026-12-12 21:30",
+   "durum": "planlandı",
+   "buffer": "6b1cec8be4127730e1464a57"
   }
  ],
  "kuyruk": {
   "yaygin_hata": [
-   "I'm boring / I'm bored",
    "I have 25 years -> I'm 25",
    "make a photo -> take a photo",
    "open/close the light -> turn on/off",
-   "explain me -> explain to me",
    "discuss about -> discuss",
-   "married with -> married to",
-   "say me -> tell me",
-   "informations / advices (sayılamayanlar)",
-   "people is -> people are",
    "enter to -> enter"
   ],
   "gunluk_kalip": [
-   "Kolay gelsin nasıl denir",
    "Afiyet olsun",
    "Geçmiş olsun",
    "Hesap lütfen (check/bill)",
@@ -104,7 +144,6 @@
   "kelime_farki": [
    "magazine ≠ magazin",
    "agenda ≠ ajanda",
-   "nervous ≠ sinirli",
    "fabric ≠ fabrika",
    "etiquette ≠ etiket",
    "pension ≠ pansiyon",
@@ -121,7 +160,13 @@
    "hit the sack"
   ]
  },
- "sorular": [],
+ "sorular": [
+  {
+   "tarih": "2026-12-12",
+   "soru": "008 ve 009 Reels depoda hazır ama Buffer'da kaydı yok: boş slotlara (ör. yarın 16:00) planlayayım mı, yoksa elle mi paylaştın?",
+   "cevap": null
+  }
+ ],
  "fikirler": [
   "İlayda: oda betimleme (aynı oda, ses 'önünde/arkasında' der, izleyici hangisi olduğunu bulur) – in front of / behind / next to / between",
   "İlayda: phrasal verb serisi – look at / look after / look up / look over / look for"
@@ -135,8 +180,6 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "sık hatalar",
- "dolu_slotlar": {
-  "2026-12-12 16:00": "007 (30 fiil) zaten planlı — o gün reels_1 ÜRETME, sadece 19:00 Reels + 2 karusel"
- }
+ "siradaki_reels_seri": "karıştırılan çiftler",
+ "dolu_slotlar": {}
 }
