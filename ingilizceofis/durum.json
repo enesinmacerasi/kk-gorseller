@@ -1,5 +1,5 @@
 {
- "dosya_no": 15,
+ "dosya_no": 17,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -142,6 +142,27 @@
    "durum": "planlandı",
    "buffer": "6b1d12dcf30f22d706b932d0",
    "not": "Enes: seslendirmede bölüm denmez, ekranda sadece #2"
+  },
+  {
+   "no": "015",
+   "tur": "reels",
+   "format": "kelime",
+   "konu": "her gün duyduğun 20 kelime #3, karışık zorluk (thirsty…deadline)",
+   "klasor": "reels/015-20kelime3",
+   "tarih": "2026-12-12 22:00",
+   "durum": "planlandı",
+   "buffer": "6b1d28b6f30f22d706beb774"
+  },
+  {
+   "no": "016",
+   "tur": "kelime_farki",
+   "format": "tahta",
+   "seri": "karıştırılan çiftler",
+   "konu": "make mi do mu #1 (mistake, homework, dishes, decision, money, your best, shopping, phone call)",
+   "klasor": "reels/016-make-do",
+   "tarih": "2026-12-13 19:00",
+   "durum": "planlandı",
+   "buffer": "6b1d28b66424bceeb210301b"
   }
  ],
  "kuyruk": {
@@ -205,8 +226,9 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "karıştırılan çiftler",
+ "siradaki_reels_seri": "phrasal verbs",
  "dolu_slotlar": {
-  "2026-12-13 16:00": "013 (zamanlar #1) zaten planlı — o gün reels_1 ÜRETME"
+  "2026-12-13 16:00": "013 (zamanlar #1) planlı",
+  "2026-12-13 19:00": "016 (make/do) planlı — 13 Ara'da Reels ÜRETME"
  }
 }
