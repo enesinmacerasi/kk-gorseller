@@ -1,0 +1,105 @@
+{
+ "format": "tahta",
+ "dosya_no": 11,
+ "konu": "SIK HATALAR (WRONG | RIGHT)",
+ "tur": "yaygin_hata",
+ "kanca_ekran": "BÖYLE DİYORSAN DUR!",
+ "seri": "SIK HATALAR #1",
+ "basliklar": [
+  "WRONG",
+  "RIGHT"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Sen de böyle diyorsan dur. Soldakiler yanlış, doğrusunu benden önce söyle."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm agree. I agree.",
+   [
+    "I'm agree",
+    "I agree",
+    "katılıyorum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I'm boring. I'm bored.",
+   [
+    "I'm boring",
+    "I'm bored",
+    "sıkıldım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Say me. Tell me.",
+   [
+    "Say me",
+    "Tell me",
+    "bana söyle"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Go to home. Go home.",
+   [
+    "Go to home",
+    "Go home",
+    "eve git"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I very like it. I really like it.",
+   [
+    "I very like it",
+    "I really like it",
+    "çok seviyorum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Advices. Advice.",
+   [
+    "Advices",
+    "Advice",
+    "tavsiye(ler)"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "People is. People are.",
+   [
+    "People is",
+    "People are",
+    "insanlar ... (fiil çoğul)"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Married with. Married to.",
+   [
+    "Married with",
+    "Married to",
+    "... ile evli"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını doğru bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "Oxford Learner's 'tell' Which Word notu (Say never has a person as the object) + EnglishClub say/tell; Oxford Learner's 'bored' (feeling tired and impatient...) + 'boring'; Cambridge Dictionary blog 2020 'go home' (to yok) + dotefl; Swan PEU 'like' (I very like yanlış, I very much like/I really like) + Language Log (very fiili nitelemez); EnglishGrammar.org 'advice' sayılamaz + Oxford Learner's [uncountable]; people çoğul (Oxford/Cambridge 'people' plural noun); married to somebody (Oxford/Cambridge 'married')"
+}

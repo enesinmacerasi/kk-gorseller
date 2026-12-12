@@ -67,7 +67,9 @@ def ozet(c, out):
     d.text((50, 30), "ÖZET", font=F(R.BEBAS, 76), fill=TEAL)
     y = 125
     for sol, sag in c["ozet"]:
-        d.text((50, y), sol, font=F(R.FIRA, 42), fill=MUTE); arrow(d, 390, y + 28, 56, COR)
+        fl = 42
+        while d.textlength(sol, font=F(R.FIRA, fl)) > 325 and fl > 30: fl -= 2
+        d.text((50, y + (42 - fl) // 2), sol, font=F(R.FIRA, fl), fill=MUTE); arrow(d, 390, y + 28, 56, COR)
         fs = 64
         while d.textlength(sag, font=F(R.BEBAS, fs)) > 440: fs -= 2
         d.text((480, y - 6), sag, font=F(R.BEBAS, fs), fill=INK); y += 92

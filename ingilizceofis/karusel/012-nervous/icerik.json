@@ -1,0 +1,102 @@
+{
+ "dosya_no": 12,
+ "konu": "NERVOUS",
+ "tur": "kelime_farki",
+ "kanca": "“Nervous” sinirli demek değil.",
+ "sayfalar": [
+  {
+   "kart": [
+    "NERVOUS",
+    "sinirli DEĞİL",
+    false,
+    "SİNİRLİ DİYE KULLANDIĞIN:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Hocam, trafikte sinirlenince “I was so nervous” dedim. Arkadaşım “Neden korktun?” dedi."
+    ],
+    [
+     "hoca",
+     "Çünkü “nervous” sinirli değil. Gergin, tedirgin demek."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "NERVOUS",
+    "gergin, tedirgin, endişeli",
+    null,
+    "ASIL ANLAMI:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Ne zaman kullanırım o zaman?"
+    ],
+    [
+     "hoca",
+     "Önemli bir şeyden önce: “I'm nervous about the interview.” Mülakat yüzünden gerginim."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "ANGRY / ANNOYED",
+    "sinirli, kızgın",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Peki sinirliyim nasıl derim?"
+    ],
+    [
+     "hoca",
+     "Kızgınsan “angry”, canın sıkıldıysa “annoyed”. “I got so annoyed in traffic.” Trafikte çok sinirlendim."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "GETS ON MY NERVES",
+    "sinirimi bozuyor",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Biri sürekli sinirimi bozuyorsa?"
+    ],
+    [
+     "hoca",
+     "“He gets on my nerves.” Huyu sinirliyse: “He's short-tempered.” Çabuk sinirlenir."
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "SİNİRLİ (O AN)",
+   "ANGRY / ANNOYED"
+  ],
+  [
+   "SİNİRLİ (HUYU)",
+   "SHORT-TEMPERED"
+  ],
+  [
+   "GERGİN, TEDİRGİN",
+   "NERVOUS"
+  ],
+  [
+   "SİNİRİMİ BOZUYOR",
+   "GETS ON MY NERVES"
+  ],
+  [
+   "SİNİRLENMEK",
+   "GET ANGRY"
+  ]
+ ],
+ "soru": "Sen en son ne zaman “nervous” oldun? İngilizce yaz. Kaydet, lazım olunca bak.",
+ "kaynak": "Oxford Learner's 'nervous' (anxious about something or afraid of something; kızgın anlamı yok) + Dictionary.com/Collins (apprehensive or worried); 'get on someone's nerves': Merriam-Webster (to become extremely annoying to someone) + Dictionary.com (irritate someone); 'short-tempered': Oxford Learner's (tending to become angry very quickly) + Merriam-Webster (having a quick temper)"
+}

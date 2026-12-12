@@ -1,0 +1,97 @@
+{
+ "dosya_no": 10,
+ "konu": "KOLAY GELSİN",
+ "tur": "gunluk_kalip",
+ "kanca": "“Kolay gelsin”e “easy come” deme.",
+ "sayfalar": [
+  {
+   "kart": [
+    "EASY COME!",
+    "kolay gelsin DEĞİL",
+    false,
+    "KOLAY GELSİN DİYE KULLANDIĞIN:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Hocam, çalışan yabancı bir arkadaşa “Easy come!” dedim. Gülmeye başladı."
+    ],
+    [
+     "hoca",
+     "Çünkü “Easy come, easy go” haydan gelen huya gider demek."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "TAKE IT EASY!",
+    "kendini yorma, rahat ol",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Peki vedalaşırken ne diyeyim?"
+    ],
+    [
+     "hoca",
+     "Birebir karşılığı yok. Samimi bir vedada “Take it easy!” de: kendini yorma, rahat ol."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "GOOD LUCK WITH IT!",
+    "(zor bir işe) kolay gelsin",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Arkadaşım taşınıyor. Ona ne derim?"
+    ],
+    [
+     "hoca",
+     "Zor bir iş varsa “Good luck with…” kullan: “Good luck with the move!” Taşınmada kolay gelsin."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "HAVE A GOOD ONE!",
+    "iyi günler, kolay gelsin",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Kasadaki çalışana çıkarken ne derim?"
+    ],
+    [
+     "hoca",
+     "“Have a good one!” Daha çok Amerikan İngilizcesinde, çıkarken söylenir. “Have a nice day!” da olur."
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "VEDALAŞIRKEN",
+   "TAKE IT EASY"
+  ],
+  [
+   "ZOR BİR İŞE",
+   "GOOD LUCK WITH IT"
+  ],
+  [
+   "KASADA, ÇIKARKEN",
+   "HAVE A GOOD ONE"
+  ],
+  [
+   "İYİ GÜNLER",
+   "HAVE A NICE DAY"
+  ]
+ ],
+ "soru": "Sen iş yerinde hangisini kullanırdın? Yorumlara yaz. Kaydet, lazım olunca bak.",
+ "kaynak": "Merriam-Webster 'easy come, easy go' (not bothered about losing something) + Dictionary.com (readily won and readily lost); 'take it easy' veda: LanGeek (informal, when saying goodbye) + EF English Live (slang goodbye), M-W: relax; 'have a good one': Merriam-Webster (US, informal) + Wiktionary (parting, esp. North America)"
+}

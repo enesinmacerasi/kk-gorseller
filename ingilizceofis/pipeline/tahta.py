@@ -220,6 +220,12 @@ def render(folder, out, muzik=None):
     rh = (BY1 - BY0 - 170) / len(rows)
     ROWY = [BY0 + 150 + i * rh for i in range(len(rows))]
     XP, XQ, XS = BX0 + 45, BX0 + 345, BX0 + 50
+    # uzun ifadeler sütuna sığsın diye satır başına font küçültme (sol <=246 px, sağ <=335 px)
+    def _fit(txt, mw):
+        sz = 74
+        while sz > 40 and F(HAND, sz).getlength(txt) > mw: sz -= 2
+        return F(HAND, sz)
+    FL = [_fit(r[0], 246) for r in rows]; FR = [_fit(r[1], 335) for r in rows]
     fr = "/tmp/tahta_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))
     n = int(T * FPS); only = [float(x) for x in os.environ.get("ONLY", "").split(",") if x]
@@ -237,11 +243,11 @@ def render(folder, out, muzik=None):
         d.line((BX0 + 40, BY0 + 135, BX1 - 40, BY0 + 135), fill=(220, 220, 215), width=4)
         hand = None
         for k, (pr, pa, tr) in enumerate(rows):
-            glow_text(img, (XP, ROWY[k]), pr, fP, GRN)
+            glow_text(img, (XP, ROWY[k] + (74 - FL[k].size) // 2), pr, FL[k], GRN)
             (p0, p1), (q0, q1) = pairs[k]
             if t >= q0 - 0.05:
                 rv = min(1, (t - q0 + 0.05) / max(0.35, (q1 - q0) * 0.9))
-                xe = glow_text(img, (XQ, ROWY[k]), pa, fP, PNK, rv)
+                xe = glow_text(img, (XQ, ROWY[k] + (74 - FR[k].size) // 2), pa, FR[k], PNK, rv)
                 if rv < 1: hand = (xe, ROWY[k] + 40)
                 if rv >= 1 and t > q1 + 0.1:
                     ka = ease((t - q1 - .1) / .3)
