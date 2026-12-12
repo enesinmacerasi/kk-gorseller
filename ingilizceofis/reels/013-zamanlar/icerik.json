@@ -1,0 +1,66 @@
+{
+ "format": "tahta",
+ "dosya_no": 13,
+ "konu": "ZAMANLAR: PRESENT → PAST (play)",
+ "tur": "gunluk_kalip",
+ "fikir": "Enes 12 Ara: aysel teacher tarzı zaman tablosu (He plays / He is playing...) bizim tahta konseptiyle",
+ "kanca_ekran": "HEPSİNİ GEÇMİŞE ÇEVİR!",
+ "seri": "ZAMANLAR #1",
+ "basliklar": [
+  "PRESENT",
+  "PAST"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Üç saniye ver, cevabı benden önce bul. Soldakini geçmiş zamana çevir."
+  ],
+  [
+   "hoca",
+   "",
+   "I play. I played.",
+   [
+    "I play",
+    "I played",
+    "oynadım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I'm playing. I was playing.",
+   [
+    "I'm playing",
+    "I was playing",
+    "oynuyordum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I've played. I'd played.",
+   [
+    "I've played",
+    "I'd played",
+    "oynamıştım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I've been playing. I'd been playing.",
+   [
+    "I've been playing",
+    "I'd been playing",
+    "bir süredir oynuyordum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Hangisinde takıldın? Kaydet."
+  ]
+ ],
+ "kaynak": "Oxford Learner's Grammar past perfect continuous (had + been + -ing; I'd been living...) + EnglishClub (I had been = I'd been); British Council past perfect (had + past participle; I'd never believed) + Grammaring (had been + -ing)"
+}

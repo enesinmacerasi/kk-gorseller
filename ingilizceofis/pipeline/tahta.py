@@ -220,12 +220,21 @@ def render(folder, out, muzik=None):
     rh = (BY1 - BY0 - 170) / len(rows)
     ROWY = [BY0 + 150 + i * rh for i in range(len(rows))]
     XP, XQ, XS = BX0 + 45, BX0 + 345, BX0 + 50
-    # uzun ifadeler sütuna sığsın diye satır başına font küçültme (sol <=246 px, sağ <=335 px)
+    # uzun ifadeler sütuna sığsın: önce font küçült (sol <=246 px, sağ <=335 px); satır yüksekliği yeterliyse
+    # (az satırlı tablo) 58 px altına inmek yerine iki satıra böl
     def _fit(txt, mw):
         sz = 74
         while sz > 40 and F(HAND, sz).getlength(txt) > mw: sz -= 2
-        return F(HAND, sz)
-    FL = [_fit(r[0], 246) for r in rows]; FR = [_fit(r[1], 335) for r in rows]
+        if sz >= 58 or rh < 200 or " " not in txt: return [txt], F(HAND, sz)
+        w = txt.split(" "); best = None
+        for k in range(1, len(w)):
+            a, b = " ".join(w[:k]), " ".join(w[k:]); m = max(F(HAND, 74).getlength(a), F(HAND, 74).getlength(b))
+            if best is None or m < best[0]: best = (m, [a, b])
+        lines = best[1]; sz = 74
+        while sz > 40 and max(F(HAND, sz).getlength(x) for x in lines) > mw: sz -= 2
+        return lines, F(HAND, sz)
+    LL = [_fit(r[0], 246) for r in rows]; LR = [_fit(r[1], 335) for r in rows]
+    LH = lambda f: int(f.size * 1.08)
     fr = "/tmp/tahta_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))
     n = int(T * FPS); only = [float(x) for x in os.environ.get("ONLY", "").split(",") if x]
@@ -243,18 +252,27 @@ def render(folder, out, muzik=None):
         d.line((BX0 + 40, BY0 + 135, BX1 - 40, BY0 + 135), fill=(220, 220, 215), width=4)
         hand = None
         for k, (pr, pa, tr) in enumerate(rows):
-            glow_text(img, (XP, ROWY[k] + (74 - FL[k].size) // 2), pr, FL[k], GRN)
+            (ll, fl), (lr, frr) = LL[k], LR[k]
+            for j, ln in enumerate(ll):
+                glow_text(img, (XP, ROWY[k] + (74 - fl.size) // 2 + j * LH(fl)), ln, fl, GRN)
             (p0, p1), (q0, q1) = pairs[k]
+            extra = (len(lr) - 1) * (LH(frr) + 22)
             if t >= q0 - 0.05:
                 rv = min(1, (t - q0 + 0.05) / max(0.35, (q1 - q0) * 0.9))
-                xe = glow_text(img, (XQ, ROWY[k] + (74 - FR[k].size) // 2), pa, FR[k], PNK, rv)
-                if rv < 1: hand = (xe, ROWY[k] + 40)
+                tot = sum(len(x) for x in lr); done = 0
+                for j, ln in enumerate(lr):
+                    part = max(0.0, min(1.0, (rv * tot - done) / len(ln))); done += len(ln)
+                    if part <= 0: break
+                    yj = ROWY[k] + (74 - frr.size) // 2 + j * LH(frr)
+                    xe = glow_text(img, (XQ, yj), ln, frr, PNK, part)
+                    if part < 1: hand = (xe, yj + 40)
                 if rv >= 1 and t > q1 + 0.1:
                     ka = ease((t - q1 - .1) / .3)
-                    lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(lay).text((XQ + 6, ROWY[k] + 86 - (1 - ka) * 8), '= ' + tr, font=fT, fill=(215, 215, 210, int(255 * ka))); img.alpha_composite(lay); d = ImageDraw.Draw(img)
+                    lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(lay).text((XQ + 6, ROWY[k] + 86 + extra - (1 - ka) * 8), '= ' + tr, font=fT, fill=(215, 215, 210, int(255 * ka))); img.alpha_composite(lay); d = ImageDraw.Draw(img)
             if p0 <= t < q0 - 0.05:  # sıradaki satır: el bekler, satır hafif vurgulu
                 hand = (XQ + 10, ROWY[k] + 50)
-                d.rounded_rectangle((XP - 20, ROWY[k] - 6, BX1 - 30, ROWY[k] + 100), 18, outline=(90, 90, 94), width=3)
+                hx = max(len(ll) - 1, len(lr) - 1) * LH(frr)
+                d.rounded_rectangle((XP - 20, ROWY[k] - 6, BX1 - 30, ROWY[k] + 100 + hx), 18, outline=(90, 90, 94), width=3)
         env = ENV[min(i, len(ENV) - 1)]
         blink = any(0 <= t - b < 0.12 for b in blinks)
         img.alpha_composite(girl(min(1, env * 1.7), blink, hand, t))
