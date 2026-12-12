@@ -1,0 +1,464 @@
+{
+ "format": "kelime",
+ "dosya_no": 14,
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME #2",
+ "kanca_ekran": "ANLAMINI BİLİYOR MUSUN?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME #2",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunları her gün duyuyorsun. Anlamını biliyor musun? Her kelimeye iki saniye."
+  ],
+  [
+   "hoca",
+   "",
+   "Happy.",
+   {
+    "en": "Happy",
+    "tr": "mutlu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mutlu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cold.",
+   {
+    "en": "Cold",
+    "tr": "soğuk",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Soğuk.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hot.",
+   {
+    "en": "Hot",
+    "tr": "sıcak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sıcak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Big.",
+   {
+    "en": "Big",
+    "tr": "büyük",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Büyük.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Small.",
+   {
+    "en": "Small",
+    "tr": "küçük",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Küçük.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fast.",
+   {
+    "en": "Fast",
+    "tr": "hızlı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hızlı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Easy.",
+   {
+    "en": "Easy",
+    "tr": "kolay",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kolay.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dirty.",
+   {
+    "en": "Dirty",
+    "tr": "kirli",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kirli.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ready.",
+   {
+    "en": "Ready",
+    "tr": "hazır",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hazır.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Heavy.",
+   {
+    "en": "Heavy",
+    "tr": "ağır",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ağır.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Expensive.",
+   {
+    "en": "Expensive",
+    "tr": "pahalı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pahalı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Different.",
+   {
+    "en": "Different",
+    "tr": "farklı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Farklı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Important.",
+   {
+    "en": "Important",
+    "tr": "önemli",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Önemli.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dangerous.",
+   {
+    "en": "Dangerous",
+    "tr": "tehlikeli",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tehlikeli.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Forget.",
+   {
+    "en": "Forget",
+    "tr": "unutmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Unutmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Share.",
+   {
+    "en": "Share",
+    "tr": "paylaşmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Paylaşmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Arrive.",
+   {
+    "en": "Arrive",
+    "tr": "varmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Varmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Repair.",
+   {
+    "en": "Repair",
+    "tr": "tamir etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tamir etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mistake.",
+   {
+    "en": "Mistake",
+    "tr": "hata",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hata.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Neighbor.",
+   {
+    "en": "Neighbor",
+    "tr": "komşu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Komşu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaç tanesini bildin? Skorunu yaz, kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Happy",
+   "mutlu"
+  ],
+  [
+   "Cold",
+   "soğuk"
+  ],
+  [
+   "Hot",
+   "sıcak"
+  ],
+  [
+   "Big",
+   "büyük"
+  ],
+  [
+   "Small",
+   "küçük"
+  ],
+  [
+   "Fast",
+   "hızlı"
+  ],
+  [
+   "Easy",
+   "kolay"
+  ],
+  [
+   "Dirty",
+   "kirli"
+  ],
+  [
+   "Ready",
+   "hazır"
+  ],
+  [
+   "Heavy",
+   "ağır"
+  ],
+  [
+   "Expensive",
+   "pahalı"
+  ],
+  [
+   "Different",
+   "farklı"
+  ],
+  [
+   "Important",
+   "önemli"
+  ],
+  [
+   "Dangerous",
+   "tehlikeli"
+  ],
+  [
+   "Forget",
+   "unutmak"
+  ],
+  [
+   "Share",
+   "paylaşmak"
+  ],
+  [
+   "Arrive",
+   "varmak"
+  ],
+  [
+   "Repair",
+   "tamir etmek"
+  ],
+  [
+   "Mistake",
+   "hata"
+  ],
+  [
+   "Neighbor",
+   "komşu"
+  ]
+ ],
+ "not": "Enes 12 Ara: 006'nın devamı; seslendirmede bölüm denmez, sadece ekranda #2. Kolay kelimeler başta; 006/007 ile çakışma yok. Neighbor = ABD yazımı (İng. neighbour).",
+ "kaynak": "Temel A1-A2 sözlük anlamları (Cambridge English–Turkish / Oxford Learner's); süre baskısıyla ayrı sayfa açılmadı"
+}
