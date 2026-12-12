@@ -51,7 +51,9 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   "Sen de böyle diyorsan dur.", "Üç saniye ver, cevabı benden önce bul." Kanca metni her videoda farklı olsun.
   İki Reels arası en az 3 saat (slotlar 16:00 ve 19:00).
 - KELİME TESTİ FORMATI (pipeline/kelime.py, örnek reels/006-20kelime, 007-30fiil): "N kelime/fiil, her birine 2 saniye" (Enes: süre 2 sn).
-  Sıralama: EN KOLAY kelimeler başa (angry, hungry, tired…) ki izleyici "biliyorum" deyip devam etsin; zorlar sona. Kelime sırası/giriş cümlesi
+  Zorluk (Enes, 12 Aralık, #014 sonrası: "kelimeler çok kolay olmuş, karışık yap, kolaydan zora gitme hep"): kelimeler fazla kolay OLMAZ
+  (happy/big/cold gibi A1 kelimeler en fazla 2-3 tane); orta (B1) ve zor (B2) kelimeler ağırlıkta. Sıralama KARIŞIK: kolay-zor-orta
+  dağınık; ilk 2-3 kelime bilinebilir olsun (izleyici kalsın) ama sonrası düz kolaydan zora gitmez. Kelime sırası/giriş cümlesi
   sonradan değişirse ses yeniden üretilmez: icerik.json "sira" (yeni sıra = eski indeksler) ve "giris_atla" (atlanacak giriş parçası) kullanılır.
 - KONU ÇEŞİTLİLİĞİ (Enes, 11 Aralık: "hep düzensiz fiillerden gitmeyelim"): aynı seri ARKA ARKAYA iki Reels olmaz; düzensiz fiiller
   en fazla 4 Reels'te 1. Sıra durum.json `reels_seri_sirasi`ndan döner, son yapılanı `yapildi`dan bak. Seriler (iki sütun da İngilizce, satırın 3. alanı Türkçe anlam):
