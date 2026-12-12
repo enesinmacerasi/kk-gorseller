@@ -11,12 +11,14 @@ Tarif bedava, satılan şey "neden olmadı"nın cevabı: 10 yıllık bar şefini
 - Üçlü Bar Paketi Shopier'de HENÜZ YOK: paketten bahsetme. İade güvencesi ve video başına kupon kodu ŞİMDİLİK YOK. Enes paketi açınca link/fiyat verecek.
 - VERİMLİLİK (Enes: "minimum krediyle, kaliteden ödün vermeden"): posted.json schedule.verimlilik.
 
-## GÜNLÜK DÜZEN (Enes, 4 Aralık) – her gün 4 paylaşım, Europe/Istanbul, hafta sonu dahil
-- 12:30 KARUSEL – TARİF (5 sayfa, SIRALAMA; sonu "Ücretsiz 5 yeni tarif için yorumlara TARİF yaz"; otomatik yorum cevabı ücretsiz "Evde 5 Kokteyl" rehberini gönderiyor)
-- 15:30 REELS – TARİF (sesli; kapanış reel_cta.cta_tarif)
-- 18:30 KARUSEL – KİTAP (5 sayfa, VS ya da SIRALAMA/DERGİ; sonda TEK satış sayfası: ya e-kitaplar + %20 ya Kalabalığa Kokteyl, ikisi aynı postta ASLA olmaz)
-- 21:00 REELS – KİTAP (sesli; kapanış reel_cta.cta_yilbasi)
-Her çalışmada hazırlayıp Buffer'da otomatik planla: BUGÜN 15:30 Reels (TARİF), BUGÜN 18:30 karusel (KİTAP), BUGÜN 21:00 Reels (KİTAP), YARIN 12:30 karusel (TARİF); Salı ve Cuma ayrıca BUGÜN 20:00 BELGESEL Reels (aşağıda). Önce Buffer'da (org "My organization" 6b0993a81a97249ef3c94514, Instagram kanalı 6b0994458541f09ecbc247b0) list_posts ile o günün planlı paylaşımlarına bak: aynı slota ikinci paylaşım koyma; bir türden (karusel-TARİF, Reels-TARİF, karusel-KİTAP, Reels-KİTAP) o gün zaten varsa o türü tekrar ekleme. Buffer en fazla 10 planlı paylaşım; aşacaksan en geç saatliyi sonraki çalışmaya bırak ve söyle. Hazır ama planlanmamış Reels (posted.json reels'te slot'u boş, ölçüsüz, sesli) varsa ve kokteyli çakışmıyorsa önce onu kullan.
+## GÜNLÜK DÜZEN (Enes, 12 Aralık; eski 4 Aralık düzeninin YERİNE) – her gün 1 KARUSEL + 3 REELS, Europe/Istanbul, hafta sonu dahil
+Kapanış dağılımı her gün: 1 TARİF ("yorumlara TARİF yaz"), 2 e-kitaplar + LANSMANA ÖZEL %20, 1 Kalabalığa Kokteyl.
+- 12:30 KARUSEL – TARİF (5 sayfa; çoğunlukla SIRALAMA, ara ara VS/DERGİ; son sayfa TARIF5; açıklamada TARİF cümlesi; otomatik yorum cevabı ücretsiz "Evde 5 Kokteyl" rehberini gönderiyor)
+- 15:30 REELS – KİTAP %20 (sesli; kapanış reel_cta.cta_kitaplar; açıklamada İNDİRİM paragrafı)
+- 18:30 REELS – KİTAP %20, YAPAY ZEKA / BARMEN NOTU (sesli; kapanış cta_kitaplar(ai=True); açıklamada İNDİRİM paragrafı + "Tarifler 10 yıllık bar şefinden.")
+- 21:00 REELS – KİTAP Kalabalığa Kokteyl (sesli; kapanış cta_yilbasi; açıklamada YILBAŞI paragrafı; konu parti/kalabalık/yılbaşı)
+Her çalışmada hazırlayıp Buffer'da otomatik planla: BUGÜN 15:30, 18:30, 21:00 Reels ve YARIN 12:30 karusel (TARİF); Salı ve Cuma ayrıca BUGÜN 20:00 BELGESEL Reels (aşağıda). Önce Buffer'da (org "My organization" 6b0993a81a97249ef3c94514, Instagram kanalı 6b0994458541f09ecbc247b0) list_posts ile o günün planlı paylaşımlarına bak: aynı slota ikinci paylaşım koyma; o gün bir tür (karusel-TARİF, Reels-%20, Reels-%20-AI, Reels-Kalabalığa) zaten varsa tekrar ekleme; günde 1'den fazla karusel ve 1'den fazla TARİF kapanışı olmaz. Buffer en fazla 10 planlı paylaşım; aşacaksan en geç saatliyi sonraki çalışmaya bırak ve söyle. Hazır ama planlanmamış Reels (posted.json reels'te slot'u boş, ölçüsüz, sesli) varsa ve kokteyli çakışmıyorsa önce onu kullan (kapanışı slotun kapanışına göre değiştir).
+NOT: Aşağıdaki eski bölümlerde geçen "18:30 KARUSEL – KİTAP", "15:30 Reels TARİF" ve yapay zeka günü karusel/Reels dönüşümü artık YOK; yapay zeka/barmen notu her gün 18:30 Reels'tedir. VS/DERGİ karusel şablonları 12:30 TARİF karuselinde (TARIF5 sonu) kullanılabilir.
 
 ## KURULUM
 1. Depoyu ekle (add_repo enesinmacerasi/kk-gorseller, push) ve klonla. `bash pipeline/setup.sh` (betikler /home/claude/carousel, fontlar, kitap görselleri), `bash sesler/indir.sh`.

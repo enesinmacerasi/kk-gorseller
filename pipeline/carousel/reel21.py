@@ -2,11 +2,11 @@
 Püf: önce soğuk köpüklü (kadeh eğik, yavaş), portakal suyu üstüne, karıştırma.
 Kaynak: foodrepublic.com 'You might be pouring a mimosa in the wrong order' (önce şampanya; suyu önce koyarsan fazla köpürüp taşar;
 karıştırma gazı söndürür); masterclass.com 'How to make the best mimosa' (önce köpüklü, yavaş ve eğik; yoksa taşar ve
-'losing half of the fizz'; 'Don't stir'). Ölçü yok; tek CTA cta_tarif (köprü sahnesi yok, Enes 11 Aralık); ses r21 (tek parça)."""
+'losing half of the fizz'; 'Don't stir'). Ölçü yok; tek CTA. v2 (Enes, 12 Aralık yeni düzen): kapanış cta_kitaplar (e-kitaplar + %20), ses r21b (tek parça, atempo 1.07)."""
 import sys, os, json
 from reelfx import *
 from bold import art_bottle, art_wheel
-from reel_cta import cta_tarif
+from reel_cta import cta_kitaplar
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel_mimosa.mp4"
 ONLY = [float(a) for a in sys.argv[2:]]
@@ -141,7 +141,7 @@ def frame(fi):
         fade_lines(img, 1250, ["Portakal suyu önce dökülürse, şarap", "üstüne çarpınca birden köpürür,", "kadehten taşar, gazın yarısı kaçar.",
                                "Kaşıkla karıştırırsan da kalan", "kabarcıkları öldürürsün."], lt, 1.7, step=1.6, size=50)
     else:
-        cta_tarif(img, lt)
+        cta_kitaplar(img, lt)
         g = flute(.33, .55, t, bubbles=True, scale=.42)
         for i in range(4):
             x = (lt * 220 + i * 320) % (RW + 300) - 150

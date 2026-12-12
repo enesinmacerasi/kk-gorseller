@@ -113,3 +113,36 @@ def cta_tarif(img, lt):
         f = FI(52); ln = "Yaz, ücretsiz göndereyim."
         d = ImageDraw.Draw(img)
         d.text((540 - d.textlength(ln, font=f) / 2, 1400), ln, font=f, fill=CREAM)
+
+
+# ---- E-KİTAPLAR + LANSMANA ÖZEL %20 kapanışı (Enes, 12 Aralık: günde 2 Reels bu kapanışla) ----
+_PST = {}
+
+
+def _poster(ai):
+    if ai not in _PST:
+        f = f"/home/claude/kk-gorseller/kalabaliga-kokteyl/kisa/{'KK5AI' if ai else 'KK5'}_komur_05.jpg"
+        p = Image.open(f).convert("RGBA").crop((0, 170, 1080, 1350))
+        _PST[ai] = p.resize((980, int(1180 * 980 / 1080)), Image.LANCZOS)
+    return _PST[ai]
+
+
+def cta_kitaplar(img, lt, ai=False):
+    """üstte LANSMANA ÖZEL %20 İNDİRİM etiketi (nabız), altında e-kitaplar afişi kayarak gelir, kıpırdar.
+    ai=True (barmen notu / yapay zeka günü): afişin alt yazısı 'Tarifler, ölçüler ve bar sırları 10 yıllık bar şefinden.'"""
+    k = _ease(lt / .45)
+    y0 = int(330 + (1 - k) * 200 + 8 * math.sin(lt * 4))
+    p = _poster(ai).copy(); p.putalpha(int(255 * k))
+    p = p.rotate(1.2 * math.sin(lt * 3), expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(p, (int(540 - p.width / 2), int(y0)))
+    d = ImageDraw.Draw(img)
+    if lt > .3:
+        t1 = "LANSMANA ÖZEL %20 İNDİRİM"
+        f = B(int(96 * (1 + .05 * math.sin(2 * math.pi * 1.6 * lt)))); w = d.textlength(t1, font=f)
+        d.rounded_rectangle((540 - w / 2 - 30, 160, 540 + w / 2 + 30, 160 + f.size * 1.1), 26, fill=GREEN)
+        d.text((540 - w / 2, 166), t1, font=f, fill=INK)
+    if lt > 1.2:
+        t2 = "LİNKİ PROFİLİN AÇIKLAMA KISMINDA"; f2 = B(64); w2 = d.textlength(t2, font=f2); kk_ = _ease((lt - 1.2) / .3)
+        y = 1540 + (1 - kk_) * 80
+        d.rounded_rectangle((540 - w2 / 2 - 34, y, 540 + w2 / 2 + 34, y + 96), 36, fill=CREAM)
+        d.text((540 - w2 / 2, y + 14), t2, font=f2, fill=INK)
