@@ -710,6 +710,17 @@
    "kaynak": "whiskyadvocate.com; punchdrink.com; talesofthecocktail.org (bkz. VS #38)",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r23.json; 458 karakter = 183 kredi",
    "buffer_id": "6b1d1376669944ad5fc54abc"
+  },
+  {
+   "n": 24,
+   "cocktail": "Votka soda (votka enerji yerine)",
+   "hook": "VOTKAYA ENERJİ İÇECEĞİ DÖKME! KALBİNİ YORAR.",
+   "file": "satis/reel-24-votka-enerji-ornek.mp4",
+   "script": "pipeline/carousel/reel24.py",
+   "slot": null,
+   "type": "ÖRNEK (Enes 13 Aralık 'örnek yap'); %20 kapanışlı; onaylanırsa bir %20 slotunda kullanılabilir",
+   "kaynak": "cdc.gov alcohol-caffeine; health.clevelandclinic.org energy-drinks-and-alcohol-a-bad-combination",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r24.json; 183 kredi"
   }
  ],
  "schedule": {
