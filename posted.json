@@ -330,7 +330,8 @@
    "ai": true,
    "barmen_notu": "Sodayı ekledikten sonra kaşıkla sadece bir kez, alttan yukarı karıştır (viskiyi önce buzla karıştırıp soğut, soğuk sodayı buza çarptırmadan yavaşça dök).",
    "kaynak": "whiskyadvocate.com 'Build your best highball'; punchdrink.com 'Understanding Japanese-style bartending'; talesofthecocktail.org 'The art and zen of the Japanese highball'",
-   "caption": "Ben Viski Soda. Beni çok karıştırma.\n\nBenim bütün olayım sodanın gazı. Kaşıkla her tur sodayı çalkalar; kabarcıklar yüzeye çıkıp kaçar, içki yavanlaşır. Japonya'da highball neredeyse bir yaşam tarzı: iyi barmen viskiyi önce buzla karıştırıp soğutur, soğuk sodayı buza çarptırmadan yavaşça döker, sonra kaşığı bir kez çevirir.\n\nMalzemeler 4. sayfada.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\nKaydet, bir dahaki viski sodanda dene. Sen viskini nasıl içiyorsun? Viski seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #viskisoda #highball"
+   "caption": "Ben Viski Soda. Beni çok karıştırma.\n\nBenim bütün olayım sodanın gazı. Kaşıkla her tur sodayı çalkalar; kabarcıklar yüzeye çıkıp kaçar, içki yavanlaşır. Japonya'da highball neredeyse bir yaşam tarzı: iyi barmen viskiyi önce buzla karıştırıp soğutur, soğuk sodayı buza çarptırmadan yavaşça döker, sonra kaşığı bir kez çevirir.\n\nMalzemeler 4. sayfada.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\nKaydet, bir dahaki viski sodanda dene. Sen viskini nasıl içiyorsun? Viski seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #viskisoda #highball",
+   "buffer_id": "6b1cf895f30f22d706b14eaa"
   }
  ],
  "next_palette": "komur",
@@ -676,7 +677,8 @@
    "puf": "Kadeh eğik, önce soğuk köpüklü yavaşça; portakal suyu üstüne; karıştırma.",
    "kaynak": "foodrepublic.com 'You might be pouring a mimosa in the wrong order'; masterclass.com 'How to make the best mimosa' ('losing half of the fizz', 'Don't stir')",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r21.json; 441 karakter = 176 kredi",
-   "caption": "Mimosa yaparken önce portakal suyunu dökme!\n\nPortakal suyu önce dökülürse, köpüklü şarap üstüne çarpınca birden köpürür, kadehten taşar ve gazın yarısı kaçar. Doğrusu: kadehi hafifçe eğ, önce soğuk köpüklü şarabı yavaşça dök, sonra taze sıkılmış soğuk portakal suyunu ekle. Karıştırma; dökerken kendiliğinden karışır. Ölçüler ve püf noktaları e-kitapta.\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, yılbaşı kahvaltısında lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #mimosa #yilbasikokteyli"
+   "caption": "Mimosa yaparken önce portakal suyunu dökme!\n\nPortakal suyu önce dökülürse, köpüklü şarap üstüne çarpınca birden köpürür, kadehten taşar ve gazın yarısı kaçar. Doğrusu: kadehi hafifçe eğ, önce soğuk köpüklü şarabı yavaşça dök, sonra taze sıkılmış soğuk portakal suyunu ekle. Karıştırma; dökerken kendiliğinden karışır. Ölçüler ve püf noktaları e-kitapta.\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, yılbaşı kahvaltısında lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #mimosa #yilbasikokteyli",
+   "buffer_id": "6b1cf894f30f22d706b14ea9"
   },
   {
    "n": 22,
@@ -690,7 +692,8 @@
    "puf": "Bol buz, ucuz kırmızı şarap, buz gibi kola en son, bir kez karıştır; pahalı şarap harcama.",
    "kaynak": "Wikipedia 'Kalimotxo' (Algorta 1972, Bask klasiği, buzla); tastingtable.com (1972 Bask festivali, ekşimiş şarap + kola; ucuz kırmızı); matadornetwork.com (12 Ağustos 1972 Algorta, bozuk şarap + Coca-Cola)",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r22.json; 491 karakter = 196 kredi",
-   "caption": "İspanyollar şaraba kola katar!\n\nAdı Kalimotxo (okunuşu: kalimoço). Rivayete göre 1972'de Bask Bölgesi'ndeki bir festivalde şarap ekşi çıkmış, gençler onu kolayla kurtarmış; bugün İspanya'da partilerin klasiği. Bardağı ağzına kadar buzla doldur, önce ucuz bir kırmızı şarap, üstüne buz gibi kola; bir kez hafifçe karıştır. Pahalı şarabını buna harcama. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, partide lazım olacak. Sen şaraba kola katar mısın? Şarap seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #kalimotxo #partikokteyli"
+   "caption": "İspanyollar şaraba kola katar!\n\nAdı Kalimotxo (okunuşu: kalimoço). Rivayete göre 1972'de Bask Bölgesi'ndeki bir festivalde şarap ekşi çıkmış, gençler onu kolayla kurtarmış; bugün İspanya'da partilerin klasiği. Bardağı ağzına kadar buzla doldur, önce ucuz bir kırmızı şarap, üstüne buz gibi kola; bir kez hafifçe karıştır. Pahalı şarabını buna harcama. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, partide lazım olacak. Sen şaraba kola katar mısın? Şarap seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #kalimotxo #partikokteyli",
+   "buffer_id": "6b1cf895bc9ba00e3251d729"
   }
  ],
  "schedule": {
@@ -1015,7 +1018,8 @@
    },
    "son": "tarif",
    "ai": false,
-   "caption": "Daiquiri, Cuba Libre'nin 2 katı sert.\n\nKlasik tariflere göre, buzun suyu dahil yaklaşık değerler:\n1. Cuba Libre, yaklaşık %10\n2. Piña Colada, yaklaşık %12\n3. Dark 'n' Stormy, yaklaşık %14\n4. Mai Tai, yaklaşık %18\n5. Daiquiri, yaklaşık %21\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, romlu bi şey canın çektiğinde lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #rom #romkokteylleri"
+   "caption": "Daiquiri, Cuba Libre'nin 2 katı sert.\n\nKlasik tariflere göre, buzun suyu dahil yaklaşık değerler:\n1. Cuba Libre, yaklaşık %10\n2. Piña Colada, yaklaşık %12\n3. Dark 'n' Stormy, yaklaşık %14\n4. Mai Tai, yaklaşık %18\n5. Daiquiri, yaklaşık %21\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, romlu bi şey canın çektiğinde lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #rom #romkokteylleri",
+   "buffer_id": "6b1cf896669944ad5fbde064"
   }
  ],
  "extra_posts": [
