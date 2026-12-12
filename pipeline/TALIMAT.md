@@ -74,6 +74,13 @@ TARİF paylaşımlarında (görsel, seslendirme, açıklama) "DM" kelimesi HİÇ
 - Buffer: metadata.instagram {type:"reel", shouldShareToFeed:true}, video raw URL, thumbnailOffset 500.
 - Açıklama: 1) kanca 2) 2-4 cümle bilgi + malzemeler/yapılış (ölçüsüz) + "Ölçüler ve püf noktaları e-kitapta." 3) %20 Reels: İNDİRİM paragrafı (o zaman 2'deki "Ölçüler ve püf noktaları e-kitapta." cümlesini yazma, tekrar olur); Kalabalığa Reels: YILBAŞI paragrafı 4) "Kaydet, ..." (+ KİTAP'ta yorum sorusu, uygunsa "X seven arkadaşına gönder") 5) tam 5 hashtag.
 
+
+## KONUŞAN KOKTEYL ÜSLUBU (Enes, 13 Aralık: "eski Reels konularımdan faydalan, transkriptlerinden referans al")
+- Referans: pipeline/eski_reels/ (OZET.md + transkriptler). Eski hitler: içki kendi ağzından konuşur, bir yanlış inanışı düzeltir, araya ikinci bir karakter girip itiraz eder (ouzo, patates), dil şakacı sokak dili ("oluyosun", "naçizane", "ha ha"), ~20-30 sn.
+- Bütün Reels'lerde (belgesel hariç): ana içkinin bardağına YÜZ (pipeline/carousel/konusan.py face; konuşurken ağız Envelope(mp3) ile açılır, kırpan gözler, duyguya göre kaş/ağız) + TEK KELİME büyük sarı siyah kenarlı altyazı (word_caption, kelimeler words_from_align(<ad>_align.json); atempo uygulandıysa atempo=... ver). Ekrandaki öteki yazılar kısa kalsın, altyazıyla çakışmasın (y 1380-1540 boş).
+- Seslendirme birinci ağızdan ("Ben votkayım..."), ikinci karakterin repliği de aynı tek parça metinde, adıyla başlar ("Patates: ...") değil, doğal geçişle ("Patates araya giriyor: ..."). Ekranda konuşan karakterin yüzü/ağzı hareket eder.
+- Kuyruk ve konular: posted.json schedule.eski_hitler. Kola yasağı: schedule.kola_ara.
+
 ## BELGESEL REELS (Enes, 11 Aralık; örnek: "Kafein kahvenin bize hediyesi değildi" Reels'i, 42 sn)
 - Bilim/doğa/tarih kökenli "aslında öyle değil" hikâyesi (ör. kafein bitkinin böcek zehri; hops/ardıç/kınakına neden acı; şampanyanın kabarcığı bir hataydı). Kanca ilk cümlede zıtlık; iki bağımsız kaynakla doğrulanır.
 - Görsel dil: sakin, minimal vektör animasyon; kâğıt dokulu krem/kahve/yeşil soluk palet, vinyet; yavaş büyüyen dallar, uçuşan tanecikler, yumuşak geçişler (zoom-punch/vuus/pop YOK; ekran yine hep hafif hareketli). Yazı: üst üçte birde küçük, tek satırlık altyazı, kelime kelime koyulaşan (karaoke) Fira Sans; büyük başlık yok.

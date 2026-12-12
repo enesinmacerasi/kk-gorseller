@@ -809,7 +809,7 @@
     }
    ],
    "eski_hit_izlenmeler": "viski kola 1,74 milyon, votka enerji 1,81 milyon, votka greyfurt 536 bin, biranın oluşumu 369 bin, 'sek içsin abi' 303 bin, rakı vs ouzo 194 bin, votka patatesten mi 149 bin, Long Island 147 bin (schedule.performans)",
-   "transkript": "Enes, 13 Aralık: eski konuşan Reels'lerin transkriptlerini çıkar, yazılardan referans al. Instagram bu ortamdan erişilemiyor, Scriptivox bağlantısı yenilenmeli; videolar Drive'a ya da sohbete gelince yerelde (Whisper) transkript çıkarılıp pipeline/eski_reels/ altına yazılacak."
+   "transkript": "13 Aralık: rakı-ouzo ve votka-patates transkriptleri ekrandaki altyazıdan çıkarıldı (Scriptivox Instagram linkini açamadı, dosya yükleme bu ortamdan engelli): pipeline/eski_reels/. Kalıp OZET.md'de; Reels'lerde konusan.py (yüz + kelime kelime sarı altyazı) kullanılır."
   },
   "kola_ara": "Enes, 13 Aralık: '4-5 gün kolalı bir şey paylaşma, bugün çok paylaştın.' 18 Aralık 2026 dahil hiçbir paylaşımda kola/kolalı içki (viski kola, Cuba Libre, Kalimotxo, Long Island vb.) konu ya da malzeme olmaz; SIRALAMA'ya da konmaz. 19 Aralık'tan itibaren serbest, yine de seyrek."
  },
