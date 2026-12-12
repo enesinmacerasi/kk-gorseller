@@ -1,5 +1,5 @@
 {
- "dosya_no": 14,
+ "dosya_no": 15,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -131,6 +131,17 @@
    "durum": "planlandı",
    "buffer": "6b1cfa73669944ad5fbe8567",
    "fikir": "Enes 12 Ara: aysel teacher tarzı zaman tablosu, bizim tahta konseptiyle"
+  },
+  {
+   "no": "014",
+   "tur": "reels",
+   "format": "kelime",
+   "konu": "her gün duyduğun 20 kelime #2 (happy…neighbor), 2 sn",
+   "klasor": "reels/014-20kelime2",
+   "tarih": "2026-12-12 12:30",
+   "durum": "planlandı",
+   "buffer": "6b1d12dcf30f22d706b932d0",
+   "not": "Enes: seslendirmede bölüm denmez, ekranda sadece #2"
   }
  ],
  "kuyruk": {
