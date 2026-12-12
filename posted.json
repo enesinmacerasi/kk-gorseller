@@ -786,30 +786,30 @@
   "belgesel": "Enes, 11 Aralık: kafein örneği gibi BELGESEL Reels haftada 2, ek slot Salı ve Cuma 20:00; kapanış konuya göre tek CTA (yılbaşı konusu -> Kalabalığa Kokteyl, değilse e-kitaplar %20). Ayrıntı TALIMAT.md 'BELGESEL REELS'.",
   "duzen_12_aralik": "Enes, 12 Aralık: 'Post sayısını günde 1'e düşürelim. Kalabalığa Kokteyl'i 1'e düşürelim. %20 indirimi 2'ye çıkaralım. Tarif: yoruma TARİF yaz.' Onaylanan düzen: günde 1 karusel + 3 Reels; kapanışlar 1 TARİF, 2 e-kitaplar %20, 1 Kalabalığa Kokteyl. Hemen uygulandı (12 Aralık 15:30 Mimosa v2 %20, 18:30 VS karusel yerine Viski Soda Reels %20 AI).",
   "eski_hitler": {
-   "karar": "Enes, 13 Aralık: 'eski Reels konularımdan faydalanabilirsin; kokteylleri konuşturduklarımdan çok izlenenler var.' Uygulama: %20 Reels'lerin konusunu öncelikle eski hit konulardan seç ve KONUŞAN KOKTEYL üslubunda yap: içki birinci ağızdan konuşur ('Ben votka. ...'), ilk karede büyük konuşma balonu + kanca; seslendirme de birinci ağızdan (Recep). Zıtlık kancası, ölçü yasağı, tek CTA kuralları aynen.",
+   "karar": "Enes, 13 Aralık: eski hit Reels'lerden SADECE konu ve perspektif (bakış açısı) alınır; görsel, seslendirme üslubu, format ve diğer kurallar aynen kalır (Enes: 'Diğer hiçbir şeyi değiştirme').",
    "kuyruk": [
     {
      "tarih": "2026-12-13 15:30",
-     "konu": "Votka patatesten mi? (votka konuşur: 'Beni patatesten yapıyorlar sanıyorsun...'; hangi hammaddelerden yapıldığını iki kaynakla doğrula)",
+     "konu": "Votka patatesten mi? (hangi hammaddelerden yapıldığını iki kaynakla doğrula)",
      "kapanis": "%20"
     },
     {
      "tarih": "2026-12-13 18:30",
-     "konu": "Rakı vs ouzo (rakı konuşur; farkı iki kaynakla doğrula; barmen notu teknik olarak sağlam olmalı, 'önce su sonra buz' kaynakları zayıfsa kullanma)",
+     "konu": "Rakı vs ouzo (farkı iki kaynakla doğrula; barmen notu teknik olarak sağlam olmalı, 'önce su sonra buz' kaynakları zayıfsa kullanma)",
      "kapanis": "%20, yapay zeka/barmen notu"
     },
     {
      "tarih": "yakında (Enes onayladı, 13 Aralık)",
-     "konu": "Votka enerji – eski hit (1,81 milyon). Enes: konu 'Hayır, bana enerji dökme, çarpıntı yapar' şeklinde; votka konuşur ve enerji içeceğiyle karıştırılmayı reddeder. Sağlık iddiası iki güvenilir kaynakla (ör. CDC alkol + enerji içeceği) doğrulanır; korkutucu değil, esprili ve doğru.",
+     "konu": "Votka enerji – eski hit (1,81 milyon). Enes: konu 'Hayır, bana enerji dökme, çarpıntı yapar' şeklinde; perspektif: votka enerji içeceğiyle karıştırılmayı reddeder. Sağlık iddiası iki güvenilir kaynakla (ör. CDC alkol + enerji içeceği) doğrulanır; korkutucu değil, esprili ve doğru.",
      "kapanis": "%20"
     },
     {
      "tarih": "sonra",
-     "konu": "'Sek içsin abi' (konuşan içki); viski kola / votka greyfurt'un konuşan hâli farklı bir açıdan"
+     "konu": "'Sek içsin abi'; viski kola / votka greyfurt farklı bir açıdan"
     }
    ],
    "eski_hit_izlenmeler": "viski kola 1,74 milyon, votka enerji 1,81 milyon, votka greyfurt 536 bin, biranın oluşumu 369 bin, 'sek içsin abi' 303 bin, rakı vs ouzo 194 bin, votka patatesten mi 149 bin, Long Island 147 bin (schedule.performans)",
-   "transkript": "13 Aralık: rakı-ouzo ve votka-patates transkriptleri ekrandaki altyazıdan çıkarıldı (Scriptivox Instagram linkini açamadı, dosya yükleme bu ortamdan engelli): pipeline/eski_reels/. Kalıp OZET.md'de; Reels'lerde konusan.py (yüz + kelime kelime sarı altyazı) kullanılır."
+   "transkript": "13 Aralık: rakı-ouzo ve votka-patates transkriptleri ekrandaki altyazıdan çıkarıldı: pipeline/eski_reels/ (yalnızca konu/perspektif referansı)."
   },
   "kola_ara": "Enes, 13 Aralık: '4-5 gün kolalı bir şey paylaşma, bugün çok paylaştın.' 18 Aralık 2026 dahil hiçbir paylaşımda kola/kolalı içki (viski kola, Cuba Libre, Kalimotxo, Long Island vb.) konu ya da malzeme olmaz; SIRALAMA'ya da konmaz. 19 Aralık'tan itibaren serbest, yine de seyrek."
  },

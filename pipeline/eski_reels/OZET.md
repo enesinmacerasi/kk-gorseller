@@ -1,3 +1,5 @@
+> Enes, 13 Aralık: bu dosyalardan SADECE konu ve perspektif alınır; format/üslup değişmez.
+
 # Enes'in tutan eski "konuşan" Reels'leri: ortak kalıp (13 Aralık, 2 transkriptten)
 - Süre ~19 sn, ~50 kelime. Hızlı, şakacı, sokak dili ("oluyosun", "naçizane", "aslan sütü", "ha ha").
 - İçki KONUŞAN KARAKTER: kendi ağzından, bir yanlış inanışı düzeltir ("Hayır, patatesten yapılmıyorum").
