@@ -1,5 +1,5 @@
 {
- "dosya_no": 13,
+ "dosya_no": 14,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -98,8 +98,7 @@
    "konu": "Kolay gelsin (easy come değil; take it easy, good luck with it, have a good one)",
    "klasor": "karusel/010-kolay-gelsin",
    "tarih": "2026-12-12 12:15",
-   "durum": "planlandı",
-   "buffer": "6b1cec8ae4127730e1464a56"
+   "durum": "iptal: Enes 12 Ara 'bugün karusel atmayalım' – Buffer'dan silindi, görseller depoda (ileride kullanılabilir)"
   },
   {
    "no": "011",
@@ -119,8 +118,19 @@
    "konu": "nervous ≠ sinirli (angry/annoyed, short-tempered, gets on my nerves)",
    "klasor": "karusel/012-nervous",
    "tarih": "2026-12-12 21:30",
+   "durum": "iptal: Enes 12 Ara 'bugün karusel atmayalım' – Buffer'dan silindi, görseller depoda (ileride kullanılabilir)"
+  },
+  {
+   "no": "013",
+   "tur": "gunluk_kalip",
+   "format": "tahta",
+   "seri": "zamanlar",
+   "konu": "zamanlar #1: present→past, play (simple, continuous, perfect, perfect continuous)",
+   "klasor": "reels/013-zamanlar",
+   "tarih": "2026-12-13 16:00",
    "durum": "planlandı",
-   "buffer": "6b1cec8be4127730e1464a57"
+   "buffer": "6b1cfa73669944ad5fbe8567",
+   "fikir": "Enes 12 Ara: aysel teacher tarzı zaman tablosu, bizim tahta konseptiyle"
   }
  ],
  "kuyruk": {
@@ -132,6 +142,7 @@
    "enter to -> enter"
   ],
   "gunluk_kalip": [
+   "Kolay gelsin (010 karuseli hazır, iptal edildi – kullanılabilir)",
    "Afiyet olsun",
    "Geçmiş olsun",
    "Hesap lütfen (check/bill)",
@@ -142,6 +153,7 @@
    "Görüşürüz çeşitleri"
   ],
   "kelime_farki": [
+   "nervous ≠ sinirli (012 karuseli hazır, iptal edildi – kullanılabilir)",
    "magazine ≠ magazin",
    "agenda ≠ ajanda",
    "fabric ≠ fabrika",
@@ -169,7 +181,8 @@
  ],
  "fikirler": [
   "İlayda: oda betimleme (aynı oda, ses 'önünde/arkasında' der, izleyici hangisi olduğunu bulur) – in front of / behind / next to / between",
-  "İlayda: phrasal verb serisi – look at / look after / look up / look over / look for"
+  "İlayda: phrasal verb serisi – look at / look after / look up / look over / look for",
+  "Enes 12 Ara: zamanlar serisi tahtada devam – #2 FUTURE (will play / will be playing / will have played / will have been playing / am going to play) iki sütun İngilizce, ör. PRESENT | FUTURE"
  ],
  "reels_format": "tahta",
  "muzik": "/home/claude/muz/m764.mp3",
@@ -177,9 +190,12 @@
   "sık hatalar",
   "karıştırılan çiftler",
   "phrasal verbs",
+  "zamanlar",
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
  "siradaki_reels_seri": "karıştırılan çiftler",
- "dolu_slotlar": {}
+ "dolu_slotlar": {
+  "2026-12-13 16:00": "013 (zamanlar #1) zaten planlı — o gün reels_1 ÜRETME"
+ }
 }
