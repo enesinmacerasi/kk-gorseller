@@ -810,7 +810,8 @@
    ],
    "eski_hit_izlenmeler": "viski kola 1,74 milyon, votka enerji 1,81 milyon, votka greyfurt 536 bin, biranın oluşumu 369 bin, 'sek içsin abi' 303 bin, rakı vs ouzo 194 bin, votka patatesten mi 149 bin, Long Island 147 bin (schedule.performans)",
    "transkript": "Enes, 13 Aralık: eski konuşan Reels'lerin transkriptlerini çıkar, yazılardan referans al. Instagram bu ortamdan erişilemiyor, Scriptivox bağlantısı yenilenmeli; videolar Drive'a ya da sohbete gelince yerelde (Whisper) transkript çıkarılıp pipeline/eski_reels/ altına yazılacak."
-  }
+  },
+  "kola_ara": "Enes, 13 Aralık: '4-5 gün kolalı bir şey paylaşma, bugün çok paylaştın.' 18 Aralık 2026 dahil hiçbir paylaşımda kola/kolalı içki (viski kola, Cuba Libre, Kalimotxo, Long Island vb.) konu ya da malzeme olmaz; SIRALAMA'ya da konmaz. 19 Aralık'tan itibaren serbest, yine de seyrek."
  },
  "rankings": [
   {
@@ -1042,9 +1043,8 @@
    "folder": "romlular-hafiften-serte/v1",
    "script": "pipeline/carousel/rk_rom.py",
    "slot": "2026-12-13 12:30",
-   "hook": "DAIQUIRI, CUBA LIBRE'NİN 2 KATI SERT.",
+   "hook": "MASUM MAI TAI, DARK 'N' STORMY'DEN SERT.",
    "sira": [
-    "Cuba Libre ~%10",
     "Piña Colada ~%12",
     "Dark 'n' Stormy ~%14",
     "Mai Tai ~%18",
@@ -1061,8 +1061,9 @@
    },
    "son": "tarif",
    "ai": false,
-   "caption": "Daiquiri, Cuba Libre'nin 2 katı sert.\n\nKlasik tariflere göre, buzun suyu dahil yaklaşık değerler:\n1. Cuba Libre, yaklaşık %10\n2. Piña Colada, yaklaşık %12\n3. Dark 'n' Stormy, yaklaşık %14\n4. Mai Tai, yaklaşık %18\n5. Daiquiri, yaklaşık %21\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, romlu bi şey canın çektiğinde lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #rom #romkokteylleri",
-   "buffer_id": "6b1cf896669944ad5fbde064"
+   "caption": "Masum Mai Tai, Dark 'n' Stormy'den sert.\n\nKlasik tariflere göre, buzun suyu dahil yaklaşık değerler:\n1. Piña Colada, yaklaşık %12\n2. Dark 'n' Stormy, yaklaşık %14\n3. Mai Tai, yaklaşık %18\n4. Daiquiri, yaklaşık %21\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, romlu bi şey canın çektiğinde lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #rom #romkokteylleri",
+   "buffer_id": "6b1cf896669944ad5fbde064",
+   "not": "13 Aralık (Enes: 4-5 gün kolalı paylaşım yok): Cuba Libre çıkarıldı, 4 kokteyl; 4. sayfa 'neden bu kadar fark' + bardak dizisi."
   }
  ],
  "extra_posts": [
