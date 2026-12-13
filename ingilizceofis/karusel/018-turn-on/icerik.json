@@ -1,0 +1,105 @@
+{
+ "dosya_no": 18,
+ "konu": "TURN ON THE LIGHT",
+ "tur": "yaygin_hata",
+ "kanca": "Işığı “open” etme.",
+ "sayfalar": [
+  {
+   "kart": [
+    "OPEN THE LIGHT",
+    "ışığı aç",
+    false,
+    "IŞIĞI AÇARKEN DEDİĞİN:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Hocam, ev arkadaşıma “Can you open the light?” dedim, güldü."
+    ],
+    [
+     "hoca",
+     "Çünkü İngilizcede ışık açılmaz, “turn on” edilir. “Open the light” Türkçeden birebir çeviri."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "TURN ON THE LIGHT",
+    "ışığı aç",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Kapatırken “close the light” mı?"
+    ],
+    [
+     "hoca",
+     "O da yanlış. “Turn off the light.” Işığı kapat. “Can you turn off the light?” Işığı kapatır mısın?"
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "TURN ON THE TV",
+    "televizyonu aç",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Televizyon, klima, telefon da mı öyle?"
+    ],
+    [
+     "hoca",
+     "Evet, düğmeyle çalışan her şey: “Turn on the TV.” “Turn off your phone.” “Switch on / switch off” da olur."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "TURN IT UP / DOWN",
+    "sesi aç / sesi kıs",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Peki sesi açmak?"
+    ],
+    [
+     "hoca",
+     "“Turn it up!” Sesi aç! “Can you turn it down?” Sesi kısar mısın? Kapı ve pencere ise açılır: “Open the window.”"
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "IŞIĞI AÇ",
+   "TURN ON THE LIGHT"
+  ],
+  [
+   "IŞIĞI KAPAT",
+   "TURN OFF THE LIGHT"
+  ],
+  [
+   "TELEVİZYONU AÇ",
+   "TURN ON THE TV"
+  ],
+  [
+   "SESİ AÇ",
+   "TURN IT UP"
+  ],
+  [
+   "SESİ KIS",
+   "TURN IT DOWN"
+  ],
+  [
+   "PENCEREYİ AÇ",
+   "OPEN THE WINDOW"
+  ]
+ ],
+ "soru": "Odadan çıkan arkadaşına “ışığı kapat” nasıl dersin? Yorumlara yaz. Kaydet, lazım olunca bak.",
+ "kaynak": "'turn on': Dictionary.com/Collins (to cause something to operate by turning a knob: to turn on the light) + Merriam-Webster 'switch on' (to turn on something by pushing a button or moving a switch) + Vocabulary.com 'switch on' (synonym turn on); 'turn down' ses: Dictionary.com/Collins (to reduce the volume: turn the radio down) + Vocabulary.com (make lower or quieter: turn down the volume of a radio); ışık için open/close kullanımı hiçbir sözlükte yok"
+}

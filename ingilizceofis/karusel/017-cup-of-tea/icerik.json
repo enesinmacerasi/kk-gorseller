@@ -1,0 +1,102 @@
+{
+ "dosya_no": 17,
+ "konu": "NOT MY CUP OF TEA",
+ "tur": "argo_deyim",
+ "kanca": "“Not my cup of tea” çayla ilgili değil.",
+ "sayfalar": [
+  {
+   "kart": [
+    "NOT MY CUP OF TEA",
+    "“çayımı sevmem” DEĞİL",
+    false,
+    "SANDIĞIN ANLAM:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Hocam, arkadaşım “Jazz is not my cup of tea” dedi. Ben de “Kahve içeriz o zaman” dedim."
+    ],
+    [
+     "hoca",
+     "Çayla ilgisi yok. “Not my cup of tea” “bana göre değil, pek sevmem” demek."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "NOT MY CUP OF TEA",
+    "bana göre değil, pek sevmem",
+    null,
+    "ASIL ANLAMI:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Kaba bir laf mı bu?"
+    ],
+    [
+     "hoca",
+     "Hayır, kibar bir “sevmem”. “Horror films are not my cup of tea.” Korku filmleri bana göre değil."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "IT'S NOT FOR ME",
+    "bana göre değil",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Daha günlük bir şey yok mu?"
+    ],
+    [
+     "hoca",
+     "Var: “It's not for me.” İlgini çekmiyorsa: “I'm not into it.” Gündelik konuşmada bunlar daha sık."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "RIGHT UP MY ALLEY",
+    "tam bana göre",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Tersini söylemek istersem? “Tam bana göre.”"
+    ],
+    [
+     "hoca",
+     "Amerikalı “It's right up my alley.” der, İngiliz “right up my street”. “Jazz is right up my alley.” Caz tam bana göre."
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "BANA GÖRE DEĞİL",
+   "NOT MY CUP OF TEA"
+  ],
+  [
+   "SEVMEM (GÜNLÜK)",
+   "IT'S NOT FOR ME"
+  ],
+  [
+   "İLGİMİ ÇEKMİYOR",
+   "I'M NOT INTO IT"
+  ],
+  [
+   "TAM BANA GÖRE (ABD)",
+   "RIGHT UP MY ALLEY"
+  ],
+  [
+   "TAM BANA GÖRE (İNG.)",
+   "RIGHT UP MY STREET"
+  ]
+ ],
+ "soru": "Senin için “not my cup of tea” olan ne? İngilizce yaz. Kaydet, lazım olunca bak.",
+ "kaynak": "'(not) somebody's cup of tea': Oxford Learner's 'tea' (informal: not what somebody likes or is interested in) + Merriam-Webster 'cup of tea' (something one likes or excels in) + Dictionary.com; 'right up someone's alley': Merriam-Webster (chiefly US, informal: especially suited to someone's tastes) + Dictionary.com; 'up someone's street': Merriam-Webster (British)"
+}
