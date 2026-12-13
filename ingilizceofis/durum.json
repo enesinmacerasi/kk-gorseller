@@ -1,5 +1,5 @@
 {
- "dosya_no": 17,
+ "dosya_no": 19,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -13,7 +13,7 @@
   "kelime_farki",
   "argo_deyim"
  ],
- "tur_sonraki": "argo_deyim",
+ "tur_sonraki": "gunluk_kalip",
  "yapildi": [
   {
    "no": 1,
@@ -163,13 +163,32 @@
    "tarih": "2026-12-13 19:00",
    "durum": "planlandı",
    "buffer": "6b1d28b66424bceeb210301b"
+  },
+  {
+   "no": "017",
+   "tur": "argo_deyim",
+   "format": "karusel",
+   "konu": "not my cup of tea (it's not for me, I'm not into it, right up my alley/street)",
+   "klasor": "karusel/017-cup-of-tea",
+   "tarih": "2026-12-13 12:15",
+   "durum": "planlandı",
+   "buffer": "6b1e3ce84e5641fbcca61339"
+  },
+  {
+   "no": "018",
+   "tur": "yaygin_hata",
+   "format": "karusel",
+   "konu": "open the light → turn on/off (TV, turn it up/down, open the window)",
+   "klasor": "karusel/018-turn-on",
+   "tarih": "2026-12-13 21:30",
+   "durum": "planlandı",
+   "buffer": "6b1e3ce9cc218f1d978af8cf"
   }
  ],
  "kuyruk": {
   "yaygin_hata": [
    "I have 25 years -> I'm 25",
    "make a photo -> take a photo",
-   "open/close the light -> turn on/off",
    "discuss about -> discuss",
    "enter to -> enter"
   ],
@@ -195,7 +214,6 @@
    "control vs check"
   ],
   "argo_deyim": [
-   "not my cup of tea",
    "piece of cake",
    "break a leg",
    "I'm down",
@@ -208,6 +226,11 @@
   {
    "tarih": "2026-12-12",
    "soru": "008 ve 009 Reels depoda hazır ama Buffer'da kaydı yok: boş slotlara (ör. yarın 16:00) planlayayım mı, yoksa elle mi paylaştın?",
+   "cevap": null
+  },
+  {
+   "tarih": "2026-12-13",
+   "soru": "Yarınki tahta Reels'lerden biri sıradaki seri phrasal verbs (look at / look after / look up / look for…) olsun mu, yoksa önce zamanlar #2 FUTURE mı?",
    "cevap": null
   }
  ],
@@ -229,6 +252,8 @@
  "siradaki_reels_seri": "phrasal verbs",
  "dolu_slotlar": {
   "2026-12-13 16:00": "013 (zamanlar #1) planlı",
-  "2026-12-13 19:00": "016 (make/do) planlı — 13 Ara'da Reels ÜRETME"
+  "2026-12-13 19:00": "016 (make/do) planlı — 13 Ara'da Reels ÜRETME",
+  "2026-12-13 12:15": "017 (not my cup of tea) planlı",
+  "2026-12-13 21:30": "018 (turn on the light) planlı"
  }
 }
