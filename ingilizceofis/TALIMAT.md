@@ -38,18 +38,31 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 
 ## REELS = TAHTA FORMATI (Enes, 11 Aralık 16:13 onayladı ve paylattı – TEK GEÇERLİ REELS FORMATI; aşağıdaki sohbet/sahne bölümleri ESKİ, kullanma)
 - Referans: instagram.com/reel/De7GTjyiS65 (öğretmen siyah tahtada tabloyu canlı doldurur). Bizde animasyon KIZ öğretmen (hoca sesi, tek ses).
-- Örnek: reels/004-duzensiz/icerik.json → format "tahta", kanca_ekran (ör. "KAÇINI BİLİYORSUN?"), seri ("DÜZENSİZ FİİLLER #N"),
+- Örnek: reels/004-duzensiz/icerik.json → format "tahta", kanca_ekran (KANCA KALIBI'ndaki ekran sorusu), seri ("DÜZENSİZ FİİLLER #N"),
   basliklar (2 sütun, ör. PRESENT/PAST; başka konuda ör. WRONG/RIGHT, TÜRKÇE/İNGİLİZCE değil!: iki İngilizce sütun ya da yanlış/doğru),
-  satirlar: ilk satır hoca girişi = KANCA (ör. "Ben yazmadan önce söyle, kaçını biliyorsun?"; seri adı/bölüm söylenmez), sonra 8 satır ["hoca","","I eat. I ate.",["I eat","I ate","yemek"]]
+  satirlar: ilk satır hoca girişi = KANCA (aşağıdaki KANCA KALIBI; seri adı/bölüm söylenmez), sonra 8 satır ["hoca","","I eat. I ate.",["I eat","I ate","yemek"]]
   (seslendirme: önce sol, nokta, sonra sağ – arada izleyici tahmin eder), son satır kısa kapanış ("Kaçını bildin? Kaydet.").
 - Başlıklar Konuşan Kokteyller dilinde (Enes: YF kutusu DEĞİL): krem Bebas üst satır kayarak, kırmızı eğik nabız kutusu kanca, sarı "BÖLÜM N" etiketi,
   tahtada sarı Bebas sütun başlıkları; tahtada sol yeşil, cevap pembe neon el yazısıyla yazılır + kalem sesi; müzik lo-fi (ses/muzik_lofi.mp3) kısılarak.
 - KANCA KURALI (Enes, 11 Aralık – veri: "Kaçını biliyorsun?" ile açılan #1 ~1300, "Düzensiz fiiller, ikinci bölüm" diye açılan #2 ~100 izlenme):
   İLK SÖZ ve İLK EKRAN izleyiciye meydan okur/soru sorar; "bölüm 2", "devam", "seri" gibi devam eden bir şeyin parçası olduğunu söyleyen hiçbir şey
   ne seslendirmede ne ekranda olur (ilk kez gören kendini dışarıda hisseder). Bölüm numarası SADECE açıklama metninin sonunda.
-  İlk cümle örnekleri (konuya göre değiştir, aynısını tekrar etme): "Ben yazmadan önce söyle, kaçını biliyorsun?", "Bunların yarısını herkes yanlış söylüyor.",
-  "Sen de böyle diyorsan dur.", "Üç saniye ver, cevabı benden önce bul." Kanca metni her videoda farklı olsun.
   İki Reels arası en az 3 saat (slotlar 16:00 ve 19:00).
+- KANCA KALIBI (Enes, 13 Aralık – TEK GEÇERLİ KANCA, eski örnek cümlelerin yerine): "Her gün duyduğun 20 kelime" (reels/014) şu kancayla ~25.000 izlendi:
+  SES: "Bunları her gün duyuyorsun. Peki anlamını biliyor musun?"  EKRAN (kanca_ekran): "ANLAMINI BİLİYOR MUSUN?"
+  Sonrasında HİÇBİR ŞEY denmez, direkt ilk satıra geçilir ("Her kelimeye iki saniye", "hadi bakalım", "benden önce söyle", konu/seri adı, kural açıklaması YOK).
+  Neden işe yaradı: (1) "Bunları" ilk kelime, izleyiciyi ekrandakine bakar ve konu başlığı yok; (2) "her gün duyuyorsun" tanıdıklık verir: "bu benim
+  için", kolay görünür; (3) "Peki … biliyor musun?" o rahatlığı bozar: duyuyorum ama biliyor muyum? İzleyici kafasında evet/hayır der ve kendini
+  test etmek için kalır; (4) iki kısa cümle, ~3 sn, ilk saniyede soru; (5) ses ve ekran aynı soruyu söyler.
+  İskelet: "Bunları/Bunu her gün [duyuyorsun|söylüyorsun|kullanıyorsun]. Peki [tek soru] biliyor musun?" Fiil ve soru konuya uyar, gerisi aynı kalır.
+  Kelime testlerinde kanca birebir aynen kullanılır. Diğer seriler:
+  · Sık hatalar: "Bunları her gün söylüyorsun. Peki doğrusunu biliyor musun?" – EKRAN "DOĞRUSUNU BİLİYOR MUSUN?"
+  · Karıştırılan çiftler: "Bunları her gün kullanıyorsun. Peki make mi do mu, biliyor musun?" – EKRAN "MAKE Mİ DO MU, BİLİYOR MUSUN?"
+  · Phrasal verbs: "Bunları her gün duyuyorsun. Peki farkını biliyor musun?" – EKRAN "FARKINI BİLİYOR MUSUN?"
+  · Düzensiz fiiller: "Bunları her gün kullanıyorsun. Peki geçmiş hâlini biliyor musun?" – EKRAN "GEÇMİŞ HÂLİNİ BİLİYOR MUSUN?"
+  · Zamanlar: "Bunu her gün söylüyorsun. Peki geçmişe çevirmeyi biliyor musun?" – EKRAN "GEÇMİŞE ÇEVİRMEYİ BİLİYOR MUSUN?"
+  · Günlük kalıplar: "Bunları her gün söylüyorsun. Peki İngilizcesini biliyor musun?" – EKRAN "İNGİLİZCESİNİ BİLİYOR MUSUN?"
+  Kapanış kısa kalır ("Kaçını bildin? Kaydet."). Açıklamanın ilk cümlesi de kancanın aynısıdır.
 - KELİME TESTİ FORMATI (pipeline/kelime.py, örnek reels/006-20kelime, 007-30fiil): "N kelime/fiil, her birine 2 saniye" (Enes: süre 2 sn).
   Zorluk (Enes, 12 Aralık, #014 sonrası: "kelimeler çok kolay olmuş, karışık yap, kolaydan zora gitme hep"): kelimeler fazla kolay OLMAZ
   (happy/big/cold gibi A1 kelimeler en fazla 2-3 tane); orta (B1) ve zor (B2) kelimeler ağırlıkta. Sıralama KARIŞIK: kolay-zor-orta
