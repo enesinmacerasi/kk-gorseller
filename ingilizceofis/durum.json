@@ -2,10 +2,10 @@
  "dosya_no": 25,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
-  "karusel_1": "12:15",
-  "reels_1": "16:00",
-  "reels_2": "19:00",
-  "karusel_2": "21:30"
+  "reels_1": "12:15",
+  "reels_2": "16:00",
+  "reels_3": "21:30",
+  "karusel": "19:00 (sadece Salı ve Cuma)"
  },
  "tur_sirasi": [
   "yaygin_hata",
@@ -297,6 +297,11 @@
    "tarih": "2026-12-14",
    "soru": "Depoda hazır bekleyen 010 (Kolay gelsin) ve 012 (nervous ≠ sinirli) karuselleri yarının karusel slotlarında kullanayım mı, yoksa her gün yeni karusel mi üreteyim?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-14",
+   "soru": "024 (defter/çeviri mantığı) haftada 3 Reels olarak girsin mi?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -327,5 +332,65 @@
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1"
  },
- "pasaparola_son": "2026-12-14 (023 A2 örnek, henüz planlanmadı)"
+ "pasaparola_son": "2026-12-14 (023 A2 örnek, henüz planlanmadı)",
+ "kanca_testi": {
+  "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım.",
+  "referans": [
+   {
+    "no": "006",
+    "kanca": "Her gün duyduğun 20 kelime ⏱️ Her birine 2 saniye: kaçını biliyorsun?",
+    "izlenme": 26170,
+    "kayit": 530,
+    "paylasim": 155
+   },
+   {
+    "no": "007",
+    "kanca": "Günlük hayatın 30 fiili ⏱️ Her birine sadece 2 saniye",
+    "izlenme": 5639,
+    "kayit": 136,
+    "paylasim": 39
+   },
+   {
+    "no": "014",
+    "kanca": "Bunları her gün duyuyorsun ⏱️ Her birine 2 saniye",
+    "izlenme": 2011,
+    "kayit": 38,
+    "paylasim": 18
+   },
+   {
+    "no": "015",
+    "kanca": "Bunların yarısını herkes bildiğini sanıyor ⏱️",
+    "izlenme": 1494,
+    "kayit": 18,
+    "paylasim": 5
+   },
+   {
+    "no": "011",
+    "kanca": "Sen de böyle diyorsan dur.",
+    "izlenme": 1401,
+    "kayit": 13,
+    "paylasim": 4
+   },
+   {
+    "no": "013",
+    "kanca": "Üç saniye ver, cevabı benden önce bul.",
+    "izlenme": 1297,
+    "kayit": 19,
+    "paylasim": 0
+   },
+   {
+    "no": "016",
+    "kanca": "Bunların yarısını herkes yanlış söylüyor. Make mi, do mu?",
+    "izlenme": 1247,
+    "kayit": 12,
+    "paylasim": 1
+   },
+   {
+    "no": "karuseller",
+    "kanca": "sympathetic / cup of tea / open the light",
+    "erisim": "26-52"
+   }
+  ],
+  "kayitlar": []
+ }
 }

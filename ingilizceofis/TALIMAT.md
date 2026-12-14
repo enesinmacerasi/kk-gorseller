@@ -15,9 +15,17 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   öğrenci solda beyaz balon, hoca sağda teal balon, el çizimi karakter avatarları (öğrenci: dağınık saç, hardal kapüşonlu, şaşkın;
   hoca: topuz, yuvarlak gözlük, mercan hırka). Reels ve karusel aynı stil. AI görseli YOK.
 
-## GÜNLÜK DÜZEN (Europe/Istanbul) – günde 2 Reels + 2 karusel (Enes, 11 Aralık), otomatik planlanır
-- 12:15 KARUSEL · 16:00 REELS · 19:00 REELS · 21:30 KARUSEL
-- Aynı gün dört paylaşımın konusu farklı; iki Reels farklı türden. Daha önce yapılmış konu tekrar edilmez (durum.json `yapildi`).
+## GÜNLÜK DÜZEN (Europe/Istanbul) – BÜYÜME ODAKLI (Enes, 14 Aralık: "karuselleri azaltalım, çok ilgi çekmiyor; kanalın büyümesine yönelik")
+- Veri (Buffer, 11-14 Ara): karusel erişimi 26-52 (4 karusel), Reels 1.100-21.600. En iyiler: kelime testi "Her gün duyduğun 20 kelime, 2 sn" 26.170 izlenme /
+  530 kayıt / 155 paylaşım; "Günlük hayatın 30 fiili, 2 sn" 5.639. Tahta tabloları 1.200-1.500'de kaldı.
+- HER GÜN 3 REELS: 12:15 · 16:00 · 21:30 (aralar ≥3 sa). KARUSEL sadece haftada 2 (Salı ve Cuma 19:00); diğer günler 19:00 boş.
+- Reels format karışımı (büyüme için ağırlık): kelime testi (kelime.py, N kelime 2 sn, karışık seviye) her gün 1 · pasaparola iki günde bir ·
+  defter/çeviri mantığı haftada 3 · tahta/tahta_kart kalan slotlar (haftada en fazla 3). Aynı format aynı gün iki kez olmaz.
+- KANCA TESTİ (Enes 14 Ara: "kancalara çalış"): ses kalıbı (Bunları her gün … Peki … biliyor musun?) aynen kalır; ilk karede ekrana SAYI + SÜRE rozeti eklenir
+  (ör. "20 KELİME · 2 SANİYE", "26 HARF · 3 SANİYE"; en iyi iki videonun ortak noktası). Açıklamanın ilk satırı da sayı + süre + "kaçını biliyorsun?".
+  Her Reels'in kanca varyantı durum.json `kanca_testi`ne yazılır; her çalışmada 48 saati geçmiş Reels'lerin izlenme/kayıt/paylaşımı list_posts includeMetrics ile
+  çekilip oraya eklenir; 3 gün sonra en iyi varyant Enes'e önerilir.
+- Aynı gün paylaşımların konusu farklı; Reels'ler farklı formattan. Daha önce yapılmış konu tekrar edilmez (durum.json `yapildi`).
 - Buffer: org "My organization" (6b0993a81a97249ef3c94514), İngilizceofis kanalı = durum.json `buffer_kanal` (Enes bağlayınca doldurulacak;
   boşsa Buffer adımını atla ve son mesajda söyle). Önce list_posts ile o günün planlılarına bak; aynı slota ikinci paylaşım koyma.
 
