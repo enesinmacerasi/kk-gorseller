@@ -78,6 +78,7 @@ TARİF paylaşımlarında (görsel, seslendirme, açıklama) "DM" kelimesi HİÇ
 
 
 ## ESKİ HİT KONULAR (Enes, 13 Aralık: "buradan sadece konu ve perspektifi al, diğer hiçbir şeyi değiştirme")
+- GÜNCELLEME (Enes, 14 Aralık: "Eski videolardan alacağını aldın. Genel kanca düzenimize dön, araları da onlardan eklersin."): ANA AKIŞ yine genel kanca düzeni (ZITLIK KANCASI: kokteyl/içki üzerinden yaygın yanlış, beklentinin tersi, barmen notu). Eski hit konuları artık her gün değil, ARA ARA: en fazla 2-3 günde bir, tek bir Reels slotunda (çoğunlukla %20). Aynı gün birden fazla eski hit konusu yok. Kullanınca posted.json schedule.eski_hitler kuyruğunda "durum" işaretle.
 - pipeline/eski_reels/ transkriptlerinden ve posted.json schedule.eski_hitler kuyruğundan SADECE konu ve bakış açısı alınır (ör. "votka patatesten değil, çoğu tahıldan"; "rakı ile ouzo aynı değil"; "bana enerji dökme, çarpıntı yapar"). Görsel dil, yüz/altyazı, seslendirme üslubu, süre, kapanış ve diğer bütün kurallar bu talimattaki gibi kalır.
 
 ## BELGESEL REELS (Enes, 11 Aralık; örnek: "Kafein kahvenin bize hediyesi değildi" Reels'i, 42 sn)
