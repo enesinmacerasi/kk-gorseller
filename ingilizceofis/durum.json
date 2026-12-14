@@ -1,5 +1,5 @@
 {
- "dosya_no": 24,
+ "dosya_no": 25,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -235,6 +235,16 @@
    "klasor": "reels/023-pasaparola-a2",
    "tarih": "2026-12-14",
    "durum": "Enes onayladı (14 Ara): v2 hazır, planlanmadı – ilk boş Reels slotuna planlanabilir"
+  },
+  {
+   "no": "024",
+   "tur": "gunluk_kalip",
+   "format": "defter",
+   "seviye": "A2",
+   "konu": "çeviri mantığı: Bu akşam dışarı çıkmayacağız → We won't go out tonight.",
+   "klasor": "reels/024-ceviri-mantigi",
+   "tarih": "2026-12-14",
+   "durum": "örnek – Enes'in onayı bekleniyor, planlanmadı"
   }
  ],
  "kuyruk": {

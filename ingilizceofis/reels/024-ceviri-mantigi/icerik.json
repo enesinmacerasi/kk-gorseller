@@ -1,0 +1,102 @@
+{
+ "format": "defter",
+ "dosya_no": 24,
+ "konu": "CÜMLE ÇEVİRİ MANTIĞI: Bu akşam dışarı çıkmayacağız → We won't go out tonight.",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "fikir": "Enes 14 Ara: furkanla_ingilizce 'İngilizce Cümle Çeviri Mantığı' Reels'i (defter, el yazısı, Türkçe cümle parçalara ayrılır, İngilizcesi kelime kelime yazılır, will not → won't)",
+ "seri": "ÇEVİRİ MANTIĞI",
+ "kanca_ekran": "İNGİLİZCESİNİ BİLİYOR MUSUN?",
+ "tr": "Bu akşam dışarı çıkmayacağız.",
+ "parcalar": [
+  [
+   "ız",
+   "We"
+  ],
+  [
+   "yacağ",
+   "will"
+  ],
+  [
+   "ma",
+   "not"
+  ],
+  [
+   "dışarı çık",
+   "go out"
+  ],
+  [
+   "Bu akşam",
+   "tonight."
+  ]
+ ],
+ "en_sira": [
+  "We",
+  "will",
+  "not",
+  "go out",
+  "tonight."
+ ],
+ "kisa": [
+  "will not",
+  "won't"
+ ],
+ "son": "We won't go out tonight.",
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunu her gün söylüyorsun. Peki İngilizcesini biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Bu akşam dışarı çıkmayacağız."
+  ],
+  [
+   "hoca",
+   "",
+   "Sondan başla. Biz: We."
+  ],
+  [
+   "hoca",
+   "",
+   "Yacak, gelecek zaman: will."
+  ],
+  [
+   "hoca",
+   "",
+   "Ma, olumsuzluk: not."
+  ],
+  [
+   "hoca",
+   "",
+   "Dışarı çıkmak: go out."
+  ],
+  [
+   "hoca",
+   "",
+   "Bu akşam: tonight."
+  ],
+  [
+   "hoca",
+   "",
+   "We will not go out tonight."
+  ],
+  [
+   "hoca",
+   "",
+   "Will not, kısaca won't. We won't go out tonight."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaydet. Sıradaki cümleyi sen çevir."
+  ]
+ ],
+ "kaynak": "go out: Oxford Learner's (to leave your house to go to a social event) + Cambridge (to leave a room or building, especially to do something for entertainment); tonight: Oxford Learner's (on or during the evening or night of today) + Cambridge (the night or evening of the present day); won't = will not: Oxford Learner's + Cambridge (short form)",
+ "tr_satirlar": [
+  "Bu akşam dışarı",
+  "çıkmayacağız."
+ ]
+}
