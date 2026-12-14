@@ -732,7 +732,8 @@
    "kaynak": "cdc.gov alcohol-caffeine; health.clevelandclinic.org energy-drinks-and-alcohol-a-bad-combination",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r24.json; 183 kredi",
    "caption": "Votkaya enerji içeceği dökme, kalbini yorar!\n\nEnerji içeceğindeki kafein alkolü daha az hissettirir: sarhoş olduğunu anlamazsın, daha çok içersin. Üstelik ikisi birlikte tansiyonu yükseltebilir, kalp ritmini bozabilir. Onun yerine uzun bardağı buzla doldur, votkayı dök, üstüne soğuk soda ya da tonik ekle, lime sık ve kaşıkla bir kez karıştır.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nKaydet, bir dahaki votkanda dene. Sen votkayı neyle içersin? Votka seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #votka #votkasoda",
-   "not": "Enes 13 Aralık 'örnek yap'; hazır-planlanmamış Reels kuralıyla 14 Aralık 15:30 %20 slotunda kullanıldı (yeni ses üretilmedi)"
+   "not": "Enes 13 Aralık 'örnek yap'; hazır-planlanmamış Reels kuralıyla 14 Aralık 15:30 %20 slotunda kullanıldı (yeni ses üretilmedi)",
+   "buffer_id": "6b1f9a854e5641fbcc0ef7ba"
   },
   {
    "n": 25,
@@ -790,7 +791,8 @@
    "barmen_notu": "Naneyi ezme, sadece hafifçe bastır ve çevir; parçalanan yaprak klorofil salar, acı/ot gibi tat verir.",
    "kaynak": "masterclass.com ryan-chetiyawardanas-tips-for-handling-mint-in-cocktails; chowhound.com dont-muddle-mint-mojito-myth; tastingtable.com why-avoid-muddling-mojitos; vinepair.com cocktail-recipe/mojito",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r28.json; 500 karakter = 200 kredi; 37,5 sn çıktı, atempo 1.08 (yeniden üretim yok)",
-   "caption": "Mojitoda naneyi ezme, acılaşır!\n\nNane yapraklarını, şekeri ve taze lime'ı bardağa koy. Barmen notu: naneyi ezme, sadece hafifçe bastır ve çevir. Sonra romu dök, bardağı kırık buzla doldur, üstüne soda ekle ve alttan yukarı bir kez karıştır. Neden? Yaprak parçalanınca klorofil çıkar; acı, ot gibi bir tat verir. Hafifçe bastırınca sadece mis gibi nane yağı çıkar.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\nKaydet, bir dahaki mojitonda dene. Sen naneyi eziyor muydun? Mojito seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #mojito #barmennotu"
+   "caption": "Mojitoda naneyi ezme, acılaşır!\n\nNane yapraklarını, şekeri ve taze lime'ı bardağa koy. Barmen notu: naneyi ezme, sadece hafifçe bastır ve çevir. Sonra romu dök, bardağı kırık buzla doldur, üstüne soda ekle ve alttan yukarı bir kez karıştır. Neden? Yaprak parçalanınca klorofil çıkar; acı, ot gibi bir tat verir. Hafifçe bastırınca sadece mis gibi nane yağı çıkar.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\nKaydet, bir dahaki mojitonda dene. Sen naneyi eziyor muydun? Mojito seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #mojito #barmennotu",
+   "buffer_id": "6b1f9a985f81751efe564bf8"
   },
   {
    "n": 29,
@@ -804,7 +806,8 @@
    "puf": "Bakır bardak şart değil, uzun bardak da olur; zencefilli gazoz yoksa zencefil şurubu + soda; partide votka+lime sürahide, gazoz bardağa en son.",
    "kaynak": "vinepair.com/articles/moscow-mule-history ('wasn't actually Russian', L.A. Cock'n Bull, 'joint marketing effort'); thedailymeal.com why-moscow-mules-served-copper-mugs ('distinctively American drink', Sunset Strip); tastingtable.com how-the-moscow-mule-may-have-gotten-its-special-mug (Los Angeles; bakır bardak hikâyesi tartışmalı, videoda kullanılmadı); copper.org 2007/august",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r29.json; ilk üretim 584 karakter = 234 kredi 39,7 sn çıktı (35 sn'yi geçti), metin kısaltılıp tek kez yeniden üretildi 521 karakter = 208 kredi, atempo 1.04",
-   "caption": "Moscow Mule Rus değil, Los Angeles'ta doğdu!\n\nKırklı yıllarda bir votka satıcısıyla Los Angeles'taki bir barın sahibi, satamadıkları votkayla zencefilli gazozu buluşturdu; yani Moscow Mule bir Amerikan icadı. Yapılışı kolay: bardağı ağzına kadar buzla doldur, votkayı dök, taze lime sık, üstüne zencefilli gazoz ekle. Zencefilli gazoz bulamazsan zencefil şurubu ve soda kullan. Bakır bardak şart değil, uzun bardak da olur. Partide votkayla lime'ı sürahide hazırla, gazozu her bardağa en son ekle. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, yılbaşı partisinde lazım olacak. Evinde bakır bardak var mı? Zencefil seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #moscowmule #yilbasikokteyli"
+   "caption": "Moscow Mule Rus değil, Los Angeles'ta doğdu!\n\nKırklı yıllarda bir votka satıcısıyla Los Angeles'taki bir barın sahibi, satamadıkları votkayla zencefilli gazozu buluşturdu; yani Moscow Mule bir Amerikan icadı. Yapılışı kolay: bardağı ağzına kadar buzla doldur, votkayı dök, taze lime sık, üstüne zencefilli gazoz ekle. Zencefilli gazoz bulamazsan zencefil şurubu ve soda kullan. Bakır bardak şart değil, uzun bardak da olur. Partide votkayla lime'ı sürahide hazırla, gazozu her bardağa en son ekle. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, yılbaşı partisinde lazım olacak. Evinde bakır bardak var mı? Zencefil seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #moscowmule #yilbasikokteyli",
+   "buffer_id": "6b1f9a985764005428c791b2"
   }
  ],
  "schedule": {
@@ -1224,7 +1227,8 @@
    },
    "son": "tarif",
    "ai": false,
-   "caption": "Negroni, votka portakalın neredeyse 2 katı sert.\n\nHepsi bardakta yapılır, shaker gerekmez. Klasik tariflere göre, buzun suyu dahil yaklaşık değerler:\n1. Mimosa, yaklaşık %6\n2. Cin Tonik, yaklaşık %9\n3. Screwdriver (votka portakal), yaklaşık %12\n4. Dark 'n' Stormy, yaklaşık %14\n5. Negroni, yaklaşık %22\n6. Black Russian, yaklaşık %29\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, evde shaker'sız kokteyl yaparken lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #evdekokteyl #negroni"
+   "caption": "Negroni, votka portakalın neredeyse 2 katı sert.\n\nHepsi bardakta yapılır, shaker gerekmez. Klasik tariflere göre, buzun suyu dahil yaklaşık değerler:\n1. Mimosa, yaklaşık %6\n2. Cin Tonik, yaklaşık %9\n3. Screwdriver (votka portakal), yaklaşık %12\n4. Dark 'n' Stormy, yaklaşık %14\n5. Negroni, yaklaşık %22\n6. Black Russian, yaklaşık %29\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, evde shaker'sız kokteyl yaparken lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #evdekokteyl #negroni",
+   "buffer_id": "6b1f9a99bee0e9daae2c1cc5"
   }
  ],
  "extra_posts": [
