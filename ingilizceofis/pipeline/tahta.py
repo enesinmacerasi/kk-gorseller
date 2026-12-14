@@ -101,6 +101,7 @@ class KX:
 
     @staticmethod
     def hook_box(img, y, text, t, size=230, fill=(214, 34, 44), col=(246, 234, 214), shake=(0.9, 1.2)):
+        while size > 50 and KX._D.textlength(text, font=KX.B(int(size * 1.06))) > W - 150: size -= 4  # uzun kanca ekrana sığsın
         f = KX.B(int(size * (1 + .06 * math.sin(t * 9)))); w = KX._D.textlength(text, font=f)
         box = Image.new("RGBA", (int(w + 90), f.size + 50), (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
         bd.rounded_rectangle((0, 0, box.width - 1, box.height - 1), 30, fill=fill); bd.text((45, 8), text, font=f, fill=col)
@@ -224,7 +225,7 @@ def render(folder, out, muzik=None):
     # (az satırlı tablo) 58 px altına inmek yerine iki satıra böl
     def _fit(txt, mw):
         sz = 74
-        while sz > 40 and F(HAND, sz).getlength(txt) > mw: sz -= 2
+        while sz > 34 and F(HAND, sz).getlength(txt) > mw: sz -= 2
         if sz >= 58 or rh < 200 or " " not in txt: return [txt], F(HAND, sz)
         w = txt.split(" "); best = None
         for k in range(1, len(w)):
@@ -233,7 +234,7 @@ def render(folder, out, muzik=None):
         lines = best[1]; sz = 74
         while sz > 40 and max(F(HAND, sz).getlength(x) for x in lines) > mw: sz -= 2
         return lines, F(HAND, sz)
-    LL = [_fit(r[0], 246) for r in rows]; LR = [_fit(r[1], 335) for r in rows]
+    LL = [_fit(r[0], 246) for r in rows]; LR = [_fit(r[1], c.get("sag_genislik", 335)) for r in rows]
     LH = lambda f: int(f.size * 1.08)
     fr = "/tmp/tahta_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))

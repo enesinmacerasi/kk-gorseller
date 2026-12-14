@@ -1,0 +1,102 @@
+{
+ "dosya_no": 19,
+ "konu": "AFİYET OLSUN",
+ "tur": "gunluk_kalip",
+ "kanca": "Afiyet olsun “good appetite” değil.",
+ "sayfalar": [
+  {
+   "kart": [
+    "GOOD APPETITE!",
+    "afiyet olsun",
+    false,
+    "YEMEKTE DEDİĞİN:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Hocam, yemekte arkadaşıma “Good appetite!” dedim, garip baktı."
+    ],
+    [
+     "hoca",
+     "Çünkü bu Türkçeden birebir çeviri. İngilizcede “Enjoy your meal!” denir."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "ENJOY YOUR MEAL!",
+    "afiyet olsun",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Restoranda garson da mı böyle der?"
+    ],
+    [
+     "hoca",
+     "Evet, garsonların en sık cümlesi bu: “Enjoy your meal.” Daha kısası: “Enjoy!”"
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "BON APPÉTIT!",
+    "afiyet olsun (Fransızcadan)",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Filmlerde “bon appétit” diyorlar ama?"
+    ],
+    [
+     "hoca",
+     "O da doğru. Fransızcadan İngilizceye geçmiş, biraz daha şık durur: “Bon appétit, everyone!”"
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "GLAD YOU ENJOYED IT!",
+    "beğenmene sevindim",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Yemekten sonra “çok güzeldi, teşekkürler” deyince ne derim?"
+    ],
+    [
+     "hoca",
+     "“I'm glad you enjoyed it!” Beğenmene sevindim. Kısası: “Glad you enjoyed it!”"
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "AFİYET OLSUN",
+   "ENJOY YOUR MEAL!"
+  ],
+  [
+   "AFİYET OLSUN (KISA)",
+   "ENJOY!"
+  ],
+  [
+   "AFİYET OLSUN (ŞIK)",
+   "BON APPÉTIT!"
+  ],
+  [
+   "BEĞENMENE SEVİNDİM",
+   "GLAD YOU ENJOYED IT!"
+  ],
+  [
+   "YEMEK NASILDI?",
+   "HOW WAS YOUR MEAL?"
+  ]
+ ],
+ "soru": "Misafirine yemeği koyarken ne dersin? Yorumlara yaz. Kaydet, lazım olunca bak.",
+ "hoca_not": "“He has a good appetite” (iştahı iyi, çok yer) normal İngilizce; yanlış olan dilek olarak “Good appetite!” demek.",
+ "kaynak": "Oxford Learner's 'meal' (örnek: Enjoy your meal.; Restaurants collocations) + Merriam-Webster 'bon appétit' (French phrase, enjoy your meal) + Dictionary.com 'bon appétit'; Merriam-Webster 'appetite' kalıplarında 'good appetite' dileği yok"
+}

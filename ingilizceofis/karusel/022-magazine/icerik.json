@@ -1,0 +1,102 @@
+{
+ "dosya_no": 22,
+ "konu": "MAGAZİN",
+ "tur": "kelime_farki",
+ "kanca": "“Magazine” magazin demek değil.",
+ "sayfalar": [
+  {
+   "kart": [
+    "MAGAZINE",
+    "magazin DEĞİL",
+    false,
+    "MAGAZİN DİYE KULLANDIĞIN:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Hocam, “I love magazine news” dedim, “Which magazine?” diye sordular."
+    ],
+    [
+     "hoca",
+     "Çünkü “magazine” magazin demek değil. Dergi demek."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "MAGAZINE",
+    "dergi",
+    null,
+    "ASIL ANLAMI:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Yani her türlü dergi mi?"
+    ],
+    [
+     "hoca",
+     "Evet. Haftalık, aylık, moda, spor, bilim… “I read a magazine on the plane.” Uçakta dergi okudum."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "CELEBRITY GOSSIP",
+    "magazin haberleri",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Peki bizim magazin dediğimiz?"
+    ],
+    [
+     "hoca",
+     "Ünlülerin özel hayatı: “celebrity gossip”. “She loves celebrity gossip.” Magazin haberlerine bayılır."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "TABLOID",
+    "magazin gazetesi",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Magazin gazetesi?"
+    ],
+    [
+     "hoca",
+     "“Tabloid”. “It's all over the tabloids.” Bütün magazin gazetelerinde. Magazin dünyası da “showbiz”."
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "DERGİ",
+   "MAGAZINE"
+  ],
+  [
+   "MAGAZİN HABERLERİ",
+   "CELEBRITY GOSSIP"
+  ],
+  [
+   "MAGAZİN GAZETESİ",
+   "TABLOID"
+  ],
+  [
+   "MAGAZİN DÜNYASI",
+   "SHOWBIZ"
+  ],
+  [
+   "MAGAZİN PROGRAMI",
+   "ENTERTAINMENT NEWS"
+  ]
+ ],
+ "soru": "“Ünlü dedikodusu” nasıl dersin? Yorumlara yaz. Kaydet, lazım olunca bak.",
+ "kaynak": "magazine: Merriam-Webster (a print periodical…) + Oxford Learner's American (large thin book… every week or month); gossip: Oxford Learner's (a magazine full of gossip about famous people) + Merriam-Webster (information about the lives of famous people); tabloid: Oxford Learner's (stories about famous people) + Merriam-Webster; showbiz: Oxford Learner's 'show business' (informal showbiz) + Merriam-Webster"
+}

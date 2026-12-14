@@ -1,0 +1,86 @@
+{
+ "format": "tahta",
+ "dosya_no": 21,
+ "konu": "ZAMANLAR: PRESENT → FUTURE (play)",
+ "tur": "gunluk_kalip",
+ "kanca_ekran": "GELECEĞE ÇEVİRMEYİ BİLİYOR MUSUN?",
+ "seri": "ZAMANLAR #2",
+ "basliklar": [
+  "PRESENT",
+  "FUTURE"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunu her gün söylüyorsun. Peki geleceğe çevirmeyi biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "I play. I'll play",
+   [
+    "I play",
+    "I'll play",
+    "oynayacağım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I'm playing. I'll be playing",
+   [
+    "I'm playing",
+    "I'll be playing",
+    "oynuyor olacağım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I've played. I'll have played",
+   [
+    "I've played",
+    "I'll have played",
+    "oynamış olacağım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I've been playing. I'll have been playing",
+   [
+    "I've been playing",
+    "I'll have been playing",
+    "…dır oynuyor olacağım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I can play. I'll be able to play",
+   [
+    "I can play",
+    "I'll be able to play",
+    "oynayabileceğim"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I have to play. I'll have to play",
+   [
+    "I have to play",
+    "I'll have to play",
+    "oynamam gerekecek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "British Council LearnEnglish 'Future continuous and future perfect' (will be + -ing; will have + past participle; will have been learning) + British Council 'Talking about the future' (I'll be able to…); will can yanlış",
+ "sag_genislik": 290
+}

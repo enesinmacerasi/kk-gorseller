@@ -1,5 +1,5 @@
 {
- "dosya_no": 19,
+ "dosya_no": 23,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -13,7 +13,7 @@
   "kelime_farki",
   "argo_deyim"
  ],
- "tur_sonraki": "gunluk_kalip",
+ "tur_sonraki": "argo_deyim",
  "yapildi": [
   {
    "no": 1,
@@ -183,6 +183,44 @@
    "tarih": "2026-12-13 21:30",
    "durum": "planlandı",
    "buffer": "6b1e3ce9cc218f1d978af8cf"
+  },
+  {
+   "no": "019",
+   "tur": "gunluk_kalip",
+   "format": "karusel",
+   "konu": "Afiyet olsun (good appetite değil; enjoy your meal, enjoy, bon appétit, glad you enjoyed it)",
+   "klasor": "karusel/019-afiyet-olsun",
+   "tarih": "2026-12-14 12:15",
+   "durum": "planlandı"
+  },
+  {
+   "no": "020",
+   "tur": "kelime_farki",
+   "format": "tahta",
+   "seri": "phrasal verbs",
+   "konu": "phrasal verbs #1 look (at, for, after, up, out, into, forward to, around)",
+   "klasor": "reels/020-phrasal-look",
+   "tarih": "2026-12-14 16:00",
+   "durum": "planlandı"
+  },
+  {
+   "no": "021",
+   "tur": "gunluk_kalip",
+   "format": "tahta",
+   "seri": "zamanlar",
+   "konu": "zamanlar #2: present→future, play (will, will be -ing, will have, will have been, will be able to, will have to)",
+   "klasor": "reels/021-zamanlar2",
+   "tarih": "2026-12-14 19:00",
+   "durum": "planlandı"
+  },
+  {
+   "no": "022",
+   "tur": "kelime_farki",
+   "format": "karusel",
+   "konu": "magazine ≠ magazin (celebrity gossip, tabloid, showbiz, entertainment news)",
+   "klasor": "karusel/022-magazine",
+   "tarih": "2026-12-14 21:30",
+   "durum": "planlandı"
   }
  ],
  "kuyruk": {
@@ -194,7 +232,6 @@
   ],
   "gunluk_kalip": [
    "Kolay gelsin (010 karuseli hazır, iptal edildi – kullanılabilir)",
-   "Afiyet olsun",
    "Geçmiş olsun",
    "Hesap lütfen (check/bill)",
    "Rica ederim (you're welcome / no worries)",
@@ -205,7 +242,6 @@
   ],
   "kelime_farki": [
    "nervous ≠ sinirli (012 karuseli hazır, iptal edildi – kullanılabilir)",
-   "magazine ≠ magazin",
    "agenda ≠ ajanda",
    "fabric ≠ fabrika",
    "etiquette ≠ etiket",
@@ -231,13 +267,12 @@
   {
    "tarih": "2026-12-13",
    "soru": "Yarınki tahta Reels'lerden biri sıradaki seri phrasal verbs (look at / look after / look up / look for…) olsun mu, yoksa önce zamanlar #2 FUTURE mı?",
-   "cevap": null
+   "cevap": "(cevap yok) 14 Ara: ikisi de yapıldı – 020 phrasal (look), 021 zamanlar #2 future"
   }
  ],
  "fikirler": [
   "İlayda: oda betimleme (aynı oda, ses 'önünde/arkasında' der, izleyici hangisi olduğunu bulur) – in front of / behind / next to / between",
-  "İlayda: phrasal verb serisi – look at / look after / look up / look over / look for",
-  "Enes 12 Ara: zamanlar serisi tahtada devam – #2 FUTURE (will play / will be playing / will have played / will have been playing / am going to play) iki sütun İngilizce, ör. PRESENT | FUTURE"
+  "phrasal verbs #2 adayı: get (get up, get on, get over, get along, get back…) ya da take"
  ],
  "reels_format": "tahta",
  "muzik": "/home/claude/muz/m764.mp3",
@@ -249,11 +284,11 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "phrasal verbs",
+ "siradaki_reels_seri": "günlük kalıplar",
  "dolu_slotlar": {
-  "2026-12-13 16:00": "013 (zamanlar #1) planlı",
-  "2026-12-13 19:00": "016 (make/do) planlı — 13 Ara'da Reels ÜRETME",
-  "2026-12-13 12:15": "017 (not my cup of tea) planlı",
-  "2026-12-13 21:30": "018 (turn on the light) planlı"
+  "2026-12-14 12:15": "019 (afiyet olsun) planlı",
+  "2026-12-14 16:00": "020 (phrasal look) planlı",
+  "2026-12-14 19:00": "021 (zamanlar #2) planlı",
+  "2026-12-14 21:30": "022 (magazine) planlı"
  }
 }
