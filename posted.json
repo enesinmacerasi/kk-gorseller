@@ -725,15 +725,15 @@
    "n": 24,
    "cocktail": "Votka soda (votka enerji yerine)",
    "hook": "VOTKAYA ENERJİ İÇECEĞİ DÖKME! KALBİNİ YORAR.",
-   "file": "satis/reel-24-votka-enerji-v3.mp4",
+   "file": "satis/reel-24-votka-enerji-v2.mp4",
    "script": "pipeline/carousel/reel24.py",
    "slot": "2026-12-14 15:30",
    "type": "kitap (%20)",
    "kaynak": "cdc.gov alcohol-caffeine; health.clevelandclinic.org energy-drinks-and-alcohol-a-bad-combination",
-   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r24.json; 183 kredi | v2 (14 Aralık, Enes: 'lime' liğme okunuyordu): r24b.json (laym); 458 karakter = 183 kredi | v3: r24c.json (kitap adı akışta); 473 karakter = 189 kredi",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r24.json; 183 kredi | v2 (14 Aralık, Enes: 'lime' liğme okunuyordu): r24b.json (laym); 458 karakter = 183 kredi | v3: r24c.json (kitap adı akışta); 473 karakter = 189 kredi (v3 hazırlandı ama 15:30'da v2 zaten paylaşılmıştı; yayındaki v2: laym düzeltildi, '100' duraksaması var. v3 dosyası satis/reel-24-votka-enerji-v3.mp4 kullanılmadı)",
    "caption": "Votkaya enerji içeceği dökme, kalbini yorar!\n\nEnerji içeceğindeki kafein alkolü daha az hissettirir: sarhoş olduğunu anlamazsın, daha çok içersin. Üstelik ikisi birlikte tansiyonu yükseltebilir, kalp ritmini bozabilir. Onun yerine uzun bardağı buzla doldur, votkayı dök, üstüne soğuk soda ya da tonik ekle, lime sık ve kaşıkla bir kez karıştır.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nKaydet, bir dahaki votkanda dene. Sen votkayı neyle içersin? Votka seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #votka #votkasoda",
    "not": "Enes 13 Aralık 'örnek yap'; hazır-planlanmamış Reels kuralıyla 14 Aralık 15:30 %20 slotunda kullanıldı (yeni ses üretilmedi)",
-   "buffer_id": null
+   "buffer_id": "6b1fb7bbd46f79104313060e"
   },
   {
    "n": 25,
@@ -792,7 +792,7 @@
    "kaynak": "masterclass.com ryan-chetiyawardanas-tips-for-handling-mint-in-cocktails; chowhound.com dont-muddle-mint-mojito-myth; tastingtable.com why-avoid-muddling-mojitos; vinepair.com cocktail-recipe/mojito",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r28.json; 500 karakter = 200 kredi; 37,5 sn çıktı, atempo 1.08 (yeniden üretim yok) | v2 (14 Aralık, Enes: 'lime' liğme okunuyordu): r28c.json (laym, mohito); 499 karakter = 200 kredi, atempo 1.08 (ara deneme r28b 200 kredi) | v3: r28d.json (kitap adı akışta); 514 karakter = 206 kredi, atempo 1.06",
    "caption": "Mojitoda naneyi ezme, acılaşır!\n\nNane yapraklarını, şekeri ve taze lime'ı bardağa koy. Barmen notu: naneyi ezme, sadece hafifçe bastır ve çevir. Sonra romu dök, bardağı kırık buzla doldur, üstüne soda ekle ve alttan yukarı bir kez karıştır. Neden? Yaprak parçalanınca klorofil çıkar; acı, ot gibi bir tat verir. Hafifçe bastırınca sadece mis gibi nane yağı çıkar.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\nKaydet, bir dahaki mojitonda dene. Sen naneyi eziyor muydun? Mojito seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #mojito #barmennotu",
-   "buffer_id": null
+   "buffer_id": "6b1ff3efd24952a6e629a70c"
   },
   {
    "n": 29,
