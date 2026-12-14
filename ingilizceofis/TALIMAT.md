@@ -105,6 +105,16 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - İLK KARE DOLU başlar: konuşma 0. saniyede başlar, önde sessizlik/efekt yok (ses.py LEAD=0); kapı açık, balon ve kanca hazır.
 - Müzik: her Reels'te alttan, konuşurken kısılır (ses.py mix 4. argüman = müzik dosyası). Seçilen parça durum.json `muzik`.
 
+## YENİ KURALLAR (Enes, 14 Aralık)
+- UZUN CÜMLELİ TAHTA (phrasal verbs, örnek cümleli seriler): tablo DEĞİL, `pipeline/tahta_kart.py` (format "tahta_kart"): tahtada tek büyük kart,
+  üstte ifade, altına örnek cümle (en fazla 2 satır) + Türkçesi, altta küçük liste. icerik.json/ses akışı tahta ile aynı. Örnek: reels/020b.mp4 (020'nin yeni düzeni).
+  Kısa ifadeli tablolar (I play → I'll play, make/do) tahta.py tablosuyla devam.
+- PASAPAROLA formatı: `pipeline/pasaparola.py`, örnek reels/023-pasaparola-a2 (23.mp4, ~62 sn). A-Z her harfe bir kelime, Türkçe ipucu + harf kutuları
+  (eş anlamlı karışmasın diye harf sayısı görünür), geri sayım, hoca sadece İngilizce kelimeyi söyler. X/Z gibi harflerde "İÇİNDE X VAR" (icinde: true).
+  Kanca: "Bunları her gün söylüyorsun. Peki İngilizcesini biliyor musun?" Ses: ses.py uret (giriş + 26 kelime + kapanış, tek istek). Enes onaylamadan planlama.
+- SEVİYE: videolar seviyeye göre çeşitlenir (A1, A2, B1, B2); ekranda "SEVİYE A2" rozeti. Yoğunluk A2-B1 (kabaca 10 videonun 4'ü A2, 4'ü B1, 1'i A1, 1'i B2).
+  Kelimenin seviyesi Oxford 3000/5000 CEFR etiketiyle kontrol edilir (kaynak alanına yaz). durum.json yapildi kaydına "seviye" eklenir.
+
 ## ÜÇ TUR KONTROL (atlanamaz; Enes: "bilgileri 3er kez hem bilgi hem cümle doğruluğu olarak test et")
 1. BİLGİ: her anlam/kural en az iki sözlük kaynağıyla (Oxford Learner's, Cambridge, Merriam-Webster, Collins) doğrulanır; argo/deyimde
    kullanımın güncel ve yaygın olduğu da. Kaynaklar icerik.json `kaynak` alanına. Nüans varsa (ör. "sympathetic character") hoca_not ile söyle.

@@ -1,0 +1,310 @@
+{
+ "format": "pasaparola",
+ "dosya_no": 23,
+ "konu": "PASAPAROLA A2 (A'dan Z'ye 26 kelime)",
+ "tur": "kelime",
+ "seviye": "A2",
+ "kanca_ekran": "İNGİLİZCESİNİ BİLİYOR MUSUN?",
+ "seri": "PASAPAROLA",
+ "harfler": [
+  {
+   "harf": "A",
+   "kelime": "accident",
+   "tr": "kaza",
+   "icinde": false
+  },
+  {
+   "harf": "B",
+   "kelime": "borrow",
+   "tr": "ödünç almak",
+   "icinde": false
+  },
+  {
+   "harf": "C",
+   "kelime": "careful",
+   "tr": "dikkatli",
+   "icinde": false
+  },
+  {
+   "harf": "D",
+   "kelime": "dangerous",
+   "tr": "tehlikeli",
+   "icinde": false
+  },
+  {
+   "harf": "E",
+   "kelime": "empty",
+   "tr": "boş",
+   "icinde": false
+  },
+  {
+   "harf": "F",
+   "kelime": "furniture",
+   "tr": "mobilya",
+   "icinde": false
+  },
+  {
+   "harf": "G",
+   "kelime": "guess",
+   "tr": "tahmin etmek",
+   "icinde": false
+  },
+  {
+   "harf": "H",
+   "kelime": "headache",
+   "tr": "baş ağrısı",
+   "icinde": false
+  },
+  {
+   "harf": "I",
+   "kelime": "invite",
+   "tr": "davet etmek",
+   "icinde": false
+  },
+  {
+   "harf": "J",
+   "kelime": "journey",
+   "tr": "yolculuk",
+   "icinde": false
+  },
+  {
+   "harf": "K",
+   "kelime": "knife",
+   "tr": "bıçak",
+   "icinde": false
+  },
+  {
+   "harf": "L",
+   "kelime": "lose",
+   "tr": "kaybetmek",
+   "icinde": false
+  },
+  {
+   "harf": "M",
+   "kelime": "medicine",
+   "tr": "ilaç",
+   "icinde": false
+  },
+  {
+   "harf": "N",
+   "kelime": "noisy",
+   "tr": "gürültülü",
+   "icinde": false
+  },
+  {
+   "harf": "O",
+   "kelime": "opinion",
+   "tr": "fikir, görüş",
+   "icinde": false
+  },
+  {
+   "harf": "P",
+   "kelime": "passenger",
+   "tr": "yolcu",
+   "icinde": false
+  },
+  {
+   "harf": "Q",
+   "kelime": "quiet",
+   "tr": "sessiz",
+   "icinde": false
+  },
+  {
+   "harf": "R",
+   "kelime": "rent",
+   "tr": "kira",
+   "icinde": false
+  },
+  {
+   "harf": "S",
+   "kelime": "safe",
+   "tr": "güvenli",
+   "icinde": false
+  },
+  {
+   "harf": "T",
+   "kelime": "towel",
+   "tr": "havlu",
+   "icinde": false
+  },
+  {
+   "harf": "U",
+   "kelime": "umbrella",
+   "tr": "şemsiye",
+   "icinde": false
+  },
+  {
+   "harf": "V",
+   "kelime": "village",
+   "tr": "köy",
+   "icinde": false
+  },
+  {
+   "harf": "W",
+   "kelime": "wallet",
+   "tr": "cüzdan",
+   "icinde": false
+  },
+  {
+   "harf": "X",
+   "kelime": "exciting",
+   "tr": "heyecan verici",
+   "icinde": true
+  },
+  {
+   "harf": "Y",
+   "kelime": "yet",
+   "tr": "henüz",
+   "icinde": false
+  },
+  {
+   "harf": "Z",
+   "kelime": "lazy",
+   "tr": "tembel",
+   "icinde": true
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunları her gün söylüyorsun. Peki İngilizcesini biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Accident."
+  ],
+  [
+   "hoca",
+   "",
+   "Borrow."
+  ],
+  [
+   "hoca",
+   "",
+   "Careful."
+  ],
+  [
+   "hoca",
+   "",
+   "Dangerous."
+  ],
+  [
+   "hoca",
+   "",
+   "Empty."
+  ],
+  [
+   "hoca",
+   "",
+   "Furniture."
+  ],
+  [
+   "hoca",
+   "",
+   "Guess."
+  ],
+  [
+   "hoca",
+   "",
+   "Headache."
+  ],
+  [
+   "hoca",
+   "",
+   "Invite."
+  ],
+  [
+   "hoca",
+   "",
+   "Journey."
+  ],
+  [
+   "hoca",
+   "",
+   "Knife."
+  ],
+  [
+   "hoca",
+   "",
+   "Lose."
+  ],
+  [
+   "hoca",
+   "",
+   "Medicine."
+  ],
+  [
+   "hoca",
+   "",
+   "Noisy."
+  ],
+  [
+   "hoca",
+   "",
+   "Opinion."
+  ],
+  [
+   "hoca",
+   "",
+   "Passenger."
+  ],
+  [
+   "hoca",
+   "",
+   "Quiet."
+  ],
+  [
+   "hoca",
+   "",
+   "Rent."
+  ],
+  [
+   "hoca",
+   "",
+   "Safe."
+  ],
+  [
+   "hoca",
+   "",
+   "Towel."
+  ],
+  [
+   "hoca",
+   "",
+   "Umbrella."
+  ],
+  [
+   "hoca",
+   "",
+   "Village."
+  ],
+  [
+   "hoca",
+   "",
+   "Wallet."
+  ],
+  [
+   "hoca",
+   "",
+   "Exciting."
+  ],
+  [
+   "hoca",
+   "",
+   "Yet."
+  ],
+  [
+   "hoca",
+   "",
+   "Lazy."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "Oxford Learner's Dictionaries entry sayfaları (26 kelime; CEFR A1-A2, rent isim B1); Türkçe anlamlar kontrol edildi; eş anlamlı karışıklığı (safe/secure, medicine/medication, rent/rental) harf kutularıyla giderildi"
+}

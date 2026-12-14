@@ -1,5 +1,5 @@
 {
- "dosya_no": 23,
+ "dosya_no": 24,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "karusel_1": "12:15",
@@ -202,7 +202,7 @@
    "konu": "phrasal verbs #1 look (at, for, after, up, out, into, forward to, around)",
    "klasor": "reels/020-phrasal-look",
    "tarih": "2026-12-14 16:00",
-   "durum": "planlandı",
+   "durum": "paylaşıldı 16:03; Enes: uzun cümleli format değişsin → yeni düzen örneği reels/020b.mp4 (tahta_kart.py)",
    "buffer": "6b1f91094e5641fbcc0bd8c6"
   },
   {
@@ -225,6 +225,16 @@
    "tarih": "2026-12-14 21:30",
    "durum": "planlandı",
    "buffer": "6b1f910a5764005428c45494"
+  },
+  {
+   "no": "023",
+   "tur": "kelime",
+   "format": "pasaparola",
+   "seviye": "A2",
+   "konu": "pasaparola A2: accident…lazy (26 kelime)",
+   "klasor": "reels/023-pasaparola-a2",
+   "tarih": "2026-12-14",
+   "durum": "örnek – Enes'in onayı bekleniyor, planlanmadı"
   }
  ],
  "kuyruk": {
@@ -299,5 +309,12 @@
   "2026-12-14 16:00": "020 (phrasal look) planlı",
   "2026-12-14 19:00": "021 (zamanlar #2) planlı",
   "2026-12-14 21:30": "022 (magazine) planlı"
+ },
+ "seviye_dagilimi": {
+  "A1": 1,
+  "A2": 4,
+  "B1": 4,
+  "B2": 1,
+  "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1"
  }
 }
