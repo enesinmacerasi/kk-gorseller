@@ -111,7 +111,9 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   Kısa ifadeli tablolar (I play → I'll play, make/do) tahta.py tablosuyla devam.
 - PASAPAROLA formatı: `pipeline/pasaparola.py`, örnek reels/023-pasaparola-a2 (23.mp4, ~62 sn). A-Z her harfe bir kelime, Türkçe ipucu + harf kutuları
   (eş anlamlı karışmasın diye harf sayısı görünür), geri sayım, hoca sadece İngilizce kelimeyi söyler. X/Z gibi harflerde "İÇİNDE X VAR" (icinde: true).
-  Kanca: "Bunları her gün söylüyorsun. Peki İngilizcesini biliyor musun?" Ses: ses.py uret (giriş + 26 kelime + kapanış, tek istek). Enes onaylamadan planlama.
+  KANCA İSTİSNASI (Enes, 14 Ara): pasaparolada "Bunları her gün…" kalıbı KULLANILMAZ; giriş sesi sadece "İngilizce pasaparola!" (ses_giris.mp3),
+  ekran kancası "İNGİLİZCE PASAPAROLA". Her harfe 3 sn düşünme süresi (THINK=3, sadece pasaparola; saniyede bir tik). 26 harfte video ~106 sn.
+  Ses: ses.py uret (26 kelime + kapanış; giriş satırı varsa ses_giris.mp3 onun yerine geçer). Enes onaylamadan planlama.
 - SEVİYE: videolar seviyeye göre çeşitlenir (A1, A2, B1, B2); ekranda "SEVİYE A2" rozeti. Yoğunluk A2-B1 (kabaca 10 videonun 4'ü A2, 4'ü B1, 1'i A1, 1'i B2).
   Kelimenin seviyesi Oxford 3000/5000 CEFR etiketiyle kontrol edilir (kaynak alanına yaz). durum.json yapildi kaydına "seviye" eklenir.
 

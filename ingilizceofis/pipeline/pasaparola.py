@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter
 import tahta as T
 from tahta import KX, W, H, FPS, F, ease
 
-THINK = float(os.environ.get("THINK", 1.2))   # ipucu ile cevap arası (izleyici tahmini)
+THINK = float(os.environ.get("THINK", 3.0))   # ipucu ile cevap arası (izleyici tahmini)
 HOLD = 0.25                                    # cevaptan sonra bir sonraki harfe geçiş
 CX, CY, RING, RC = 540, 900, 405, 44
 BLUE, YEL, GRNC, NAVY = (37, 99, 235), (250, 204, 21), (34, 197, 94), (14, 22, 52)
@@ -33,33 +33,42 @@ def timeline(folder, n):
     ch = chunks(os.path.join(folder, "ses.mp3"))
     n_intro = len(ch) - n - 2
     assert n_intro >= 1, (len(ch), n)
-    place = []  # (kaynak_a, kaynak_b, hedef_t)
+    place = []  # (kaynak, kaynak_a, kaynak_b, hedef_t); kaynak 0 = ses.mp3, 1 = ses_giris.mp3
     t = 0.0
-    for a, b in ch[:n_intro]:
-        if place: t += min(0.25, a - prev_b)
-        place.append((a, b, t)); t += b - a; prev_b = b
+    gp = os.path.join(folder, "ses_giris.mp3")
+    if os.path.exists(gp):  # Enes 14 Ara: giriş sadece "İngilizce pasaparola" (ayrı kısa kayıt)
+        gch = chunks(gp); a, b = gch[0][0], gch[-1][1]
+        place.append((1, a, b, 0.0)); t = b - a
+    else:
+        for a, b in ch[:n_intro]:
+            if place: t += min(0.25, a - prev_b)
+            place.append((0, a, b, t)); t += b - a; prev_b = b
     letters = []
     t += 0.35
     for i in range(n):
         a, b = ch[n_intro + i]; T0 = t; TA = T0 + THINK
-        place.append((a, b, TA)); letters.append((T0, TA, TA + (b - a)))
+        place.append((0, a, b, TA)); letters.append((T0, TA, TA + (b - a)))
         t = TA + (b - a) + HOLD
     outro_t = t + 0.1; t = outro_t
     for a, b in ch[n_intro + n:]:
-        place.append((a, b, t)); t += (b - a) + 0.15
+        place.append((0, a, b, t)); t += (b - a) + 0.15
     return place, letters, outro_t, t + 0.9
 
 
 def build_audio(folder, place, total):
     src = os.path.join(folder, "ses.mp3"); out = os.path.join(folder, "ses_pasaparola.wav")
-    flt = [f"[0:a]asplit={len(place)}" + "".join(f"[s{k}]" for k in range(len(place)))]
-    lab = []
-    for k, (a, b, tt) in enumerate(place):
-        d = int(tt * 1000)
-        flt.append(f"[s{k}]atrim={a:.3f}:{b:.3f},asetpts=N/SR/TB,afade=t=in:d=0.02,afade=t=out:st={max(0, b - a - 0.04):.3f}:d=0.04,adelay={d}|{d}[p{k}]")
+    gp = os.path.join(folder, "ses_giris.mp3"); srcs = [src] + ([gp] if os.path.exists(gp) else [])
+    cnt = [sum(1 for p in place if p[0] == j) for j in range(len(srcs))]
+    flt, lab, it = [], [], [iter(range(10 ** 6)) for _ in srcs]
+    for j in range(len(srcs)):
+        flt.append(f"[{j}:a]asplit={cnt[j]}" + "".join(f"[x{j}_{q}]" for q in range(cnt[j])))
+    for k, (j, a, b, tt) in enumerate(place):
+        d = int(tt * 1000); q = next(it[j])
+        flt.append(f"[x{j}_{q}]atrim={a:.3f}:{b:.3f},asetpts=N/SR/TB,afade=t=in:d=0.02,afade=t=out:st={max(0, b - a - 0.04):.3f}:d=0.04,adelay={d}|{d}[p{k}]")
         lab.append(f"[p{k}]")
     flt.append("".join(lab) + f"amix=inputs={len(lab)}:normalize=0,apad,atrim=0:{total:.3f}[a]")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-filter_complex", ";".join(flt), "-map", "[a]", "-ac", "1", "-ar", "44100", out], check=True)
+    ins = sum([["-i", x] for x in srcs], [])
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(flt), "-map", "[a]", "-ac", "1", "-ar", "44100", out], check=True)
     return out
 
 
@@ -158,7 +167,7 @@ def render(folder, out, muzik=None):
             g = "A'DAN Z'YE" if cur < 0 else f"{n} KELİME"; f = KX.B(110); d.text((CX - d.textlength(g, font=f) / 2, CY - 70), g, font=f, fill=CREAM)
         # başlık + seviye
         if t < 3.0:
-            KX.slide(img, 40, c["seri"], KX.B(118), KX.CREAM, t, 0, 1)
+            KX.slide(img, 40, f"SEVİYE {c['seviye']}", KX.B(118), KX.CREAM, t, 0, 1)
             KX.hook_box(img, 175, c["kanca_ekran"], t, size=104, shake=(0.5, 0.8))
         else:
             KX.slide(img, 60, c["seri"], KX.B(110), KX.CREAM, t - 3.0, 0, -1)
@@ -175,7 +184,7 @@ def render(folder, out, muzik=None):
                     "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", vid], check=True)
     sfx = []
     for (t0, ta, tb) in LET:
-        sfx += [(t0, "tick.mp3", .30), (t0 + THINK / 2, "tick.mp3", .22), (ta - 0.05, "marker.mp3", .30)]
+        sfx += [(t0 + s_, "tick.mp3", .26) for s_ in range(int(THINK))] + [(ta - 0.05, "marker.mp3", .30)]
     ins = ["-i", vid, "-i", audio_p]; flt = ["[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,asplit=2[v][vsc]"]
     lab = ["[v]"]; k = 2
     for (tt, f, vol) in sfx:

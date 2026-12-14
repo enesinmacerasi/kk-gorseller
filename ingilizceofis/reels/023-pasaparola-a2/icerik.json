@@ -4,7 +4,7 @@
  "konu": "PASAPAROLA A2 (A'dan Z'ye 26 kelime)",
  "tur": "kelime",
  "seviye": "A2",
- "kanca_ekran": "İNGİLİZCESİNİ BİLİYOR MUSUN?",
+ "kanca_ekran": "İNGİLİZCE PASAPAROLA",
  "seri": "PASAPAROLA",
  "harfler": [
   {
@@ -306,5 +306,7 @@
    "Kaçını bildin? Kaydet."
   ]
  ],
- "kaynak": "Oxford Learner's Dictionaries entry sayfaları (26 kelime; CEFR A1-A2, rent isim B1); Türkçe anlamlar kontrol edildi; eş anlamlı karışıklığı (safe/secure, medicine/medication, rent/rental) harf kutularıyla giderildi"
+ "kaynak": "Oxford Learner's Dictionaries entry sayfaları (26 kelime; CEFR A1-A2, rent isim B1); Türkçe anlamlar kontrol edildi; eş anlamlı karışıklığı (safe/secure, medicine/medication, rent/rental) harf kutularıyla giderildi",
+ "giris_ses": "İngilizce pasaparola. (ses_giris.mp3, Enes 14 Ara)",
+ "bekleme_sn": 3
 }
