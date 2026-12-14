@@ -113,7 +113,7 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   (eş anlamlı karışmasın diye harf sayısı görünür), geri sayım, hoca sadece İngilizce kelimeyi söyler. X/Z gibi harflerde "İÇİNDE X VAR" (icinde: true).
   KANCA İSTİSNASI (Enes, 14 Ara): pasaparolada "Bunları her gün…" kalıbı KULLANILMAZ; giriş sesi sadece "İngilizce pasaparola!" (ses_giris.mp3),
   ekran kancası "İNGİLİZCE PASAPAROLA". Her harfe 3 sn düşünme süresi (THINK=3, sadece pasaparola; saniyede bir tik). 26 harfte video ~106 sn.
-  Ses: ses.py uret (26 kelime + kapanış; giriş satırı varsa ses_giris.mp3 onun yerine geçer). Enes onaylamadan planlama.
+  Ses: ses.py uret (26 kelime + kapanış; giriş satırı varsa ses_giris.mp3 onun yerine geçer). Enes 14 Ara onayladı: İKİ GÜNDE BİR pasaparola Reels'i (bir Reels slotunda, tam A-Z, seviye sırayla A2/B1 ağırlıklı; durum.json pasaparola_son).
 - SEVİYE: videolar seviyeye göre çeşitlenir (A1, A2, B1, B2); ekranda "SEVİYE A2" rozeti. Yoğunluk A2-B1 (kabaca 10 videonun 4'ü A2, 4'ü B1, 1'i A1, 1'i B2).
   Kelimenin seviyesi Oxford 3000/5000 CEFR etiketiyle kontrol edilir (kaynak alanına yaz). durum.json yapildi kaydına "seviye" eklenir.
 

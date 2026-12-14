@@ -234,7 +234,7 @@
    "konu": "pasaparola A2: accident…lazy (26 kelime)",
    "klasor": "reels/023-pasaparola-a2",
    "tarih": "2026-12-14",
-   "durum": "örnek – Enes'in onayı bekleniyor, planlanmadı"
+   "durum": "Enes onayladı (14 Ara): v2 hazır, planlanmadı – ilk boş Reels slotuna planlanabilir"
   }
  ],
  "kuyruk": {
@@ -316,5 +316,6 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1"
- }
+ },
+ "pasaparola_son": "2026-12-14 (023 A2 örnek, henüz planlanmadı)"
 }
