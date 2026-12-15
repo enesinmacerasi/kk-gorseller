@@ -146,3 +146,51 @@ def cta_kitaplar(img, lt, ai=False):
         y = 1540 + (1 - kk_) * 80
         d.rounded_rectangle((540 - w2 / 2 - 34, y, 540 + w2 / 2 + 34, y + 96), 36, fill=CREAM)
         d.text((540 - w2 / 2, y + 14), t2, font=f2, fill=INK)
+
+
+# ---- ERKEN KİTAP ROZETİ (Enes, 16 Aralık: "Kitap sat." Ortalama izlenme ~10 sn, kapanış afişini çoğu kişi görmüyor) ----
+# Her KİTAP Reels'inde kitap ilk saniyelerde ve bilgi/neden sahnesinde de görünür: sol altta kapak + fiyat/indirim hapı.
+# Kullanım: from reel_cta import book_badges;  frame() içinde punch'tan hemen önce (kanca sahnesinde de) book_badges(img, t, SC, "yilbasi"|"kitaplar")
+_BADGE = {}
+
+
+def _badge(kind):
+    if kind in _BADGE: return _BADGE[kind]
+    A = "/home/claude/book/assets/"
+    if kind == "yilbasi":
+        covs = [Image.open(A + "cover_kalabalik.jpg").convert("RGBA")]
+        l1, l2, col = "KALABALIĞA KOKTEYL", "50 PARTİ TARİFİ · 49,90 TL", GOLD
+    else:
+        covs = [Image.open(A + "cover_klasik.png").convert("RGBA"), Image.open(A + "cover_evde.png").convert("RGBA")]
+        l1, l2, col = "E-KİTAPLAR", "LANSMANA ÖZEL %20 İNDİRİM", GREEN
+    H = 190
+    cs = [c.resize((int(c.width * H / c.height), H), Image.LANCZOS) for c in covs]
+    cw = cs[0].width + (len(cs) - 1) * 46
+    f1, f2 = B(58), B(50)
+    tw = int(max(_D_.textlength(l1, font=f1), _D_.textlength(l2, font=f2)))
+    W = cw + tw + 90; L = Image.new("RGBA", (W, H + 70), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((cw // 2, 40, W - 1, H + 66), 30, fill=(20, 16, 14, 235), outline=col, width=5)
+    for i, c in enumerate(reversed(cs)):
+        L.alpha_composite(c.rotate(-6 + 6 * i, expand=True, resample=Image.BICUBIC), ((len(cs) - 1 - i) * 46, 0))
+    d.text((cw + 50, 62), l1, font=f1, fill=CREAM); d.text((cw + 50, 62 + 70), l2, font=f2, fill=col)
+    d.text((cw + 50, 62 + 128), "LİNK PROFİLDE", font=B(38), fill=(200, 190, 170))
+    _BADGE[kind] = L
+    return L
+
+
+_D_ = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+
+
+def book_badge(img, lt, kind, dur=3.2, y=1395):
+    """lt: rozet penceresinin başından beri sn; soldan kayarak gelir, hafif sallanır, dur sonunda kayıp çıkar"""
+    if lt < 0 or lt > dur: return
+    L = _badge(kind)
+    k = _ease(lt / .35) * (1 - _ease((lt - dur + .35) / .35))
+    x = int(24 - (1 - k) * (L.width + 40)); yy = int(y + 6 * math.sin(lt * 5))
+    img.alpha_composite(L.rotate(1.5 * math.sin(lt * 3), expand=True, resample=Image.BICUBIC), (x, yy))
+
+
+def book_badges(img, t, SC, kind, mid_scene=2):
+    """kanca sahnesinde 0,6-3,8 sn ve videonun ortasındaki adım sahnesinin (varsayılan SC[2]) başında 3,2 sn rozet; kapanışta yok"""
+    book_badge(img, t - .6, kind)
+    book_badge(img, t - (SC[mid_scene][0] + .3), kind)
