@@ -1,5 +1,5 @@
 {
- "dosya_no": 25,
+ "dosya_no": 28,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -13,7 +13,7 @@
   "kelime_farki",
   "argo_deyim"
  ],
- "tur_sonraki": "argo_deyim",
+ "tur_sonraki": "yaygin_hata",
  "yapildi": [
   {
    "no": 1,
@@ -227,16 +227,6 @@
    "buffer": "6b1f910a5764005428c45494"
   },
   {
-   "no": "023",
-   "tur": "kelime",
-   "format": "pasaparola",
-   "seviye": "A2",
-   "konu": "pasaparola A2: accident…lazy (26 kelime)",
-   "klasor": "reels/023-pasaparola-a2",
-   "tarih": "2026-12-14",
-   "durum": "Enes onayladı (14 Ara): v2 hazır, planlanmadı – ilk boş Reels slotuna planlanabilir"
-  },
-  {
    "no": "024",
    "tur": "gunluk_kalip",
    "format": "defter",
@@ -245,6 +235,51 @@
    "klasor": "reels/024-ceviri-mantigi",
    "tarih": "2026-12-14",
    "durum": "örnek – Enes'in onayı bekleniyor, planlanmadı"
+  },
+  {
+   "no": "023",
+   "tur": "kelime",
+   "format": "pasaparola",
+   "seviye": "A2",
+   "konu": "pasaparola A2: accident…lazy (26 kelime)",
+   "klasor": "reels/023-pasaparola-a2",
+   "tarih": "2026-12-15 12:15",
+   "durum": "planlandı (rozet '26 HARF · 3 SANİYE' eklendi, ses yeniden üretilmedi)",
+   "buffer": "6b20e3b1a5cb3e7f610bd2f1"
+  },
+  {
+   "no": "025",
+   "tur": "gunluk_kalip",
+   "format": "tahta",
+   "seri": "günlük kalıplar",
+   "seviye": "A2",
+   "konu": "günlük kalıplar #1 TEXTBOOK→NATIVE (How's it going, See you, Sure, Thanks so much, My bad, I'm beat, No big deal)",
+   "klasor": "reels/025-gunluk-hal",
+   "tarih": "2026-12-15 16:00",
+   "durum": "planlandı",
+   "buffer": "6b20e3b2a5cb3e7f610bd324"
+  },
+  {
+   "no": "026",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "her gün duyduğun 20 kelime #4 (lend…ignore, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/026-20kelime4",
+   "tarih": "2026-12-15 21:30",
+   "durum": "planlandı",
+   "buffer": "6b20e3b280293ebbbd3e52c4"
+  },
+  {
+   "no": "027",
+   "tur": "argo_deyim",
+   "format": "karusel",
+   "seviye": "B1",
+   "konu": "a piece of cake (it was a breeze, easier said than done)",
+   "klasor": "karusel/027-piece-of-cake",
+   "tarih": "2026-12-15 19:00",
+   "durum": "planlandı",
+   "buffer": "6b20e3b8b81aed2a346351c0"
   }
  ],
  "kuyruk": {
@@ -274,7 +309,6 @@
    "control vs check"
   ],
   "argo_deyim": [
-   "piece of cake",
    "break a leg",
    "I'm down",
    "no cap",
@@ -302,6 +336,11 @@
    "tarih": "2026-12-14",
    "soru": "024 (defter/çeviri mantığı) haftada 3 Reels olarak girsin mi?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-15",
+   "soru": "Kelime testlerinin ortalama izleme süresi tahtanın 2-4 katı. Kelime testini günde 2'ye çıkarıp tahtayı haftada 1-2'ye indirelim mi?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -318,12 +357,12 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "günlük kalıplar",
+ "siradaki_reels_seri": "düzensiz fiiller",
  "dolu_slotlar": {
-  "2026-12-14 12:15": "019 (afiyet olsun) planlı",
-  "2026-12-14 16:00": "020 (phrasal look) planlı",
-  "2026-12-14 19:00": "021 (zamanlar #2) planlı",
-  "2026-12-14 21:30": "022 (magazine) planlı"
+  "2026-12-15 12:15": "023 pasaparola",
+  "2026-12-15 16:00": "025 günlük kalıplar",
+  "2026-12-15 19:00": "027 piece of cake karusel",
+  "2026-12-15 21:30": "026 20 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -332,7 +371,7 @@
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1"
  },
- "pasaparola_son": "2026-12-14 (023 A2 örnek, henüz planlanmadı)",
+ "pasaparola_son": "2026-12-15 (023 A2 yayında 12:15); sonraki 2026-12-17",
  "kanca_testi": {
   "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım.",
   "referans": [
@@ -391,6 +430,91 @@
     "erisim": "26-52"
    }
   ],
-  "kayitlar": []
+  "kayitlar": [
+   {
+    "no": "023",
+    "tarih": "2026-12-15 12:15",
+    "varyant": "A (rozet 26 HARF · 3 SANİYE + 'İngilizce pasaparola' giriş)",
+    "buffer": "6b20e3b1a5cb3e7f610bd2f1",
+    "olcum": null
+   },
+   {
+    "no": "025",
+    "tarih": "2026-12-15 16:00",
+    "varyant": "A (kalıp ses + rozet 7 KALIP · 21 SANİYE)",
+    "buffer": "6b20e3b2a5cb3e7f610bd324",
+    "olcum": null
+   },
+   {
+    "no": "026",
+    "tarih": "2026-12-15 21:30",
+    "varyant": "A (kalıp ses + rozet 20 KELİME · 2 SANİYE)",
+    "buffer": "6b20e3b280293ebbbd3e52c4",
+    "olcum": null
+   }
+  ],
+  "olcum_15_ara": {
+   "not": "list_posts includeMetrics; Buffer metrikleri 2026-12-14 10:29Z'den beri güncellenmemiş (değerler o anki)",
+   "48sa_ustu": [
+    {
+     "no": "015",
+     "izlenme": 1494,
+     "kayit": 18,
+     "paylasim": 5,
+     "ort_izleme_sn": 15.9
+    },
+    {
+     "no": "011",
+     "izlenme": 1401,
+     "kayit": 13,
+     "paylasim": 4,
+     "ort_izleme_sn": 7.88
+    },
+    {
+     "no": "007",
+     "izlenme": 5639,
+     "kayit": 136,
+     "paylasim": 39,
+     "ort_izleme_sn": 34.57
+    },
+    {
+     "no": "014",
+     "izlenme": 2011,
+     "kayit": 38,
+     "paylasim": 18,
+     "ort_izleme_sn": 26.85
+    },
+    {
+     "no": "006",
+     "izlenme": 26170,
+     "kayit": 530,
+     "paylasim": 155,
+     "ort_izleme_sn": 23.16
+    },
+    {
+     "no": "005",
+     "izlenme": 3169,
+     "kayit": 66,
+     "paylasim": 22,
+     "ort_izleme_sn": 10.05
+    },
+    {
+     "no": "004",
+     "izlenme": 2255,
+     "kayit": 42,
+     "paylasim": 10,
+     "ort_izleme_sn": 9.49
+    }
+   ],
+   "bulgu": "Kelime testlerinde ortalama izlenme süresi 23-35 sn, tahta tablolarında 6-16 sn: süre rozeti olan uzun testler izleyiciyi tutuyor."
+  }
+ },
+ "haftalik_format_sayaci": {
+  "hafta": "2026-12-14/20",
+  "tahta": 3,
+  "defter": 0,
+  "kelime": 1,
+  "pasaparola": 1,
+  "not": "tahta haftalık sınır (3) doldu: 020, 021, 025"
  }
 }
