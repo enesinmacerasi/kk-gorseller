@@ -1,0 +1,102 @@
+{
+ "format": "tahta",
+ "dosya_no": 25,
+ "seviye": "A2",
+ "konu": "GÜNLÜK KALIPLAR: TEXTBOOK → NATIVE",
+ "tur": "gunluk_kalip",
+ "kanca_ekran": "GÜNLÜK HÂLİNİ BİLİYOR MUSUN?",
+ "seri": "GÜNLÜK KALIPLAR",
+ "rozet": "7 KALIP · 21 SANİYE",
+ "basliklar": [
+  "TEXTBOOK",
+  "NATIVE"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunları her gün kullanıyorsun. Peki günlük hâlini biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "How are you? How's it going?",
+   [
+    "How are you?",
+    "How's it going?",
+    "nasıl gidiyor?"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Goodbye. See you.",
+   [
+    "Goodbye.",
+    "See you.",
+    "görüşürüz"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Yes. Sure.",
+   [
+    "Yes.",
+    "Sure.",
+    "tabii"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Thank you very much. Thanks so much.",
+   [
+    "Thank you very much.",
+    "Thanks so much.",
+    "çok sağ ol"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I'm sorry. My bad.",
+   [
+    "I'm sorry.",
+    "My bad.",
+    "benim hatam"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I'm very tired. I'm beat.",
+   [
+    "I'm very tired.",
+    "I'm beat.",
+    "çok yorgunum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "It's not important. No big deal.",
+   [
+    "It's not important.",
+    "No big deal.",
+    "önemli değil"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "MW 'see you' (informal, goodbye), 'thanks a lot' (often ironic → Thanks so much seçildi), 'a big deal'; OALD 'sure' (informal, esp. NAmE), 'my bad' (esp. NAmE, informal), 'beat' adj (informal, very tired; NAmE ağırlıklı, UK: knackered); Dictionary.com 'my bad', 'no big deal'; Wiktionary/YourDictionary 'how's it going'. Cambridge erişilemedi (15 Ara).",
+ "hoca_not": "My bad ve I'm beat daha çok Amerikan; my bad sadece küçük hatalar için.",
+ "xq": 375,
+ "sol_genislik": 250,
+ "sag_genislik": 310,
+ "min_sz": 26
+}

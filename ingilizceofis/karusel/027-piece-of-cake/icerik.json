@@ -1,0 +1,103 @@
+{
+ "dosya_no": 27,
+ "konu": "A PIECE OF CAKE",
+ "tur": "argo_deyim",
+ "seviye": "B1",
+ "kanca": "“A piece of cake” pastayla ilgili değil.",
+ "sayfalar": [
+  {
+   "kart": [
+    "A PIECE OF CAKE",
+    "“bir dilim pasta” DEĞİL",
+    false,
+    "SANDIĞIN ANLAM:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Sınav nasıldı dedim, “A piece of cake” dedi. Ben de “Afiyet olsun” dedim."
+    ],
+    [
+     "hoca",
+     "Pastayla ilgisi yok. “Çok kolay, çocuk oyuncağı” demek."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "A PIECE OF CAKE",
+    "çok kolay, çocuk oyuncağı",
+    null,
+    "ASIL ANLAMI:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Cümlede nasıl kullanıyorum?"
+    ],
+    [
+     "hoca",
+     "“The exam was a piece of cake.” Sınav çocuk oyuncağıydı. Tek başına da olur: “Piece of cake!”"
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "IT WAS A BREEZE",
+    "çok kolaydı",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Başka nasıl denir?"
+    ],
+    [
+     "hoca",
+     "“It was a breeze.” da “çok kolaydı” demek. En sade hâli: “It was really easy.”"
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "EASIER SAID THAN DONE",
+    "söylemesi kolay",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Tersini söylemek istersem? “Söylemesi kolay” gibi."
+    ],
+    [
+     "hoca",
+     "“Easier said than done.” Söylemesi kolay, yapması zor. “Quitting sugar? Easier said than done.”"
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "ÇOK KOLAY",
+   "A PIECE OF CAKE"
+  ],
+  [
+   "KOLAYDI!",
+   "PIECE OF CAKE!"
+  ],
+  [
+   "ÇOK KOLAYDI",
+   "IT WAS A BREEZE"
+  ],
+  [
+   "ÇOK KOLAYDI (SADE)",
+   "IT WAS REALLY EASY"
+  ],
+  [
+   "SÖYLEMESİ KOLAY",
+   "EASIER SAID THAN DONE"
+  ]
+ ],
+ "soru": "Senin için “a piece of cake” olan ne? İngilizce yaz. Kaydet, lazım olunca bak.",
+ "kaynak": "'a piece of cake': Merriam-Webster (informal, something that is easy to do) + Dictionary.com (idiom, something easily accomplished); 'a breeze': MW (something easily done; 'the test was a breeze') + Dictionary.com (informal, an easy task); 'easier said than done': MW + Dictionary.com (15 Ara)"
+}

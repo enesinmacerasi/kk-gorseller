@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 26,
+ "seviye": "B1",
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "ANLAMINI BİLİYOR MUSUN?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunları her gün duyuyorsun. Peki anlamını biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Lend.",
+   {
+    "en": "Lend",
+    "tr": "ödünç vermek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ödünç vermek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Crowded.",
+   {
+    "en": "Crowded",
+    "tr": "kalabalık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kalabalık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hurry.",
+   {
+    "en": "Hurry",
+    "tr": "acele etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Acele etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Confident.",
+   {
+    "en": "Confident",
+    "tr": "kendinden emin",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kendinden emin.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Complain.",
+   {
+    "en": "Complain",
+    "tr": "şikâyet etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şikâyet etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Grateful.",
+   {
+    "en": "Grateful",
+    "tr": "minnettar",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Minnettar.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Delay.",
+   {
+    "en": "Delay",
+    "tr": "gecikme",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gecikme.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Obvious.",
+   {
+    "en": "Obvious",
+    "tr": "bariz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bariz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Persuade.",
+   {
+    "en": "Persuade",
+    "tr": "ikna etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ikna etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Huge.",
+   {
+    "en": "Huge",
+    "tr": "kocaman",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kocaman.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Deserve.",
+   {
+    "en": "Deserve",
+    "tr": "hak etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hak etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Guilty.",
+   {
+    "en": "Guilty",
+    "tr": "suçlu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Suçlu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Exhausted.",
+   {
+    "en": "Exhausted",
+    "tr": "bitkin",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bitkin.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Admit.",
+   {
+    "en": "Admit",
+    "tr": "itiraf etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Itiraf etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rare.",
+   {
+    "en": "Rare",
+    "tr": "nadir",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Nadir.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Struggle.",
+   {
+    "en": "Struggle",
+    "tr": "zorlanmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Zorlanmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Annoying.",
+   {
+    "en": "Annoying",
+    "tr": "sinir bozucu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sinir bozucu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Warn.",
+   {
+    "en": "Warn",
+    "tr": "uyarmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Uyarmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bargain.",
+   {
+    "en": "Bargain",
+    "tr": "kelepir",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kelepir.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ignore.",
+   {
+    "en": "Ignore",
+    "tr": "görmezden gelmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Görmezden gelmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Lend",
+   "ödünç vermek"
+  ],
+  [
+   "Crowded",
+   "kalabalık"
+  ],
+  [
+   "Hurry",
+   "acele etmek"
+  ],
+  [
+   "Confident",
+   "kendinden emin"
+  ],
+  [
+   "Complain",
+   "şikâyet etmek"
+  ],
+  [
+   "Grateful",
+   "minnettar"
+  ],
+  [
+   "Delay",
+   "gecikme"
+  ],
+  [
+   "Obvious",
+   "bariz"
+  ],
+  [
+   "Persuade",
+   "ikna etmek"
+  ],
+  [
+   "Huge",
+   "kocaman"
+  ],
+  [
+   "Deserve",
+   "hak etmek"
+  ],
+  [
+   "Guilty",
+   "suçlu"
+  ],
+  [
+   "Exhausted",
+   "bitkin"
+  ],
+  [
+   "Admit",
+   "itiraf etmek"
+  ],
+  [
+   "Rare",
+   "nadir"
+  ],
+  [
+   "Struggle",
+   "zorlanmak"
+  ],
+  [
+   "Annoying",
+   "sinir bozucu"
+  ],
+  [
+   "Warn",
+   "uyarmak"
+  ],
+  [
+   "Bargain",
+   "kelepir"
+  ],
+  [
+   "Ignore",
+   "görmezden gelmek"
+  ]
+ ],
+ "kaynak": "Oxford 3000/5000 CEFR listeleri (lend, crowded, complain, huge A2; confident, grateful, obvious, persuade, guilty, admit, rare, annoying, warn, ignore B1; delay, deserve, struggle, bargain B2; exhausted listede yok, ~B1-B2) + Dictionary.com/Collins + Merriam-Webster anlam kontrolü (15 Ara). spicy (acı/baharatlı belirsiz) ve reluctant (C1) kontrol sonrası çıkarıldı."
+}

@@ -273,8 +273,10 @@ def render(folder, out, muzik=None):
             hs = 112
             while KX._D.textlength(c["kanca_ekran"], font=KX.B(hs)) > 900: hs -= 4
             KX.hook_box(img, 165, c["kanca_ekran"], t, size=hs, shake=(0.5, 0.8))
+            if c.get("rozet"): KX.rozet(img, 330, c["rozet"], t)
         else:
             KX.slide(img, 70, c["ust"], KX.B(96), KX.CREAM, t - 3.2, 0, -1)
+            if c.get("seviye"): KX.seviye(img, f"SEVİYE {c['seviye']}")
         if outro and t >= outro[0][0] - 0.3:
             lo = t - outro[0][0] + 0.3
             KX.hook_box(img, 1515, "KAÇINI BİLDİN?", lo + 1.0, size=120, shake=(1.1, 1.4))

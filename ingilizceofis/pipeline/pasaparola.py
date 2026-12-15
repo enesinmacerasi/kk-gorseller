@@ -169,6 +169,7 @@ def render(folder, out, muzik=None):
         if t < 3.0:
             KX.slide(img, 40, f"SEVİYE {c['seviye']}", KX.B(118), KX.CREAM, t, 0, 1)
             KX.hook_box(img, 175, c["kanca_ekran"], t, size=104, shake=(0.5, 0.8))
+            if c.get("rozet"): KX.rozet(img, 330, c["rozet"], t)
         else:
             KX.slide(img, 60, c["seri"], KX.B(110), KX.CREAM, t - 3.0, 0, -1)
             lb = f"SEVİYE {c['seviye']}"; fb = KX.B(58); w = d.textlength(lb, font=fb)

@@ -109,6 +109,21 @@ class KX:
         sh = 14 * math.sin(t * 40) if shake[0] < t < shake[1] else 0
         img.alpha_composite(box, (int(W / 2 - box.width / 2 + sh), y))
 
+    @staticmethod
+    def rozet(img, y, text, t, fill=(255, 196, 90), col=(25, 25, 25)):
+        """KANCA TESTİ (Enes 14 Ara): ilk karede SAYI · SÜRE rozeti; 0. karede görünür, hafif nabız"""
+        f = KX.B(int(76 * (1 + .03 * math.sin(t * 7)))); w = KX._D.textlength(text, font=f)
+        box = Image.new("RGBA", (int(w + 70), f.size + 30), (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
+        bd.rounded_rectangle((0, 0, box.width - 1, box.height - 1), 26, fill=fill, outline=(25, 25, 25), width=5)
+        bd.text((35, 10), text, font=f, fill=col)
+        box = box.rotate(2, expand=True, resample=Image.BICUBIC)
+        img.alpha_composite(box, (int(W / 2 - box.width / 2), int(y)))
+
+    @staticmethod
+    def seviye(img, text, y=190):
+        d = ImageDraw.Draw(img); fb = KX.B(58); w = d.textlength(text, font=fb)
+        d.rounded_rectangle((W / 2 - w / 2 - 26, y, W / 2 + w / 2 + 26, y + 78), 20, fill=(255, 214, 60)); d.text((W / 2 - w / 2, y + 8), text, font=fb, fill=(25, 25, 25))
+
 
 # ---------- sahne ----------
 BX0, BY0, BX1, BY1 = 30, 300, 740, 1480   # tahta
@@ -220,12 +235,12 @@ def render(folder, out, muzik=None):
     fP = F(HAND, 74); fH = F(HAND, 66); fT = F(FIRA, 28)
     rh = (BY1 - BY0 - 170) / len(rows)
     ROWY = [BY0 + 150 + i * rh for i in range(len(rows))]
-    XP, XQ, XS = BX0 + 45, BX0 + 345, BX0 + 50
+    XP, XQ, XS = BX0 + 45, BX0 + c.get("xq", 345), BX0 + 50
     # uzun ifadeler sütuna sığsın: önce font küçült (sol <=246 px, sağ <=335 px); satır yüksekliği yeterliyse
     # (az satırlı tablo) 58 px altına inmek yerine iki satıra böl
     def _fit(txt, mw):
         sz = 74
-        while sz > 34 and F(HAND, sz).getlength(txt) > mw: sz -= 2
+        while sz > c.get("min_sz", 34) and F(HAND, sz).getlength(txt) > mw: sz -= 2
         if sz >= 58 or rh < 200 or " " not in txt: return [txt], F(HAND, sz)
         w = txt.split(" "); best = None
         for k in range(1, len(w)):
@@ -234,7 +249,7 @@ def render(folder, out, muzik=None):
         lines = best[1]; sz = 74
         while sz > 40 and max(F(HAND, sz).getlength(x) for x in lines) > mw: sz -= 2
         return lines, F(HAND, sz)
-    LL = [_fit(r[0], 246) for r in rows]; LR = [_fit(r[1], c.get("sag_genislik", 335)) for r in rows]
+    LL = [_fit(r[0], c.get("sol_genislik", 246)) for r in rows]; LR = [_fit(r[1], c.get("sag_genislik", 335)) for r in rows]
     LH = lambda f: int(f.size * 1.08)
     fr = "/tmp/tahta_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))
@@ -281,9 +296,11 @@ def render(folder, out, muzik=None):
         if t < 3.0:
             KX.slide(img, 40, c["seri"].split("#")[0].strip(), KX.B(118), KX.CREAM, t, 0, 1)
             KX.hook_box(img, 165, c["kanca_ekran"], t, size=112, shake=(0.5, 0.8))
+            if c.get("rozet"): KX.rozet(img, 330, c["rozet"], t)
         else:
             lt2 = t - 3.0
             KX.slide(img, 70, c["seri"].split("#")[0].strip(), KX.B(104), KX.CREAM, lt2, 0, -1)
+            if c.get("seviye"): KX.seviye(img, f"SEVİYE {c['seviye']}")
             # "BÖLÜM N" ekranda YOK (Enes 11 Ara: #1 1300, "ikinci bölüm" 100 izlenme)
         if outro and t >= outro[0][0]:
             lo = t - outro[0][0]
