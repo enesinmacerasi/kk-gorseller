@@ -820,14 +820,14 @@
    "hook": "DAIQUIRI ÇİLEKLİ BUZ DEĞİL! ASLI 3 MALZEME.",
    "file": "satis/reel-30-daiquiri.mp4",
    "script": "pipeline/carousel/reel30.py",
-   "slot": "2026-12-15 15:30",
+   "slot": null,
    "type": "kitap (%20)",
    "ai": false,
    "puf": "Beyaz rom, taze lime, şeker; bol buzla sert çalkala, buzsuz soğuk kadehe süz. Frozen/çilekli hâli sonradan.",
    "kaynak": "vinepair.com/articles/daiquiri-bad-rep; tastingtable.com/693551/real-daiquiris-history-cuba-rum; chowhound.com/1932115/old-school-daquiri-cocktail-history-cuba",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r30.json; 448 karakter = 179 kredi",
    "caption": "Daiquiri çilekli buz değil! Aslı 3 malzeme.\n\nGerçek Daiquiri beyaz rom, taze sıkılmış lime ve şekerle yapılır: shaker'da ya da kapaklı kavanozda bol buzla sert çalkalanır, buzsuz ve soğuk bir kadehe süzülür. Rivayete göre Küba'da, Daiquirí maden kasabasında Amerikalı bir mühendis buldu. Blenderdan çıkan buzlu ve meyveli hâlleri sonradan geldi.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nKaydet, bir dahaki Daiquiri'nde dene. Sen hangisini içmiştin, çilekli buzu mu, aslını mı? Daiquiri seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #daiquiri #romkokteyli",
-   "buffer_id": "6b20ed40a5cb3e7f610f0b92"
+   "not": "Enes, 15 Aralık: kanca saçma/yapay zeka gibi, izleyiciye uzak -> Buffer'dan silindi, yerine Reels 33"
   },
   {
    "n": 31,
@@ -835,14 +835,14 @@
    "hook": "OLD FASHIONED'DA MEYVE EZME! ASLINDA MEYVE YOK.",
    "file": "satis/reel-31-old-fashioned.mp4",
    "script": "pipeline/carousel/reel31.py",
-   "slot": "2026-12-15 18:30",
+   "slot": null,
    "type": "kitap (%20, yapay zeka/barmen notu)",
    "ai": true,
    "barmen_notu": "Meyve ezme; şekeri bitter ve biraz suyla erit, viskiyi iri buzla karıştır, portakal kabuğunu üstünde sık. Meyve Prohibition döneminde kötü içkiyi örtmek için girdi.",
    "kaynak": "punchdrink.com/recipes/old-fashioned; food52.com/blog/27174-why-are-there-so-many-variations-on-the-old-fashioned",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r31.json; 496 karakter = 198 kredi; atempo 1.05",
    "caption": "Old Fashioned'da meyve ezme! Aslında meyve yok.\n\nKısa bardağa küp şeker, birkaç damla bitter ve biraz su koy, şekeri erit. Barmen notu: meyve ezme. Viskiyi ekle, iri buzla kaşıkla karıştır, portakal kabuğunu bardağın üstünde sık. Neden? İlk tarif sadece viski, şeker, bitter ve suydu. Portakal ve kiraz, Amerika'daki içki yasağı döneminde kötü içkinin tadını örtmek için eklendi.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\nKaydet, bir dahaki Old Fashioned'ında dene. Sen meyveli mi içiyordun? Viski seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #oldfashioned #barmennotu",
-   "buffer_id": "6b20ed4080293ebbbd4167bb"
+   "not": "Enes, 15 Aralık: kanca saçma/yapay zeka gibi, izleyiciye uzak -> Buffer'dan silindi, yerine Reels 34"
   },
   {
    "n": 32,
@@ -858,6 +858,34 @@
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r32.json; 521 karakter = 208 kredi; atempo 1.05",
    "caption": "Yılbaşında şampanyayı patlatma! Köpüğü taşar.\n\nŞişeyi iyice soğut. Folyoyu aç, teli gevşet ama çıkarma. Başparmağın hep mantarın üstünde kalsın, şişeyi 45 derece eğ ve ağzını kimseye çevirme. Mantarı değil, şişeyi çevir; mantar hafif bir fısıltıyla çıksın. Patlarsa basınç bir anda boşalır, şarap köpük olup taşar. Yavaş açınca kabarcıklar kadehinde kalır. Prosecco ve diğer köpüklülerde de aynısı geçerli.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, yılbaşı gecesi lazım olacak. Sen şampanyayı nasıl açıyorsun? Yılbaşında şişeyi açacak arkadaşına gönder.\n\n#konusankokteyller #kokteyl #yilbasi #sampanya #yilbasikokteylleri",
    "buffer_id": "6b20ed40b81aed2a3466bfba"
+  },
+  {
+   "n": 33,
+   "cocktail": "Kırmızı şarap (servis sıcaklığı)",
+   "hook": "KIRMIZI ŞARABI ODA SICAKLIĞINDA İÇME! ALKOLÜ BURNUNA VURUR.",
+   "file": "satis/reel-33-kirmizi-sarap.mp4",
+   "script": "pipeline/carousel/reel33.py",
+   "slot": "2026-12-15 15:30",
+   "type": "kitap (%20)",
+   "ai": false,
+   "puf": "İçmeden önce kısa süre buzdolabı (elinde hafif serin); kadehi doldurma, sapından tut; çevir.",
+   "kaynak": "decanter.com/learn/red-wine-serving-temperature-420885; americastestkitchen.com/articles/should-you-chill-red-wine",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r33.json; 513 karakter = 205 kredi; atempo 1.06",
+   "caption": "Kırmızı şarabı oda sıcaklığında içme! Alkolü burnuna vurur.\n\nİçmeden önce şişeyi kısa bir süre buzdolabına koy; elinde hafif serin gelsin, yeter. Kadehi ağzına kadar doldurma, sapından tut ki elin şarabı ısıtmasın. Kadehte hafifçe çevir, kokusu açılsın. Neden? \"Oda sıcaklığı\" sözü kaloriferin olmadığı, serin evlerden kalma. Bugünün sıcak odasında şarap fazla ısınır; alkol öne çıkar, meyve tadı kaybolur.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nKaydet, şarabı açmadan önce hatırla. Sen kırmızı şarabı buzdolabına koyar mısın? Şarap seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #sarap #kirmizisarap #barmennotu"
+  },
+  {
+   "n": 34,
+   "cocktail": "Viski + birkaç damla su",
+   "hook": "VİSKİYE SU EKLEMEK AYIP DEĞİL! TADINI AÇAR.",
+   "file": "satis/reel-34-viski-su.mp4",
+   "script": "pipeline/carousel/reel34.py",
+   "slot": "2026-12-15 18:30",
+   "type": "kitap (%20, yapay zeka/barmen notu)",
+   "ai": true,
+   "barmen_notu": "Birkaç damla oda sıcaklığında su ekle; guaiakol yüzeye çıkar, koku ve tat açılır.",
+   "kaynak": "Scientific Reports 2017 Karlsson & Friedman; phys.org/news/2017-08-whisky; popsci.com/why-whiskey-tastes-better-with-splash-h2o",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r34.json; 495 karakter = 198 kredi; atempo 1.06",
+   "caption": "Viskiye su eklemek ayıp değil! Birkaç damla su tadını açar.\n\nViskini kadehe koy, önce sek kokla, küçük bir yudum al. Barmen notu: üstüne birkaç damla oda sıcaklığında su ekle. Kadehi hafifçe çevir, yeniden kokla ve tat; farkı hemen duyarsın. Neden? İsveçli kimyagerler gösterdi: viskinin isli kokusunu veren molekül alkolün içinde saklanır, biraz su eklenince yüzeye çıkar ve burnuna ulaşır.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\nKaydet, bir dahaki viskinde dene. Sen viskini sek mi içersin, sulu mu? Viski seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #viski #whisky #barmennotu"
   }
  ],
  "schedule": {
@@ -963,7 +991,8 @@
    "transkript": "13 Aralık: rakı-ouzo ve votka-patates transkriptleri ekrandaki altyazıdan çıkarıldı: pipeline/eski_reels/ (yalnızca konu/perspektif referansı).",
    "karar_14_aralik": "Enes, 14 Aralık: 'Eski videolardan alacağını aldın. Genel kanca düzenimize dön, araları da onlardan eklersin.' Ana akış genel zıtlık kancası düzeni; eski hit konuları ara ara (en fazla 2-3 günde bir, tek Reels slotu, çoğunlukla %20). Son eski hit: 14 Aralık 15:30 votka enerji -> sıradaki en erken 16-17 Aralık."
   },
-  "kola_ara": "Enes, 13 Aralık: '4-5 gün kolalı bir şey paylaşma, bugün çok paylaştın.' 18 Aralık 2026 dahil hiçbir paylaşımda kola/kolalı içki (viski kola, Cuba Libre, Kalimotxo, Long Island vb.) konu ya da malzeme olmaz; SIRALAMA'ya da konmaz. 19 Aralık'tan itibaren serbest, yine de seyrek."
+  "kola_ara": "Enes, 13 Aralık: '4-5 gün kolalı bir şey paylaşma, bugün çok paylaştın.' 18 Aralık 2026 dahil hiçbir paylaşımda kola/kolalı içki (viski kola, Cuba Libre, Kalimotxo, Long Island vb.) konu ya da malzeme olmaz; SIRALAMA'ya da konmaz. 19 Aralık'tan itibaren serbest, yine de seyrek.",
+  "kanca_15_aralik": "Enes, 15 Aralık: Daiquiri ('çilekli buz değil') ve Old Fashioned ('meyve ezme') kancaları 'çok saçma, yapay zeka gibi, daha mantıklı şeyler' -> Türkiye'de herkesin içtiği içkiler (şarap, viski, rakı, bira, votka...) ve hemen uygulanan tek pratik ipucu öncelikli; az bilinen kokteyl + tarih/tarif ayrıntısı kancası yapma."
  },
  "rankings": [
   {
