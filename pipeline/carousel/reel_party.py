@@ -132,9 +132,10 @@ def wglass(level=0.0, t=0.0, scale=1.3, bubbles=0.0, lemon=False, col=WHITE):
     d.line((cx - 118, top + 10, cx + 118, top + 10), fill=CREAM, width=6)
     d.rectangle((cx - 7, bot - 4, cx + 7, 610), fill=CREAM); d.ellipse((cx - 100, 600, cx + 100, 632), fill=CREAM)
     d.arc((cx - 110, top, cx + 110, bot - 20), 140, 190, fill=(255, 255, 255, 150), width=8)
-    if lemon:
-        d.pieslice((cx + 60, top - 60, cx + 190, top + 70), 180, 360, fill=(250, 220, 60), outline=(240, 200, 40), width=6)
-        d.pieslice((cx + 74, top - 46, cx + 176, top + 56), 180, 360, fill=(255, 244, 170))
+    if lemon:  # lemon=True limon, ya da (kabuk, iç) renk çifti (portakal: ((246, 140, 30), (255, 200, 120)))
+        rind, pulp = ((250, 220, 60), (255, 244, 170)) if lemon is True else lemon
+        d.pieslice((cx + 60, top - 60, cx + 190, top + 70), 180, 360, fill=rind, outline=rind, width=6)
+        d.pieslice((cx + 74, top - 46, cx + 176, top + 56), 180, 360, fill=pulp)
         for a in (200, 240, 280, 320):
-            an = math.radians(a); d.line((cx + 125, top + 5, cx + 125 + 46 * math.cos(an), top + 5 + 46 * math.sin(an)), fill=(250, 220, 60), width=4)
+            an = math.radians(a); d.line((cx + 125, top + 5, cx + 125 + 46 * math.cos(an), top + 5 + 46 * math.sin(an)), fill=rind, width=4)
     return L.resize((int(L.width * scale), int(L.height * scale)), Image.LANCZOS)
