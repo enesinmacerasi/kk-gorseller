@@ -1,0 +1,107 @@
+{
+ "format": "tahta",
+ "dosya_no": 29,
+ "seviye": "A2",
+ "konu": "DÜZENSİZ FİİLLER #3 (begin, break, choose, drive, fly, forget, know, wear)",
+ "tur": "yaygin_hata",
+ "kanca_ekran": "GEÇMİŞ HÂLİNİ BİLİYOR MUSUN?",
+ "seri": "DÜZENSİZ FİİLLER",
+ "rozet": "8 FİİL · 24 SANİYE",
+ "basliklar": [
+  "PRESENT",
+  "PAST"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunları her gün kullanıyorsun. Peki geçmiş hâlini biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "I begin. I began.",
+   [
+    "I begin",
+    "I began",
+    "başlamak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I break. I broke.",
+   [
+    "I break",
+    "I broke",
+    "kırmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I choose. I chose.",
+   [
+    "I choose",
+    "I chose",
+    "seçmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I drive. I drove.",
+   [
+    "I drive",
+    "I drove",
+    "araba sürmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I fly. I flew.",
+   [
+    "I fly",
+    "I flew",
+    "uçmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I forget. I forgot.",
+   [
+    "I forget",
+    "I forgot",
+    "unutmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I know. I knew.",
+   [
+    "I know",
+    "I knew",
+    "bilmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I wear. I wore.",
+   [
+    "I wear",
+    "I wore",
+    "giymek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "Geçmiş hâller: Purdue OWL Irregular Verbs listesi (began, broke, chose, drove, flew, forgot, knew, wore) + Oxford 3000 CEFR (begin, break, choose, drive, fly, forget, know A1; wear A2). Türkçe: KeNet/PWN (başlamak, unutmak, seçim yapmak; kırmak/seçmek/sürmek/uçmak/bilmek/giymek temel karşılıklar). 16 Ara."
+}

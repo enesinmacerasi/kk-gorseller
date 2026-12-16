@@ -133,7 +133,9 @@ def render(folder, out, muzik=None):
         # 4) kısaltma + son cümle (satır 3+nP)
         a, b = R(3 + nP)
         if t >= a:
-            lw, sw = c["kisa"]; i1 = words.index(lw.split()[0]); i2 = words.index(lw.split()[-1])
+            lw, sw = c["kisa"]
+            if lw in words: i1 = i2 = words.index(lw)          # "do not" tek parça (16 Ara)
+            else: i1 = words.index(lw.split()[0]); i2 = words.index(lw.split()[-1])
             xa, xb = EX[i1], EX[i2] + fEN.getlength(words[i2]); mx = (xa + xb) / 2
             u = min(1, (t - a) / 0.4)
             yv = YEN + int(fEN.size * 1.45); ld.line((xa + 10, yv, mx, yv + 70 * u), fill=INKB, width=6)
@@ -157,8 +159,10 @@ def render(folder, out, muzik=None):
         if t < 3.2:
             KX.slide(img, 50, c["seri"], KX.B(112), KX.CREAM, t, 0, 1, box=(30, 22, 18, 200))
             KX.hook_box(img, 200, c["kanca_ekran"], t, size=100, shake=(0.5, 0.8))
+            if c.get("rozet"): KX.rozet(img, 350, c["rozet"], t)     # KANCA TESTİ (14 Ara): SAYI · SÜRE rozeti
         else:
             KX.slide(img, 80, c["seri"], KX.B(104), KX.CREAM, t - 3.2, 0, -1, box=(30, 22, 18, 200))
+            if c.get("seviye"): KX.seviye(img, f"SEVİYE {c['seviye']}", y=215)
         if t >= Z[-2]:
             KX.hook_box(img, 1500, "SIRADAKİNİ SEN ÇEVİR", t - Z[-2] + 1.0, size=96, shake=(1.1, 1.4))
         img.convert("RGB").save(os.path.join(fr, f"{i:05d}.jpg"), quality=90)

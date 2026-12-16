@@ -1,0 +1,103 @@
+{
+ "format": "defter",
+ "dosya_no": 28,
+ "konu": "CÜMLE ÇEVİRİ MANTIĞI: Yarın çalışmak zorunda değilim → I don't have to work tomorrow.",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "seri": "ÇEVİRİ MANTIĞI",
+ "kanca_ekran": "İNGİLİZCESİNİ BİLİYOR MUSUN?",
+ "rozet": "1 CÜMLE · 22 SANİYE",
+ "tr": "Yarın çalışmak zorunda değilim.",
+ "tr_satirlar": [
+  "Yarın çalışmak",
+  "zorunda değilim."
+ ],
+ "parcalar": [
+  [
+   "im",
+   "I"
+  ],
+  [
+   "değil",
+   "do not"
+  ],
+  [
+   "zorunda",
+   "have to"
+  ],
+  [
+   "çalışmak",
+   "work"
+  ],
+  [
+   "Yarın",
+   "tomorrow."
+  ]
+ ],
+ "en_sira": [
+  "I",
+  "do not",
+  "have to",
+  "work",
+  "tomorrow."
+ ],
+ "kisa": [
+  "do not",
+  "don't"
+ ],
+ "son": "I don't have to work tomorrow.",
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunu her gün söylüyorsun. Peki İngilizcesini biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Yarın çalışmak zorunda değilim."
+  ],
+  [
+   "hoca",
+   "",
+   "Sondan başla. Ben: I."
+  ],
+  [
+   "hoca",
+   "",
+   "Değil, olumsuzluk: do not."
+  ],
+  [
+   "hoca",
+   "",
+   "Zorunda: have to."
+  ],
+  [
+   "hoca",
+   "",
+   "Çalışmak: work."
+  ],
+  [
+   "hoca",
+   "",
+   "Yarın: tomorrow."
+  ],
+  [
+   "hoca",
+   "",
+   "I do not have to work tomorrow."
+  ],
+  [
+   "hoca",
+   "",
+   "Do not, kısaca don't. I don't have to work tomorrow."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaydet. Sıradaki cümleyi sen çevir."
+  ]
+ ],
+ "kaynak": "don't have to = zorunluluk yok: test-english.com A2 'Have to, don't have to, must, mustn't' (\"it means that you 'don't need to' do something\") + British Council LearnEnglish B1-B2 'Modals: permission and obligation' (\"We use don't have to to show that there is no obligation\"); work=çalışmak, tomorrow=yarın: PWN + KeNet. 16 Ara.",
+ "hoca_not": "don't have to (gerek yok) ≠ mustn't (yasak)."
+}
