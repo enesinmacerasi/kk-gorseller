@@ -115,6 +115,21 @@ def cta_tarif(img, lt):
         d.text((540 - d.textlength(ln, font=f) / 2, 1400), ln, font=f, fill=CREAM)
 
 
+# ---- %20 İNDİRİM BİTİŞİ (Enes, 16 Aralık: "son fırsatı kaçırma, son şu kadar gün"; bitiş 31 Aralık 23:59) ----
+# Render komutunda REEL_DATE=YYYY-MM-DD (paylaşım günü) verilirse kapanışta ve rozette geri sayım çıkar; verilmezse eski görünüm.
+import os, datetime
+INDIRIM_SON = datetime.date(2026, 12, 31)
+
+
+def indirim_kalan():
+    """paylaşım gününe göre 'SON 15 GÜN' / 'SON GÜN'; REEL_DATE yoksa ya da kampanya bittiyse None"""
+    v = os.environ.get("REEL_DATE")
+    if not v: return None
+    n = (INDIRIM_SON - datetime.date.fromisoformat(v)).days + 1
+    if n < 1: return None
+    return "SON GÜN" if n == 1 else f"SON {n} GÜN"
+
+
 # ---- E-KİTAPLAR + LANSMANA ÖZEL %20 kapanışı (Enes, 12 Aralık: günde 2 Reels bu kapanışla) ----
 _PST = {}
 
@@ -141,6 +156,13 @@ def cta_kitaplar(img, lt, ai=False):
         f = B(int(96 * (1 + .05 * math.sin(2 * math.pi * 1.6 * lt)))); w = d.textlength(t1, font=f)
         d.rounded_rectangle((540 - w / 2 - 30, 160, 540 + w / 2 + 30, 160 + f.size * 1.1), 26, fill=GREEN)
         d.text((540 - w / 2, 166), t1, font=f, fill=INK)
+    kal = indirim_kalan()
+    if kal and lt > .8:  # geri sayım şeridi: kırmızı, eğik, nabız
+        t3 = f"31 ARALIK'TA BİTİYOR · {kal}"; f3 = B(int(70 * (1 + .06 * math.sin(lt * 9)))); w3 = d.textlength(t3, font=f3)
+        L = Image.new("RGBA", (int(w3 + 70), int(f3.size * 1.25)), (0, 0, 0, 0)); ld = ImageDraw.Draw(L)
+        ld.rounded_rectangle((0, 0, L.width - 1, L.height - 1), 24, fill=(214, 34, 44)); ld.text((35, 6), t3, font=f3, fill=CREAM)
+        L = L.rotate(-2.5, expand=True, resample=Image.BICUBIC); kk3 = _ease((lt - .8) / .3)
+        img.alpha_composite(L, (int(540 - L.width / 2 + (1 - kk3) * 700), 1420))
     if lt > 1.2:
         t2 = "LİNKİ PROFİLİN AÇIKLAMA KISMINDA"; f2 = B(64); w2 = d.textlength(t2, font=f2); kk_ = _ease((lt - 1.2) / .3)
         y = 1540 + (1 - kk_) * 80
@@ -155,7 +177,9 @@ _BADGE = {}
 
 
 def _badge(kind):
-    if kind in _BADGE: return _BADGE[kind]
+    kal = indirim_kalan() if kind != "yilbasi" else None
+    key = (kind, kal)
+    if key in _BADGE: return _BADGE[key]
     A = "/home/claude/book/assets/"
     if kind == "yilbasi":
         covs = [Image.open(A + "cover_kalabalik.jpg").convert("RGBA")]
@@ -163,6 +187,7 @@ def _badge(kind):
     else:
         covs = [Image.open(A + "cover_klasik.png").convert("RGBA"), Image.open(A + "cover_evde.png").convert("RGBA")]
         l1, l2, col = "E-KİTAPLAR", "LANSMANA ÖZEL %20 İNDİRİM", GREEN
+        if kal: l1 = f"E-KİTAPLAR · %20'DE {kal}"
     H = 190
     cs = [c.resize((int(c.width * H / c.height), H), Image.LANCZOS) for c in covs]
     cw = cs[0].width + (len(cs) - 1) * 46
@@ -174,7 +199,7 @@ def _badge(kind):
         L.alpha_composite(c.rotate(-6 + 6 * i, expand=True, resample=Image.BICUBIC), ((len(cs) - 1 - i) * 46, 0))
     d.text((cw + 50, 62), l1, font=f1, fill=CREAM); d.text((cw + 50, 62 + 70), l2, font=f2, fill=col)
     d.text((cw + 50, 62 + 128), "LİNK PROFİLDE", font=B(38), fill=(200, 190, 170))
-    _BADGE[kind] = L
+    _BADGE[key] = L
     return L
 
 

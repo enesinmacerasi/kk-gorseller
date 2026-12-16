@@ -62,7 +62,8 @@ NOT: Aşağıdaki eski bölümlerde geçen "18:30 KARUSEL – KİTAP", "15:30 Re
 - KİTAP Reels'i: kapanış cta_yilbasi, açıklamada YILBAŞI paragrafı.
 
 ## İNDİRİM (sadece "KİTAPLAR" sonlu KİTAP karuselinde)
-- "Lansmana özel %20 indirim"; SON TARİH YAZMA (hiçbir tarih ifadesi). Paragraf aynen: "Ölçüler, yapılış ve barmen notları "100 Klasik Kokteyl" e-kitabında. Yanında da "Evde Kokteyl": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller" + alt satır aynen "Lansmana özel %20 indirimli."
+- BİTİŞ TARİHİ (Enes, 16 Aralık: "son günü, son fırsatı kaçırma, son şu kadar gün ekleyelim"; Enes seçti: 31 Aralık 23:59; eski "son tarih yazma" kuralının YERİNE). 17 Aralık'tan itibaren her %20 paylaşımında geri sayım: X = 31 Aralık - paylaşım günü + 1 (31 Aralık'ta "son gün"). Video: render komutuna REEL_DATE=<paylaşım günü YYYY-MM-DD> ver (reel_cta.indirim_kalan: kapanışta kırmızı "31 ARALIK'TA BİTİYOR · SON X GÜN" şeridi, rozette "%20'DE SON X GÜN"). Açıklama 2. satır: "📕 Ölçüler e-kitapta. %20 indirim 31 Aralık'ta bitiyor, son X gün. Link profilde." İNDİRİM paragrafının alt satırı: "Lansmana özel %20 indirim 31 Aralık'ta bitiyor: son X gün." Seslendirme kapanışı: "Yüz klasik kokteyl kitabı ve Evde Kokteyl rehberi yüzde yirmi indirimli. İndirim otuz bir Aralık'ta bitiyor, son <sayı yazıyla> gün. Linki profilin açıklamasında." (31 Aralık'ta "bugün son gün"). Tarih uydurma/uzatma yok: 1 Ocak'tan itibaren %20 denmez, Enes'e Shopier fiyatını eski hâline aldığını ve yeni kampanya olup olmadığını sor.
+- Eski metin (bilgi için): "Lansmana özel %20 indirim". Paragraf aynen: "Ölçüler, yapılış ve barmen notları "100 Klasik Kokteyl" e-kitabında. Yanında da "Evde Kokteyl": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller" + alt satır aynen "Lansmana özel %20 indirimli."
 
 ## YILBAŞI KAMPANYASI – "KALABALIĞA KOKTEYL" (31 Aralık 2026 dahil; 1 Ocak 2027'den itibaren KİTAP her gün "KİTAPLAR" sonu ve Enes'e kampanyanın bittiğini sor)
 - 50 tarif, hepsi 10 kişilik, 49,90 TL; shopier.com/konusankokteyller/53810127. KİTAP'ta parti/sürahi/köpüklü/kışlık kokteyller.
@@ -124,7 +125,7 @@ TARİF paylaşımlarında (görsel, seslendirme, açıklama) "DM" kelimesi HİÇ
 ## ÜÇ TUR KONTROL (atlanamaz; görseller + Reels yazıları + seslendirme metni + açıklama + hashtag)
 1. BİLGİ: her iddia/sayı iki kaynak ya da kod hesabıyla; barmen notu teknik olarak doğru.
 2. YAZIM: Türkçe yazım, noktalama, kesme, de/da, ki, İ/I.
-3. DİL/TUTARLILIK: kanca=açıklama ilk cümlesi, zıtlık, tek okumada anlaşılır; açıklama/seslendirme/görseller çelişmez; KİTAP karuselinde %20 ile Kalabalığa Kokteyl birlikte yok; HİÇBİR YERDE ölçü yok; paket/iade/kupon yok; tarih ifadesi yok; TARİF'te DM yok, ücretsiz var.
+3. DİL/TUTARLILIK: kanca=açıklama ilk cümlesi, zıtlık, tek okumada anlaşılır; açıklama/seslendirme/görseller çelişmez; KİTAP karuselinde %20 ile Kalabalığa Kokteyl birlikte yok; HİÇBİR YERDE ölçü yok; paket/iade/kupon yok; %20 bitişi dışında tarih ifadesi yok, geri sayım günü doğru; TARİF'te DM yok, ücretsiz var.
 Düzeltme olursa o turu baştan. Üç tur temiz geçmeden yayınlama.
 
 ## YAYINLAMA
