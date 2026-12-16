@@ -19,10 +19,10 @@ BG = (30, 20, 16); ACC = (232, 186, 120); RED = (214, 34, 44)
 COF = (70, 36, 20); FOAM = (214, 170, 120)
 
 rs = random.Random(39)
-BEANS = [(rs.uniform(0, RW), rs.uniform(0, RH), rs.uniform(14, 24), rs.uniform(60, 130), rs.uniform(0, 6.28)) for _ in range(34)]
+BEANS = [(rs.uniform(0, RW), rs.uniform(0, RH), rs.uniform(14, 24), rs.uniform(130, 230), rs.uniform(0, 6.28)) for _ in range(50)]
 
 
-def bean(d, x, y, r, a, col=(120, 70, 40, 150)):
+def bean(d, x, y, r, a, col=(130, 78, 44, 190)):
     d.ellipse((x - r, y - r * .7, x + r, y + r * .7), fill=col)
     d.arc((x - r * .6, y - r * .5, x + r * .6, y + r * .5), 200 + math.degrees(a) % 40, 340, fill=(60, 30, 16, 200), width=3)
 
