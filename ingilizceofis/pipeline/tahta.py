@@ -60,6 +60,20 @@ def audio(folder, n_pairs):
     return out, intro, pairs, outro, dur(out)
 
 
+def audio_anlatim(folder, n_pairs):
+    """ANLATIMLI TAHTA (Enes 16 Ara: "acele etmeyen, öğreti ilerleyen"): her tablo satırı İKİ ses satırı = ipucu
+    ("Begin, başlamak. Sonuna -ed gelmez.") + cevap/örnek ("Began. The movie began at nine."). Zamanlar zaman.json'dan
+    (ses.py uret + sikistir); cevap satırı başlayınca sağ sütun yazılır."""
+    z = json.load(open(os.path.join(folder, "zaman.json")))
+    sk = os.path.join(folder, "ses_kurgu.wav"); src = sk if os.path.exists(sk) else os.path.join(folder, "ses.mp3")
+    intro = [(z[0], z[1])]; pairs = []
+    for k in range(n_pairs):
+        L = 1 + 2 * k
+        pairs.append(((z[L], z[L + 1]), (z[L + 1], min(z[L + 2], z[L + 1] + 0.8))))
+    outro = [(z[-2], z[-1])]
+    return src, intro, pairs, outro, z[-1] - 0.6
+
+
 class KX:
     """Konuşan Kokteyller reelfx başlık dili (slide / pop / hook_box) – bağımsız kopya, KK kurulumuna gerek yok."""
     CREAM = (246, 234, 214); INK = (34, 24, 20); RW = W
@@ -225,7 +239,8 @@ def title_box(img, txt, y, a=1.0, size=88):
 def render(folder, out, muzik=None):
     c = json.load(open(os.path.join(folder, "icerik.json")))
     rows = [r[3] for r in c["satirlar"] if len(r) > 3]
-    audio_p, intro, pairs, outro, AT = audio(folder, len(rows))
+    if c.get("anlatim"): audio_p, intro, pairs, outro, AT = audio_anlatim(folder, len(rows))
+    else: audio_p, intro, pairs, outro, AT = audio(folder, len(rows))
     T = round(AT + 0.6, 2)
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", audio_p, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
     a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; hop = 16000 // FPS

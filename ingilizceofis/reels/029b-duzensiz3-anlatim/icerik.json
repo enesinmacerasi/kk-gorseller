@@ -1,0 +1,119 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 29,
+ "seviye": "A2",
+ "konu": "DÜZENSİZ FİİLLER #3 anlatımlı (begin, break, choose, fly, forget, wear)",
+ "tur": "yaygin_hata",
+ "kanca_ekran": "BEGINED DİYE BİR KELİME YOK",
+ "seri": "DÜZENSİZ FİİLLER",
+ "rozet": "6 FİİL · 6 ÖRNEK",
+ "basliklar": [
+  "PRESENT",
+  "PAST"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi begined der. Ama İngilizcede böyle bir kelime yok. Doğrusu ne?"
+  ],
+  [
+   "hoca",
+   "",
+   "Begin, başlamak. Sonuna -ed gelmez.",
+   [
+    "begin",
+    "began",
+    "başlamak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Began. The movie began at nine."
+  ],
+  [
+   "hoca",
+   "",
+   "Break, kırmak. Breaked değil.",
+   [
+    "break",
+    "broke",
+    "kırmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Broke. I broke my phone."
+  ],
+  [
+   "hoca",
+   "",
+   "Choose, seçmek. İki o, bire iner.",
+   [
+    "choose",
+    "chose",
+    "seçmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Chose. She chose the red one."
+  ],
+  [
+   "hoca",
+   "",
+   "Fly, uçmak. Flied değil.",
+   [
+    "fly",
+    "flew",
+    "uçmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Flew. We flew to London."
+  ],
+  [
+   "hoca",
+   "",
+   "Forget, unutmak. E gider, o gelir.",
+   [
+    "forget",
+    "forgot",
+    "unutmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Forgot. I forgot your name."
+  ],
+  [
+   "hoca",
+   "",
+   "Wear, giymek. Weared değil.",
+   [
+    "wear",
+    "wore",
+    "giymek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Wore. I wore a jacket."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "fikir": "Enes 16 Ara: kanca 'yaygın hata merakı'; anlatım hem kısa ipuçlu hem örnek cümleli, acele etmeden",
+ "kaynak": "Geçmiş hâller: Purdue OWL Irregular Verbs (began, broke, chose, flew, forgot, wore) + Oxford 3000 CEFR; *begined/breaked/flied/weared* standart İngilizcede yok (Purdue listesinde düzensiz). Örnek cümleler basit past, günlük. 16 Ara."
+}

@@ -1,0 +1,466 @@
+{
+ "format": "kelime",
+ "dosya_no": 30,
+ "seviye": "B2",
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME (B2 ağırlıklı, karışık)",
+ "kanca_ekran": "ACCUSE MI EXCUSE MU?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Excuse me yerine accuse me dersen, özür dilemezsin, birini suçlarsın. Peki bu 20 kelimeyi biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Lucky.",
+   {
+    "en": "Lucky",
+    "tr": "şanslı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şanslı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shy.",
+   {
+    "en": "Shy",
+    "tr": "çekingen",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çekingen.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pretend.",
+   {
+    "en": "Pretend",
+    "tr": "numara yapmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Numara yapmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Exaggerate.",
+   {
+    "en": "Exaggerate",
+    "tr": "abartmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Abartmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Accuse.",
+   {
+    "en": "Accuse",
+    "tr": "suçlamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Suçlamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Impatient.",
+   {
+    "en": "Impatient",
+    "tr": "sabırsız",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sabırsız.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Appointment.",
+   {
+    "en": "Appointment",
+    "tr": "randevu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Randevu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Whisper.",
+   {
+    "en": "Whisper",
+    "tr": "fısıldamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fısıldamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Regret.",
+   {
+    "en": "Regret",
+    "tr": "pişman olmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pişman olmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Curious.",
+   {
+    "en": "Curious",
+    "tr": "meraklı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Meraklı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Deny.",
+   {
+    "en": "Deny",
+    "tr": "inkâr etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İnkâr etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mention.",
+   {
+    "en": "Mention",
+    "tr": "bahsetmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bahsetmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Loyal.",
+   {
+    "en": "Loyal",
+    "tr": "sadık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sadık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hesitate.",
+   {
+    "en": "Hesitate",
+    "tr": "tereddüt etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tereddüt etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Obey.",
+   {
+    "en": "Obey",
+    "tr": "itaat etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İtaat etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Temporary.",
+   {
+    "en": "Temporary",
+    "tr": "geçici",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Geçici.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Praise.",
+   {
+    "en": "Praise",
+    "tr": "övmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Övmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Familiar.",
+   {
+    "en": "Familiar",
+    "tr": "tanıdık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tanıdık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Grab.",
+   {
+    "en": "Grab",
+    "tr": "kapmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kapmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tidy.",
+   {
+    "en": "Tidy",
+    "tr": "derli toplu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Derli toplu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Lucky",
+   "şanslı"
+  ],
+  [
+   "Shy",
+   "çekingen"
+  ],
+  [
+   "Pretend",
+   "numara yapmak"
+  ],
+  [
+   "Exaggerate",
+   "abartmak"
+  ],
+  [
+   "Accuse",
+   "suçlamak"
+  ],
+  [
+   "Impatient",
+   "sabırsız"
+  ],
+  [
+   "Appointment",
+   "randevu"
+  ],
+  [
+   "Whisper",
+   "fısıldamak"
+  ],
+  [
+   "Regret",
+   "pişman olmak"
+  ],
+  [
+   "Curious",
+   "meraklı"
+  ],
+  [
+   "Deny",
+   "inkâr etmek"
+  ],
+  [
+   "Mention",
+   "bahsetmek"
+  ],
+  [
+   "Loyal",
+   "sadık"
+  ],
+  [
+   "Hesitate",
+   "tereddüt etmek"
+  ],
+  [
+   "Obey",
+   "itaat etmek"
+  ],
+  [
+   "Temporary",
+   "geçici"
+  ],
+  [
+   "Praise",
+   "övmek"
+  ],
+  [
+   "Familiar",
+   "tanıdık"
+  ],
+  [
+   "Grab",
+   "kapmak"
+  ],
+  [
+   "Tidy",
+   "derli toplu"
+  ]
+ ],
+ "kaynak": "Oxford 3000/5000 CEFR listeleri (ittuann/The-Oxford-5000-Word-Lists PDF kopyası): lucky, appointment, mention, tidy A2; shy, pretend, familiar B1; accuse, impatient, whisper, regret, curious, deny, loyal, hesitate, obey, temporary, praise, grab B2; exaggerate C1. Anlam: Princeton WordNet 3.0 tanımları + Türkçe WordNet KeNet (StarlangSoftware, PWN ILI bağlantılı) Türkçe karşılıkları (şanslı, çekingen, numara yapmak, suçlamak/itham etmek, sabırsız, randevu, fısıldamak, pişmanlık duymak, meraklı, inkâr etmek, söz etmek, sadık, tereddüt etmek, itaat etmek, geçici, övmek, tanıdık, kapmak, derli toplu); exaggerate=abartmak: WordReference EN-TR + WikDict EN-TR (16 Ara). Cambridge EN-TR otomatik erişime kapalıydı. gossip/selfish (Oxford listesinde yok), upset/scared/furious/weird/blame/insist/overcome (ikinci kaynakla doğrulanamadı) çıkarıldı.",
+ "fikir": "Enes 16 Ara: kanca 'yaygın hata merakı'"
+}
