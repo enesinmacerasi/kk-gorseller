@@ -19,8 +19,9 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - Veri (Buffer, 11-14 Ara): karusel erişimi 26-52 (4 karusel), Reels 1.100-21.600. En iyiler: kelime testi "Her gün duyduğun 20 kelime, 2 sn" 26.170 izlenme /
   530 kayıt / 155 paylaşım; "Günlük hayatın 30 fiili, 2 sn" 5.639. Tahta tabloları 1.200-1.500'de kaldı.
 - HER GÜN 3 REELS: 12:15 · 16:00 · 21:30 (aralar ≥3 sa). KARUSEL sadece haftada 2 (Salı ve Cuma 19:00); diğer günler 19:00 boş.
-- Reels format karışımı (büyüme için ağırlık): kelime testi (kelime.py, N kelime 2 sn, karışık seviye) her gün 1 · pasaparola iki günde bir ·
-  defter/çeviri mantığı haftada 3 · tahta/tahta_kart kalan slotlar (haftada en fazla 3). Aynı format aynı gün iki kez olmaz.
+- Reels format karışımı (büyüme için ağırlık): kelime testi (kelime.py, N kelime 2 sn, karışık seviye) her gün 1 · defter/çeviri mantığı HER GÜN 1
+  (Enes 16 Ara: "defterde cümle işlerini sıklaştıralım, ilgi görüyor") · 3. slot: pasaparola iki günde bir, arada kalan günlerde tahta/tahta_kart
+  (anlatımlı). Aynı format aynı gün iki kez olmaz. Defter cümleleri her gün farklı yapı (zaman, olumsuz, soru, modal…) ve seviye.
 - KANCA TESTİ (Enes 14 Ara: "kancalara çalış"): ses kalıbı (Bunları her gün … Peki … biliyor musun?) aynen kalır; ilk karede ekrana SAYI + SÜRE rozeti eklenir
   (ör. "20 KELİME · 2 SANİYE", "26 HARF · 3 SANİYE"; en iyi iki videonun ortak noktası). Açıklamanın ilk satırı da sayı + süre + "kaçını biliyorsun?".
   Her Reels'in kanca varyantı durum.json `kanca_testi`ne yazılır; her çalışmada 48 saati geçmiş Reels'lerin izlenme/kayıt/paylaşımı list_posts includeMetrics ile
@@ -125,7 +126,7 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - DEFTER / ÇEVİRİ MANTIĞI formatı (Enes 14 Ara, referans furkanla_ingilizce "İngilizce Cümle Çeviri Mantığı" ~10 bin beğeni, 4,3 bin kayıt):
   `pipeline/defter.py`, örnek reels/024-ceviri-mantigi (024.mp4, ~24 sn). Masada spiralli defter, mavi kalem; Türkçe cümle mor el yazısı,
   hoca SONDAN başlar (ek/parça → İngilizce kelime, her çift kendi renginde altı çizilir ve alt satıra yazılır), tam cümle, kısaltma (will not → won't), yeşil kutuda son cümle.
-  Kanca: "Bunu her gün söylüyorsun. Peki İngilizcesini biliyor musun?" Ses: ses.py uret → ses.py sikistir 1.08 (max_es 0.22) → defter.py. Enes onaylamadan planlama.
+  Kanca: aşağıdaki 16 Ara güncellemesine göre (yaygın hata merakı). Ses: ses.py uret → ses.py sikistir 1.08 (max_es 0.22) → defter.py. Enes 16 Ara: onaylı, her gün 1.
 - SEVİYE: videolar seviyeye göre çeşitlenir (A1, A2, B1, B2); ekranda "SEVİYE A2" rozeti. Yoğunluk A2-B1 (kabaca 10 videonun 4'ü A2, 4'ü B1, 1'i A1, 1'i B2).
   Kelimenin seviyesi Oxford 3000/5000 CEFR etiketiyle kontrol edilir (kaynak alanına yaz). durum.json yapildi kaydına "seviye" eklenir.
 
