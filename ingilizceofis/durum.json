@@ -1,5 +1,5 @@
 {
- "dosya_no": 28,
+ "dosya_no": 31,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -280,6 +280,40 @@
    "tarih": "2026-12-15 19:00",
    "durum": "planlandı",
    "buffer": "6b20e3b8b81aed2a346351c0"
+  },
+  {
+   "no": "028",
+   "tur": "gunluk_kalip",
+   "format": "defter",
+   "seviye": "B1",
+   "konu": "çeviri mantığı: Yarın çalışmak zorunda değilim → I don't have to work tomorrow. (don't have to ≠ mustn't)",
+   "klasor": "reels/028-ceviri-have-to",
+   "tarih": "2026-12-16 12:15",
+   "durum": "planlandı",
+   "buffer": "6b2235d61052e0dcc4229c4d"
+  },
+  {
+   "no": "029",
+   "tur": "yaygin_hata",
+   "format": "tahta",
+   "seri": "düzensiz fiiller",
+   "seviye": "A2",
+   "konu": "düzensiz fiiller #3 (begin, break, choose, drive, fly, forget, know, wear)",
+   "klasor": "reels/029-duzensiz3",
+   "tarih": "2026-12-16 16:00",
+   "durum": "planlandı",
+   "buffer": "6b2235d71052e0dcc4229c4f"
+  },
+  {
+   "no": "030",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B2",
+   "konu": "her gün duyduğun 20 kelime #5 (lucky…tidy, B2 ağırlıklı), 2 sn",
+   "klasor": "reels/030-20kelime5",
+   "tarih": "2026-12-16 21:30",
+   "durum": "planlandı",
+   "buffer": "6b2235d73bd148c2c9b505c0"
   }
  ],
  "kuyruk": {
@@ -341,6 +375,11 @@
    "tarih": "2026-12-15",
    "soru": "Kelime testlerinin ortalama izleme süresi tahtanın 2-4 katı. Kelime testini günde 2'ye çıkarıp tahtayı haftada 1-2'ye indirelim mi?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-16",
+   "soru": "Haftalık kurallar 21 Reels slotunun ~17'sini dolduruyor (kelime 7, pasaparola 3-4, defter 3, tahta 3); bugün 3. slot için tahtayı 4'e çıkardım. Boş kalan slotlara tahta yerine pasaparolayı her gün mü koyalım (erken veride en iyi ikinci format)?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -357,12 +396,11 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "düzensiz fiiller",
+ "siradaki_reels_seri": "sık hatalar",
  "dolu_slotlar": {
-  "2026-12-15 12:15": "023 pasaparola",
-  "2026-12-15 16:00": "025 günlük kalıplar",
-  "2026-12-15 19:00": "027 piece of cake karusel",
-  "2026-12-15 21:30": "026 20 kelime"
+  "2026-12-16 12:15": "028 defter",
+  "2026-12-16 16:00": "029 düzensiz fiiller #3",
+  "2026-12-16 21:30": "030 20 kelime B2"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -451,6 +489,27 @@
     "varyant": "A (kalıp ses + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b20e3b280293ebbbd3e52c4",
     "olcum": null
+   },
+   {
+    "no": "028",
+    "tarih": "2026-12-16 12:15",
+    "varyant": "A (kalıp ses + rozet 1 CÜMLE · 22 SANİYE; defter.py'ye rozet eklendi)",
+    "buffer": "6b2235d61052e0dcc4229c4d",
+    "olcum": null
+   },
+   {
+    "no": "029",
+    "tarih": "2026-12-16 16:00",
+    "varyant": "A (kalıp ses + rozet 8 FİİL · 24 SANİYE)",
+    "buffer": "6b2235d71052e0dcc4229c4f",
+    "olcum": null
+   },
+   {
+    "no": "030",
+    "tarih": "2026-12-16 21:30",
+    "varyant": "A (kalıp ses + rozet 20 KELİME · 2 SANİYE)",
+    "buffer": "6b2235d73bd148c2c9b505c0",
+    "olcum": null
    }
   ],
   "olcum_15_ara": {
@@ -507,14 +566,126 @@
     }
    ],
    "bulgu": "Kelime testlerinde ortalama izlenme süresi 23-35 sn, tahta tablolarında 6-16 sn: süre rozeti olan uzun testler izleyiciyi tutuyor."
+  },
+  "olcum_16_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-16 06:26Z. Varyant A (023/025/026) henüz 48 sa dolmadı → yarın ölçülecek; erken sinyal aşağıda.",
+   "48sa_ustu": [
+    {
+     "no": "006",
+     "izlenme": 27392,
+     "kayit": 551,
+     "paylasim": 163,
+     "ort_izleme_sn": 23.35
+    },
+    {
+     "no": "007",
+     "izlenme": 5748,
+     "kayit": 138,
+     "paylasim": 39,
+     "ort_izleme_sn": 34.96
+    },
+    {
+     "no": "005",
+     "izlenme": 3190,
+     "kayit": 66,
+     "paylasim": 22,
+     "ort_izleme_sn": 10.03
+    },
+    {
+     "no": "004",
+     "izlenme": 2267,
+     "kayit": 42,
+     "paylasim": 10,
+     "ort_izleme_sn": 9.48
+    },
+    {
+     "no": "014",
+     "izlenme": 2042,
+     "kayit": 38,
+     "paylasim": 18,
+     "ort_izleme_sn": 26.87
+    },
+    {
+     "no": "015",
+     "izlenme": 1536,
+     "kayit": 18,
+     "paylasim": 5,
+     "ort_izleme_sn": 16.19
+    },
+    {
+     "no": "011",
+     "izlenme": 1426,
+     "kayit": 14,
+     "paylasim": 4,
+     "ort_izleme_sn": 7.87
+    },
+    {
+     "no": "013",
+     "izlenme": 1335,
+     "kayit": 21,
+     "paylasim": 1,
+     "ort_izleme_sn": 5.72
+    },
+    {
+     "no": "016",
+     "izlenme": 1292,
+     "kayit": 12,
+     "paylasim": 2,
+     "ort_izleme_sn": 6.33
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "020",
+     "izlenme": 1237,
+     "kayit": 28,
+     "paylasim": 5,
+     "ort_izleme_sn": 5.95
+    },
+    {
+     "no": "021",
+     "izlenme": 519,
+     "kayit": 3,
+     "paylasim": 1,
+     "ort_izleme_sn": 5.62
+    },
+    {
+     "no": "023",
+     "varyant": "A",
+     "izlenme": 2095,
+     "kayit": 22,
+     "paylasim": 11,
+     "ort_izleme_sn": 27.96,
+     "saat": "~21 sa"
+    },
+    {
+     "no": "025",
+     "varyant": "A",
+     "izlenme": 1242,
+     "kayit": 21,
+     "paylasim": 4,
+     "ort_izleme_sn": 6.12,
+     "saat": "~17 sa"
+    },
+    {
+     "no": "026",
+     "varyant": "A",
+     "izlenme": 1466,
+     "kayit": 32,
+     "paylasim": 18,
+     "ort_izleme_sn": 14.8,
+     "saat": "~12 sa"
+    }
+   ],
+   "bulgu": "Rozetli pasaparola (023) 21 saatte 2.095 izlenme ve 28 sn ortalama izlemeyle 006'dan beri en iyi başlangıç; tahta tabloları rozetle de 6 sn civarında kalıyor."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-14/20",
-  "tahta": 3,
-  "defter": 0,
-  "kelime": 1,
+  "tahta": 4,
+  "defter": 1,
+  "kelime": 2,
   "pasaparola": 1,
-  "not": "tahta haftalık sınır (3) doldu: 020, 021, 025"
+  "not": "16 Ara: 3. slot için uygun format kalmadı (pasaparola sırası 17 Ara, defter/kelime günde 1) → tahta 4'e çıktı, Enes'e soruldu"
  }
 }
