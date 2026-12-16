@@ -298,10 +298,10 @@
    "format": "tahta",
    "seri": "düzensiz fiiller",
    "seviye": "A2",
-   "konu": "düzensiz fiiller #3 (begin, break, choose, drive, fly, forget, know, wear)",
-   "klasor": "reels/029-duzensiz3",
+   "konu": "düzensiz fiiller #3 anlatımlı (begin, break, choose, fly, forget, wear; ipucu + örnek cümle)",
+   "klasor": "reels/029b-duzensiz3-anlatim",
    "tarih": "2026-12-16 16:00",
-   "durum": "planlandı",
+   "durum": "planlandı (Enes 16 Ara: kanca + anlatım değişti; ilk sürüm reels/029 kullanılmadı)",
    "buffer": "6b2235d71052e0dcc4229c4f"
   },
   {
@@ -310,9 +310,9 @@
    "format": "kelime",
    "seviye": "B2",
    "konu": "her gün duyduğun 20 kelime #5 (lucky…tidy, B2 ağırlıklı), 2 sn",
-   "klasor": "reels/030-20kelime5",
+   "klasor": "reels/030b-20kelime5",
    "tarih": "2026-12-16 21:30",
-   "durum": "planlandı",
+   "durum": "planlandı (Enes 16 Ara: yeni kanca accuse/excuse; ilk sürüm reels/030 kullanılmadı)",
    "buffer": "6b2235d73bd148c2c9b505c0"
   }
  ],
@@ -399,8 +399,8 @@
  "siradaki_reels_seri": "sık hatalar",
  "dolu_slotlar": {
   "2026-12-16 12:15": "028 defter",
-  "2026-12-16 16:00": "029 düzensiz fiiller #3",
-  "2026-12-16 21:30": "030 20 kelime B2"
+  "2026-12-16 16:00": "029b düzensiz fiiller anlatımlı",
+  "2026-12-16 21:30": "030b 20 kelime B2 (yeni kanca)"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -411,7 +411,7 @@
  },
  "pasaparola_son": "2026-12-15 (023 A2 yayında 12:15); sonraki 2026-12-17",
  "kanca_testi": {
-  "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım.",
+  "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım. 16 Ara Enes: 'Bunları her gün…' kalıbını beğenmedi → varyant B = yaygın hata merakı (gerçek bir hatayla açar, doğrusunu merak ettirir).",
   "referans": [
    {
     "no": "006",
@@ -500,14 +500,14 @@
    {
     "no": "029",
     "tarih": "2026-12-16 16:00",
-    "varyant": "A (kalıp ses + rozet 8 FİİL · 24 SANİYE)",
+    "varyant": "B (yaygın hata merakı: 'Çoğu kişi begined der… Doğrusu ne?' + ekran BEGINED DİYE BİR KELİME YOK + rozet 6 FİİL · 6 ÖRNEK; anlatımlı tahta)",
     "buffer": "6b2235d71052e0dcc4229c4f",
     "olcum": null
    },
    {
     "no": "030",
     "tarih": "2026-12-16 21:30",
-    "varyant": "A (kalıp ses + rozet 20 KELİME · 2 SANİYE)",
+    "varyant": "B (yaygın hata merakı: 'Excuse me yerine accuse me dersen…' + ekran ACCUSE MI EXCUSE MU? + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b2235d73bd148c2c9b505c0",
     "olcum": null
    }

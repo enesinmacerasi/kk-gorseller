@@ -129,6 +129,17 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - SEVİYE: videolar seviyeye göre çeşitlenir (A1, A2, B1, B2); ekranda "SEVİYE A2" rozeti. Yoğunluk A2-B1 (kabaca 10 videonun 4'ü A2, 4'ü B1, 1'i A1, 1'i B2).
   Kelimenin seviyesi Oxford 3000/5000 CEFR etiketiyle kontrol edilir (kaynak alanına yaz). durum.json yapildi kaydına "seviye" eklenir.
 
+## KANCA + ANLATIM GÜNCELLEMESİ (Enes, 16 Aralık – "Bunları her gün…" kalıbının ve aceleci tahtanın YERİNE)
+- KANCA = YAYGIN HATA MERAKI: gerçek, yaygın bir hatayla açılır, doğrusunu merak ettirir. Örn. SES "Çoğu kişi begined der. Ama İngilizcede böyle
+  bir kelime yok. Doğrusu ne?" / EKRAN "BEGINED DİYE BİR KELİME YOK"; kelime testi: "Excuse me yerine accuse me dersen özür dilemezsin, birini suçlarsın.
+  Peki bu 20 kelimeyi biliyor musun?" / EKRAN "ACCUSE MI EXCUSE MU?". Hata gerçek ve doğrulanabilir olmalı ("herkes" değil "çoğu kişi"). Açıklamanın
+  2. paragrafının ilk cümlesi kanca. Sayı · süre rozeti kalır. (Not: eski kalıp 006'da 27 bin izlendi; varyant B kanca_testi'nde ölçülür.)
+- ANLATIM: acele yok, öğreterek ilerler. Tahtada her satır İKİ ses satırı: ipucu ("Begin, başlamak. Sonuna -ed gelmez.") + cevap ve örnek cümle
+  ("Began. The movie began at nine."). icerik.json "anlatim": true → tahta.py audio_anlatim (cevap satırı başlayınca yazar). 6 satır, ~40 sn.
+  Akış: ses.py uret → ses.py sikistir (1.05, max_es 0.3) → zaman.json'u silencedetect parçalarıyla KONTROL ET (ElevenLabs satır zamanları
+  kayabiliyor; 16 Ara'da 1-5 sn kaymıştı, elle düzeltildi) → tahta.py. Örnek: reels/029b-duzensiz3-anlatim.
+- Kelime testi temposu (2 sn) aynı kalır, sadece kanca değişir.
+
 ## ÜÇ TUR KONTROL (atlanamaz; Enes: "bilgileri 3er kez hem bilgi hem cümle doğruluğu olarak test et")
 1. BİLGİ: her anlam/kural en az iki sözlük kaynağıyla (Oxford Learner's, Cambridge, Merriam-Webster, Collins) doğrulanır; argo/deyimde
    kullanımın güncel ve yaygın olduğu da. Kaynaklar icerik.json `kaynak` alanına. Nüans varsa (ör. "sympathetic character") hoca_not ile söyle.
