@@ -50,17 +50,21 @@ def render(folder, out, muzik=None):
     for i in idxs:
         t = i / FPS; img = BG.copy(); lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(lay); tip = None
         # başlık (hep var, ilk saniyede yazılır)
-        bt = c["baslik"]; rv = min(1, t / 1.0); bw = fT.getlength(bt); bx = (PX0 + PX1) / 2 - bw / 2
+        bt = c["baslik"]; rv = 1.0; bw = fT.getlength(bt); bx = (PX0 + PX1) / 2 - bw / 2
         xe = hand_text(lay, (bx, 430), bt, fT, GREEN, rv)
         if rv < 1: tip = (xe, 510)
         else:
-            u = min(1, (t - 1.0) / 0.4)
+            u = 1.0
             ld.line((bx - 10, 538, bx - 10 + (bw + 20) * u, 538), fill=GREEN, width=5)
             ld.line((bx + 20, 552, bx + 20 + (bw - 20) * u, 552), fill=GREEN, width=4)
         for k, (tr, en) in enumerate(S):
             a = Z[1 + 2 * k]; y = ROW0 + k * STEP
-            if t < a: continue
-            rv = min(1, (t - a) / 0.7)
+            # Enes 17 Ara: Türkçe cümleler baştan sayfada hazır; okunan cümle sarı fosforlu kalemle vurgulanır
+            nxt = Z[1 + 2 * (k + 1)] if k + 1 < n else TT
+            if a <= t < nxt:
+                hw = fTR.getlength(tr); u = min(1, (t - a) / 0.35)
+                ld.rounded_rectangle((TX - 8, y + 18, TX - 8 + (hw + 16) * u, y + 88), 14, fill=(255, 226, 80, 150))
+            rv = 1.0
             # numara dairesi
             ld.ellipse((TX - 78, y + 12, TX - 12, y + 78), outline=INK, width=5)
             ld.text((TX - 45, y + 47), str(k + 1), font=fN, fill=INK, anchor="mm")
@@ -85,7 +89,7 @@ def render(folder, out, muzik=None):
         if tip is None: tip = (900 + 20 * math.sin(t * 0.8), 1700 + 15 * math.cos(t * 0.6))
         pen(img, tip[0], tip[1], t)
         # kanca (ilk 3,2 sn) / seviye
-        if t < 3.2:
+        if t < Z[1] + 0.3:
             KX.hook_box(img, 90, c["kanca_ekran"], t, size=100, shake=(0.5, 0.8))
             if c.get("rozet"): KX.rozet(img, 250, c["rozet"], t)
         elif c.get("seviye"):

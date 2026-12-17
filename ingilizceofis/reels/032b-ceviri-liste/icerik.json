@@ -5,7 +5,7 @@
  "tur": "yaygin_hata",
  "seviye": "A2",
  "baslik": "GÜNLÜK KONUŞMA DİLİ",
- "kanca_ekran": "WHY YOU DIDN'T COME? YANLIŞ",
+ "kanca_ekran": "İNGİLİZCE NASIL DERSİN?",
  "rozet": "4 CÜMLE · SONUNCUSU SENDE",
  "cumleler": [
   [
@@ -29,7 +29,7 @@
   [
    "hoca",
    "",
-   "Çoğu kişi why you didn't come der. Ama soru böyle kurulmaz. Bunları İngilizce nasıl dersin?"
+   "Bunları İngilizce nasıl dersin?"
   ],
   [
    "hoca",
@@ -73,6 +73,7 @@
   ]
  ],
  "kaynak": "Kural: wh- sorusu + did + özne + fiil (did not → didn't); 'Why you didn't come?' devrik olmadığı için yanlış (standart ders kitabı kuralı; bu çalışmada çevrim içi gramer sayfasına erişilemedi). come=gelmek, call=aramak/telefon etmek, tell=söylemek (tell + kişi: tell me), eat=yemek: FreeDict eng-tur + KeNet/PWN 3.1. Yorum cevabı: Why didn't you eat? 17 Ara.",
- "fikir": "Enes 17 Ara 15:38: zeyneptheteacher_ 'Günlük konuşma dili' Reels'i gibi: beyaz tema (mermer masa, açık defter), numaralı Türkçe cümleler, son cümle boş, izleyici yoruma yazar.",
- "cevap_son": "Why didn't you eat?"
+ "fikir": "Enes 17 Ara 15:38: zeyneptheteacher_ 'Günlük konuşma dili' Reels'i gibi: beyaz tema (mermer masa, açık defter), numaralı Türkçe cümleler, son cümle boş, izleyici yoruma yazar. Enes 17 Ara 15:45: Türkçe cümleler baştan sayfada hazır dursun, hoca sırayla anlatıp İngilizcelerini yazsın; kanca kısa olsun.",
+ "cevap_son": "Why didn't you eat?",
+ "not": "Enes 17 Ara: kanca kısaltıldı; ses yeniden üretilmedi, ilk 3,8 sn ('Çoğu kişi why you didn't come der. Ama soru böyle kurulmaz.') kesildi, uzun hali ses_kurgu_uzun.wav"
 }
