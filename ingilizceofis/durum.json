@@ -1,5 +1,5 @@
 {
- "dosya_no": 31,
+ "dosya_no": 34,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -314,6 +314,39 @@
    "tarih": "2026-12-16 21:30",
    "durum": "planlandı (Enes 16 Ara: yeni kanca accuse/excuse; ilk sürüm reels/030 kullanılmadı)",
    "buffer": "6b2235d73bd148c2c9b505c0"
+  },
+  {
+   "no": "031",
+   "tur": "kelime",
+   "format": "pasaparola",
+   "seviye": "B1",
+   "konu": "pasaparola B1: apologize…freeze (26 kelime)",
+   "klasor": "reels/031-pasaparola-b1",
+   "tarih": "2026-12-17 12:15",
+   "durum": "planlandı",
+   "buffer": "6b2386834de1011d2902eaa4"
+  },
+  {
+   "no": "032",
+   "tur": "yaygin_hata",
+   "format": "defter",
+   "seviye": "A2",
+   "konu": "çeviri mantığı (soru + olumsuz + geçmiş): Neden gelmedin? → Why didn't you come? (Why you didn't come? değil)",
+   "klasor": "reels/032-ceviri-why",
+   "tarih": "2026-12-17 16:00",
+   "durum": "planlandı",
+   "buffer": "6b238684f2e4ce8c6e674db8"
+  },
+  {
+   "no": "033",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "her gün duyduğun 20 kelime #6 (cousin…purpose, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/033-20kelime6",
+   "tarih": "2026-12-17 21:30",
+   "durum": "planlandı",
+   "buffer": "6b2386844de1011d2902eaa7"
   }
  ],
  "kuyruk": {
@@ -380,6 +413,11 @@
    "tarih": "2026-12-16",
    "soru": "Haftalık kurallar 21 Reels slotunun ~17'sini dolduruyor (kelime 7, pasaparola 3-4, defter 3, tahta 3); bugün 3. slot için tahtayı 4'e çıkardım. Boş kalan slotlara tahta yerine pasaparolayı her gün mü koyalım (erken veride en iyi ikinci format)?",
    "cevap": "Enes 16 Ara: defter her gün 1 → 3. slot pasaparola/tahta dönüşümlü; boşluk kapandı."
+  },
+  {
+   "tarih": "2026-12-17",
+   "soru": "Kanca testi 3. gün: kelime testinde A ile B başa baş, ama anlatımlı tahtada B izleme süresini ~6 sn'den 11,6 sn'ye çıkardı. B'yi (yaygın hata merakı) tüm formatlarda kalıcı yapıp A'yı bırakalım mı?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -398,9 +436,9 @@
  ],
  "siradaki_reels_seri": "sık hatalar",
  "dolu_slotlar": {
-  "2026-12-16 12:15": "028 defter",
-  "2026-12-16 16:00": "029b düzensiz fiiller anlatımlı",
-  "2026-12-16 21:30": "030b 20 kelime B2 (yeni kanca)"
+  "2026-12-17 12:15": "031 pasaparola B1",
+  "2026-12-17 16:00": "032 defter why didn't you",
+  "2026-12-17 21:30": "033 20 kelime B1 (desert/dessert kancası)"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -409,7 +447,7 @@
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1"
  },
- "pasaparola_son": "2026-12-15 (023 A2 yayında 12:15); sonraki 2026-12-17",
+ "pasaparola_son": "2026-12-17 (031 B1, 12:15); sonraki 2026-12-19",
  "kanca_testi": {
   "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım. 16 Ara Enes: 'Bunları her gün…' kalıbını beğenmedi → varyant B = yaygın hata merakı (gerçek bir hatayla açar, doğrusunu merak ettirir).",
   "referans": [
@@ -509,6 +547,27 @@
     "tarih": "2026-12-16 21:30",
     "varyant": "B (yaygın hata merakı: 'Excuse me yerine accuse me dersen…' + ekran ACCUSE MI EXCUSE MU? + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b2235d73bd148c2c9b505c0",
+    "olcum": null
+   },
+   {
+    "no": "031",
+    "tarih": "2026-12-17 12:15",
+    "varyant": "pasaparola istisnası ('İngilizce pasaparola' + rozet 26 HARF · 3 SANİYE)",
+    "buffer": "6b2386834de1011d2902eaa4",
+    "olcum": null
+   },
+   {
+    "no": "032",
+    "tarih": "2026-12-17 16:00",
+    "varyant": "B (yaygın hata: 'Çoğu kişi why you didn't come der…' + ekran WHY YOU DIDN'T COME? YANLIŞ + rozet 1 CÜMLE · 25 SANİYE) – ilk B'li defter, 028 (A) ile kıyas",
+    "buffer": "6b238684f2e4ce8c6e674db8",
+    "olcum": null
+   },
+   {
+    "no": "033",
+    "tarih": "2026-12-17 21:30",
+    "varyant": "B (yaygın hata: 'Dessert yerine desert dersen…' + ekran DESERT Mİ DESSERT Mİ? + rozet 20 KELİME · 2 SANİYE)",
+    "buffer": "6b2386844de1011d2902eaa7",
     "olcum": null
    }
   ],
@@ -678,14 +737,106 @@
     }
    ],
    "bulgu": "Rozetli pasaparola (023) 21 saatte 2.095 izlenme ve 28 sn ortalama izlemeyle 006'dan beri en iyi başlangıç; tahta tabloları rozetle de 6 sn civarında kalıyor."
+  },
+  "olcum_17_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-17 05:26Z. 48 sa üstü: 020, 021 (ve önceki); 023/025/026 ~41-44 sa (neredeyse 48).",
+   "48sa_ustu": [
+    {
+     "no": "020",
+     "izlenme": 1258,
+     "kayit": 29,
+     "paylasim": 5,
+     "ort_izleme_sn": 5.99
+    },
+    {
+     "no": "021",
+     "izlenme": 537,
+     "kayit": 3,
+     "paylasim": 1,
+     "ort_izleme_sn": 5.66
+    },
+    {
+     "no": "006",
+     "izlenme": 27808,
+     "kayit": 560,
+     "paylasim": 165,
+     "ort_izleme_sn": 23.36
+    },
+    {
+     "no": "007",
+     "izlenme": 5798,
+     "kayit": 138,
+     "paylasim": 39,
+     "ort_izleme_sn": 34.96
+    }
+   ],
+   "yaklasik_48sa": [
+    {
+     "no": "023",
+     "varyant": "A/pasaparola",
+     "izlenme": 2280,
+     "kayit": 26,
+     "paylasim": 11,
+     "ort_izleme_sn": 28.04,
+     "saat": "~44"
+    },
+    {
+     "no": "025",
+     "varyant": "A",
+     "izlenme": 1297,
+     "kayit": 22,
+     "paylasim": 4,
+     "ort_izleme_sn": 6.15,
+     "saat": "~40"
+    },
+    {
+     "no": "026",
+     "varyant": "A",
+     "izlenme": 1795,
+     "kayit": 46,
+     "paylasim": 21,
+     "ort_izleme_sn": 16.48,
+     "saat": "~35"
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "028",
+     "varyant": "A defter",
+     "izlenme": 1377,
+     "kayit": 21,
+     "paylasim": 4,
+     "ort_izleme_sn": 6.86,
+     "saat": "~20"
+    },
+    {
+     "no": "029b",
+     "varyant": "B anlatımlı tahta",
+     "izlenme": 1628,
+     "kayit": 22,
+     "paylasim": 5,
+     "ort_izleme_sn": 11.62,
+     "saat": "~16"
+    },
+    {
+     "no": "030b",
+     "varyant": "B kelime",
+     "izlenme": 1286,
+     "kayit": 14,
+     "paylasim": 6,
+     "ort_izleme_sn": 14.61,
+     "saat": "~11"
+    }
+   ],
+   "bulgu": "Anlatımlı tahta (029b, B) ortalama 11,6 sn izlendi, eski tahtalar ~6 sn: anlatım izleme süresini ikiye katladı. Kelime testinde B (030b, ~11 sa: 1.286 izlenme, 14,6 sn) ile A (026, ~12 sa: 1.466, 14,8 sn) başa baş; pasaparola (023) 28 sn ortalamayla en iyi tutan format."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-14/20",
   "tahta": 4,
-  "defter": 1,
-  "kelime": 2,
-  "pasaparola": 1,
+  "defter": 2,
+  "kelime": 3,
+  "pasaparola": 2,
   "not": "16 Ara: 3. slot için uygun format kalmadı (pasaparola sırası 17 Ara, defter/kelime günde 1) → tahta 4'e çıktı, Enes'e soruldu"
  }
 }
