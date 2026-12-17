@@ -1,0 +1,78 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 32,
+ "konu": "GÜNLÜK KONUŞMA DİLİ: Neden …-medin? → Why didn't you …? (4 cümle, sonuncusu yorumda)",
+ "tur": "yaygin_hata",
+ "seviye": "A2",
+ "baslik": "GÜNLÜK KONUŞMA DİLİ",
+ "kanca_ekran": "WHY YOU DIDN'T COME? YANLIŞ",
+ "rozet": "4 CÜMLE · SONUNCUSU SENDE",
+ "cumleler": [
+  [
+   "Neden gelmedin?",
+   "Why didn't you come?"
+  ],
+  [
+   "Neden aramadın?",
+   "Why didn't you call?"
+  ],
+  [
+   "Neden söylemedin?",
+   "Why didn't you tell me?"
+  ],
+  [
+   "Neden yemedin?",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi why you didn't come der. Ama soru böyle kurulmaz. Bunları İngilizce nasıl dersin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Neden gelmedin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Why didn't you come?"
+  ],
+  [
+   "hoca",
+   "",
+   "Neden aramadın?"
+  ],
+  [
+   "hoca",
+   "",
+   "Why didn't you call?"
+  ],
+  [
+   "hoca",
+   "",
+   "Neden söylemedin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Why didn't you tell me?"
+  ],
+  [
+   "hoca",
+   "",
+   "Neden yemedin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Bunu sen çevir. Cevabını yorumlara yaz."
+  ]
+ ],
+ "kaynak": "Kural: wh- sorusu + did + özne + fiil (did not → didn't); 'Why you didn't come?' devrik olmadığı için yanlış (standart ders kitabı kuralı; bu çalışmada çevrim içi gramer sayfasına erişilemedi). come=gelmek, call=aramak/telefon etmek, tell=söylemek (tell + kişi: tell me), eat=yemek: FreeDict eng-tur + KeNet/PWN 3.1. Yorum cevabı: Why didn't you eat? 17 Ara.",
+ "fikir": "Enes 17 Ara 15:38: zeyneptheteacher_ 'Günlük konuşma dili' Reels'i gibi: beyaz tema (mermer masa, açık defter), numaralı Türkçe cümleler, son cümle boş, izleyici yoruma yazar.",
+ "cevap_son": "Why didn't you eat?"
+}
