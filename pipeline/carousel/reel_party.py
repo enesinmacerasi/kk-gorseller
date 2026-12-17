@@ -139,3 +139,113 @@ def wglass(level=0.0, t=0.0, scale=1.3, bubbles=0.0, lemon=False, col=WHITE):
         for a in (200, 240, 280, 320):
             an = math.radians(a); d.line((cx + 125, top + 5, cx + 125 + 46 * math.cos(an), top + 5 + 46 * math.sin(an)), fill=rind, width=4)
     return L.resize((int(L.width * scale), int(L.height * scale)), Image.LANCZOS)
+
+
+# ---- ELLE HAZIRLIK SAHNELERİ (Enes, 16 Aralık: "tuza bandırma, portakal kesme gibi animasyonlar daha çok izlenir"; 17 Aralık) ----
+# cut_scene: kesme tahtasında meyveyi bıçakla ikiye kesme (dilimler ayrılır, damlalar sıçrar)
+# squeeze_scene: el yarım meyveyi bir kabın üstünde sıkar (damlalar düşer)
+SKIN = (232, 180, 140); SKIN_D = (200, 146, 108)
+LEMON = ((246, 214, 40), (255, 240, 150), (255, 248, 196))
+LIME = ((96, 160, 40), (190, 226, 110), (220, 240, 160))
+
+
+def board(scale=1.0):
+    L = Image.new("RGBA", (760, 240), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((10, 30, 750, 230), 40, fill=(150, 98, 54))
+    d.rounded_rectangle((10, 10, 750, 200), 40, fill=(196, 140, 84))
+    for k in range(7):
+        y = 40 + k * 22; d.arc((60 + k * 30, y - 20, 700 - k * 20, y + 30), 190, 350, fill=(176, 122, 70), width=3)
+    d.ellipse((660, 60, 710, 110), fill=(150, 98, 54))
+    return L.resize((int(L.width * scale), int(L.height * scale)), Image.LANCZOS)
+
+
+def knife(scale=1.0):
+    """yatay bıçak, ağız aşağıda; sağda sap"""
+    L = Image.new("RGBA", (620, 140), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.polygon([(10, 60), (380, 30), (380, 100), (60, 96)], fill=(214, 222, 230))
+    d.line((40, 92, 380, 98), fill=(255, 255, 255), width=5)
+    d.rounded_rectangle((370, 22, 610, 108), 30, fill=(50, 36, 30))
+    for x in (430, 490, 550): d.ellipse((x - 9, 56, x + 9, 74), fill=(200, 200, 206))
+    return L.resize((int(L.width * scale), int(L.height * scale)), Image.LANCZOS)
+
+
+def whole(col, r=120):
+    rind, pulp, _ = col
+    L = Image.new("RGBA", (2 * r + 60, 2 * r), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.ellipse((30, 10, 2 * r + 30, 2 * r - 10), fill=rind)
+    d.ellipse((4, r - 22, 44, r + 22), fill=rind); d.ellipse((2 * r + 16, r - 22, 2 * r + 56, r + 22), fill=rind)
+    d.arc((70, 40, 2 * r - 10, 2 * r - 60), 200, 260, fill=(255, 255, 255, 170), width=12)
+    return L
+
+
+def half(col, r=110, ang=0.0):
+    """kesit yüzü bize bakan yarım meyve (daire), dilim çizgili"""
+    rind, pulp, light = col
+    L = Image.new("RGBA", (2 * r + 8, 2 * r + 8), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    c = r + 4
+    d.ellipse((c - r, c - r, c + r, c + r), fill=rind)
+    d.ellipse((c - r + 12, c - r + 12, c + r - 12, c + r - 12), fill=light)
+    d.ellipse((c - r + 22, c - r + 22, c + r - 22, c + r - 22), fill=pulp)
+    for k in range(9):
+        a = ang + k * 2 * math.pi / 9
+        d.line((c, c, c + (r - 22) * math.cos(a), c + (r - 22) * math.sin(a)), fill=light, width=6)
+    d.ellipse((c - 10, c - 10, c + 10, c + 10), fill=light)
+    return L
+
+
+def hand(scale=1.0, grip=0.0):
+    """yukarıdan sarkan yumruk (bilek üstte); grip 0..1 parmaklar sıkışır"""
+    L = Image.new("RGBA", (340, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((110, 0, 240, 170), 50, fill=SKIN_D)                 # bilek
+    d.rounded_rectangle((60, 120, 290, 300), 80, fill=SKIN)                  # avuç
+    sq = 14 * grip
+    for i in range(4):                                                        # parmaklar
+        x = 78 + i * 52 + sq * (1.5 - i) * .6
+        d.rounded_rectangle((x, 250 - sq, x + 50, 360 - sq), 25, fill=SKIN, outline=SKIN_D, width=4)
+    d.rounded_rectangle((20, 170, 90, 300), 34, fill=SKIN, outline=SKIN_D, width=4)  # başparmak
+    return L.resize((int(L.width * scale), int(L.height * scale)), Image.LANCZOS)
+
+
+def _drops(d, cx, cy, lt, col, n=10, spread=260, seed=1, up=True):
+    rr = random.Random(seed)
+    for i in range(n):
+        vx = rr.uniform(-1, 1) * spread; vy = (rr.uniform(-1.2, -.5) if up else rr.uniform(.1, .5)) * spread
+        x = cx + vx * lt; y = cy + vy * lt + 900 * lt * lt; r = rr.uniform(6, 12) * max(0, 1 - lt * .8)
+        if r > 1: d.ellipse((x - r, y - r * 1.3, x + r, y + r * 1.3), fill=col)
+
+
+def cut_scene(img, lt, cx, cy, col, paste_c, t_cut=.5):
+    """kesme tahtasında meyve; bıçak t_cut'ta iner, meyve iki yarıya ayrılır, damlalar sıçrar"""
+    paste_c(img, board(1.1), cx, cy + 110)
+    k = min(1, max(0, (lt - t_cut - .15) / .35)); k = 1 - (1 - k) ** 3
+    if lt < t_cut + .15:
+        paste_c(img, whole(col).rotate(4 * math.sin(lt * 6), expand=True), cx, cy - 30)
+    else:
+        h = half(col, 105)
+        paste_c(img, h.rotate(10 * k, expand=True), cx - 150 * k - 10, cy - 40 - 30 * k)
+        paste_c(img, h.rotate(-10 * k, expand=True), cx + 150 * k + 10, cy - 40 - 30 * k)
+        d = ImageDraw.Draw(img)
+        _drops(d, cx, cy - 60, min(.9, lt - t_cut - .15), col[1] + (255,), n=14, spread=380, seed=3)
+    # bıçak: yukarıdan iner, keser, kalkar ve sağa çıkar
+    if lt < t_cut: ky = -260 + 200 * (lt / t_cut)
+    elif lt < t_cut + .15: ky = -60 + 140 * ((lt - t_cut) / .15)
+    else: ky = 80 - 400 * min(1, (lt - t_cut - .15) / .5)
+    kx = 0 if lt < t_cut + .3 else 600 * min(1, (lt - t_cut - .3) / .4)
+    kn = knife(1.0).rotate(90, expand=True)
+    if kx < 590: paste_c(img, kn, cx + 20 + kx, cy - 200 + ky)
+
+
+def squeeze_scene(img, lt, cx, cy, col, paste_c, target_y=None, dur=1.6):
+    """el yarım meyveyi (kesit aşağıda) sıkar; damlalar aşağı (target_y) düşer"""
+    g = .5 + .5 * math.sin(lt * 10) if lt > .3 else 0
+    y = cy + 10 * g
+    h = half(col, 80).resize((170, 100))
+    paste_c(img, h.rotate(180, expand=True), cx + 4 * g, y + 140, shadow=False)
+    paste_c(img, hand(1.0, g).rotate(4 * g, expand=True), cx, y)
+    if lt > .35:
+        d = ImageDraw.Draw(img); ty = target_y or cy + 600
+        rr = random.Random(int(lt * 8))
+        for i in range(7):
+            p = ((lt * 2.2 + i / 7) % 1)
+            x = cx - 50 + rr.uniform(0, 100); yy = y + 190 + (ty - y - 190) * p
+            d.ellipse((x - 9, yy - 13, x + 9, yy + 13), fill=col[1] + (240,))
