@@ -329,12 +329,12 @@
   {
    "no": "032",
    "tur": "yaygin_hata",
-   "format": "defter",
+   "format": "defter_liste",
    "seviye": "A2",
-   "konu": "çeviri mantığı (soru + olumsuz + geçmiş): Neden gelmedin? → Why didn't you come? (Why you didn't come? değil)",
-   "klasor": "reels/032-ceviri-why",
+   "konu": "GÜNLÜK KONUŞMA DİLİ: Neden gelmedin/aramadın/söylemedin → Why didn't you come/call/tell me?; 4. 'Neden yemedin?' boş, yorumda",
+   "klasor": "reels/032b-ceviri-liste",
    "tarih": "2026-12-17 16:00",
-   "durum": "planlandı",
+   "durum": "planlandı (Enes 17 Ara 15:38: zeyneptheteacher_ tarzı beyaz defter, son cümle boş → 032b ile değiştirildi; ilk sürüm 032.mp4 kullanılmadı)",
    "buffer": "6b238684f2e4ce8c6e674db8"
   },
   {
@@ -422,7 +422,8 @@
  ],
  "fikirler": [
   "İlayda: oda betimleme (aynı oda, ses 'önünde/arkasında' der, izleyici hangisi olduğunu bulur) – in front of / behind / next to / between",
-  "phrasal verbs #2 adayı: get (get up, get on, get over, get along, get back…) ya da take"
+  "phrasal verbs #2 adayı: get (get up, get on, get over, get along, get back…) ya da take",
+  "Enes 17 Ara: defter = beyaz tema liste (pipeline/defter_liste.py): numaralı Türkçe cümleler + mavi İngilizce, SON CÜMLE BOŞ, 'CEVABI YORUMA YAZ'. Gelecek çalışmalara (TALIMAT) eklensin mi soruldu."
  ],
  "reels_format": "tahta",
  "muzik": "/home/claude/muz/m764.mp3",
@@ -437,7 +438,7 @@
  "siradaki_reels_seri": "sık hatalar",
  "dolu_slotlar": {
   "2026-12-17 12:15": "031 pasaparola B1",
-  "2026-12-17 16:00": "032 defter why didn't you",
+  "2026-12-17 16:00": "032b defter liste (beyaz, son cümle yorumda)",
   "2026-12-17 21:30": "033 20 kelime B1 (desert/dessert kancası)"
  },
  "seviye_dagilimi": {
@@ -559,7 +560,7 @@
    {
     "no": "032",
     "tarih": "2026-12-17 16:00",
-    "varyant": "B (yaygın hata: 'Çoğu kişi why you didn't come der…' + ekran WHY YOU DIDN'T COME? YANLIŞ + rozet 1 CÜMLE · 25 SANİYE) – ilk B'li defter, 028 (A) ile kıyas",
+    "varyant": "B (yaygın hata: 'Çoğu kişi why you didn't come der…' + ekran WHY YOU DIDN'T COME? YANLIŞ + rozet 4 CÜMLE · SONUNCUSU SENDE) – beyaz defter liste formatı, son cümle yorumda",
     "buffer": "6b238684f2e4ce8c6e674db8",
     "olcum": null
    },
