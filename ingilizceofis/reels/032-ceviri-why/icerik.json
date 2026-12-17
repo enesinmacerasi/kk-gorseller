@@ -1,0 +1,102 @@
+{
+ "format": "defter",
+ "dosya_no": 32,
+ "konu": "CÜMLE ÇEVİRİ MANTIĞI: Neden gelmedin? → Why didn't you come? (Why you didn't come? değil)",
+ "tur": "yaygin_hata",
+ "seviye": "A2",
+ "seri": "ÇEVİRİ MANTIĞI",
+ "kanca_ekran": "WHY YOU DIDN'T COME? YANLIŞ",
+ "rozet": "1 CÜMLE · 25 SANİYE",
+ "tr": "Neden gelmedin?",
+ "tr_satirlar": [
+  "Neden gelmedin?"
+ ],
+ "parcalar": [
+  [
+   "n",
+   "you"
+  ],
+  [
+   "di",
+   "did"
+  ],
+  [
+   "me",
+   "not"
+  ],
+  [
+   "gel",
+   "come?"
+  ],
+  [
+   "Neden",
+   "Why"
+  ]
+ ],
+ "en_sira": [
+  "Why",
+  "did",
+  "you",
+  "not",
+  "come?"
+ ],
+ "kisa": [
+  "did you not",
+  "didn't you"
+ ],
+ "son": "Why didn't you come?",
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi why you didn't come der. Ama İngilizcede soru böyle kurulmaz. Doğrusu ne?"
+  ],
+  [
+   "hoca",
+   "",
+   "Neden gelmedin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Sondan başla. Sen: you."
+  ],
+  [
+   "hoca",
+   "",
+   "Di, geçmiş zaman: did."
+  ],
+  [
+   "hoca",
+   "",
+   "Me, olumsuzluk: not."
+  ],
+  [
+   "hoca",
+   "",
+   "Gelmek: come."
+  ],
+  [
+   "hoca",
+   "",
+   "Neden: why."
+  ],
+  [
+   "hoca",
+   "",
+   "Soruda did öne geçer. Why did you not come?"
+  ],
+  [
+   "hoca",
+   "",
+   "Did you not, kısaca didn't you. Why didn't you come?"
+  ],
+  [
+   "hoca",
+   "",
+   "Kaydet. Sıradaki cümleyi sen çevir."
+  ]
+ ],
+ "kaynak": "Kural: wh- sorusunda soru kelimesi + yardımcı fiil (did) + özne + fiil; 'Why you didn't come?' devrik olmadığı için yanlış (standart dilbilgisi; bu çalışmada çevrim içi gramer sayfalarına erişilemedi, kural genel ders kitabı kuralı). why=neden, come=gelmek: FreeDict eng-tur + KeNet/PWN 3.1. 'Why did you not come?' dilbilgisel ama resmî; günlükte 'Why didn't you come?'. 17 Ara.",
+ "hoca_not": "Kısaltmada not, did'e yapışır ve öne geçer: didn't you (did not you olmaz)."
+}

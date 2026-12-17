@@ -1,0 +1,313 @@
+{
+ "format": "pasaparola",
+ "dosya_no": 31,
+ "konu": "PASAPAROLA B1 (A'dan Z'ye 26 kelime)",
+ "tur": "kelime",
+ "seviye": "B1",
+ "kanca_ekran": "İNGİLİZCE PASAPAROLA",
+ "seri": "PASAPAROLA",
+ "harfler": [
+  {
+   "harf": "A",
+   "kelime": "apologize",
+   "tr": "özür dilemek",
+   "icinde": false
+  },
+  {
+   "harf": "B",
+   "kelime": "budget",
+   "tr": "bütçe",
+   "icinde": false
+  },
+  {
+   "harf": "C",
+   "kelime": "colleague",
+   "tr": "meslektaş",
+   "icinde": false
+  },
+  {
+   "harf": "D",
+   "kelime": "disappointed",
+   "tr": "hayal kırıklığına uğramış",
+   "icinde": false
+  },
+  {
+   "harf": "E",
+   "kelime": "embarrassed",
+   "tr": "mahcup",
+   "icinde": false
+  },
+  {
+   "harf": "F",
+   "kelime": "frightened",
+   "tr": "korkmuş",
+   "icinde": false
+  },
+  {
+   "harf": "G",
+   "kelime": "goal",
+   "tr": "hedef",
+   "icinde": false
+  },
+  {
+   "harf": "H",
+   "kelime": "habit",
+   "tr": "alışkanlık",
+   "icinde": false
+  },
+  {
+   "harf": "I",
+   "kelime": "injury",
+   "tr": "yaralanma",
+   "icinde": false
+  },
+  {
+   "harf": "J",
+   "kelime": "judge",
+   "tr": "yargıç",
+   "icinde": false
+  },
+  {
+   "harf": "K",
+   "kelime": "keen",
+   "tr": "hevesli",
+   "icinde": false
+  },
+  {
+   "harf": "L",
+   "kelime": "leather",
+   "tr": "deri",
+   "icinde": false
+  },
+  {
+   "harf": "M",
+   "kelime": "mess",
+   "tr": "dağınıklık",
+   "icinde": false
+  },
+  {
+   "harf": "N",
+   "kelime": "narrow",
+   "tr": "dar",
+   "icinde": false
+  },
+  {
+   "harf": "O",
+   "kelime": "ordinary",
+   "tr": "sıradan",
+   "icinde": false
+  },
+  {
+   "harf": "P",
+   "kelime": "patient",
+   "tr": "sabırlı",
+   "icinde": false
+  },
+  {
+   "harf": "Q",
+   "kelime": "queue",
+   "tr": "kuyruk",
+   "icinde": false
+  },
+  {
+   "harf": "R",
+   "kelime": "reliable",
+   "tr": "güvenilir",
+   "icinde": false
+  },
+  {
+   "harf": "S",
+   "kelime": "succeed",
+   "tr": "başarmak",
+   "icinde": false
+  },
+  {
+   "harf": "T",
+   "kelime": "thief",
+   "tr": "hırsız",
+   "icinde": false
+  },
+  {
+   "harf": "U",
+   "kelime": "unusual",
+   "tr": "olağan dışı",
+   "icinde": false
+  },
+  {
+   "harf": "V",
+   "kelime": "valuable",
+   "tr": "değerli",
+   "icinde": false
+  },
+  {
+   "harf": "W",
+   "kelime": "wedding",
+   "tr": "düğün",
+   "icinde": false
+  },
+  {
+   "harf": "X",
+   "kelime": "expert",
+   "tr": "uzman",
+   "icinde": true
+  },
+  {
+   "harf": "Y",
+   "kelime": "youth",
+   "tr": "gençlik",
+   "icinde": false
+  },
+  {
+   "harf": "Z",
+   "kelime": "freeze",
+   "tr": "donmak",
+   "icinde": true
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce pasaparola!"
+  ],
+  [
+   "hoca",
+   "",
+   "Apologize."
+  ],
+  [
+   "hoca",
+   "",
+   "Budget."
+  ],
+  [
+   "hoca",
+   "",
+   "Colleague."
+  ],
+  [
+   "hoca",
+   "",
+   "Disappointed."
+  ],
+  [
+   "hoca",
+   "",
+   "Embarrassed."
+  ],
+  [
+   "hoca",
+   "",
+   "Frightened."
+  ],
+  [
+   "hoca",
+   "",
+   "Goal."
+  ],
+  [
+   "hoca",
+   "",
+   "Habit."
+  ],
+  [
+   "hoca",
+   "",
+   "Injury."
+  ],
+  [
+   "hoca",
+   "",
+   "Judge."
+  ],
+  [
+   "hoca",
+   "",
+   "Keen."
+  ],
+  [
+   "hoca",
+   "",
+   "Leather."
+  ],
+  [
+   "hoca",
+   "",
+   "Mess."
+  ],
+  [
+   "hoca",
+   "",
+   "Narrow."
+  ],
+  [
+   "hoca",
+   "",
+   "Ordinary."
+  ],
+  [
+   "hoca",
+   "",
+   "Patient."
+  ],
+  [
+   "hoca",
+   "",
+   "Queue."
+  ],
+  [
+   "hoca",
+   "",
+   "Reliable."
+  ],
+  [
+   "hoca",
+   "",
+   "Succeed."
+  ],
+  [
+   "hoca",
+   "",
+   "Thief."
+  ],
+  [
+   "hoca",
+   "",
+   "Unusual."
+  ],
+  [
+   "hoca",
+   "",
+   "Valuable."
+  ],
+  [
+   "hoca",
+   "",
+   "Wedding."
+  ],
+  [
+   "hoca",
+   "",
+   "Expert."
+  ],
+  [
+   "hoca",
+   "",
+   "Youth."
+  ],
+  [
+   "hoca",
+   "",
+   "Freeze."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "CEFR: Oxford 3000/5000 by CEFR level (ittuann/The-Oxford-5000-Word-Lists PDF kopyası): apologize, disappointed, embarrassed, frightened, judge, keen, leather, mess, queue, reliable, valuable, youth, freeze B1; budget, patient (sıfat) B2; colleague, goal, habit, injury, narrow, ordinary, succeed, thief, unusual, wedding, expert A2. Anlam (iki kaynak): FreeDict eng-tur (fd-dictionaries) + Princeton WordNet 3.1 tanımı / Türkçe WordNet KeNet (ILR bağlantısı). nervous (FreeDict 'sinirli' diyor, kanalın 'nervous ≠ sinirli' içeriğiyle çelişmesin) ve ambitious (ikinci kaynak yok) çıkarıldı. 17 Ara.",
+ "giris_ses": "İngilizce pasaparola. (ses_giris.mp3, 023'ten)",
+ "bekleme_sn": 3,
+ "rozet": "26 HARF · 3 SANİYE"
+}

@@ -75,8 +75,8 @@ def render(folder, out, muzik=None):
     # parçaların Türkçe cümledeki konumları (satır, x0, x1, renk)
     PP = []
     def seg(p):
-        for li, l in enumerate(TL):
-            i0 = l.find(p)
+        for li in reversed(range(len(TL))):   # parçalar sondan gelir: en sağdaki eşleşme (17 Ara: "n" Neden'deki n'yi seçmesin)
+            l = TL[li]; i0 = l.rfind(p)
             if i0 >= 0: return [(li, TX + fTR.getlength(l[:i0]), TX + fTR.getlength(l[:i0 + len(p)]))]
         return sum((seg(w_) for w_ in p.split()), []) if " " in p else []
     for k, (p, e) in enumerate(c["parcalar"]):

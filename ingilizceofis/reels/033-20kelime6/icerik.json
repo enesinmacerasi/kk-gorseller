@@ -1,0 +1,466 @@
+{
+ "format": "kelime",
+ "dosya_no": 33,
+ "seviye": "B1",
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "DESERT Mİ DESSERT Mİ?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Dessert yerine desert dersen, tatlı değil çöl istersin. Peki bu 20 kelimeyi biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Cousin.",
+   {
+    "en": "Cousin",
+    "tr": "kuzen",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kuzen.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Recipe.",
+   {
+    "en": "Recipe",
+    "tr": "tarif",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tarif.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Proud.",
+   {
+    "en": "Proud",
+    "tr": "gururlu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gururlu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Stare.",
+   {
+    "en": "Stare",
+    "tr": "dik dik bakmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dik dik bakmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Refuse.",
+   {
+    "en": "Refuse",
+    "tr": "reddetmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Reddetmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bother.",
+   {
+    "en": "Bother",
+    "tr": "rahatsız etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rahatsız etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wealthy.",
+   {
+    "en": "Wealthy",
+    "tr": "zengin",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Zengin.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Damage.",
+   {
+    "en": "Damage",
+    "tr": "hasar",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hasar.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Belong.",
+   {
+    "en": "Belong",
+    "tr": "ait olmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ait olmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cheat.",
+   {
+    "en": "Cheat",
+    "tr": "hile yapmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hile yapmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Scream.",
+   {
+    "en": "Scream",
+    "tr": "çığlık atmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çığlık atmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Decorate.",
+   {
+    "en": "Decorate",
+    "tr": "süslemek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Süslemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Solve.",
+   {
+    "en": "Solve",
+    "tr": "çözmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çözmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Swallow.",
+   {
+    "en": "Swallow",
+    "tr": "yutmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yutmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Deliver.",
+   {
+    "en": "Deliver",
+    "tr": "teslim etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Teslim etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Injure.",
+   {
+    "en": "Injure",
+    "tr": "yaralamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yaralamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gather.",
+   {
+    "en": "Gather",
+    "tr": "toplamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Toplamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Attract.",
+   {
+    "en": "Attract",
+    "tr": "cezbetmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cezbetmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Spill.",
+   {
+    "en": "Spill",
+    "tr": "dökmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dökmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Purpose.",
+   {
+    "en": "Purpose",
+    "tr": "amaç",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Amaç.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Cousin",
+   "kuzen"
+  ],
+  [
+   "Recipe",
+   "tarif"
+  ],
+  [
+   "Proud",
+   "gururlu"
+  ],
+  [
+   "Stare",
+   "dik dik bakmak"
+  ],
+  [
+   "Refuse",
+   "reddetmek"
+  ],
+  [
+   "Bother",
+   "rahatsız etmek"
+  ],
+  [
+   "Wealthy",
+   "zengin"
+  ],
+  [
+   "Damage",
+   "hasar"
+  ],
+  [
+   "Belong",
+   "ait olmak"
+  ],
+  [
+   "Cheat",
+   "hile yapmak"
+  ],
+  [
+   "Scream",
+   "çığlık atmak"
+  ],
+  [
+   "Decorate",
+   "süslemek"
+  ],
+  [
+   "Solve",
+   "çözmek"
+  ],
+  [
+   "Swallow",
+   "yutmak"
+  ],
+  [
+   "Deliver",
+   "teslim etmek"
+  ],
+  [
+   "Injure",
+   "yaralamak"
+  ],
+  [
+   "Gather",
+   "toplamak"
+  ],
+  [
+   "Attract",
+   "cezbetmek"
+  ],
+  [
+   "Spill",
+   "dökmek"
+  ],
+  [
+   "Purpose",
+   "amaç"
+  ]
+ ],
+ "kaynak": "CEFR: Oxford 3000/5000 by CEFR level (ittuann PDF kopyası): cousin A1; recipe, refuse, belong, solve, purpose A2; proud, bother, damage, cheat, decorate, deliver, injure, gather, attract B1; stare, wealthy, scream B2 (Oxford 3000), swallow, spill B2 (Oxford 5000). Anlam (iki kaynak): FreeDict eng-tur (kuzen, yemek tarifi, gururlu, stare at = dik dik bakmak, reddetmek, rahatsız etmek, zengin, hasar, ait olmak, hile yapmak, çığlık atmak, çözmek, yutmak, teslim etmek, toplamak, cezbetmek, dökmek, maksat) + PWN 3.1/KeNet (kuzen, tarif, gururlu, dik dik bakmak=glare, reddetmek, canını sıkmak, zengin=wealthy, hasar, ait olmak, hile yapmak=cheat, çığlık atmak, süslemek, çözmek, yutmak, teslim etmek, yaralamak, toplamak, çekmek, dökmek, amaç). decorate=süslemek FreeDict + KeNet; injure=yaralamak KeNet + FreeDict 'incitmek, zarar vermek'. Kanca: desert=çöl (Oxford A2), dessert=tatlı: FreeDict + KeNet. ambitious/sigh çıkarıldı (ikinci kaynak yok / C1). 17 Ara.",
+ "fikir": "Kanca varyant B (yaygın hata merakı), 030b'nin accuse/excuse kalıbı"
+}
