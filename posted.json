@@ -1053,7 +1053,7 @@
    "kaynak": "migros.com.tr Dimes/Cappy/Tropicana vişne nektarı (eklenmiş şeker); chowhound.com/1697843/balance-sweet-drinks-lemon-juice; mixthatdrink.com/how-to-balance-sweet-and-sour-in-cocktails",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r43.json; 474 karakter = 190 kredi",
    "caption": "Votka vişneyi limonsuz yapma! Şurup gibi olur.\n📕 Ölçüler e-kitapta. %20 indirim 31 Aralık'ta bitiyor, son 14 gün. Link profilde.\n\nTaze limonu ikiye kes, suyunu doğrudan bardağa sık. Bardağı ağzına kadar buzla doldur, votkayı ekle, üstünü buz gibi vişne suyuyla tamamla. Neden? Paketteki vişne nektarında eklenmiş şeker var, votka onu kesmez. Limonun ekşisi tatlıyı dengeler, içki ferahlar.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirim 31 Aralık'ta bitiyor: son 14 gün.\n\nKaydet, bir dahaki votka vişnede dene. Sen limon sıkar mısın, yoksa sade mi içersin? Votka vişne seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #votka #votkavisne #kokteyltarifi",
-   "buffer_id": null
+   "buffer_id": "6b24e06453ff05cb290ca6db"
   },
   {
    "n": 44,
@@ -1069,7 +1069,7 @@
    "kaynak": "vinepair.com/articles/how-rim-cocktail-salt-margarita; chowhound.com/1712427; foodrepublic.com/1462758",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r44.json; 532 karakter = 213 kredi; atempo 1.10",
    "caption": "Margarita'da kadehin tamamını tuzlama! Yarısı yeter.\n📕 Ölçüler e-kitapta. %20 indirim 31 Aralık'ta bitiyor, son 14 gün. Link profilde.\n\nLime'ı ikiye kes. Barmen notu: lime'ı kadehin sadece yarısında gezdir, dış kenarını tuza bandır. Kapaklı bir kavanoza lime suyunu sık, tekilayı ve portakal likörünü ekle, buzla sıkıca çalkala, tuzlu kadehe süz. Neden? Yarısı tuzlu olunca her yudumu sen seçersin: ister tuzlu, ister sade. İçeri kaçan tuz da içkinin tadını bozar.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirim 31 Aralık'ta bitiyor: son 14 gün.\n\nTarifler 10 yıllık bar şefinden.\n\nKaydet, bir dahaki Margarita'da dene. Sen tuzlu mu seversin, tuzsuz mu? Margarita seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #margarita #barmennotu #kokteyltarifi",
-   "buffer_id": null
+   "buffer_id": "6b24e06487fe2d6a4474f73c"
   },
   {
    "n": 45,
@@ -1085,7 +1085,7 @@
    "kaynak": "winesofgermany.com/our-wine/wine-and-food/wine-and-food/324/bowle; food.com/recipe/pfirsichbowle-german-sparkling-peach-wine-punch-62157; coppenrath-wiese.de Früchtebowle (konserve şeftali)",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r45.json; 501 karakter = 200 kredi; atempo 1.05",
    "caption": "Almanlar şaraba şeftali katar!\n📕 Partiye 10 kişilik 50 tarif: Kalabalığa Kokteyl, 49,90 TL. Link profilde.\n\nAdı Bowle (\"bole\" diye okunur): Almanya'nın meyveli şarap punch'ı. Şeftaliyi dilimle, kışın konserve şeftali de olur. Dilimleri sürahiye at, üstüne beyaz şarabı dök, buzdolabında birkaç saat beklet; şeftalinin tadı şaraba geçsin. Misafir gelince köpüklü şarabı en son ekle. Erken eklersen gazı kaçar; son anda eklersen 10 kişilik sürahi masaya köpük köpük gelir. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, kalabalık sofrada lazım olacak. Sen şarabına hangi meyveyi katardın? Şarap seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #yilbasi #sarap #bowle",
-   "buffer_id": null
+   "buffer_id": "6b24e06593eccca857bd5e03"
   }
  ],
  "schedule": {
@@ -1636,7 +1636,7 @@
    "son": "tarif",
    "ai": false,
    "caption": "Sulu rakı, şaraptan sert.\n\nHerkesin bildiği 6 içki, bardaktaki hâliyle. Klasik tariflere göre, buzun suyu dahil yaklaşık değerler:\n1. Bira, yaklaşık %5\n2. Cin tonik, yaklaşık %9\n3. Votka portakal, yaklaşık %12\n4. Kırmızı şarap, yaklaşık %13\n5. Sulu rakı, yaklaşık %14-20\n6. Sek viski, yaklaşık %40\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, masada tartışma çıkarsa lazım olacak.\n\n#konusankokteyller #kokteyltarifi #kokteyl #raki #sarap",
-   "buffer_id": null
+   "buffer_id": "6b24e0654242b7afb6355951"
   }
  ],
  "extra_posts": [
