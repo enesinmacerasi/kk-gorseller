@@ -1,0 +1,118 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 35,
+ "seviye": "A2",
+ "konu": "SIK HATALAR #2 anlatımlı: eksik/fazla kelime (listen to, ask me, wait for, discuss, explain to, enter)",
+ "tur": "yaygin_hata",
+ "kanca_ekran": "LISTEN MUSIC YANLIŞ",
+ "seri": "SIK HATALAR",
+ "rozet": "6 HATA · 6 ÖRNEK",
+ "basliklar": [
+  "WRONG",
+  "RIGHT"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi listen music der. Ama arada bir kelime eksik. Hangisi?"
+  ],
+  [
+   "hoca",
+   "",
+   "Listen music. Müzik dinlemek. Bir kelime eksik.",
+   [
+    "listen music",
+    "listen to music",
+    "müzik dinlemek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Listen to music. I listen to music every day."
+  ],
+  [
+   "hoca",
+   "",
+   "Ask to me. Bana sormak. Burada bir kelime fazla.",
+   [
+    "ask to me",
+    "ask me",
+    "bana sormak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Ask me. You can ask me anything."
+  ],
+  [
+   "hoca",
+   "",
+   "Wait me. Beni beklemek. Yine eksik var.",
+   [
+    "wait me",
+    "wait for me",
+    "beni beklemek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Wait for me. Wait for me outside."
+  ],
+  [
+   "hoca",
+   "",
+   "Discuss about. Bir konuyu tartışmak. Biri fazla.",
+   [
+    "discuss about",
+    "discuss",
+    "tartışmak, görüşmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Discuss. We discussed the plan."
+  ],
+  [
+   "hoca",
+   "",
+   "Explain me. Bana açıklamak. Bir kelime eksik.",
+   [
+    "explain me",
+    "explain to me",
+    "bana açıklamak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Explain to me. Explain to me how it works."
+  ],
+  [
+   "hoca",
+   "",
+   "Enter to. İçeri girmek. Son kelime fazla.",
+   [
+    "enter to",
+    "enter",
+    "içeri girmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Enter. She entered the room."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "listen to / discuss (about'suz) / wait for me: 3d-universal.com 'wrong prepositions' + Oxford 5000 örnekleri (listen to, discuss something, wait for); enter (to'suz): englishalex.com + promova.com; explain sth to sb ve ask sb: englishgrammar.org 'verbs common mistakes 2' + Oxford 5000. Nüans: 'enter into an agreement' ayrı kalıp, oda için değil. Anlam: FreeDict eng-tur. 18 Ara."
+}

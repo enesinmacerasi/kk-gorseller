@@ -1,0 +1,77 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 34,
+ "konu": "SİTEM CÜMLELERİ: -meliydin → You should have … (4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "baslik": "SİTEM CÜMLELERİ",
+ "kanca_ekran": "İNGİLİZCE SİTEM ET",
+ "rozet": "4 CÜMLE · SONUNCUSU SENDE",
+ "cumleler": [
+  [
+   "Gelmeliydin.",
+   "You should have come."
+  ],
+  [
+   "Beni aramalıydın.",
+   "You should have called me."
+  ],
+  [
+   "Bana söylemeliydin.",
+   "You should have told me."
+  ],
+  [
+   "Beklemeliydin.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Arkadaşına sitem edeceksin. İngilizce nasıl dersin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Gelmeliydin."
+  ],
+  [
+   "hoca",
+   "",
+   "You should have come."
+  ],
+  [
+   "hoca",
+   "",
+   "Beni aramalıydın."
+  ],
+  [
+   "hoca",
+   "",
+   "You should have called me."
+  ],
+  [
+   "hoca",
+   "",
+   "Bana söylemeliydin."
+  ],
+  [
+   "hoca",
+   "",
+   "You should have told me."
+  ],
+  [
+   "hoca",
+   "",
+   "Beklemeliydin."
+  ],
+  [
+   "hoca",
+   "",
+   "Bunu sen çevir. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "You should have waited.",
+ "kaynak": "should have + past participle (V3) = geçmişte yapılmamış ama yapılsa iyi olacak şey, pişmanlık/sitem: ecenglish.com 'using should have to talk about regrets' + grammarbank.com 'Should / Ought to / Must Have V3'. come-come, call-called, tell-told, wait-waited: Oxford 5000 tanımları + FreeDict eng-tur. 18 Ara."
+}

@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 36,
+ "seviye": "B1",
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "CHICKEN MI KITCHEN MI?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Chicken yerine kitchen dersen, tavuk değil mutfak istersin. Peki bu 20 kelimeyi biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Knife.",
+   {
+    "en": "Knife",
+    "tr": "bıçak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bıçak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Promise.",
+   {
+    "en": "Promise",
+    "tr": "söz vermek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Söz vermek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Weird.",
+   {
+    "en": "Weird",
+    "tr": "garip",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Garip.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shout.",
+   {
+    "en": "Shout",
+    "tr": "bağırmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bağırmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Blame.",
+   {
+    "en": "Blame",
+    "tr": "suçlamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Suçlamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Protect.",
+   {
+    "en": "Protect",
+    "tr": "korumak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Korumak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Convince.",
+   {
+    "en": "Convince",
+    "tr": "ikna etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İkna etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Noisy.",
+   {
+    "en": "Noisy",
+    "tr": "gürültülü",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gürültülü.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Owe.",
+   {
+    "en": "Owe",
+    "tr": "borçlu olmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Borçlu olmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Threaten.",
+   {
+    "en": "Threaten",
+    "tr": "tehdit etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tehdit etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hide.",
+   {
+    "en": "Hide",
+    "tr": "saklamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Saklamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Survive.",
+   {
+    "en": "Survive",
+    "tr": "hayatta kalmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hayatta kalmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Anxious.",
+   {
+    "en": "Anxious",
+    "tr": "endişeli",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Endişeli.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Earn.",
+   {
+    "en": "Earn",
+    "tr": "para kazanmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Para kazanmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Escape.",
+   {
+    "en": "Escape",
+    "tr": "kaçmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Witness.",
+   {
+    "en": "Witness",
+    "tr": "tanık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tanık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Reduce.",
+   {
+    "en": "Reduce",
+    "tr": "azaltmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Azaltmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Attitude.",
+   {
+    "en": "Attitude",
+    "tr": "tutum",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tutum.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bury.",
+   {
+    "en": "Bury",
+    "tr": "gömmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gömmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Satisfied.",
+   {
+    "en": "Satisfied",
+    "tr": "memnun",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Memnun.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Knife",
+   "bıçak"
+  ],
+  [
+   "Promise",
+   "söz vermek"
+  ],
+  [
+   "Weird",
+   "garip"
+  ],
+  [
+   "Shout",
+   "bağırmak"
+  ],
+  [
+   "Blame",
+   "suçlamak"
+  ],
+  [
+   "Protect",
+   "korumak"
+  ],
+  [
+   "Convince",
+   "ikna etmek"
+  ],
+  [
+   "Noisy",
+   "gürültülü"
+  ],
+  [
+   "Owe",
+   "borçlu olmak"
+  ],
+  [
+   "Threaten",
+   "tehdit etmek"
+  ],
+  [
+   "Hide",
+   "saklamak"
+  ],
+  [
+   "Survive",
+   "hayatta kalmak"
+  ],
+  [
+   "Anxious",
+   "endişeli"
+  ],
+  [
+   "Earn",
+   "para kazanmak"
+  ],
+  [
+   "Escape",
+   "kaçmak"
+  ],
+  [
+   "Witness",
+   "tanık"
+  ],
+  [
+   "Reduce",
+   "azaltmak"
+  ],
+  [
+   "Attitude",
+   "tutum"
+  ],
+  [
+   "Bury",
+   "gömmek"
+  ],
+  [
+   "Satisfied",
+   "memnun"
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): knife, promise, shout, protect, noisy, hide, earn, reduce A2; convince, survive, escape, attitude, bury B1; weird, blame, owe, threaten, anxious, witness, satisfied B2. Türkçe karşılık: FreeDict eng-tur (satisfied: satisfy maddesi). Kanca: chicken=tavuk, kitchen=mutfak (ikisi A1), aynı iki kaynak. 18 Ara."
+}

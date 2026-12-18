@@ -1,0 +1,98 @@
+{
+ "dosya_no": 37,
+ "konu": "GEÇMİŞ OLSUN",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "kanca": "“Geçmiş olsun” her zaman “get well soon” değil.",
+ "sayfalar": [
+  {
+   "kart": [
+    "GET WELL SOON",
+    "her “geçmiş olsun” DEĞİL",
+    false,
+    "SANDIĞIN KARŞILIK:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Arkadaşımın cüzdanı çalınmış, “Get well soon!” dedim. Garip garip baktı."
+    ],
+    [
+     "hoca",
+     "O, hasta ya da yaralı birine söylenir. “Çabuk iyileş” demek."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "GET WELL SOON",
+    "çabuk iyileş",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Hasta olan arkadaşıma söyleyebilirim yani?"
+    ],
+    [
+     "hoca",
+     "Evet, tam yeri: “Get well soon!” Daha samimi hâli: “Feel better soon!”"
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "I'M SORRY TO HEAR THAT",
+    "bunu duyduğuma üzüldüm",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Cüzdanı çalınana ne diyeyim?"
+    ],
+    [
+     "hoca",
+     "“I'm so sorry to hear that.” Biri kötü bir haber verince bunu söyle."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "I'M GLAD YOU'RE OKAY",
+    "iyi olmana sevindim",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Kaza geçirdi ama bir şeyi yok. Ona?"
+    ],
+    [
+     "hoca",
+     "“I'm so glad you're okay.” Kazayı ucuz atlatana böyle denir."
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "HASTAYA",
+   "GET WELL SOON"
+  ],
+  [
+   "HASTAYA (SAMİMİ)",
+   "FEEL BETTER SOON"
+  ],
+  [
+   "KÖTÜ HABERE",
+   "I'M SORRY TO HEAR THAT"
+  ],
+  [
+   "KAZA ATLATANA",
+   "I'M GLAD YOU'RE OKAY"
+  ]
+ ],
+ "soru": "Arkadaşın “I'm sick.” yazdı. İngilizce ne cevap verirsin? Kaydet, lazım olunca bak.",
+ "kaynak": "geçmiş olsun'un kapsamı: insideoutinistanbul.com + ling-app.com (hastalık, kaza, zor dönem); get well soon = iyileşme dileği: Dictionary.com 'get well' + engoo.com (ill or injured); feel better soon, sorry to hear that, so glad you're okay: lemonacademy.co.uk 'Geçmiş olsun İngilizce' + engoo.com. 18 Ara."
+}
