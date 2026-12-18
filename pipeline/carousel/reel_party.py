@@ -146,6 +146,7 @@ def wglass(level=0.0, t=0.0, scale=1.3, bubbles=0.0, lemon=False, col=WHITE):
 # squeeze_scene: el yarım meyveyi bir kabın üstünde sıkar (damlalar düşer)
 SKIN = (232, 180, 140); SKIN_D = (200, 146, 108)
 LEMON = ((246, 214, 40), (255, 240, 150), (255, 248, 196))
+PEACH = ((236, 120, 70), (252, 190, 90), (255, 216, 140), (130, 70, 40))  # 4. renk çekirdek -> dilim çizgisi yok
 LIME = ((96, 160, 40), (190, 226, 110), (220, 240, 160))
 
 
@@ -170,8 +171,15 @@ def knife(scale=1.0):
 
 
 def whole(col, r=120):
-    rind, pulp, _ = col
+    rind, pulp = col[:2]
     L = Image.new("RGBA", (2 * r + 60, 2 * r), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    if len(col) > 3:  # çekirdekli meyve (şeftali): uçsuz, oluklu, sap ve yaprak
+        d.ellipse((30, 10, 2 * r + 30, 2 * r - 10), fill=rind)
+        d.chord((30, 10, 2 * r + 30, 2 * r - 10), 120, 300, fill=pulp)
+        d.arc((r - 30, 14, r + 130, 2 * r - 14), 110, 250, fill=(206, 90, 60), width=7)
+        d.polygon([(r + 30, 22), (r + 90, 0), (r + 130, 20), (r + 80, 40)], fill=(90, 150, 60))
+        d.line((r + 30, 30, r + 34, 6), fill=(110, 70, 40), width=9)
+        return L
     d.ellipse((30, 10, 2 * r + 30, 2 * r - 10), fill=rind)
     d.ellipse((4, r - 22, 44, r + 22), fill=rind); d.ellipse((2 * r + 16, r - 22, 2 * r + 56, r + 22), fill=rind)
     d.arc((70, 40, 2 * r - 10, 2 * r - 60), 200, 260, fill=(255, 255, 255, 170), width=12)
@@ -180,12 +188,21 @@ def whole(col, r=120):
 
 def half(col, r=110, ang=0.0):
     """kesit yüzü bize bakan yarım meyve (daire), dilim çizgili"""
-    rind, pulp, light = col
+    rind, pulp, light = col[:3]
     L = Image.new("RGBA", (2 * r + 8, 2 * r + 8), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     c = r + 4
     d.ellipse((c - r, c - r, c + r, c + r), fill=rind)
     d.ellipse((c - r + 12, c - r + 12, c + r - 12, c + r - 12), fill=light)
     d.ellipse((c - r + 22, c - r + 22, c + r - 22, c + r - 22), fill=pulp)
+    if len(col) > 3:  # çekirdek
+        d.ellipse((c - r + 8, c - r + 8, c + r - 8, c + r - 8), fill=pulp)
+        d.ellipse((c - r * .62, c - r * .64, c + r * .62, c + r * .64), fill=(246, 150, 76))
+        for k in range(16):
+            a = k * 2 * math.pi / 16; d.line((c + r * .36 * math.cos(a), c + r * .36 * math.sin(a), c + r * .56 * math.cos(a), c + r * .56 * math.sin(a)), fill=(226, 90, 60), width=4)
+        d.ellipse((c - r * .36, c - r * .4, c + r * .36, c + r * .4), fill=(226, 90, 60))
+        d.ellipse((c - r * .28, c - r * .34, c + r * .28, c + r * .34), fill=col[3])
+        d.arc((c - r * .16, c - r * .26, c + r * .1, c + r * .26), 100, 260, fill=(170, 104, 62), width=5)
+        return L
     for k in range(9):
         a = ang + k * 2 * math.pi / 9
         d.line((c, c, c + (r - 22) * math.cos(a), c + (r - 22) * math.sin(a)), fill=light, width=6)

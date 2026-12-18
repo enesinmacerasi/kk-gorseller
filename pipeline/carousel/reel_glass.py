@@ -52,7 +52,7 @@ def jug(level=.8, col=(200, 120, 40), n_ice=0, t=0.0, scale=1.0, frost=0.0):
         for k, (cx, cy) in enumerate([(140, y + 60), (250, y + 90), (190, y + 170)][:n_ice]):
             ice(d, cx, cy + 4 * math.sin(t * 5 + cx), 40, rr.uniform(-.5, .5), 200)
     d.rounded_rectangle((x0, top, x1, bot), 40, outline=CREAM, width=9)
-    d.polygon([(x0 + 10, top), (x0 - 40, top - 30), (x0 + 30, top + 10)], fill=CREAM)
+    d.polygon([(x0 + 2, top + 64), (x0 - 40, top + 8), (x0 + 44, top - 4)], fill=CREAM)
     d.arc((x1 - 40, top + 60, x1 + 70, top + 260), -90, 90, fill=CREAM, width=18)
     if frost > 0:  # soğuk buğu noktaları
         rf = random.Random(9)
