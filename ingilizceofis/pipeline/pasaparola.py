@@ -148,6 +148,8 @@ def render(folder, out, muzik=None):
             fl = KX.B(int(bw * 1.2))
             for q in range(L):
                 bx = x0 + q * (bw + gap)
+                if word[q] == "-":   # tire kutusuz, baştan görünür (X-RAY)
+                    ld.rounded_rectangle((bx + bw * .2, yb + bw * .6, bx + bw * .8, yb + bw * .75), 3, fill=(255, 255, 255, 255)); continue
                 rv = (t - ta) / max(0.3, tb - ta) * L - q if t >= ta else -1
                 fill = (34, 197, 94, 255) if rv >= 0 else (30, 40, 80, 255)
                 ld.rounded_rectangle((bx, yb, bx + bw, yb + bw * 1.35), 8, fill=fill, outline=(255, 255, 255, 200), width=3)
@@ -162,7 +164,7 @@ def render(folder, out, muzik=None):
                 fa = KX.B(int(fw * (0.6 + 0.4 * kk)))
                 ld.text((CX - ld.textlength(cap, font=fa) / 2, CY + 150), cap, font=fa, fill=(255, 255, 255, int(255 * kk)))
             img.alpha_composite(lay); d = ImageDraw.Draw(img)
-            prog = f"{cur + 1}/{n}"; d.text((CX - d.textlength(prog, font=fSmall) / 2, CY + PR - 70), prog, font=fSmall, fill=(160, 175, 220))
+            prog = f"{cur + 1}/{n}" if t < tb - 0.05 else ""; d.text((CX - d.textlength(prog, font=fSmall) / 2, CY + PR - 70), prog, font=fSmall, fill=(160, 175, 220))
         else:
             g = "A'DAN Z'YE" if cur < 0 else f"{n} KELİME"; f = KX.B(110); d.text((CX - d.textlength(g, font=f) / 2, CY - 70), g, font=f, fill=CREAM)
         # başlık + seviye

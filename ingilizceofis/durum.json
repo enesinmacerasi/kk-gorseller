@@ -401,7 +401,7 @@
    "konu": "pasaparola A2 #2: adventure…prize (26 kelime)",
    "klasor": "reels/038-pasaparola-a2",
    "tarih": "2026-12-19 12:15",
-   "durum": "planlandı",
+   "durum": "yayınlandı 12:18 – HATALI: X=experience, Z=prize o harfle başlamıyor (Enes tepki gösterdi). Düzeltilmiş sürüm reels/038b.mp4 (x-ray, zero) hazır, Enes'in kararı bekleniyor",
    "buffer": "6b2628924d1fecd24a8feaa6"
   },
   {
@@ -410,9 +410,9 @@
    "format": "defter_liste",
    "seviye": "B1",
    "konu": "DAHA …-MEDİM: Daha yemedim/bitirmedim/karar vermedim → I haven't eaten/finished/decided yet; 4. 'Daha başlamadım' boş, yorumda (I haven't started yet.)",
-   "klasor": "reels/039-daha-yet",
+   "klasor": "reels/039b-daha-yet-anlatim",
    "tarih": "2026-12-19 16:00",
-   "durum": "planlandı",
+   "durum": "planlandı (Enes 19 Ara: aceleci olmasın → anlatımlı 48 sn sürüm 039b; ilk sürüm 039.mp4 kullanılmadı)",
    "buffer": "6b262893d0c4ec9f2a413c5e"
   },
   {
@@ -730,7 +730,7 @@
    {
     "no": "039",
     "tarih": "2026-12-19 16:00",
-    "varyant": "kısa soru kancası (032b ile aynı ses: 'Bunları İngilizce nasıl dersin?') + ekran “DAHA YEMEDİM” NASIL DENİR? + rozet 4 CÜMLE · SONUNCUSU SENDE",
+    "varyant": "anlatımlı yavaş defter: 'Bunları İngilizce nasıl dersin? Gel, birlikte kuralım.' + ekran “DAHA YEMEDİM” NASIL DENİR? + rozet BİRLİKTE KURALIM (süre yok)",
     "buffer": "6b262893d0c4ec9f2a413c5e",
     "olcum": null
    },

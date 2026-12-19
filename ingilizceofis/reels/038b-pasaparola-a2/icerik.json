@@ -1,0 +1,313 @@
+{
+ "format": "pasaparola",
+ "dosya_no": 38,
+ "konu": "PASAPAROLA A2 #2 (A'dan Z'ye 26 kelime)",
+ "tur": "kelime",
+ "seviye": "A2",
+ "kanca_ekran": "İNGİLİZCE PASAPAROLA",
+ "seri": "PASAPAROLA",
+ "harfler": [
+  {
+   "harf": "A",
+   "kelime": "adventure",
+   "tr": "macera",
+   "icinde": false
+  },
+  {
+   "harf": "B",
+   "kelime": "bridge",
+   "tr": "köprü",
+   "icinde": false
+  },
+  {
+   "harf": "C",
+   "kelime": "cloud",
+   "tr": "bulut",
+   "icinde": false
+  },
+  {
+   "harf": "D",
+   "kelime": "dream",
+   "tr": "rüya",
+   "icinde": false
+  },
+  {
+   "harf": "E",
+   "kelime": "enemy",
+   "tr": "düşman",
+   "icinde": false
+  },
+  {
+   "harf": "F",
+   "kelime": "forest",
+   "tr": "orman",
+   "icinde": false
+  },
+  {
+   "harf": "G",
+   "kelime": "guest",
+   "tr": "misafir",
+   "icinde": false
+  },
+  {
+   "harf": "H",
+   "kelime": "hole",
+   "tr": "delik",
+   "icinde": false
+  },
+  {
+   "harf": "I",
+   "kelime": "insect",
+   "tr": "böcek",
+   "icinde": false
+  },
+  {
+   "harf": "J",
+   "kelime": "joke",
+   "tr": "şaka",
+   "icinde": false
+  },
+  {
+   "harf": "K",
+   "kelime": "king",
+   "tr": "kral",
+   "icinde": false
+  },
+  {
+   "harf": "L",
+   "kelime": "lake",
+   "tr": "göl",
+   "icinde": false
+  },
+  {
+   "harf": "M",
+   "kelime": "mirror",
+   "tr": "ayna",
+   "icinde": false
+  },
+  {
+   "harf": "N",
+   "kelime": "nurse",
+   "tr": "hemşire",
+   "icinde": false
+  },
+  {
+   "harf": "O",
+   "kelime": "owner",
+   "tr": "sahip",
+   "icinde": false
+  },
+  {
+   "harf": "P",
+   "kelime": "pocket",
+   "tr": "cep",
+   "icinde": false
+  },
+  {
+   "harf": "Q",
+   "kelime": "queen",
+   "tr": "kraliçe",
+   "icinde": false
+  },
+  {
+   "harf": "R",
+   "kelime": "roof",
+   "tr": "çatı",
+   "icinde": false
+  },
+  {
+   "harf": "S",
+   "kelime": "secret",
+   "tr": "sır",
+   "icinde": false
+  },
+  {
+   "harf": "T",
+   "kelime": "toy",
+   "tr": "oyuncak",
+   "icinde": false
+  },
+  {
+   "harf": "U",
+   "kelime": "unhappy",
+   "tr": "mutsuz",
+   "icinde": false
+  },
+  {
+   "harf": "V",
+   "kelime": "view",
+   "tr": "manzara",
+   "icinde": false
+  },
+  {
+   "harf": "W",
+   "kelime": "wet",
+   "tr": "ıslak",
+   "icinde": false
+  },
+  {
+   "harf": "X",
+   "kelime": "x-ray",
+   "tr": "röntgen",
+   "icinde": false
+  },
+  {
+   "harf": "Y",
+   "kelime": "young",
+   "tr": "genç",
+   "icinde": false
+  },
+  {
+   "harf": "Z",
+   "kelime": "zero",
+   "tr": "sıfır",
+   "icinde": false
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce pasaparola!"
+  ],
+  [
+   "hoca",
+   "",
+   "Adventure."
+  ],
+  [
+   "hoca",
+   "",
+   "Bridge."
+  ],
+  [
+   "hoca",
+   "",
+   "Cloud."
+  ],
+  [
+   "hoca",
+   "",
+   "Dream."
+  ],
+  [
+   "hoca",
+   "",
+   "Enemy."
+  ],
+  [
+   "hoca",
+   "",
+   "Forest."
+  ],
+  [
+   "hoca",
+   "",
+   "Guest."
+  ],
+  [
+   "hoca",
+   "",
+   "Hole."
+  ],
+  [
+   "hoca",
+   "",
+   "Insect."
+  ],
+  [
+   "hoca",
+   "",
+   "Joke."
+  ],
+  [
+   "hoca",
+   "",
+   "King."
+  ],
+  [
+   "hoca",
+   "",
+   "Lake."
+  ],
+  [
+   "hoca",
+   "",
+   "Mirror."
+  ],
+  [
+   "hoca",
+   "",
+   "Nurse."
+  ],
+  [
+   "hoca",
+   "",
+   "Owner."
+  ],
+  [
+   "hoca",
+   "",
+   "Pocket."
+  ],
+  [
+   "hoca",
+   "",
+   "Queen."
+  ],
+  [
+   "hoca",
+   "",
+   "Roof."
+  ],
+  [
+   "hoca",
+   "",
+   "Secret."
+  ],
+  [
+   "hoca",
+   "",
+   "Toy."
+  ],
+  [
+   "hoca",
+   "",
+   "Unhappy."
+  ],
+  [
+   "hoca",
+   "",
+   "View."
+  ],
+  [
+   "hoca",
+   "",
+   "Wet."
+  ],
+  [
+   "hoca",
+   "",
+   "X-ray."
+  ],
+  [
+   "hoca",
+   "",
+   "Young."
+  ],
+  [
+   "hoca",
+   "",
+   "Zero."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): hepsi A2; nurse, young A1; enemy B1; x-ray listede yok. Türkçe karşılık: FreeDict eng-tur. 19 Ara düzeltme: X ve Z artık o harfle BAŞLIYOR (x-ray, zero).",
+ "giris_ses": "İngilizce pasaparola. (ses_giris.mp3, 023'ten)",
+ "bekleme_sn": 3,
+ "rozet": "26 HARF · 3 SANİYE"
+}
