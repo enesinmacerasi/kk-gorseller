@@ -147,6 +147,15 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - Her cümle: Türkçesi → İngilizcesi → NEDEN öyle olduğunun kısa anlatımı (ekranda yeşil not). Son cümlede ipucu verilir.
 - defter_liste.py "anlatim": true, "notlar", "parcalar"; akış: ses.py uret → parçaları satırlara say → `defter_liste.py ders <klasör>` → render. Örnek: reels/039b-daha-yet-anlatim (~32 sn).
 
+## DEFTERDE İKİ SİSTEM (Enes, 19 Aralık: "hep aynı kalıbı kullanıp fiili değiştirmekten ziyade alternatif cümleler de üret, anlamı vermeye yönelik; bu sistem de kalsın, onu da ekle")
+Gün aşırı dönüşümlü; sıradaki durum.json `defter_sistemi_sonraki`.
+- A) KALIP: aynı yapı, değişen fiil (ör. 039b: I haven't … yet). Anlatım yapıyı öğretir.
+- B) ANLAM: tek bir durum/duygu, 4 FARKLI cümle; her cümlenin yapısı farklıdır, aynı kalıp tekrar etmez. Kelime kelime çeviri değil, o durumda
+  gerçekten ne denir. Anlatım "neden kelimesi kelimesine çevrilmez, hangi parça anlamı taşır" sorusuna cevap verir (notlar: ör. "feel like = canı istemek").
+  Örnek: CANIM İSTEMİYOR → Canım istemiyor. = I don't feel like it. · Havamda değilim. = I'm not in the mood. · Başka zaman yapalım. = Let's do it
+  another time. · Bugün evde kalacağım. = ? (ipucu: kalmak = stay; cevap: I'm staying home today.)
+- İkisinde de: aynı görsel düzen, anlatımlı, ölü saniye yok, son cümle yorumda.
+
 ## ÜÇ TUR KONTROL (atlanamaz; Enes: "bilgileri 3er kez hem bilgi hem cümle doğruluğu olarak test et")
 1. BİLGİ: her anlam/kural en az iki sözlük kaynağıyla (Oxford Learner's, Cambridge, Merriam-Webster, Collins) doğrulanır; argo/deyimde
    kullanımın güncel ve yaygın olduğu da. Kaynaklar icerik.json `kaynak` alanına. Nüans varsa (ör. "sympathetic character") hoca_not ile söyle.

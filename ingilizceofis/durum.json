@@ -456,6 +456,13 @@
    "no cap",
    "spill the tea",
    "hit the sack"
+  ],
+  "defter_anlam": [
+   "CANIM İSTEMİYOR (hazır metin TALIMAT'ta)",
+   "ÇOK YORULDUM",
+   "İNANAMIYORUM",
+   "GEÇ KALIYORUM",
+   "FARK ETMEZ"
   ]
  },
  "sorular": [
@@ -1308,5 +1315,6 @@
   "kelime": 5,
   "pasaparola": 3,
   "not": "16 Ara: 3. slot için uygun format kalmadı (pasaparola sırası 17 Ara, defter/kelime günde 1) → tahta 4'e çıktı, Enes'e soruldu"
- }
+ },
+ "defter_sistemi_sonraki": "B (anlam) – 2026-12-20; sonra A/B dönüşümlü"
 }
