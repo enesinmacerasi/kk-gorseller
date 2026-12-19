@@ -143,8 +143,9 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 
 ## DEFTER: ACELE YOK, ÖĞRET (Enes, 19 Aralık: "4 cümle 16 saniye, bu aceleci tavrı bırak, öğretmeye odaklan" – eski defter temposunun YERİNE)
 - Defter videoları hızlandırılmaz (sikistir YOK) ve süreyle övünmez: kancada, rozette, açıklamada "4 cümle, 16 saniye" gibi ifade kullanılmaz.
-- Her cümle üç adım: Türkçesi → ~1,8 sn düşünme payı → İngilizcesi → NEDEN öyle olduğunun kısa anlatımı (ekranda yeşil not). Son cümlede ipucu verilir.
-- defter_liste.py "anlatim": true, "notlar", "parcalar"; akış: ses.py uret → parçaları satırlara say → `defter_liste.py ders <klasör>` → render. Örnek: reels/039b-daha-yet-anlatim (~48 sn).
+- ÖLÜ SANİYE YOK (Enes, 19 Aralık, anlatımlı sürüm için): konuşma hızlandırılmaz ama cümle aralarında boşluk/düşünme payı bırakılmaz (~0,1 sn).
+- Her cümle: Türkçesi → İngilizcesi → NEDEN öyle olduğunun kısa anlatımı (ekranda yeşil not). Son cümlede ipucu verilir.
+- defter_liste.py "anlatim": true, "notlar", "parcalar"; akış: ses.py uret → parçaları satırlara say → `defter_liste.py ders <klasör>` → render. Örnek: reels/039b-daha-yet-anlatim (~32 sn).
 
 ## ÜÇ TUR KONTROL (atlanamaz; Enes: "bilgileri 3er kez hem bilgi hem cümle doğruluğu olarak test et")
 1. BİLGİ: her anlam/kural en az iki sözlük kaynağıyla (Oxford Learner's, Cambridge, Merriam-Webster, Collins) doğrulanır; argo/deyimde

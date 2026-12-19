@@ -6,7 +6,7 @@ icerik.json: baslik, cumleler=[[tr, en|null], ...], kanca_ekran, rozet, seviye; 
 zaman.json satır başları (ses.py uret + sikistir, silencedetect ile kontrol). Ses: ses_kurgu.wav.
 ANLATIMLI (Enes, 19 Aralık: "aceleci tavrı bırak, öğretmeye odaklan"): icerik.json "anlatim": true, "notlar": [her cümle için not],
 "parcalar": [her ses satırının ses.mp3'teki parça sayısı]; satirlar = [kanca, (tr, en, anlatım)*, son tr, kapanış].
-Önce `python3 defter_liste.py ders <klasör>`: ses hızlandırılmaz, Türkçe cümleden sonra 1,8 sn düşünme payı, anlatımdan sonra nefes.
+Önce `python3 defter_liste.py ders <klasör>`: ses hızlandırılmaz ama parçalar arası boşluk ~0,1 sn (Enes 19 Ara: "ölü saniye olmasın").
 Kullanım: python3 defter_liste.py <klasör> <cikti.mp4> [muzik.mp3]   (ONLY=1,8,16 önizleme)"""
 import json, math, os, subprocess, sys
 import numpy as np
@@ -47,14 +47,13 @@ def ders(folder):
     flt, lab, Z, t, q = [], "", [], 0.0, 0
     for i, m in enumerate(P):
         Z.append(round(t, 2))
-        son = i >= L - 2
         rol = "kanca" if i == 0 else "kapanis" if i == L - 1 else ["tr", "en", "not"][(i - 1) % 3]
-        pay = {"kanca": .7, "tr": 1.0 if son else 1.8, "en": .8, "not": 1.1, "kapanis": 0}[rol]
+        pay = 0 if rol == "kapanis" else .12   # Enes 19 Ara: ölü saniye yok
         for j in range(m):
-            a, b = ch[q]; a = max(0, a - .04); b += .06; gap = pay if j == m - 1 else .35
+            a, b = ch[q]; a = max(0, a - .02); b += .04; gap = pay if j == m - 1 else .08
             flt.append(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=N/SR/TB,afade=t=in:d=0.02,afade=t=out:st={b - a - .04:.3f}:d=0.04,apad=pad_dur={gap}[c{q}]")
             lab += f"[c{q}]"; t += b - a + gap; q += 1
-    Z.append(round(t + 1.6, 2)); out = os.path.join(folder, "ses_kurgu.wav")
+    Z.append(round(t + .8, 2)); out = os.path.join(folder, "ses_kurgu.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-filter_complex", ";".join(flt) + f";{lab}concat=n={q}:v=0:a=1[a]",
                     "-map", "[a]", "-ar", "44100", out], check=True)
     json.dump(Z, open(os.path.join(folder, "zaman.json"), "w")); print(Z)
