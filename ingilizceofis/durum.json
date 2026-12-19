@@ -421,9 +421,9 @@
    "format": "kelime",
    "seviye": "B1",
    "konu": "her gün duyduğun 20 kelime #8 (steal…sensitive, B1 ağırlıklı), 2 sn",
-   "klasor": "reels/040-20kelime8",
+   "klasor": "reels/040b-20kelime8",
    "tarih": "2026-12-19 21:30",
-   "durum": "planlandı",
+   "durum": "planlandı (Enes 19 Ara: 'soup/soap kancası çok kötü, ne alaka' → yeni kanca, 040b; ilk sürüm 040.mp4 kullanılmadı)",
    "buffer": "6b262893a35e6e409da69289"
   }
  ],
@@ -744,7 +744,7 @@
    {
     "no": "040",
     "tarih": "2026-12-19 21:30",
-    "varyant": "B (yaygın hata: 'Soup yerine soap dersen…' + ekran SOAP MU SOUP MU? + rozet 20 KELİME · 2 SANİYE)",
+    "varyant": "C (fayda + meydan okuma: 'Dizileri altyazısız izlemek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran ALTYAZIYI KAPATABİLİR MİSİN? + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b262893a35e6e409da69289",
     "olcum": null
    }
