@@ -177,7 +177,7 @@ def render(folder, out, muzik=None):
         if t >= OUT_T:
             lo = t - OUT_T
             KX.hook_box(img, 1370, "KAÇINI BİLDİN?", lo + 1.0, size=120, shake=(1.1, 1.4))
-            KX.slide(img, 1540, "KAYDET, SONRA TEKRAR ET", KX.B(70), KX.CREAM, lo, .25, 1)
+            KX.slide(img, 1570, "KAYDET, SONRA TEKRAR ET", KX.B(70), KX.CREAM, lo, .25, 1)
         img.convert("RGB").save(os.path.join(fr, f"{i:05d}.jpg"), quality=90)
     if only: print("önizleme", [round(x, 2) for x in (LET[0][0], OUT_T, TT)]); return
     vid = "/tmp/pasaparola_v.mp4"

@@ -1,0 +1,77 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 39,
+ "konu": "DAHA …-MEDİM → I haven't … yet (4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "baslik": "DAHA YAPMADIM",
+ "kanca_ekran": "“DAHA YEMEDİM” NASIL DENİR?",
+ "rozet": "4 CÜMLE · SONUNCUSU SENDE",
+ "cumleler": [
+  [
+   "Daha yemedim.",
+   "I haven't eaten yet."
+  ],
+  [
+   "Daha bitirmedim.",
+   "I haven't finished yet."
+  ],
+  [
+   "Daha karar vermedim.",
+   "I haven't decided yet."
+  ],
+  [
+   "Daha başlamadım.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bunları İngilizce nasıl dersin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Daha yemedim."
+  ],
+  [
+   "hoca",
+   "",
+   "I haven't eaten yet."
+  ],
+  [
+   "hoca",
+   "",
+   "Daha bitirmedim."
+  ],
+  [
+   "hoca",
+   "",
+   "I haven't finished yet."
+  ],
+  [
+   "hoca",
+   "",
+   "Daha karar vermedim."
+  ],
+  [
+   "hoca",
+   "",
+   "I haven't decided yet."
+  ],
+  [
+   "hoca",
+   "",
+   "Daha başlamadım."
+  ],
+  [
+   "hoca",
+   "",
+   "Bunu sen çevir. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I haven't started yet.",
+ "kaynak": "haven't + past participle + yet, yet cümle sonunda (B1): oxfordlearnersdictionaries.com/grammar/online-grammar/present-perfect-still-and-yet + learnenglish.britishcouncil.org present-perfect-just-yet-still-already. eat/finish/decide/start/yet anlamları: Oxford 5000 + FreeDict eng-tur. 19 Ara."
+}

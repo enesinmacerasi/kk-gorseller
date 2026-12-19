@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 40,
+ "seviye": "B1",
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "SOAP MU SOUP MU?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Soup yerine soap dersen, çorba değil sabun istersin. Peki bu 20 kelimeyi biliyor musun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Steal.",
+   {
+    "en": "Steal",
+    "tr": "çalmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çalmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Argue.",
+   {
+    "en": "Argue",
+    "tr": "tartışmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tartışmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Remind.",
+   {
+    "en": "Remind",
+    "tr": "hatırlatmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hatırlatmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cruel.",
+   {
+    "en": "Cruel",
+    "tr": "zalim",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Zalim.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Breathe.",
+   {
+    "en": "Breathe",
+    "tr": "nefes almak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Nefes almak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fake.",
+   {
+    "en": "Fake",
+    "tr": "sahte",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sahte.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Doubt.",
+   {
+    "en": "Doubt",
+    "tr": "şüphe",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şüphe.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rescue.",
+   {
+    "en": "Rescue",
+    "tr": "kurtarmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kurtarmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bite.",
+   {
+    "en": "Bite",
+    "tr": "ısırmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Isırmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ceiling.",
+   {
+    "en": "Ceiling",
+    "tr": "tavan",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tavan.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Punish.",
+   {
+    "en": "Punish",
+    "tr": "cezalandırmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cezalandırmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Debt.",
+   {
+    "en": "Debt",
+    "tr": "borç",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Borç.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Unfair.",
+   {
+    "en": "Unfair",
+    "tr": "haksız",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Haksız.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Disappear.",
+   {
+    "en": "Disappear",
+    "tr": "kaybolmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaybolmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Interrupt.",
+   {
+    "en": "Interrupt",
+    "tr": "sözünü kesmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sözünü kesmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pray.",
+   {
+    "en": "Pray",
+    "tr": "dua etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dua etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Evidence.",
+   {
+    "en": "Evidence",
+    "tr": "delil",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Delil.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pregnant.",
+   {
+    "en": "Pregnant",
+    "tr": "hamile",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hamile.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Encourage.",
+   {
+    "en": "Encourage",
+    "tr": "teşvik etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Teşvik etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sensitive.",
+   {
+    "en": "Sensitive",
+    "tr": "hassas",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hassas.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Steal",
+   "çalmak"
+  ],
+  [
+   "Argue",
+   "tartışmak"
+  ],
+  [
+   "Remind",
+   "hatırlatmak"
+  ],
+  [
+   "Cruel",
+   "zalim"
+  ],
+  [
+   "Breathe",
+   "nefes almak"
+  ],
+  [
+   "Fake",
+   "sahte"
+  ],
+  [
+   "Doubt",
+   "şüphe"
+  ],
+  [
+   "Rescue",
+   "kurtarmak"
+  ],
+  [
+   "Bite",
+   "ısırmak"
+  ],
+  [
+   "Ceiling",
+   "tavan"
+  ],
+  [
+   "Punish",
+   "cezalandırmak"
+  ],
+  [
+   "Debt",
+   "borç"
+  ],
+  [
+   "Unfair",
+   "haksız"
+  ],
+  [
+   "Disappear",
+   "kaybolmak"
+  ],
+  [
+   "Interrupt",
+   "sözünü kesmek"
+  ],
+  [
+   "Pray",
+   "dua etmek"
+  ],
+  [
+   "Evidence",
+   "delil"
+  ],
+  [
+   "Pregnant",
+   "hamile"
+  ],
+  [
+   "Encourage",
+   "teşvik etmek"
+  ],
+  [
+   "Sensitive",
+   "hassas"
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): steal, argue, disappear, evidence A2; remind, cruel, breathe, doubt, bite, ceiling, punish, unfair, pray, encourage B1; fake, rescue, debt, interrupt, pregnant, sensitive B2. Türkçe karşılık: FreeDict eng-tur. Kanca: soup=çorba (A1), soap=sabun (A2), aynı iki kaynak. 19 Ara."
+}
