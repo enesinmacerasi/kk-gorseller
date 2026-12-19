@@ -11,6 +11,12 @@ Tarif bedava, satılan şey "neden olmadı"nın cevabı: 10 yıllık bar şefini
 - Üçlü Bar Paketi Shopier'de HENÜZ YOK: paketten bahsetme. İade güvencesi ve video başına kupon kodu ŞİMDİLİK YOK. Enes paketi açınca link/fiyat verecek.
 - VERİMLİLİK (Enes: "minimum krediyle, kaliteden ödün vermeden"): posted.json schedule.verimlilik.
 
+## GÜZEL KOKTEYL VİDEOLARI (Enes, 19 Aralık) – EN YENİ KARAR; aşağıdaki konu/kanca kurallarıyla çelişirse bu geçerli
+- Enes: "Milletin işine yaramayan şeyleri koyuyorsun. Güzel kokteyl videoları koy." Reels'in konusu Türkiye'de bilinen, görünce canı çektiren bir kokteyl ve baştan sona yapılışı.
+- Önemsiz hata kancası YOK (ör. "votka limonataya toz şeker atma", "viski kolaya ılık kola koyma"). Kanca kokteylin kendisi: "EVDE BAR USULÜ PIÑA COLADA! SADECE 3 MALZEME." Püf noktası yapılış adımının içinde geçer.
+- Son bilgi sahnesi: bitmiş kokteyl büyük ve süslü (reel47b.py), "NEDEN?" / yanlış-doğru karşılaştırması değil.
+- Slot, kapanış, ölçü yasağı ve ülke kalıbı (21:00, "X ülkesi şaraba Y katar") aynen.
+
 ## SATIŞ VERİSİ DÜZENİ (Enes, 16 Aralık öğleden sonra: Shopier dökümünü verdi, "bu veri üzerinden yeni bir düzenleme yap, satışı arttıralım") – EN YENİ KARAR; aşağıdaki KİTAP SAT bölümünün 1. ve 2. maddelerinin YERİNE GEÇER (3-6. maddeler aynen geçerli)
 Bulgular (rakamlar depoya yazılmaz): gelirin büyük kısmı %20'li "100 Klasik + Evde Kokteyl"den geliyor, Kalabalığa daha çok onun yanına ekleniyor. Satış izlenmeyi izliyor (viral Reels günlerinde satış var, izlenme düşünce yok), siparişler paylaşımdan 0-3 saat sonra geliyor. Satış getiren Reels'ler evde YAPILAN bir içkinin yapılışı + tek ipucu (cin tonik, viski soda, Mimosa, votka greyfurt, Kalimotxo); bilgi/sağlık/köken videoları (votka patates, rakı-ouzo, votka enerji, şarap sıcaklığı) izlenme aldı ama satış getirmedi.
 1. GÜNLÜK DÜZEN (16-31 Aralık): 12:30 KARUSEL TARİF (aynen) · 15:30 REELS %20 (cta_kitaplar + İNDİRİM paragrafı) · 18:30 REELS %20 barmen notu (cta_kitaplar(ai=True) + İNDİRİM + "Tarifler 10 yıllık bar şefinden.") · 21:00 REELS KALABALIĞA KOKTEYL (cta_yilbasi + YILBAŞI). Kapanış dağılımı: 1 TARİF, 2 %20, 1 Kalabalığa.

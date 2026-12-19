@@ -1106,22 +1106,23 @@
    "kaynak": "tastingtable.com/1220307; tastingtable.com/1274277",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r46.json; 209 kredi; atempo 1.12",
    "caption": "Votka limonataya toz şeker atma! Dibe çöker.\n📕 Ölçüler e-kitapta. %20 indirim 31 Aralık'ta bitiyor, son 13 gün. Link profilde.\n\nTaze limonu ikiye kes, suyunu bardağa sık. Şekeri ayrı bir bardakta sıcak suda karıştırıp erit, şurubunu soğumaya bırak. Bol buz, votka ve şurup, üstüne soda. Neden? Toz şeker soğuk içkide zor erir: ilk yudum ekşi, son yudum şeker olur. Şurup her yuduma eşit dağılır.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirim 31 Aralık'ta bitiyor: son 13 gün.\n\nKaydet, bir dahaki votka limonatada dene. Sen ekşi mi seversin, tatlı mı? Votka seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #votka #limonata #kokteyltarifi",
-   "buffer_id": "6b2633a2b69b913abbad4abe"
+   "buffer_id": "6b2633a2b69b913abbad4abe",
+   "geri_bildirim": "Enes beğenmedi (19 Aralık): Türkiye'de bilinmiyor, hata gerçek değil. Konu tekrar kullanılmaz."
   },
   {
    "n": 47,
    "cocktail": "Piña Colada",
-   "hook": "PIÑA COLADA'YA ÇOK BUZ KOYMA! SULANIR.",
-   "file": "satis/reel-47-pina-colada.mp4",
-   "script": "pipeline/carousel/reel47.py",
+   "hook": "EVDE BAR USULÜ PIÑA COLADA! SADECE 3 MALZEME.",
+   "file": "satis/reel-47-pina-colada-v2.mp4",
+   "script": "pipeline/carousel/reel47b.py",
    "slot": "2026-12-19 18:30",
    "type": "kitap (%20, yapay zeka/barmen notu)",
    "ai": true,
    "barmen_notu": "Buz yerine ananas küplerini dondur.",
    "hazirlik": "ananas dilimleme/doğrama, küpleri buzluğa koyma, blender",
    "kaynak": "thedailymeal.com/2188300; smittenkitchen.com/2020/03/pina-colada; vinepair dos-donts-pina-colada",
-   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r47.json; 206 kredi; atempo 1.08",
-   "caption": "Piña Colada'ya çok buz koyma! Sulanır.\n📕 Ölçüler e-kitapta. %20 indirim 31 Aralık'ta bitiyor, son 13 gün. Link profilde.\n\nAnanası dilimle, küp küp doğra. Barmen notu: küpleri buzluğa at, donsun; buzun işini ananas yapacak. Donmuş ananası, romu ve hindistan cevizi kremasını blender'da pürüzsüz olana kadar çek, bardağa dök. Neden? Buz eridikçe içkiye su katar, ananasın tadı kaybolur. Donmuş ananas eridikçe yine ananas tadı verir.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirim 31 Aralık'ta bitiyor: son 13 gün.\n\nTarifler 10 yıllık bar şefinden.\n\nKaydet, ananas aldığında lazım olacak. Sen Piña Colada'yı buzlu mu seversin, krema gibi mi? Piña Colada seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #pinacolada #barmennotu #kokteyltarifi",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r47b.json",
+   "caption": "Evde bar usulü Piña Colada! Sadece 3 malzeme.\n📕 Ölçüler e-kitapta. %20 indirim 31 Aralık'ta bitiyor, son 13 gün. Link profilde.\n\nMalzemeler: ananas, rom, hindistan cevizi kreması.\nAnanası dilimle, küp küp doğra, küpleri buzluğa at. O koyu kıvamın sırrı donmuş ananas. Hepsini blender'da pürüzsüz olana kadar çek, bardağa dök. Üstüne bir dilim ananas, bir de kiraz: koyu, kremamsı, buz gibi.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirim 31 Aralık'ta bitiyor: son 13 gün.\n\nTarifler 10 yıllık bar şefinden.\n\nKaydet, hafta sonu dene. Piña Colada seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #pinacolada #barmennotu #kokteyltarifi",
    "buffer_id": "6b2633a24d1fecd24a93bba9"
   },
   {
@@ -1252,7 +1253,8 @@
   "animasyon_16_aralik": "Enes, 16 Aralık: 'Greyfurt videosu tuza bandırma, portakal kesme gibi sahneler yüzünden patladı'; sonraki Reels'lerde her videoda en az 2 elle hazırlık sahnesi (kesme, bandırma, sıkma...); şişeden dökme sadece ara geçiş. TALIMAT 2b.",
   "reels_hazirlik_17_aralik": "17 Aralık: reel_party.py'ye elle hazırlık çizimleri eklendi: board, knife, whole, half, hand, cut_scene (bıçakla ikiye kesme, damla), squeeze_scene (el sıkar, damlalar düşer). Örnekler reel40 (limon), reel42 (lime + tuza bandırma), reel41 (bardak ısıtma, şeker karıştırma, krema çalkalama, kaşıktan dökme). Metrik 17 Ara: dün en iyi Aperol Spritz (3,6 bin), en kötü Spritzer (485, henüz yeni); Kalabalığa 5 binin altında -> 21:00 viral içki kalıbı (Chelada). ElevenLabs haftalık kontrol 17 Ara: kullanim.jsonl toplamı ~7,6 bin kredi (Starter ~75 bin/ay içinde).",
   "metrik_18_aralik": "18 Ara 10:15: Spritzer (Avusturyalılar şaraba soda katar, 16 Ara 21:00) 116 bin izlenme, 1.660 paylaşım -> 21:00 kalıbı 'X ülkesi ŞARABA Y katar' (şarap birayı geçiyor; 18 Ara Bowle). Viskiye su 40,5 bin. 17 Ara: en iyi Whiskey Sour 2,6 bin, en kötü Irish Coffee 573 (Chelada metriği henüz yok). Cuma 20:00 belgesel hazırlanmadı: görev istemindeki listede yok ve 16 Aralık kararı bilgi/tarih kancalarını kaldırdı.",
-  "metrik_19_aralik": "19 Ara 10:15: Spritzer 149 bin (2.357 paylaşım). 18 Ara en iyi Votka Vişne 12,2 bin, en kötü Margarita 1,6 bin (Bowle metriği yok). 17 Ara Chelada 7,1 bin. Votkalı gündelik içki + şaraba ülke kalıbı önde -> 19 Ara Votka Limonata, Piña Colada, Glögg. Yeni iskelet reel_base.py (steps/panel/backdrop/go), reel_pot.py (tencere, badem, üzüm, cam kupa). Ses 35 sn'yi geçince atempo 1.08-1.12 + _align.json zamanları aynı oranla bölünür (yeniden üretim yok)."
+  "metrik_19_aralik": "19 Ara 10:15: Spritzer 149 bin (2.357 paylaşım). 18 Ara en iyi Votka Vişne 12,2 bin, en kötü Margarita 1,6 bin (Bowle metriği yok). 17 Ara Chelada 7,1 bin. Votkalı gündelik içki + şaraba ülke kalıbı önde -> 19 Ara Votka Limonata, Piña Colada, Glögg. Yeni iskelet reel_base.py (steps/panel/backdrop/go), reel_pot.py (tencere, badem, üzüm, cam kupa). Ses 35 sn'yi geçince atempo 1.08-1.12 + _align.json zamanları aynı oranla bölünür (yeniden üretim yok).",
+  "guzel_kokteyl_19_aralik": "Enes, 19 Aralık (Votka Limonata 'toz şeker atma' ve 'viski kolaya ılık kola koyma' önerisine çok kızdı: 'milletin işine yaramayan şeyleri koyuyorsun, güzel kokteyl videoları koy'): Reels'in konusu Türkiye'de bilinen, görünce canı çektiren GÜZEL BİR KOKTEYL ve baştan sona yapılışı. Önemsiz 'X koyma / Y yapma' hata kancası YOK."
  },
  "rankings": [
   {
