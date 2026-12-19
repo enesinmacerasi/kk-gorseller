@@ -171,20 +171,7 @@ def render(folder, out, muzik=None):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(fr, "%05d.jpg"), "-c:v", "libx264",
                     "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", vid], check=True)
     ev = [Z[2 + k] + (Z[3 + k] - Z[2 + k]) * 0.5 for k in range(nP)]
-    ins = ["-i", vid, "-i", audio_p]; flt = ["[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,asplit=2[v][vsc]"]
-    lab = ["[v]"]; k = 2
-    for tt in ev:
-        ins += ["-i", T.SFX + "marker.mp3"]; dd = int(tt * 1000)
-        flt.append(f"[{k}:a]atrim=0:0.9,adelay={dd}|{dd},volume=0.3[a{k}]"); lab.append(f"[a{k}]"); k += 1
-    if muzik:
-        ins += ["-i", muzik]
-        flt.append(f"[{k}:a]atrim=0:{TT},asetpts=N/SR/TB,volume=0.26,afade=t=out:st={TT - 1.0}:d=1.0[m0]")
-        flt.append("[m0][vsc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[m]"); lab.append("[m]")
-    else:
-        flt[0] = flt[0].replace(",asplit=2[v][vsc]", "[v]")
-    flt.append("".join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=longest,apad,atrim=0:{TT},loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=0.79:level=false[a]")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(flt), "-map", "0:v", "-map", "[a]",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", out], check=True)
+    import karistir; karistir.mix(vid, audio_p, [(x, "marker.mp3", .3) for x in ev], T.SFX, muzik, TT, out)
     print("ok", out, TT, "sn")
 
 

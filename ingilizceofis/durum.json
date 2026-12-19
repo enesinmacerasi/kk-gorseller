@@ -519,7 +519,7 @@
   "Enes 17 Ara: defter = beyaz tema liste (pipeline/defter_liste.py): Türkçe cümleler baştan sayfada hazır, hoca sırayla okur (sarı vurgu) ve İngilizcelerini mavi kalemle yazar; SON CÜMLE BOŞ, 'CEVABI YORUMA YAZ'; kanca kısa ('Bunları İngilizce nasıl dersin?'). TALIMAT'a eklenmesi için onay bekleniyor."
  ],
  "reels_format": "tahta",
- "muzik": "/home/claude/muz/m764.mp3",
+ "muzik": "ingilizceofis/ses/muzik_akustik.mp3 (indir_muzik.sh ile iner); ~4 Reels'te 1 müziksiz",
  "reels_seri_sirasi": [
   "sık hatalar",
   "karıştırılan çiftler",
@@ -1316,5 +1316,6 @@
   "pasaparola": 3,
   "not": "16 Ara: 3. slot için uygun format kalmadı (pasaparola sırası 17 Ara, defter/kelime günde 1) → tahta 4'e çıktı, Enes'e soruldu"
  },
- "defter_sistemi_sonraki": "B (anlam) – 2026-12-20; sonra A/B dönüşümlü"
+ "defter_sistemi_sonraki": "B (anlam) – 2026-12-20; sonra A/B dönüşümlü",
+ "muziksiz_son": "henüz yok; 040'tan itibaren say (040 akustik), ilk müziksiz 20 Aralık defteri"
 }

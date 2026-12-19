@@ -33,8 +33,8 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - Başlamadan durum.json `dolu_slotlar`a bak: o gün dolu olan slot için içerik üretme/planlama.
 
 ## KURULUM
-1. Depo enesinmacerasi/kk-gorseller (add_repo push) klonla. `pip install --break-system-packages -q fonttools pillow numpy`.
-   `bash sesler/indir.sh` (pop/vuus efektleri). Fontlar ingilizceofis/fonts.
+1. Depo enesinmacerasi/kk-gorseller (add_repo push) klonla. `pip install --break-system-packages -q fonttools pillow numpy scipy`.
+   `bash sesler/indir.sh` (pop/vuus efektleri). `bash ingilizceofis/ses/indir_muzik.sh` (arka plan müziği, depoda yok). Fontlar ingilizceofis/fonts.
 2. ingilizceofis/durum.json oku: dosya_no (sıradaki), tur_sirasi, kuyruk (konu fikirleri), yapildi, sorular.
 
 ## KARUSEL (pipeline/karusel.py)
@@ -52,7 +52,7 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   satirlar: ilk satır hoca girişi = KANCA (aşağıdaki KANCA KALIBI; seri adı/bölüm söylenmez), sonra 8 satır ["hoca","","I eat. I ate.",["I eat","I ate","yemek"]]
   (seslendirme: önce sol, nokta, sonra sağ – arada izleyici tahmin eder), son satır kısa kapanış ("Kaçını bildin? Kaydet.").
 - Başlıklar Konuşan Kokteyller dilinde (Enes: YF kutusu DEĞİL): krem Bebas üst satır kayarak, kırmızı eğik nabız kutusu kanca, sarı "BÖLÜM N" etiketi,
-  tahtada sarı Bebas sütun başlıkları; tahtada sol yeşil, cevap pembe neon el yazısıyla yazılır + kalem sesi; müzik lo-fi (ses/muzik_lofi.mp3) kısılarak.
+  tahtada sarı Bebas sütun başlıkları; tahtada sol yeşil, cevap pembe neon el yazısıyla yazılır + kalem sesi; müzik: ARKA PLAN SESİ bölümüne bak.
 - KANCA KURALI (Enes, 11 Aralık – veri: "Kaçını biliyorsun?" ile açılan #1 ~1300, "Düzensiz fiiller, ikinci bölüm" diye açılan #2 ~100 izlenme):
   İLK SÖZ ve İLK EKRAN izleyiciye meydan okur/soru sorar; "bölüm 2", "devam", "seri" gibi devam eden bir şeyin parçası olduğunu söyleyen hiçbir şey
   ne seslendirmede ne ekranda olur (ilk kez gören kendini dışarıda hisseder). Bölüm numarası SADECE açıklama metninin sonunda.
@@ -87,7 +87,7 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   5) GÜNLÜK KALIPLAR — TEXTBOOK | NATIVE (ders kitabı cümlesi → günlük konuşmadaki hali: How are you? → How is it going?, Goodbye → See you, Yes → Sure…).
   Her tabloda 6-8 satır, 20-30 sn; her satır 3 tur kontrolden geçer.
 - Akış: `ELEVENLABS_API_KEY=<anahtar> python3 ses.py uret <klasör>` (tek istek) → `ONLY=0.4,9,24 python3 tahta.py <klasör> /tmp/t.mp4` ile kareye bak
-  → `python3 tahta.py <klasör> ingilizceofis/reels/<NNN>.mp4 ingilizceofis/ses/muzik_lofi.mp3` (sessizlik kırpma + hız + mix içinde). Ses tekrar üretme YOK.
+  → `python3 tahta.py <klasör> ingilizceofis/reels/<NNN>.mp4 ingilizceofis/ses/muzik_akustik.mp3` (sessizlik kırpma + hız + mix içinde). Ses tekrar üretme YOK.
 
 ## (ESKİ) REELS (pipeline/reel.py + ses.py) – İKİ SES
 - ÖĞRENCİ (erkek, Türkçe, hatayı yapan, "Hocam bunu nasıl söylicem?") ↔ HOCA (kadın, öğreten, kancaları kullanır). Sesler pipeline/sesler.json.
@@ -155,6 +155,12 @@ Gün aşırı dönüşümlü; sıradaki durum.json `defter_sistemi_sonraki`.
   Örnek: CANIM İSTEMİYOR → Canım istemiyor. = I don't feel like it. · Havamda değilim. = I'm not in the mood. · Başka zaman yapalım. = Let's do it
   another time. · Bugün evde kalacağım. = ? (ipucu: kalmak = stay; cevap: I'm staying home today.)
 - İkisinde de: aynı görsel düzen, anlatımlı, ölü saniye yok, son cümle yorumda.
+
+## ARKA PLAN SESİ (Enes, 19 Aralık: izleyici "arka plandaki ses çok rahatsız edici" dedi → seçimi "2 ve bazen 3")
+- Varsayılan: YUMUŞAK AKUSTİK (ses/muzik_akustik.mp3). Yaklaşık her 4 Reels'te 1: MÜZİKSİZ (müzik argümanı verilmez), tercihen anlatımlı defter/tahta.
+  Son müziksiz Reels durum.json `muziksiz_son`. Eski lo-fi (muzik_lofi.mp3) bir daha KULLANILMAZ.
+- Karışım bütün formatlarda pipeline/karistir.py: müzik sabit ve çok kısık, konuşma susunca yükselmez; kalem/tik sesleri de kısık. Bu seviyeleri yükseltme.
+- Müzik indirilemezse lo-fi'ye dönme, müziksiz üret ve söyle.
 
 ## ÜÇ TUR KONTROL (atlanamaz; Enes: "bilgileri 3er kez hem bilgi hem cümle doğruluğu olarak test et")
 1. BİLGİ: her anlam/kural en az iki sözlük kaynağıyla (Oxford Learner's, Cambridge, Merriam-Webster, Collins) doğrulanır; argo/deyimde

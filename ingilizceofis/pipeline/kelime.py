@@ -286,31 +286,7 @@ def render(folder, out, muzik=None):
     vid = "/tmp/kelime_v.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(fr, "%05d.jpg"), "-c:v", "libx264",
                     "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", vid], check=True)
-    # sesler: tikler + kalemler tek parça (az girdi) -> python'da float karıştır
-    sr = 44100; base = np.zeros(int((TT + 1) * sr), np.float32)
-    def load(p):
-        r_ = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p, "-t", "0.9", "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True).stdout
-        return np.frombuffer(r_, np.float32)
-    cache = {}
-    for (tt, f, vol) in sfx:
-        if f not in cache: cache[f] = load(SFX + f)
-        s = cache[f]; k = int(tt * sr); base[k:k + len(s)] += s[:len(base) - k] * vol
-    sfxw = "/tmp/kelime_sfx.wav"
-    import wave
-    with wave.open(sfxw, "wb") as w_:
-        w_.setnchannels(1); w_.setsampwidth(2); w_.setframerate(sr); w_.writeframes((np.clip(base, -1, 1) * 32767).astype(np.int16).tobytes())
-    ins = ["-i", vid, "-i", audio_p, "-i", sfxw]
-    flt = ["[1:a]highpass=f=70,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120,alimiter=limit=0.9:level=false,asplit=2[v][vsc]"]
-    lab = ["[v]", "[2:a]"]
-    if muzik:
-        ins += ["-stream_loop", "-1", "-i", muzik]
-        flt.append(f"[3:a]atrim=0:{TT},asetpts=N/SR/TB,volume=0.28,afade=t=out:st={TT - 1.2}:d=1.2[m0]")
-        flt.append("[m0][vsc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[m]"); lab.append("[m]")
-    else:
-        flt[0] = flt[0].replace(",asplit=2[v][vsc]", "[v]")
-    flt.append("".join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=longest,apad,atrim=0:{TT},loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=0.79:level=false[a]")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(flt), "-map", "0:v", "-map", "[a]",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", out], check=True)
+    import karistir; karistir.mix(vid, audio_p, sfx, SFX, muzik, TT, out)
     print("ok", out, TT, "sn")
 
 
