@@ -19,6 +19,12 @@ Her çalışmada: BUGÜN 15:30, 18:30, 21:00 ve YARIN 12:30.
 **Reels kalıbı:** herkesin bildiği ve evde yaptığı içki; tek cümlelik kanca; 3-4 adımda yapılışı; kısa "neden" ya da hikâye; kapanış. Sesli, 25-35 sn, ekran sürekli hareketli, gerçek ses efektleri. 21:00'de "X ülkesi şaraba Y katar" kalıbı.
 Konu testi (Enes'in 19 Aralık tepkisi): bu içkiyi Türkiye'de insanlar içiyor mu, söylenen şey işlerine yarıyor mu? Hayırsa başka konu. Kötü örnekler: "votka limonataya toz şeker atma", "viski kolaya ılık kola koyma". Daha önce yapılan Reels konusu tekrar edilmez (posted.json reels).
 
+**Dil ve mantık (Enes, 20 Aralık 2026, kanca, ses, ekran ve açıklamada geçerli):**
+- "Karıştırma, gazı kaçmasın" ve benzeri gaz uyarıları artık kullanılmaz (10 Reels'te tekrarlandı; örnek gündeki viski soda ve Mimosa kancaları da tekrar edilmez). Son 10 Reels'in püf noktası ve "neden"i tekrar edilmez (posted.json reels).
+- Zorlama benzetme ve abartı yok ("elmalı turta olur" gibi). Sade söyle: ne ekleniyor, tada ne katıyor ("biraz tarçın eklersen aromalar daha iyi ortaya çıkar").
+- "Dikme" ve "kenara tak" yazılmaz. Süsleme, içkiye bir şey katmıyorsa adım yapılmaz.
+- Her adım gerçekten işe yaramalı: adım sayısını doldurmak için uyarı ekleme, üç iyi adım yeter. Sesi üretmeden önce metni bir barmen gibi oku; bar arkasında söylenmeyecek cümleyi değiştir.
+
 ## AÇIKLAMALAR (12 Aralık'taki gibi)
 Sıra: kanca cümlesi, 2-5 cümle yapılış ve neden, satış paragrafı, "Kaydet, ..." + soru + "X seven arkadaşına gönder.", 5 hashtag. 18:30'da "Kaydet"ten önce ayrı satır: "Tarifler 10 yıllık bar şefinden."
 - 15:30 ve 18:30: Ölçüler, yapılış ve barmen notları "100 Klasik Kokteyl" e-kitabında. Yanında da "Evde Kokteyl": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller (alt satır) Lansmana özel %20 indirimli.

@@ -1177,17 +1177,17 @@
    "n": 51,
    "cocktail": "Radler (bira + gazoz)",
    "hook": "ALMANLAR BİRAYA GAZOZ KATAR!",
-   "file": "satis/reel-51-radler-v2.mp4",
+   "file": "satis/reel-51-radler-v3.mp4",
    "script": "pipeline/carousel/reel51.py",
    "slot": "2026-12-20 21:00",
    "type": "kitap (Kalabalığa)",
    "ai": false,
-   "puf": "Önce gazoz, sonra bira yavaşça; karıştırma.",
+   "puf": "Hafif içimli bira (lager, pilsen); önce gazoz, sonra bira yavaşça.",
    "kaynak": "en.wikipedia.org/wiki/Shandy; vinepair.com/articles/radler-beer-unsung-oktoberfest-hero; germangirlinamerica.com what-is-a-radler",
-   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r51b.json; 196 kredi; atempo 1.03",
-   "caption": "Almanlar biraya gazoz katar!\n\nAdı Radler, Almanca \"bisikletçi\" demek. Birayı da limonlu gazozu da buz gibi soğut. Bardağa önce gazozu dök, üstüne birayı yavaşça ekle; köpüğü üstte kalsın. Karıştırma, gazı kaçmasın. Rivayete göre 1922'de Münih yakınında bir birahaneye binlerce bisikletçi gelmiş, bira yetmeyince sahibi gazozla karıştırmış. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, kalabalık sofrada lazım olacak. Sen birana gazoz katar mısın? Bira seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #bira #radler #yilbasi",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r51c.json; 215 kredi; atempo 1.087",
+   "caption": "Almanlar biraya gazoz katar!\n\nAdı Radler, Almanca \"bisikletçi\" demek. Hafif içimli bir bira seç: lager ya da pilsen. Birayı da limonlu gazozu da iyice soğut. Bardağa önce gazozu dök, üstüne birayı yavaşça ekle; köpüğü üstte kalsın. Bira hafifler, içimi ferah olur. Rivayete göre 1922'de Münih yakınında bir birahaneye binlerce bisikletçi gelmiş, bira yetmeyince sahibi gazozla çoğaltmış. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, kalabalık sofrada lazım olacak. Sen birana gazoz katar mısın? Bira seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #bira #radler #yilbasi",
    "buffer_id": "6b27846f425e7504c48bb64e",
-   "geri_bildirim": "Enes, 20 Aralık: limon dilimini 'kenara takmak' denmez, birada gereksiz. v2'de dilim kaldırıldı."
+   "geri_bildirim": "Enes, 20 Aralık: limon dilimini 'kenara takmak' denmez, birada gereksiz. v2'de dilim kaldırıldı. v3: 'karıştırma, gazı kaçmasın' çok tekrarlandı, çıkarıldı."
   }
  ],
  "schedule": {
