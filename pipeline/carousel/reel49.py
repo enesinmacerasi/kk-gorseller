@@ -1,6 +1,6 @@
-"""Reels 49 (20 Aralık 15:30, e-kitaplar %20): 'VOTKA ELMAYA TARÇIN AT! ELMALI TURTA OLUR.' (Şarlotka; örnek gün 12 Aralık)
+"""Reels 49 (20 Aralık 15:30, e-kitaplar %20): 'VOTKA ELMAYA BİRAZ TARÇIN EKLE! AROMALAR ORTAYA ÇIKSIN.' (v2, Enes'in düzeltmesi)
 Kaynak: saveur.com Szarlotka ('Szarlotka is Polish for apple pie'), electricbluefood.com/szarlotka-apple-juice-vodka-cocktail (tarçın;
-Polonya'da otlu votka żubrówka ile), girlmeetsfood.com/szarlotka-cocktail (üstüne tarçın, kenarda elma dilimi). Ölçü YOK. Ses r49 (atempo 1.05)."""
+Polonya'da otlu votka żubrówka ile), girlmeetsfood.com/szarlotka-cocktail (üstüne tarçın, kenarda elma dilimi). Ölçü YOK. Ses r49b (atempo 1.07)."""
 from reel_base import *
 from bold import art_bottle
 from reel_glass import glass, ice, spoon_layer
@@ -39,8 +39,11 @@ SC = load_sc([(0, 3.1), (3.1, 6.47), (6.47, 10.67), (10.67, 13.84), (13.84, 16.1
 def tall(level=0.0, n=0, t=0.0, scale=1.2, sl=False, cin=0.0, col=JUICE):
     G = glass(level, col, n, t, scale=1.0, tall=True); L = Image.new("RGBA", (560, 800), (0, 0, 0, 0))
     if sl:
-        L.alpha_composite(rot(SL.resize((190, 198)), -14 + 4 * math.sin(t * 2)), (340, 80))
-    L.alpha_composite(G, (40, 100)); d = ImageDraw.Draw(L)
+        pass
+    L.alpha_composite(G, (40, 100))
+    for k in range(int(sl)):  # dilimler bardağın içinde yüzer
+        L.alpha_composite(rot(SL.resize((118, 123)), (-18, 24, -40)[k] + 5 * math.sin(t * 2 + k)), ((146, 268, 196)[k], int((318, 336, 452)[k] + 5 * math.sin(t * 3 + k))))
+    d = ImageDraw.Draw(L)
     if cin > 0 and level > .3:
         y = 100 + 640 - (700 - 30 - 110 - 50) * level; rr = random.Random(4)
         for _ in range(int(130 * cin)):
@@ -68,10 +71,10 @@ def shaker_(t):
 def frame(fi):
     t = fi / FPS; sc, lt = scene_of(SC, t); img = backdrop(t, BG, DISC, FL, [AP, STK]); bob = 8 * math.sin(t * 3.2)
     if sc == 0:
-        paste_c(img, rot(tall(.8, 5, t, 1.35, True, min(1, .3 + t * .4)), 2 * math.sin(t * 2.5)), PX, 1250 + bob)
+        paste_c(img, rot(tall(.8, 5, t, 1.35, 3, min(1, .3 + t * .4)), 2 * math.sin(t * 2.5)), PX, 1250 + bob)
         sprinkle(img, PX, 900, 1010, t, 60); paste_c(img, shaker_(t), PX + 50, 770)
         paste_c(img, rot(AP, 8 * math.sin(t * 3)), PX - 360, 1560 - bob); paste_c(img, rot(STK.resize((300, 164)), 10 * math.sin(t * 3)), PX + 370, 1610 + bob)
-        title(img, "VOTKA ELMAYA"); hook_box(img, 345, "TARÇIN AT!", t, size=190); slide(img, 1715, "ELMALI TURTA OLUR.", B(140), INK, t, .05, 1, box=ACC); return punch(img, lt)
+        title(img, "VOTKA ELMAYA"); hook_box(img, 345, "BİRAZ TARÇIN EKLE!", t, size=150); slide(img, 1715, "AROMALAR ORTAYA ÇIKSIN.", B(140), INK, t, .05, 1, box=ACC); return punch(img, lt)
     if sc == 1:
         steps(img, lt, "1. BARDAĞI BUZLA DOLDUR,", "VOTKAYI DÖK.", ACC, -1, 200)
         n = min(6, int(lt / .3)); paste_c(img, tall(.2 * ease((lt - 2.3) / .8), n, t, 1.45, col=CLEAR), PX, 1260 + bob * .3)
@@ -83,7 +86,7 @@ def frame(fi):
         paste_c(img, tall(.2 + .6 * u, 6, t, 1.45, col=tuple(int(a + (b - a) * u) for a, b in zip(CLEAR, JUICE))), PX, 1260 + bob * .3)
         bottle_pour(img, ELMA, (PX + 10, 800), lt, t_in=0, t_tilt=.25, t_back=1.95, t_out=2.2, stream=((PX - 10, 1060), JUICE))
     elif sc == 3:
-        steps(img, lt, "3. ELMAYI DİLİMLE,", "KENARA TAK.", ACC, -1, 210)
+        steps(img, lt, "3. ELMAYI DİLİMLE,", "BARDAĞA AT.", ACC, -1, 210)
         if lt < 1.75:
             paste_c(img, board(1.15), PX, 1290); from_ = min(5, int(max(0, lt - .25) / .28))
             if from_ < 5: paste_c(img, rot(AP, 0), PX - 190, 1140)
@@ -91,32 +94,21 @@ def frame(fi):
             from reel_party import knife
             paste_c(img, rot(knife(1.0), 78), PX - 70, 960 + 130 * abs(math.sin(lt * math.pi / .28)))
         else:
-            paste_c(img, tall(.8, 6, t, 1.45, lt > 2.25), PX, 1260 + bob * .3)
-            if lt <= 2.25: k = ease((lt - 1.75) / .5); paste_c(img, rot(SL.resize((276, 287)), 200 * (1 - k) - 14), PX + 190 + 400 * (1 - k), 980 - 260 * (1 - k))
+            n = min(3, int((lt - 1.75) / .4)); paste_c(img, tall(.8, 6, t, 1.45, n), PX, 1260 + bob * .3)
+            if n < 3: u = ((lt - 1.75) % .4) / .4; paste_c(img, rot(SL.resize((171, 178)), lt * 300), PX - 40 + 40 * n, 640 + 480 * u * u, shadow=False)
     elif sc == 4:
-        steps(img, lt, "4. ÜSTÜNE", "TARÇIN SERP.", ACC, 1, 230)
-        paste_c(img, tall(.8, 6, t, 1.45, True, min(1, lt / 1.6)), PX, 1280 + bob * .3); sprinkle(img, PX, 880, 1000, t, 80); paste_c(img, shaker_(t), PX + 50, 760)
+        steps(img, lt, "4. ÜSTÜNE BİRAZ", "TARÇIN SERP.", ACC, 1, 230)
+        paste_c(img, tall(.8, 6, t, 1.45, 3, min(1, lt / 1.6)), PX, 1280 + bob * .3); sprinkle(img, PX, 880, 1000, t, 80); paste_c(img, shaker_(t), PX + 50, 760)
     elif sc == 5:
-        slide(img, 170, "POLONYALILARIN İÇKİSİ:", B(130), CREAM, lt, 0, -1); pop(img, 425, "ŞARLOTKA!", B(190), ACC, lt, 1.6, rot=-2, pulse=.02)
-        paste_c(img, tall(.8, 6, t, .95, True, 1), PX - 230, 870 + bob); pie(img, PX + 240, 900 - bob, t)
-        if lt > 2.6: label(img, PX + 240, 1080, "ELMALI TURTA", 62)
+        slide(img, 170, "NEDEN TARÇIN?", B(160), CREAM, lt, 0, -1); pop(img, 425, "DAHA FARKLI BİR LEZZET!", B(120), ACC, lt, .5, rot=-2, pulse=.02)
+        paste_c(img, tall(.8, 6, t, .8), PX - 240, 830 + bob); paste_c(img, tall(.8, 6, t + 1, .8, 3, 1), PX + 240, 830 - bob); sprinkle(img, PX + 240, 560, 680, t, 40, 60)
+        label(img, PX - 240, 1150, "SADE"); label(img, PX + 240, 1150, "TARÇINLI")
         panel(img, lt, 1270, 1700, BG)
-        fade_lines(img, 1310, ["Adı Lehçe \"elmalı turta\" demek.", "Polonya'da otlu votkayla yapılır,", "evde sade votka da olur.", "Tarçının kokusu her yudumda."], lt, 2.6, step=1.6, size=58, gap=86)
+        fade_lines(img, 1310, ["Tarçın, elmanın aromasını", "öne çıkarır: daha sıcak bir lezzet.", "Polonya'da da votka elmayı", "tarçınla içerler."], lt, 1.6, step=1.9, size=58, gap=86)
     else:
-        cta_kitaplar(img, lt, ai=False); parade(img, lt, t, tall(.8, 6, t, .36, True, 1))
+        cta_kitaplar(img, lt, ai=False); parade(img, lt, t, tall(.8, 6, t, .36, 3, 1))
     return punch(img, lt)
 
 
-def pie(img, cx, cy, t):
-    L = Image.new("RGBA", (460, 340), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
-    d.ellipse((10, 230, 450, 320), fill=(246, 234, 214)); d.polygon([(50, 250), (410, 250), (390, 130), (70, 130)], fill=(226, 160, 70))
-    for k in range(6): d.ellipse((70 + k * 54, 160, 130 + k * 54, 235), fill=(250, 214, 130) if k % 2 else (240, 190, 100))
-    d.rounded_rectangle((56, 92, 404, 150), 26, fill=(198, 124, 60))
-    for k in range(6): d.line((80 + k * 58, 96, 110 + k * 58, 146), fill=(232, 168, 96), width=12)
-    d.rectangle((50, 236, 410, 262), fill=(176, 106, 50)); paste_c(img, rot(L, 2 * math.sin(t * 3)), cx, cy)
-    for j in range(3):
-        ph = (t * .8 + j * .33) % 1; S_ = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(S_).line([(cx - 90 + j * 90 + 18 * math.sin(ph * 8 + q * .6 + j), cy - 90 - ph * 110 - q * 12) for q in range(9)], fill=(255, 245, 235, int(170 * (1 - ph))), width=11, joint="curve"); img.alpha_composite(S_)
-
-
 go(frame, SC, "reel49_frames", OUT, ONLY, [("buz", 0, .2, .4, .5), ("kapak", 0, 1.0, .3, .4)] + [("buz", 1, .1 + k * .3, .25, .5) for k in range(6)] + [("dokme", 1, 2.2, .9, .6), ("dokme", 2, .4, 1.5, .65), ("kadeh", 2, 2.6, .3, .4), ("kadeh", 2, 3.3, .3, .35)]
-   + [("pop", 3, .35 + k * .28, .12, .45) for k in range(5)] + [("plop", 3, 2.2, .3, .5), ("kapak", 4, .2, .3, .45), ("kapak", 4, .9, .3, .4), ("serefe", 5, 1.6, .8, .5)])
+   + [("pop", 3, .35 + k * .28, .12, .45) for k in range(5)] + [("plop", 3, 2.1, .2, .5), ("plop", 3, 2.5, .2, .5), ("plop", 3, 2.9, .2, .5), ("kapak", 4, .2, .3, .45), ("kapak", 4, .9, .3, .4), ("serefe", 5, 1.6, .8, .5)])

@@ -1,10 +1,11 @@
-"""Reels 51 (20 Aralık 21:00, Kalabalığa Kokteyl): 'ALMANLAR BİRAYA GAZOZ KATAR!' (Radler; 'X ülkesi Y katar' kalıbı)
+"""Reels 51 (20 Aralık 21:00, Kalabalığa Kokteyl): 'ALMANLAR BİRAYA GAZOZ KATAR!' (Radler; 'X ülkesi Y katar' kalıbı; v2, Enes'in düzeltmesi: limon dilimi yok)
 Kaynak: en.wikipedia.org/wiki/Shandy (radler = bisikletçi; bira + limonlu gazoz), vinepair.com/articles/radler-beer-unsung-oktoberfest-hero
 (1922, Kugler, 'as the story goes'), germangirlinamerica.com/what-is-a-radler (gazoz önce -> köpüklü; 13.000 bisikletçi, efsane). Karışım
-Kugler'den eskidir -> 'rivayete göre'. Ölçü YOK. Ses r51 (atempo 1.03)."""
+Kugler'den eskidir -> 'rivayete göre'. Ölçü YOK. Ses r51b (atempo 1.03)."""
 from reel_base import *
 from bold import art_bottle, art_wheel
-from reel_party import cut_scene, pint, bucket, LEMON, BEER
+from reel_glass import spoon_layer
+from reel_party import pint, bucket, LEMON, BEER
 OUT = sys.argv[1] if len(sys.argv) > 1 else "reel51.mp4"; ONLY = [float(a) for a in sys.argv[2:]]
 BG = (22, 48, 104); DISC = (38, 72, 142); ACC = (255, 214, 70); GAZ = (226, 240, 236)
 BEERB = down(art_bottle(BEER, glass=(150, 100, 40), label="BİRA", cap=(214, 180, 60), h=440)); GB = down(art_bottle(GAZ, glass=(130, 196, 130), label="GAZOZ", cap=(250, 210, 40), h=440))
@@ -40,7 +41,7 @@ def bike(t, scale=1.0, shirt=(214, 34, 44)):
 def frame(fi):
     t = fi / FPS; sc, lt = scene_of(SC, t); img = backdrop(t, BG, DISC, FL, [WHEEL]); bob = 8 * math.sin(t * 3.2); d = ImageDraw.Draw(img)
     if sc == 0:
-        paste_c(img, rot(mix(.84, 1, t, 1.5, wheel=True), 2 * math.sin(t * 2.5)), PX, 1190 + bob)
+        paste_c(img, rot(mix(.84, 1, t, 1.5, wheel=False), 2 * math.sin(t * 2.5)), PX, 1190 + bob)
         paste_c(img, rot(BEERB, 14 + 6 * math.sin(t * 3)), PX - 370, 1130 - bob); paste_c(img, rot(GB, -14 - 6 * math.sin(t * 3)), PX + 370, 1130 + bob)
         title(img, "ALMANLAR BİRAYA"); hook_box(img, 350, "GAZOZ KATAR!", t, size=190)
         if t > 1.8: pop(img, 1760, "ADI: RADLER", B(130), INK, t, 1.8, box=ACC)
@@ -59,11 +60,10 @@ def frame(fi):
         paste_c(img, mix(.42 + .42 * u, u, t, 1.6, c), PX, 1260); bottle_pour(img, BEERB, (PX + 20, 800), lt, t_in=0, t_tilt=.2, t_back=2.1, t_out=2.35, stream=((PX, 1040), BEER))
         if lt > 1.8: pop(img, 1790, "KÖPÜĞÜ ÜSTTE KALSIN", B(90), INK, lt, 1.8, box=CREAM)
     elif sc == 4:
-        steps(img, lt, "4. LİMONU KES,", "KENARA TAK.", ACC, 1, 220)
-        if lt < 1.25: cut_scene(img, lt, PX, 1150, LEMON, paste_c, t_cut=.25)
-        else:
-            paste_c(img, mix(.84, 1, t, 1.6, wheel=lt > 1.65), PX, 1260)
-            if lt <= 1.65: k = ease((lt - 1.25) / .4); paste_c(img, rot(WHEEL.resize((240, 240)), 300 * (1 - k)), PX + 184 + 420 * (1 - k), 880 - 260 * (1 - k))
+        steps(img, lt, "4. KARIŞTIRMA,", "GAZI KAÇMASIN.", ACC, 1, 220)
+        paste_c(img, mix(.84, 1, t, 1.6), PX - 130, 1260 + bob * .4); k = ease(lt / .4)
+        paste_c(img, rot(spoon_layer(0).resize((130, 860)), -16 + 6 * math.sin(lt * 8)), PX + 330 + 500 * (1 - k), 1180)
+        if lt > .6: xmark(ImageDraw.Draw(img), PX + 330, 1180, 190 * ease((lt - .6) / .25))
     elif sc == 5:
         slide(img, 170, "RADLER = BİSİKLETÇİ", B(150), CREAM, lt, 0, -1); pop(img, 425, "MÜNİH YAKINI, 1922", B(120), ACC, lt, 3.0, rot=-2, pulse=.02)
         d = ImageDraw.Draw(img); d.rectangle((0, 1120, RW, 1136), fill=(16, 20, 40))
@@ -75,11 +75,11 @@ def frame(fi):
             paste_c(img, bike(t + i * .3, 1.25 if n == 1 else .85, cols[i]), x, (880 if n == 1 else 962) + 5 * math.sin(t * 9 + i))
         if lt > 8.7: pop(img, 680, "BİRA + GAZOZ!", B(130), INK, lt, 8.7, box=ACC)
         panel(img, lt, 1215, 1650, BG, 3.2)
-        fade_lines(img, 1260, ["Rivayete göre bir birahaneyi", "binlerce bisikletçi basmış.", "Bira yetmeyince sahibi", "gazozla karıştırmış."], lt, 3.4, step=2.0, size=62, gap=86)
+        fade_lines(img, 1260, ["Rivayete göre bir birahaneye", "binlerce bisikletçi gelmiş.", "Bira yetmeyince sahibi", "gazozla karıştırmış."], lt, 3.4, step=2.0, size=62, gap=86)
     else:
-        cta_yilbasi(img, lt, ai=False); parade(img, lt, t, mix(.84, 1, t, .42, wheel=True))
+        cta_yilbasi(img, lt, ai=False); parade(img, lt, t, mix(.84, 1, t, .42, wheel=False))
     return punch(img, lt)
 
 
-go(frame, SC, "reel51_frames", OUT, ONLY, [("kadeh", 0, .2, .4, .5), ("pop", 0, 1.8, .3, .5), ("buz", 1, .35, .5, .6), ("buz", 1, .8, .5, .6), ("kopuk_dokme", 2, .3, 1.1, .65), ("kopuk_dokme", 3, .4, 1.7, .65), ("kadeh", 4, .3, .3, .4), ("plop", 4, 1.6, .3, .5),
+go(frame, SC, "reel51_frames", OUT, ONLY, [("kadeh", 0, .2, .4, .5), ("pop", 0, 1.8, .3, .5), ("buz", 1, .35, .5, .6), ("buz", 1, .8, .5, .6), ("kopuk_dokme", 2, .3, 1.1, .65), ("kopuk_dokme", 3, .4, 1.7, .65), ("kadeh", 4, .3, .3, .4), ("pop", 4, .6, .2, .5),
    ("serefe", 5, 8.7, .8, .5)], "muzik_yilbasi")

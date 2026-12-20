@@ -1,7 +1,7 @@
-"""Reels 50 (20 Aralık 18:30, e-kitaplar %20, barmen notu): 'TEKİLAYI TUZ VE LİMONLA DİKME! MEKSİKALILAR YUDUMLAR.'
+"""Reels 50 (20 Aralık 18:30, e-kitaplar %20, barmen notu): 'TEKİLAYI TUZ VE LİMONLA İÇME! MEKSİKALILAR YUDUM YUDUM İÇER.' (v2, Enes'in düzeltmesi)
 Kaynak: vinepair.com/articles/never-salt-lime-tequila ('In Mexico today, Mexicans sip their tequila'; tuz-limon kötü tadı gizlemek içindi),
 foxnews.com tequila-tips (sangrita: narenciye, acı sos, bazen domates; yudumlar arasında damağı temizler),
-thedrinksbusiness.com/2015/03 (%100 agave etiketi, caballito, yudumlama). Ölçü YOK. Ses r50 (atempo 1.12)."""
+thedrinksbusiness.com/2015/03 (%100 agave etiketi, caballito, yudumlama). Ölçü YOK. Ses r50b (atempo 1.06)."""
 from reel_base import *
 from bold import art_bottle, art_wheel
 from reel_glass import glass, spoon_layer, jug
@@ -52,7 +52,7 @@ def frame(fi):
         d = ImageDraw.Draw(img)
         if t > .9: xmark(d, PX - 350, 1100, 120 * ease((t - .9) / .25))
         if t > 1.2: xmark(d, PX + 350, 1100, 120 * ease((t - 1.2) / .25))
-        title(img, "TEKİLAYI TUZ VE LİMONLA"); hook_box(img, 330, "DİKME!", t, size=260); slide(img, 1660, "MEKSİKALILAR YUDUMLAR.", B(140), INK, t, 1.6, 1, box=ACC); return punch(img, lt)
+        title(img, "TEKİLAYI TUZ VE LİMONLA"); hook_box(img, 330, "İÇME!", t, size=260); slide(img, 1660, "MEKSİKALILAR YUDUM YUDUM İÇER.", B(140), INK, t, 1.6, 1, box=ACC); return punch(img, lt)
     if sc == 1:
         steps(img, lt, "1. ETİKETTE BUNU ARA:", "%100 AGAVE", ACC, -1, 240); k = ease(lt / .5)
         paste_c(img, rot(BIG, 2 * math.sin(t * 3)), PX - 170 + (1 - k) * 800, 1210)
@@ -78,7 +78,7 @@ def frame(fi):
     elif sc == 3:
         steps(img, lt, "3. KÜÇÜK BARDAĞA DÖK:", "BUZ YOK, TUZ YOK.", ACC, -1, 190)
         paste_c(img, shot(.8 * ease((lt - .4) / 1.1), t, scale=1.8), PX, 1330 + bob * .3); bottle_pour(img, BT, (PX + 20, 850), lt, t_in=0, t_tilt=.2, t_back=1.5, t_out=1.75, stream=((PX, 1180), TEQ))
-        if lt > 1.8: pop(img, 1780, "DİKMEK YOK, YUDUMLA", B(90), INK, lt, 1.8, box=CREAM)
+        if lt > 1.8: pop(img, 1780, "YUDUM YUDUM İÇ", B(90), INK, lt, 1.8, box=CREAM)
     elif sc == 4:
         steps(img, lt, "4. BİR YUDUM TEKİLA,", "BİR YUDUM SANGRİTA.", ACC, 1, 175); a = max(0, math.sin(min(1, lt / 1.2) * math.pi)); b = max(0, math.sin(min(1, max(0, lt - 1.2) / 1.2) * math.pi))
         paste_c(img, rot(shot(.8 - .25 * ease(lt / 1.2), t, scale=1.45), 30 * a), PX - 240, 1180 - 170 * a); paste_c(img, rot(shot(.8 - .25 * ease((lt - 1.2) / 1.2), t, SANG, 1.45), -30 * b), PX + 240, 1180 - 170 * b)
