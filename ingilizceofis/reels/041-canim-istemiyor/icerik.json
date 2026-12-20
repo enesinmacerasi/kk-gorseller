@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 41,
+ "konu": "CANIM İSTEMİYOR (anlam sistemi: 4 farklı cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "sistem": "B (anlam)",
+ "baslik": "CANIM İSTEMİYOR",
+ "kanca_ekran": "“CANIM İSTEMİYOR” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Canım istemiyor.",
+   "I don't feel like it."
+  ],
+  [
+   "Havamda değilim.",
+   "I'm not in the mood."
+  ],
+  [
+   "Başka zaman yapalım.",
+   "Let's do it another time."
+  ],
+  [
+   "Bugün evde kalacağım.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Canım istemiyor cümlesini kelime kelime çevirme. Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Canım istemiyor."
+  ],
+  [
+   "hoca",
+   "",
+   "I don't feel like it."
+  ],
+  [
+   "hoca",
+   "",
+   "Feel like, canı istemek demek. Canım kelimesini ayrıca çevirmezsin."
+  ],
+  [
+   "hoca",
+   "",
+   "Havamda değilim."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm not in the mood."
+  ],
+  [
+   "hoca",
+   "",
+   "Buradaki hava, weather değil. Mood, yani ruh hâli."
+  ],
+  [
+   "hoca",
+   "",
+   "Başka zaman yapalım."
+  ],
+  [
+   "hoca",
+   "",
+   "Let's do it another time."
+  ],
+  [
+   "hoca",
+   "",
+   "Let's, yapalım anlamını verir. Another time, başka zaman."
+  ],
+  [
+   "hoca",
+   "",
+   "Bugün evde kalacağım."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Kalmak, stay. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I'm staying home today.",
+ "anlatim": true,
+ "notlar": [
+  "feel like = canı istemek",
+  "mood = ruh hâli  (weather değil)",
+  "let's = hadi … -alım",
+  "ipucu: kalmak = stay"
+ ],
+ "parcalar": [
+  3,
+  1,
+  1,
+  3,
+  1,
+  1,
+  4,
+  1,
+  1,
+  4,
+  1,
+  4
+ ],
+ "kaynak": "feel like sth = 'to want to have or do something': oxfordlearnersdictionaries.com feel_1 + merriam-webster.com 'feel like'. (not) in the mood: oxfordlearnersdictionaries.com mood ('Let's not talk about it now. I'm not in the mood.') + merriam-webster.com 'in the mood'. another time (erteleme): redkiwiapp.com 'some other time' + v2ex 'another time'. stay home: merriam-webster.com 'stay home' (chiefly US; İngiliz: stay at home); planlı gelecek = present continuous: dictionaryblog.cambridge.org 2014/06/25. mood B1: Oxford 5000 (winterdl veri kopyası). 20 Ara."
+}

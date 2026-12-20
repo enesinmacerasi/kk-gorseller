@@ -299,7 +299,7 @@ def render(folder, out, muzik=None):
                     if part < 1: hand = (xe, yj + 40)
                 if rv >= 1 and t > q1 + 0.1:
                     ka = ease((t - q1 - .1) / .3)
-                    lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(lay).text((XQ + 6, ROWY[k] + 86 + extra - (1 - ka) * 8), '= ' + tr, font=fT, fill=(215, 215, 210, int(255 * ka))); img.alpha_composite(lay); d = ImageDraw.Draw(img)
+                    lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(lay).text((XQ + 6, ROWY[k] + 86 + c.get('tr_dy', 0) + extra - (1 - ka) * 8), '= ' + tr, font=fT, fill=(215, 215, 210, int(255 * ka))); img.alpha_composite(lay); d = ImageDraw.Draw(img)
             if p0 <= t < q0 - 0.05:  # sıradaki satır: el bekler, satır hafif vurgulu
                 hand = (XQ + 10, ROWY[k] + 50)
                 hx = max(len(ll) - 1, len(lr) - 1) * LH(frr)

@@ -1,0 +1,119 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 42,
+ "seviye": "A2",
+ "konu": "KARIŞTIRILAN ÇİFTLER #2 anlatımlı: say / tell (tell me, say hello, tell a lie, say sorry, tell a joke, tell the truth)",
+ "tur": "kelime_farki",
+ "kanca_ekran": "“SAY ME” YANLIŞ",
+ "seri": "SAY Mİ TELL Mİ?",
+ "rozet": "6 ÖRNEK · 1 KURAL",
+ "basliklar": [
+  "SAY/TELL",
+  "ANSWER"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi, bana söyle demek için say me der. Ama bu yanlış. Doğrusu ne?"
+  ],
+  [
+   "hoca",
+   "",
+   "Bana söyle. Kime söylediğin belli.",
+   [
+    "… me",
+    "tell me",
+    "bana söyle"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Tell me. Kişi hemen arkasından geliyorsa tell. Tell me your name."
+  ],
+  [
+   "hoca",
+   "",
+   "Selam söylemek. Ağzından hello çıkıyor.",
+   [
+    "… hello",
+    "say hello",
+    "selam söylemek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Say hello. Ağzından çıkan söz, say ile söylenir. Say hello to your mom."
+  ],
+  [
+   "hoca",
+   "",
+   "Yalan söylemek. Burada dikkat et.",
+   [
+    "… a lie",
+    "tell a lie",
+    "yalan söylemek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Tell a lie. Bu bir kalıp, say olmaz. He told a lie."
+  ],
+  [
+   "hoca",
+   "",
+   "Özür dilemek. Selam söylemek gibi düşün.",
+   [
+    "… sorry",
+    "say sorry",
+    "özür dilemek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Say sorry. Yine ağzından çıkan söz. I said sorry to her."
+  ],
+  [
+   "hoca",
+   "",
+   "Fıkra anlatmak. Burada bir şey anlatıyorsun.",
+   [
+    "… a joke",
+    "tell a joke",
+    "fıkra anlatmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Tell a joke. My dad told a joke."
+  ],
+  [
+   "hoca",
+   "",
+   "Doğruyu söylemek. Yalan hangisiyleydi?",
+   [
+    "… the truth",
+    "tell the truth",
+    "doğruyu söylemek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Tell the truth. Yalan gibi, doğru da tell ile. Please tell the truth."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "say'den sonra doğrudan kişi gelmez, tell kişiyle: oxfordlearnersdictionaries.com tell (Which Word: say/tell) + woodwardenglish.com say-vs-tell + englishclub.com cw-say-tell. tell lies/jokes/the truth: aynı üç kaynak. say hello: oxfordlearnersdictionaries.com say, hello ('Say hello to Liz for me.') + woodwardenglish; say sorry: oxfordlearnersdictionaries.com sorry_2 ('He didn't even say sorry.'). Nüans: 'say to me' kurulabilir, 'say me' kurulmaz. 20 Ara.",
+ "tr_dy": 16
+}

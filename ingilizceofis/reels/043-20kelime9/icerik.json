@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 43,
+ "seviye": "B1",
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "KONUŞURKEN DONUP KALIYOR MUSUN?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yabancı biriyle konuşurken donup kalmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Comfortable.",
+   {
+    "en": "Comfortable",
+    "tr": "rahat",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rahat.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ugly.",
+   {
+    "en": "Ugly",
+    "tr": "çirkin",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çirkin.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Nervous.",
+   {
+    "en": "Nervous",
+    "tr": "gergin",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gergin.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Emergency.",
+   {
+    "en": "Emergency",
+    "tr": "acil durum",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Acil durum.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Throw.",
+   {
+    "en": "Throw",
+    "tr": "atmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Atmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Confused.",
+   {
+    "en": "Confused",
+    "tr": "kafası karışık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kafası karışık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fold.",
+   {
+    "en": "Fold",
+    "tr": "katlamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Katlamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sharp.",
+   {
+    "en": "Sharp",
+    "tr": "keskin",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Keskin.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Knowledge.",
+   {
+    "en": "Knowledge",
+    "tr": "bilgi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bilgi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Recover.",
+   {
+    "en": "Recover",
+    "tr": "iyileşmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İyileşmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Smooth.",
+   {
+    "en": "Smooth",
+    "tr": "pürüzsüz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pürüzsüz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Quit.",
+   {
+    "en": "Quit",
+    "tr": "bırakmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bırakmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Criticize.",
+   {
+    "en": "Criticize",
+    "tr": "eleştirmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Eleştirmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shake.",
+   {
+    "en": "Shake",
+    "tr": "sallamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sallamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shelf.",
+   {
+    "en": "Shelf",
+    "tr": "raf",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Raf.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Approve.",
+   {
+    "en": "Approve",
+    "tr": "onaylamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Onaylamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Belief.",
+   {
+    "en": "Belief",
+    "tr": "inanç",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İnanç.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Reveal.",
+   {
+    "en": "Reveal",
+    "tr": "ortaya çıkarmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ortaya çıkarmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Flood.",
+   {
+    "en": "Flood",
+    "tr": "sel",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sel.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Upset.",
+   {
+    "en": "Upset",
+    "tr": "üzgün",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Üzgün.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Comfortable",
+   "rahat"
+  ],
+  [
+   "Ugly",
+   "çirkin"
+  ],
+  [
+   "Nervous",
+   "gergin"
+  ],
+  [
+   "Emergency",
+   "acil durum"
+  ],
+  [
+   "Throw",
+   "atmak"
+  ],
+  [
+   "Confused",
+   "kafası karışık"
+  ],
+  [
+   "Fold",
+   "katlamak"
+  ],
+  [
+   "Sharp",
+   "keskin"
+  ],
+  [
+   "Knowledge",
+   "bilgi"
+  ],
+  [
+   "Recover",
+   "iyileşmek"
+  ],
+  [
+   "Smooth",
+   "pürüzsüz"
+  ],
+  [
+   "Quit",
+   "bırakmak"
+  ],
+  [
+   "Criticize",
+   "eleştirmek"
+  ],
+  [
+   "Shake",
+   "sallamak"
+  ],
+  [
+   "Shelf",
+   "raf"
+  ],
+  [
+   "Approve",
+   "onaylamak"
+  ],
+  [
+   "Belief",
+   "inanç"
+  ],
+  [
+   "Reveal",
+   "ortaya çıkarmak"
+  ],
+  [
+   "Flood",
+   "sel"
+  ],
+  [
+   "Upset",
+   "üzgün"
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): comfortable, nervous, throw, knowledge, shake A2; ugly, emergency, confused, fold, sharp, smooth, quit, shelf, belief, flood, upset B1; recover, criticize, approve, reveal B2. Türkçe karşılık: FreeDict eng-tur; nervous = anxious: oxfordlearnersdictionaries.com + langeek en-TR (gergin); confused: langeek en-TR (kafası karışık). 20 Ara."
+}
