@@ -1785,22 +1785,23 @@
    "folder": "likorler-hafiften-serte/v1",
    "script": "pipeline/carousel/rk_likor.py",
    "slot": "2026-12-22 12:30",
-   "hook": "TATLI COINTREAU, VOTKA KADAR SERT.",
+   "hook": "SAMBUCA, KREMA LİKÖRÜNÜN 2 KATINDAN SERT.",
    "sira": [
-    "Kahlúa ~%20",
-    "Malibu ~%21",
-    "Disaronno ~%28",
-    "Cointreau ~%40"
+    "Krema likörü ~%15-17",
+    "Kahve likörü ~%16-20",
+    "Amaretto ~%20-28",
+    "Sambuca ~%38-42"
    ],
    "hesap": {
-    "kaynak": "şişe ABV: karekod.org/blog/likor-cesitleri, karekod.org/blog/likor-fiyatlari, freefoodtips.com/liqueurs-alcohol-percentage-content, thehomecocktail.club/alcohol-database",
-    "kanca": "Cointreau %40 = votka %40",
-    "elenen": "Limoncello %25-30 (Disaronno ile çakışır), Sambuca %38-42 (Cointreau ile çakışır), Baileys/Jäger (21 Aralık shot sıralaması); 4 likör, 4. sayfa 'tatlı diye hafif sanma'"
+    "kaynak": "karekod.org/blog/likor-cesitleri; freefoodtips.com/liqueurs-alcohol-percentage-content; thehomecocktail.club/alcohol-database; mashed.com/328925 (krema likörü %17)",
+    "kanca": "38/17 = 2,2",
+    "elenen": "limoncello (amaretto ile çakışır), portakal likörü (triple sec %15-40 değişken)"
    },
    "son": "tarif",
    "ai": false,
-   "caption": "Tatlı Cointreau, votka kadar sert.\n\nHepsi tatlı, ama şişede ne kadar alkol var? Şişedeki hâliyle yaklaşık değerler (marka ve ülkeye göre biraz değişir):\n1. Kahlúa, yaklaşık %20\n2. Malibu, yaklaşık %21\n3. Disaronno, yaklaşık %28\n4. Cointreau, yaklaşık %40\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, likör alırken lazım olacak. Sen hangisini seviyorsun? Likör seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #likor #cointreau",
-   "buffer_id": "6b28d675544619e1606c3be4"
+   "caption": "Sambuca, krema likörünün 2 katından sert.\n\nHepsi tatlı, ama şişede ne kadar alkol var? Şişedeki hâliyle yaklaşık değerler (çeşide ve ülkeye göre biraz değişir):\n1. Krema likörü, yaklaşık %15-17\n2. Kahve likörü, yaklaşık %16-20\n3. Amaretto, yaklaşık %20-28\n4. Sambuca, yaklaşık %38-42\n\nÜcretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.\n\nKaydet, likör alırken lazım olacak. Sen hangisini seviyorsun? Likör seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #likor #kremalikoru",
+   "buffer_id": "6b28d675544619e1606c3be4",
+   "not": "Enes, 21 Aralık: marka adı yasak; Baileys yerine krema likörü. İlk sürüm (Kahlúa/Malibu/Disaronno/Cointreau) markasız yeniden yapıldı."
   }
  ],
  "extra_posts": [

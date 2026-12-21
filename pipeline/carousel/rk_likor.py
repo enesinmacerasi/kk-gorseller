@@ -1,9 +1,9 @@
 """SIRALAMA #48 (TARİF, 22 Aralık 12:30): LİKÖRLER: EN HAFİFTEN EN SERTE. Son: TARIF5_komur. Paylaşımda ölçü YOK.
-Şişedeki alkol oranları (marka ve ülkeye göre biraz değişir; karekod.org/blog/likor-cesitleri: 'markaya, çeşide ve satış yapılan ülkeye göre'):
-Kahlúa %20 (freefoodtips.com/liqueurs-alcohol-percentage-content; thehomecocktail.club/alcohol-database; bazı ülkelerde %16) ·
-Malibu %21 (freefoodtips; thehomecocktail.club) · Disaronno %28 (karekod.org/blog/likor-fiyatlari 'Disaronno Originale %28'; freefoodtips amaretto %21-28) ·
-Cointreau %40 (karekod.org/blog/likor-cesitleri 'yaklaşık %40'; freefoodtips; thehomecocktail.club). Votka %40 -> kanca.
-Elenen: Limoncello (%25-30, Disaronno ile çakışır), Sambuca (%38-42, Cointreau ile çakışır), Baileys/Jägermeister (21 Aralık shot sıralamasında vardı)."""
+Enes, 21 Aralık: MARKA ADI YOK; Baileys yerine "krema likörü". Şişedeki alkol, likör çeşidine göre (marka ve ülkeye göre değişir; karekod.org/blog/likor-cesitleri):
+Krema likörü %15-17 (shot sıralaması #47 kaynağı mashed.com/328925: en bilineni %17) · Kahve likörü ~%20 (freefoodtips.com/liqueurs-alcohol-percentage-content;
+thehomecocktail.club/alcohol-database; bazı ülkelerde %16) · Amaretto (badem likörü) %20-28 (karekod.org/blog/likor-cesitleri; thehomecocktail.club; freefoodtips %21-28) ·
+Sambuca (anasonlu) %38-42 (karekod 'yaklaşık %38'; freefoodtips 'starts from 38%'; thehomecocktail.club %38-42). Kanca: 38/17 = 2,2.
+Elenen: limoncello %25-30 (amaretto ile çakışır), portakal likörü (triple sec %15-40, çok değişken)."""
 import os, shutil
 import kk_kisa as K; K.setup("tarif")
 import kk
@@ -13,19 +13,18 @@ OUT = "/home/claude/kk-gorseller/likorler-hafiften-serte/v1/"
 os.makedirs(OUT, exist_ok=True)
 kk.TOTAL = 5
 
-g = [art_bottle((58, 30, 20), glass=(70, 44, 30), label="KAHVE", cap=(214, 180, 60), h=640),
-     art_bottle((246, 246, 240), glass=(250, 250, 246), label="H. CEVİZİ", label_col=(214, 34, 44), cap=(30, 30, 30), h=640),
+g = [art_bottle((236, 222, 196), glass=(150, 110, 70), label="KREMA", cap=(40, 30, 26), h=640),
+     art_bottle((58, 30, 20), glass=(70, 44, 30), label="KAHVE", cap=(214, 180, 60), h=640),
      art_bottle((176, 84, 24), glass=(196, 110, 40), label="BADEM", cap=(40, 30, 26), h=640, round_=True),
-     art_bottle((226, 120, 30), glass=(214, 120, 40), label="PORTAKAL", cap=(30, 30, 30), h=640, round_=True)]
-names = ["KAHLÚA", "MALIBU", "DISARONNO", "COINTREAU"]
-VALS = (20, 21, 28, 40)
-
-
+     art_bottle((226, 236, 240), glass=(200, 226, 236), label="ANASON", cap=(30, 30, 30), h=640)]
+names = ["KREMA LİKÖRÜ", "KAHVE LİKÖRÜ", "AMARETTO", "SAMBUCA"]
+VALS = (17, 20, 28, 40)
+LBL = ("%17", "%20", "%20-28", "%38+")
 def on_bar(a, abv, txt):
     """kapak: şişe, alkol oranı kadar yüksek kırmızı sütunun üstünde"""
     s = S; h = int(560 * s * abv / 40); cw = 700 * s; L = Image.new("RGBA", (cw, a.height + h - 30 * s), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     d.rectangle((cw / 2 - 200 * s, a.height - 40 * s, cw / 2 + 200 * s, L.height), fill=ACC); L.alpha_composite(a, (int(cw / 2 - a.width / 2), 0))
-    f = F(BEBAS, 190); d = ImageDraw.Draw(L); w = d.textlength(txt, font=f); d.text((cw / 2 - w / 2, a.height + 20 * s), txt, font=f, fill=(255, 246, 232))
+    f = F(BEBAS, 190 if len(txt) < 5 else 140); d = ImageDraw.Draw(L); w = d.textlength(txt, font=f); d.text((cw / 2 - w / 2, a.height + 20 * s), txt, font=f, fill=(255, 246, 232))
     return L
 
 
@@ -34,11 +33,11 @@ def why_page(out):
     d.rounded_rectangle((MX, 180 * S, W - MX, 640 * S), 30 * S, fill=(236, 224, 200))
     d.text((MX + 50 * S, 220 * S), "TATLI DİYE HAFİF SANMA", font=F(BEBAS, 92), fill=ACC)
     fn = F(FIRA, 40)
-    txt = ("Likörlerin hepsi şekerli, ama alkolleri çok farklı. Kahve ve hindistan cevizi likörleri şaraptan biraz sert. "
-           "Portakal likörü Cointreau ise tatlı olmasına rağmen votka kadar sert: %40.")
+    txt = ("Likörlerin hepsi şekerli, ama alkolleri çok farklı. Krema ve kahve likörleri şaraptan biraz sert. "
+           "Anasonlu sambuca ise tatlı olmasına rağmen neredeyse votka kadar sert: %38-42.")
     for j, ln in enumerate(wrap(d, txt, fn, W - 2 * MX - 100 * S)[:6]):
         d.text((MX + 50 * S, (340 + j * 56) * S), ln, font=fn, fill=INKd)
-    for i, (gl, v) in enumerate(zip(g, ("%20", "%21", "%28", "%40"))):
+    for i, (gl, v) in enumerate(zip(g, ("%17", "%20", "%20-28", "%38+"))):
         x = 60 + 960 / 4 * (i + .5)
         cutout(img, gl, x, 1150, 220, 380 + i * 30)
         d = ImageDraw.Draw(img)
@@ -48,13 +47,13 @@ def why_page(out):
 
 
 if __name__ == "__main__":
-    rank_cover("LİKÖRLER:", "EN HAFİFTEN EN SERTE", "hepsi tatlı, ama şişede ne kadar alkol var?", "TATLI COINTREAU, VOTKA KADAR SERT.",
-               [on_bar(a, v, f"%{v}") for a, v in zip(g, VALS)], names, OUT + "01.jpg", series=48, extra_w=60)
+    rank_cover("LİKÖRLER:", "EN HAFİFTEN EN SERTE", "hepsi tatlı, ama şişede ne kadar alkol var?", "SAMBUCA, KREMA LİKÖRÜNÜN 2 KATINDAN SERT.",
+               [on_bar(a, v, x) for a, v, x in zip(g, VALS, LBL)], names, OUT + "01.jpg", series=48, extra_w=60)
     M = 44.0
-    rows = [(1, g[0], "KAHLÚA", "YAKLAŞIK %20 ALKOL", 20 / M, "Kahve likörü; bazı ülkelerde %16. White Russian ve Espresso Martini'nin tatlısı."),
-            (2, g[1], "MALIBU", "YAKLAŞIK %21 ALKOL", 21 / M, "Hindistan cevizli rom likörü. Rom tabanlı ama romun yarısı kadar sert."),
-            (3, g[2], "DISARONNO", "YAKLAŞIK %28 ALKOL", 28 / M, "Badem aromalı İtalyan amaretto'su. Amaretto'lar markaya göre %21-28."),
-            (4, g[3], "COINTREAU", "YAKLAŞIK %40 ALKOL", 40 / M, "Portakal likörü. Margarita ve Cosmopolitan'ın içinde. Tatlı ama votka kadar sert.")]
+    rows = [(1, g[0], "KREMA LİKÖRÜ", "YAKLAŞIK %15-17 ALKOL", 17 / M, "Krema ve viski. Yumuşacık içilir ama şaraptan biraz sert."),
+            (2, g[1], "KAHVE LİKÖRÜ", "YAKLAŞIK %16-20 ALKOL", 20 / M, "White Russian ve Espresso Martini'nin tatlısı. Ülkeye göre %16-20."),
+            (3, g[2], "AMARETTO", "YAKLAŞIK %20-28 ALKOL", 26 / M, "Badem aromalı İtalyan likörü. Çeşidine göre %20 ile %28 arası."),
+            (4, g[3], "SAMBUCA", "YAKLAŞIK %38-42 ALKOL", 40 / M, "Anasonlu İtalyan likörü. Tatlı ama neredeyse votka kadar sert.")]
     rank_page(2, rows[0:2], OUT + "02.jpg")
     rank_page(3, rows[2:4], OUT + "03.jpg")
     why_page(OUT + "04.jpg")

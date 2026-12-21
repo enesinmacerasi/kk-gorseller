@@ -32,6 +32,7 @@ Sıra: kanca cümlesi, 2-5 cümle yapılış ve neden, satış paragrafı, "Kayd
 - 12:30: kanca, "Klasik tariflere göre, buzun suyu dahil yaklaşık değerler:" + liste, "Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.", "Kaydet, ...", 5 hashtag. ("DM" yazılmaz; otomatik cevap yoruma bağlı.)
 - Seslendirme kapanışları: %20 -> "Yüz klasik kokteyl kitabı ve Evde Kokteyl rehberi, lansmana özel yüzde yirmi indirimli. Linki profilin açıklamasında." Kalabalığa -> "Kalabalığa Kokteyl'de on kişilik elli parti tarifi var. Yılbaşına özel, sadece kırk dokuz doksan. Linki profilin açıklamasında."
 - Geri sayım ("son X gün"), video ortası kitap rozeti (book_badges), 2. satır kitap cümlesi YOK (12 Aralık'ta yoktu). Render'da REEL_DATE verme.
+- Marka adı yazılmaz ve söylenmez (Enes, 21 Aralık 2026): görselde, seste, açıklamada, hashtag'de. İçkinin türünü yaz: Baileys -> krema likörü, Kahlúa -> kahve likörü, Jägermeister -> otlu likör. Kokteyl adları (Cuba Libre, B-52) ve tür adları (amaretto, sambuca, limoncello) marka değildir.
 - Ölçü (ml, kaşık, shot, oran) yazılmaz ve söylenmez: 12 Aralık'ta da yoktu, ölçüler kitapta satılıyor.
 - Bilgi: Enes'e göre %20 indirim ve yılbaşı kampanyası 31 Aralık 2026'da bitiyor. 1 Ocak'tan itibaren ikisini de yazmadan önce Enes'e sor.
 
