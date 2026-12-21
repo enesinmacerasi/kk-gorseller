@@ -64,6 +64,9 @@ def render(folder, out, muzik=None):
     sk = os.path.join(folder, "ses_kurgu.wav"); audio_p = sk if os.path.exists(sk) else os.path.join(folder, "ses.mp3")
     TT = Z[-1]; BG = marble(); S = c["cumleler"]; n = len(S)
     fT = F(HAND, 84); fTR = F(HAND, 78); fEN = F(HAND, 72); fN = F(HAND, 50)
+    # 21 Ara: uzun cümle sayfa kenarından taşmasın (sağ sınır ~1000 px)
+    while max(fEN.getlength(e) for _, e in S if e) > 1000 - (TX + 10): fEN = F(HAND, fEN.size - 2)
+    while max(fTR.getlength(r) for r, _ in S) > 1000 - TX: fTR = F(HAND, fTR.size - 2)
     AN = bool(c.get("anlatim")); NT = c.get("notlar", []); G = 3 if AN else 2
     ROW0, STEP = (590, 235) if AN else (600, 200); fNT = F(HAND, 46)
     # satır zamanları: 1+2k = tr, 2+2k = en; son cümle (en yok) = 1+2(n-1)

@@ -1,0 +1,115 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 45,
+ "konu": "ESKİDEN …-ARDIM → I used to … (4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "sistem": "A (kalıp)",
+ "baslik": "ESKİDEN YAPARDIM",
+ "kanca_ekran": "“ESKİDEN OYNARDIM” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Eskiden futbol oynardım.",
+   "I used to play football."
+  ],
+  [
+   "Eskiden İzmir'de yaşardım.",
+   "I used to live in Izmir."
+  ],
+  [
+   "Eskiden çok kahve içerdim.",
+   "I used to drink a lot of coffee."
+  ],
+  [
+   "Eskiden erken kalkardım.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Eskiden yapıp artık yapmadığın şeyleri İngilizce nasıl anlatırsın? Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Eskiden futbol oynardım."
+  ],
+  [
+   "hoca",
+   "",
+   "I used to play football."
+  ],
+  [
+   "hoca",
+   "",
+   "Used to, eskiden yapıp artık yapmadığın şeyler için kullanılır. Arkasından fiil yalın hâliyle gelir: play."
+  ],
+  [
+   "hoca",
+   "",
+   "Eskiden İzmir'de yaşardım."
+  ],
+  [
+   "hoca",
+   "",
+   "I used to live in Izmir."
+  ],
+  [
+   "hoca",
+   "",
+   "Kalıp aynı, sadece fiil değişti. Live, yaşamak. Lived demiyoruz, yalın hâl."
+  ],
+  [
+   "hoca",
+   "",
+   "Eskiden çok kahve içerdim."
+  ],
+  [
+   "hoca",
+   "",
+   "I used to drink a lot of coffee."
+  ],
+  [
+   "hoca",
+   "",
+   "Yine used to. Drink, içmek. A lot of ise çok demek."
+  ],
+  [
+   "hoca",
+   "",
+   "Eskiden erken kalkardım."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Erken kalkmak, get up early. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I used to get up early.",
+ "anlatim": true,
+ "notlar": [
+  "used to + yalın fiil = eskiden …-ardım",
+  "live (lived değil)",
+  "a lot of = çok",
+  "ipucu: erken kalkmak = get up early"
+ ],
+ "kaynak": "used to (modal, A2) 'something happened continuously or frequently during a period in the past', örnek 'I used to live in London.': Oxford 5000 (winterdl veri kopyası, Oxford Learner's tanımı); used to + yalın fiil, artık olmayan geçmiş alışkanlık: Murphy, English Grammar in Use (Cambridge) Unit 18. get up (kalkmak), a lot of (çok): Oxford 5000 + FreeDict eng-tur. (Cambridge grammar sayfası bu çalışmada açılamadı.) 21 Ara.",
+ "muziksiz": true,
+ "parcalar": [
+  3,
+  1,
+  1,
+  5,
+  1,
+  1,
+  6,
+  1,
+  1,
+  4,
+  1,
+  4
+ ]
+}

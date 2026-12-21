@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 46,
+ "seviye": "B2",
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME (B1-B2 karışık)",
+ "kanca_ekran": "DERDİNİ ANLATABİLİR MİSİN?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışına çıktığında derdini anlatmak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Delicious.",
+   {
+    "en": "Delicious",
+    "tr": "lezzetli",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Lezzetli.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Advice.",
+   {
+    "en": "Advice",
+    "tr": "tavsiye",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tavsiye.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pour.",
+   {
+    "en": "Pour",
+    "tr": "dökmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dökmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Suspect.",
+   {
+    "en": "Suspect",
+    "tr": "şüphelenmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şüphelenmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Celebrate.",
+   {
+    "en": "Celebrate",
+    "tr": "kutlamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kutlamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Spicy.",
+   {
+    "en": "Spicy",
+    "tr": "baharatlı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Baharatlı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Overcome.",
+   {
+    "en": "Overcome",
+    "tr": "üstesinden gelmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Üstesinden gelmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gentle.",
+   {
+    "en": "Gentle",
+    "tr": "nazik",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Nazik.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Lie.",
+   {
+    "en": "Lie",
+    "tr": "yalan söylemek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yalan söylemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tight.",
+   {
+    "en": "Tight",
+    "tr": "sıkı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sıkı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Forgive.",
+   {
+    "en": "Forgive",
+    "tr": "affetmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Affetmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pale.",
+   {
+    "en": "Pale",
+    "tr": "solgun",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Solgun.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Depend.",
+   {
+    "en": "Depend",
+    "tr": "bağlı olmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bağlı olmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Silly.",
+   {
+    "en": "Silly",
+    "tr": "saçma",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Saçma.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Brief.",
+   {
+    "en": "Brief",
+    "tr": "kısa",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kısa.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Clever.",
+   {
+    "en": "Clever",
+    "tr": "zeki",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Zeki.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Urgent.",
+   {
+    "en": "Urgent",
+    "tr": "acil",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Acil.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bitter.",
+   {
+    "en": "Bitter",
+    "tr": "acı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Acı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Loose.",
+   {
+    "en": "Loose",
+    "tr": "gevşek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gevşek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rely.",
+   {
+    "en": "Rely",
+    "tr": "güvenmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Güvenmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Delicious",
+   "lezzetli"
+  ],
+  [
+   "Advice",
+   "tavsiye"
+  ],
+  [
+   "Pour",
+   "dökmek"
+  ],
+  [
+   "Suspect",
+   "şüphelenmek"
+  ],
+  [
+   "Celebrate",
+   "kutlamak"
+  ],
+  [
+   "Spicy",
+   "baharatlı"
+  ],
+  [
+   "Overcome",
+   "üstesinden gelmek"
+  ],
+  [
+   "Gentle",
+   "nazik"
+  ],
+  [
+   "Lie",
+   "yalan söylemek"
+  ],
+  [
+   "Tight",
+   "sıkı"
+  ],
+  [
+   "Forgive",
+   "affetmek"
+  ],
+  [
+   "Pale",
+   "solgun"
+  ],
+  [
+   "Depend",
+   "bağlı olmak"
+  ],
+  [
+   "Silly",
+   "saçma"
+  ],
+  [
+   "Brief",
+   "kısa"
+  ],
+  [
+   "Clever",
+   "zeki"
+  ],
+  [
+   "Urgent",
+   "acil"
+  ],
+  [
+   "Bitter",
+   "acı"
+  ],
+  [
+   "Loose",
+   "gevşek"
+  ],
+  [
+   "Rely",
+   "güvenmek"
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): delicious, advice A1; celebrate, depend, clever A2; pour, spicy, gentle, lie (yalan söylemek), tight, pale, silly B1; suspect, overcome, forgive, brief, urgent, bitter, loose, rely B2. İkinci İngilizce kaynak: Princeton WordNet 3.0. Türkçe karşılık: FreeDict eng-tur; advice = tavsiye (FreeDict 'öğüt, nasihat'; Oxford 'suggestion'), silly = saçma (FreeDict), bitter = acı (tat; Oxford 'not sweet'), rely = güvenmek (rely on). 21 Ara."
+}

@@ -1,0 +1,313 @@
+{
+ "format": "pasaparola",
+ "dosya_no": 44,
+ "konu": "PASAPAROLA B1 #2 (A'dan Z'ye 26 kelime)",
+ "tur": "kelime",
+ "seviye": "B1",
+ "kanca_ekran": "İNGİLİZCE PASAPAROLA",
+ "seri": "PASAPAROLA",
+ "harfler": [
+  {
+   "harf": "A",
+   "kelime": "audience",
+   "tr": "seyirci",
+   "icinde": false
+  },
+  {
+   "harf": "B",
+   "kelime": "bride",
+   "tr": "gelin",
+   "icinde": false
+  },
+  {
+   "harf": "C",
+   "kelime": "cheerful",
+   "tr": "neşeli",
+   "icinde": false
+  },
+  {
+   "harf": "D",
+   "kelime": "dust",
+   "tr": "toz",
+   "icinde": false
+  },
+  {
+   "harf": "E",
+   "kelime": "earthquake",
+   "tr": "deprem",
+   "icinde": false
+  },
+  {
+   "harf": "F",
+   "kelime": "fence",
+   "tr": "çit",
+   "icinde": false
+  },
+  {
+   "harf": "G",
+   "kelime": "ghost",
+   "tr": "hayalet",
+   "icinde": false
+  },
+  {
+   "harf": "H",
+   "kelime": "hurricane",
+   "tr": "kasırga",
+   "icinde": false
+  },
+  {
+   "harf": "I",
+   "kelime": "island",
+   "tr": "ada",
+   "icinde": false
+  },
+  {
+   "harf": "J",
+   "kelime": "journalist",
+   "tr": "gazeteci",
+   "icinde": false
+  },
+  {
+   "harf": "K",
+   "kelime": "kick",
+   "tr": "tekmelemek",
+   "icinde": false
+  },
+  {
+   "harf": "L",
+   "kelime": "lip",
+   "tr": "dudak",
+   "icinde": false
+  },
+  {
+   "harf": "M",
+   "kelime": "mood",
+   "tr": "ruh hâli",
+   "icinde": false
+  },
+  {
+   "harf": "N",
+   "kelime": "needle",
+   "tr": "iğne",
+   "icinde": false
+  },
+  {
+   "harf": "O",
+   "kelime": "opportunity",
+   "tr": "fırsat",
+   "icinde": false
+  },
+  {
+   "harf": "P",
+   "kelime": "poison",
+   "tr": "zehir",
+   "icinde": false
+  },
+  {
+   "harf": "Q",
+   "kelime": "quote",
+   "tr": "alıntı",
+   "icinde": false
+  },
+  {
+   "harf": "R",
+   "kelime": "rope",
+   "tr": "ip",
+   "icinde": false
+  },
+  {
+   "harf": "S",
+   "kelime": "stranger",
+   "tr": "yabancı",
+   "icinde": false
+  },
+  {
+   "harf": "T",
+   "kelime": "toe",
+   "tr": "ayak parmağı",
+   "icinde": false
+  },
+  {
+   "harf": "U",
+   "kelime": "unemployed",
+   "tr": "işsiz",
+   "icinde": false
+  },
+  {
+   "harf": "V",
+   "kelime": "volunteer",
+   "tr": "gönüllü",
+   "icinde": false
+  },
+  {
+   "harf": "W",
+   "kelime": "wing",
+   "tr": "kanat",
+   "icinde": false
+  },
+  {
+   "harf": "X",
+   "kelime": "xylophone",
+   "tr": "ksilofon",
+   "icinde": false
+  },
+  {
+   "harf": "Y",
+   "kelime": "yard",
+   "tr": "avlu",
+   "icinde": false
+  },
+  {
+   "harf": "Z",
+   "kelime": "zone",
+   "tr": "bölge",
+   "icinde": false
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce pasaparola!"
+  ],
+  [
+   "hoca",
+   "",
+   "Audience."
+  ],
+  [
+   "hoca",
+   "",
+   "Bride."
+  ],
+  [
+   "hoca",
+   "",
+   "Cheerful."
+  ],
+  [
+   "hoca",
+   "",
+   "Dust."
+  ],
+  [
+   "hoca",
+   "",
+   "Earthquake."
+  ],
+  [
+   "hoca",
+   "",
+   "Fence."
+  ],
+  [
+   "hoca",
+   "",
+   "Ghost."
+  ],
+  [
+   "hoca",
+   "",
+   "Hurricane."
+  ],
+  [
+   "hoca",
+   "",
+   "Island."
+  ],
+  [
+   "hoca",
+   "",
+   "Journalist."
+  ],
+  [
+   "hoca",
+   "",
+   "Kick."
+  ],
+  [
+   "hoca",
+   "",
+   "Lip."
+  ],
+  [
+   "hoca",
+   "",
+   "Mood."
+  ],
+  [
+   "hoca",
+   "",
+   "Needle."
+  ],
+  [
+   "hoca",
+   "",
+   "Opportunity."
+  ],
+  [
+   "hoca",
+   "",
+   "Poison."
+  ],
+  [
+   "hoca",
+   "",
+   "Quote."
+  ],
+  [
+   "hoca",
+   "",
+   "Rope."
+  ],
+  [
+   "hoca",
+   "",
+   "Stranger."
+  ],
+  [
+   "hoca",
+   "",
+   "Toe."
+  ],
+  [
+   "hoca",
+   "",
+   "Unemployed."
+  ],
+  [
+   "hoca",
+   "",
+   "Volunteer."
+  ],
+  [
+   "hoca",
+   "",
+   "Wing."
+  ],
+  [
+   "hoca",
+   "",
+   "Xylophone."
+  ],
+  [
+   "hoca",
+   "",
+   "Yard."
+  ],
+  [
+   "hoca",
+   "",
+   "Zone."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): bride, cheerful, dust, earthquake, fence, ghost, hurricane, kick, lip, mood, needle, poison, quote, rope, stranger, toe, unemployed, volunteer, wing, yard B1; audience, journalist, opportunity A2; island A1; zone B2; xylophone listede yok (X ile başlayan tek tanıdık kelime; x-ray 038'de kullanıldı). İkinci İngilizce kaynak: Princeton WordNet 3.0 tanımları. Türkçe karşılık: FreeDict eng-tur (fd-dictionaries); audience = seyirci (FreeDict 'dinleyiciler', WordNet 'spectators or listeners'), quote isim = alıntı (FreeDict 'aktarılmış söz'), zone = bölge (FreeDict 'mıntıka, yöre'), xylophone = ksilofon (FreeDict eski yazım 'ksilefon'), yard = avlu (FreeDict). Hepsi o harfle BAŞLIYOR (038 dersi). 21 Ara.",
+ "giris_ses": "İngilizce pasaparola. (ses_giris.mp3, 023'ten)",
+ "bekleme_sn": 3,
+ "rozet": "26 HARF · 3 SANİYE"
+}
