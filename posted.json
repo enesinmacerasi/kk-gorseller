@@ -1258,7 +1258,9 @@
     "hook": "SICAK ÇİKOLATAYA BİRAZ KREMA LİKÖRÜ EKLE!",
     "ses": "r55b.json; 547 karakter = 219 kredi; atempo 1.134",
     "caption": "Sıcak çikolataya biraz krema likörü ekle, kış akşamına tatlı bir içki olur!\n\nSütü tencerede kısık ateşte ısıt. Kakaoyu ya da çikolatayı ekle, eriyene kadar çırp. Sıcak çikolatayı kupaya dök, krema likörünü en son kupaya ekleyip karıştır. Üstüne biraz krema ya da marshmallow koy. Krema liköründe krema ve viski var; çikolatayla kremalı, yumuşak bir tat çıkar. Tarifi de hep böyle: önce sıcak çikolata, sonra likör.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nKaydet, bu akşam dene. Sen sıcak çikolatana ne katarsın? Sıcak çikolata seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #kremalikoru #sicakcikolata #kisicecekleri",
-    "durum": "Enes, 21 Aralık: marka yasak, Baileys yerine krema likörü. v1 15:32'de Instagram'da yayınlandı (buffer 6b28d6730a2e7b2b42ca0ca3); v2 Buffer'da taslak."
+    "durum": "Enes, 21 Aralık: marka yasak. v1 15:32'de yayınlandı, Enes kaldırdı. v2 bugün 16:05'e planlandı (buffer 6b291ef04241eed151a02aae).",
+    "buffer_id": "6b291ef04241eed151a02aae",
+    "slot": "2026-12-21 16:05"
    }
   },
   {
