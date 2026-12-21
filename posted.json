@@ -1203,7 +1203,8 @@
    "kaynak": "en.wikipedia.org/wiki/Rum_and_Coke; diffordsguide.com/cocktails/recipe/495/cuba-libre (Baker 1939: sıkılan kabuk bardağa)",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r52.json; 528 karakter = 211 kredi; atempo 1.063",
    "caption": "Rom kolaya lime sık! Adı Cuba Libre olur.\n\nUzun bardağı ağzına kadar buzla doldur. Lime'ı ikiye kes, suyunu bardağa sık, kabuğunu da içine at. Romu dök, üstüne buz gibi kolayı ekle. Kabuktaki yağ da bardağa geçer, kolaya ferah bir koku verir. Rivayete göre 1900'de Havana'da bir Amerikalı yüzbaşı romunu kola ve lime ile istemiş; kadehler \"Özgür Küba için!\" diye kalkmış. İspanyolcası: Cuba Libre.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nKaydet, bir dahaki rom kolada dene. Sen rom kolaya lime sıkar mısın? Rom seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #cubalibre #romkola #kokteyltarifi",
-   "buffer_id": "6b28d6730a2e7b2b42ca0ca3"
+   "buffer_id": "6b28d6730a2e7b2b42ca0ca3",
+   "iptal": "Enes, 21 Aralık: beğenmedi, paylaşılmadı (Buffer'da taslak). Yerine Reels 55."
   },
   {
    "n": 53,
@@ -1219,7 +1220,8 @@
    "kaynak": "gardenandgun.com/is-bourbon-really-better-over-one-large-ice-cube; foodrepublic.com/1371459/why-shape-ice-affects-cocktail-taste; americastestkitchen.com/articles/2422-why-dilution-is-key-to-chilling-drinks",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r53.json; 519 karakter = 208 kredi; atempo 1.06",
    "caption": "Viskiye küçük buz atma! Çabuk erir, viskin sulanır.\n\nBarmen notu: buzu büyük yap. Büyük bir buz kalıbını suyla doldur, dondurucuya koy. Tek iri buzu kısa bardağa koy, viskiyi üstüne dök. Neden? Küçük buzların viskiye değen yüzeyi çok daha geniş, o yüzden hızlı erirler. İri buz yavaş erir, viskiyi sulandırmadan serinletir. Viski fazla soğursa aroması da kapanır; iri buz onu tam kıvamında tutar.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\n\nKaydet, bir dahaki viskide dene. Sen viskiyi buzlu mu içersin, sek mi? Viski seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #viski #barmennotu #buz",
-   "buffer_id": "6b28d6741ade8fa540f42701"
+   "buffer_id": "6b28d6741ade8fa540f42701",
+   "iptal": "Enes, 21 Aralık: beğenmedi, paylaşılmadı (Buffer'da taslak). Yerine Reels 56."
   },
   {
    "n": 54,
@@ -1236,6 +1238,36 @@
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r54.json; 511 karakter = 204 kredi; atempo 1.046",
    "caption": "Finliler cine greyfurt gazozu katar!\n\nAdı lonkero: \"long drink\"in, yani uzun içkinin Fincedeki adı. Uzun bardağa bol buz koy, cini dök. Üstüne greyfurt gazozunu ekle. Gazoz bulamazsan taze greyfurt sık, üstüne soda ekle. 1952 Helsinki Olimpiyatı'na kalabalık gelecekti; barmenler yetişebilsin diye cin ve greyfurt hazır şişede karıştırıldı. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, kalabalık sofrada lazım olacak. Sen cini neyle içersin? Cin seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #cin #lonkero #yilbasi",
    "buffer_id": "6b28d674e5e3a1422b5a13f0"
+  },
+  {
+   "n": 55,
+   "cocktail": "Baileys'li sıcak çikolata",
+   "hook": "SICAK ÇİKOLATAYA BİRAZ BAILEYS EKLE!",
+   "file": "satis/reel-55-baileys-sicak-cikolata.mp4",
+   "script": "pipeline/carousel/reel55.py",
+   "slot": "2026-12-21 15:30",
+   "type": "kitap (%20)",
+   "ai": false,
+   "puf": "Baileys en son, kupada eklenir.",
+   "kaynak": "baileys.com/en-us/recipes/baileys-hot-chocolate; baileys.com how-to-make-the-perfect-hot-chocolate-with-baileys; acouplecooks.com/baileys-hot-chocolate",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r55.json; 223 kredi; atempo 1.14",
+   "caption": "Sıcak çikolataya biraz Baileys ekle, kış akşamına tatlı bir içki olur!\n\nSütü tencerede kısık ateşte ısıt. Kakaoyu ya da çikolatayı ekle, eriyene kadar çırp. Sıcak çikolatayı kupaya dök, Baileys'i en son kupaya ekleyip karıştır. Üstüne biraz krema ya da marshmallow koy. Baileys'te krema ve İrlanda viskisi var; çikolatayla kremalı, yumuşak bir tat çıkar. Baileys'in kendi tarifi de böyle: önce sıcak çikolata, sonra Baileys.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nKaydet, bu akşam dene. Sen sıcak çikolatana ne katarsın? Baileys seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #baileys #sicakcikolata #kisicecekleri",
+   "buffer_id": "6b28d6730a2e7b2b42ca0ca3"
+  },
+  {
+   "n": 56,
+   "cocktail": "Kavanozla çalkalama (Margarita)",
+   "hook": "SHAKER'IN YOKSA KAVANOZ KULLAN!",
+   "file": "satis/reel-56-kavanoz-shaker.mp4",
+   "script": "pipeline/carousel/reel56.py",
+   "slot": "2026-12-21 18:30",
+   "type": "kitap (%20, yapay zeka/barmen notu)",
+   "ai": true,
+   "puf": "Kapağı sıkı kavanoz; buz + malzeme, sert çalkala, kapağı aralayıp süz.",
+   "kaynak": "cointreau.com how-make-margarita-without-tools; vinepair.com cocktail-shaker-household-alternatives; tastingtable.com/884553",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r56.json; 198 kredi; atempo 1.0",
+   "caption": "Shaker'ın yoksa kavanoz kullan! Kapağı sıkı kapansın, yeter.\n\nKavanozu buzla doldur. Margarita için tekilayı, portakal likörünü ve taze lime suyunu ekle. Kapağı sıkıca kapat, birkaç saniye sert çalkala. Kapağı biraz arala, buzu içeride tutarak bardağa süz. Çalkalamak içkiyi hem karıştırır hem de hızla soğutur; kavanoz da shaker'ın işini görür. Tek şartı, kapağının sızdırmaması.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\n\nKaydet, evde kokteyl yaparken lazım olacak. Sen evde hangi kokteyli yaparsın? Kokteyl seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #evdekokteyl #barmennotu #margarita",
+   "buffer_id": "6b28d6741ade8fa540f42701"
   }
  ],
  "schedule": {
