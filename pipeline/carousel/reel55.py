@@ -61,7 +61,9 @@ def frame(fi):
     elif sc == 2:
         steps(img, lt, "2. KAKAOYU EKLE,", "ERİYENE KADAR ÇIRP.", ACC, 1, 180); u = ease((lt - .6) / 2.2)
         paste_c(img, pan(1, tuple(int(a + (b - a) * u) for a, b in zip(MILK, CHOC)), t, whisk=1 if lt > .6 else 0), PX, 1180, shadow=False)
-        if lt < .7: rr2 = random.Random(1); [ImageDraw.Draw(img).ellipse((PX - 80 + rr2.uniform(0, 160) - 6, 700 + ((lt * 2 + rr2.random()) % 1) * 340 - 6, PX - 80 + rr2.uniform(0, 160) + 6, 700 + ((lt * 2 + rr2.random()) % 1) * 340 + 6), fill=CHOC) for _ in range(40)]
+        if lt < .7:
+            rr2 = random.Random(1); dd = ImageDraw.Draw(img)
+            for _ in range(40): x = PX - 80 + rr2.uniform(0, 160); y = 700 + ((lt * 2 + rr2.random()) % 1) * 340; dd.ellipse((x - 6, y - 6, x + 6, y + 6), fill=CHOC)
     elif sc == 3:
         steps(img, lt, "3. KUPAYA DÖK,", "BAILEYS EN SON.", ACC, -1, 200); u = ease(lt / 1.2)
         paste_c(img, mug(u, CHOC, t, 1.5, 0, ease((lt - 2.2) / .5)), PX, 1250 + bob * .3)
