@@ -32,7 +32,7 @@ Sıra: kanca cümlesi, 2-5 cümle yapılış ve neden, satış paragrafı, "Kayd
 - 12:30: kanca, "Klasik tariflere göre, buzun suyu dahil yaklaşık değerler:" + liste, "Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.", "Kaydet, ...", 5 hashtag. ("DM" yazılmaz; otomatik cevap yoruma bağlı.)
 - Seslendirme kapanışları: %20 -> "Yüz klasik kokteyl kitabı ve Evde Kokteyl rehberi, lansmana özel yüzde yirmi indirimli. Linki profilin açıklamasında." Kalabalığa -> "Kalabalığa Kokteyl'de on kişilik elli parti tarifi var. Yılbaşına özel, sadece kırk dokuz doksan. Linki profilin açıklamasında."
 - Geri sayım ("son X gün"), video ortası kitap rozeti (book_badges), 2. satır kitap cümlesi YOK (12 Aralık'ta yoktu). Render'da REEL_DATE verme.
-- Marka adı yazılmaz ve söylenmez (Enes, 21 Aralık 2026): görselde, seste, açıklamada, hashtag'de. İçkinin türünü yaz: Baileys -> krema likörü, Kahlúa -> kahve likörü, Jägermeister -> otlu likör. Kokteyl adları (Cuba Libre, B-52) ve tür adları (amaretto, sambuca, limoncello) marka değildir.
+- **MARKA ADI KATİYEN YOK** (Enes, 21 Aralık 2026: "Marka isimlerini katiyen kullanma bi daha"): görsel, şişe etiketi, ses, açıklama, hashtag, alt metin, konu seçimi. İçkinin türünü yaz: krema likörü, kahve likörü, otlu likör, portakal likörü, hindistan cevizi likörü, rom, kola. Adında marka geçen kokteyl de seçilmez (Aperol Spritz, Jägerbomb gibi). Kokteyl adları (Cuba Libre, B-52) ve tür adları (amaretto, sambuca, limoncello) marka değildir. Paylaşımdan önce metinleri ve ekran yazılarını marka için tara; şüphede tür adını kullan.
 - Ölçü (ml, kaşık, shot, oran) yazılmaz ve söylenmez: 12 Aralık'ta da yoktu, ölçüler kitapta satılıyor.
 - Bilgi: Enes'e göre %20 indirim ve yılbaşı kampanyası 31 Aralık 2026'da bitiyor. 1 Ocak'tan itibaren ikisini de yazmadan önce Enes'e sor.
 
@@ -43,7 +43,7 @@ Sıra: kanca cümlesi, 2-5 cümle yapılış ve neden, satış paragrafı, "Kayd
 4. Ses: pipeline/seslendirme/<ad>.json -> `ELEVENLABS_API_KEY=... python3 pipeline/seslendirme/tek.py <ad>` (tek parça, Recep, bir kez üret; yabancı kelimeyi okunduğu gibi yaz: laym, şeyker, mohito). 35 sn'yi geçerse ffmpeg atempo ile hızlandır, _align.json zamanlarını aynı oranla böl.
 5. Reels: reel_base.py iskeleti; önce ONLY ile tek önizleme sayfası, sonra `REEL_SC=<ad>_sc.json python3 reel<n>.py sessiz.mp4`, sonra `tek.py <ad> --mix`. Çıktı satis/reel-<n>-<ad>.mp4.
 6. Karusel: rk_*.py; <konu>/v1/01-05.jpg; palet next_palette, no next_series_no.
-7. Görseli gözle kontrol et (taşma, Türkçe karakter), metinleri yazım ve tutarlılık için oku.
+7. Görseli gözle kontrol et (taşma, Türkçe karakter), metinleri yazım ve tutarlılık için oku; marka adı olmadığını kontrol et.
 8. `git grep -nIE "sk_[0-9a-f]{20}"` boş; posted.json'u güncelle; commit + push; raw link 200. Buffer: upload_asset, sonra create_post (automatic, customScheduled, +03:00; Reels {type:"reel", shouldShareToFeed:true}, thumbnailOffset 500; karusel {type:"post", shouldShareToFeed:true} + altText).
 9. Anahtar sadece komut satırında; dosyaya, commit'e, mesaja yazılmaz.
 
