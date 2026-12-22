@@ -188,3 +188,11 @@ Düzeltme olursa o turu baştan. Üç tur temiz geçmeden yayınlama.
 ## SON MESAJ (SendUserMessage) – KISA
 Planlananlar (tür, konu, saat, kanca), kapakları ve Reels'i SendUserFile ile gönder; üç tur kontrol özeti tek satır;
 TEK fikir sorusu (durum.json sorular'a ekle, cevaplanmışı sorma).
+
+## GRAMER QUIZ formatı (Enes 22 Ara, İlayda'nın fikri)
+- `pipeline/gramer_quiz.py`, örnek reels/051-gramer-quiz1 (051.mp4, ~85 sn). Tahta + kız öğretmen + KK başlık dili. Tahtada boşluklu cümle + A-D şıkları;
+  hoca cümleyi okur ("Birinci soru. … ... …"), 5 sn geri sayım (tik), doğru şık yeşil + boşluğa cevap, hoca cevap + tek cümle kural, tahtada sarı kural notu.
+- icerik.json: format "gramer_quiz", sorular=[{cumle (___), secenekler[4], dogru, kural}], satirlar = [kanca, (soru, cevap)*, kapanış],
+  satir_araliklari = ses.mp3'te her satırın [başlangıç, bitiş] sn'si (kelime.chunks_of parçalarıyla elle eşle; ElevenLabs zamanları kayar).
+- Şık kontrolü: tek doğru cevap olmalı. Başka şık da dilbilgisel olarak kurulabiliyorsa (ör. keep/remain awake) o şık değiştirilir.
+- Hangi sıklıkla döneceği Enes'in kararı (durum.json sorular).

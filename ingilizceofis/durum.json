@@ -1,5 +1,5 @@
 {
- "dosya_no": 51,
+ "dosya_no": 53,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -539,6 +539,27 @@
    "tarih": "2026-12-22 21:30",
    "durum": "planlandı",
    "buffer": "6b2a1e7cb3fbd43a63bea7b4"
+  },
+  {
+   "no": "051",
+   "tur": "yaygin_hata",
+   "format": "gramer_quiz",
+   "seviye": "B1",
+   "konu": "GRAMER QUIZ #1 (İlayda'nın 5 sorusu): since, looking forward to seeing, used to waking, stay awake, if I were you",
+   "klasor": "reels/051-gramer-quiz1",
+   "tarih": "2026-12-22",
+   "durum": "hazır, planlanmadı (Enes'in slot kararı bekleniyor)"
+  },
+  {
+   "no": "052",
+   "tur": "kelime_farki",
+   "format": "tahta",
+   "seri": "karıştırılan çiftler",
+   "seviye": "B1",
+   "konu": "karıştırılan çiftler #3 anlatımlı: kitchen / cuisine (İlayda'nın fikri)",
+   "klasor": "reels/052-kitchen-cuisine",
+   "tarih": "2026-12-22",
+   "durum": "hazır, planlanmadı (Enes'in slot kararı bekleniyor)"
   }
  ],
  "kuyruk": {
@@ -1917,5 +1938,9 @@
   "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel)"
  },
  "defter_sistemi_sonraki": "A (kalıp) – 2026-12-23",
- "muziksiz_son": "048 (2026-12-22 tahta); sonraki müziksiz ~052 civarı"
+ "muziksiz_son": "048 (2026-12-22 tahta); sonraki müziksiz ~052 civarı",
+ "hazir_bekleyen": [
+  "051 gramer quiz (reels/051.mp4, 85 sn)",
+  "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)"
+ ]
 }

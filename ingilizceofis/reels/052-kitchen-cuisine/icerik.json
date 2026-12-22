@@ -1,0 +1,119 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 52,
+ "seviye": "B1",
+ "konu": "KARIŞTIRILAN ÇİFTLER #3 anlatımlı: kitchen / cuisine (Turkish cuisine, a big kitchen, Italian cuisine, clean the kitchen, local cuisine, kitchen table) – İlayda'nın fikri",
+ "tur": "kelime_farki",
+ "kanca_ekran": "TÜRK MUTFAĞI İNGİLİZCE NE?",
+ "seri": "KITCHEN / CUISINE",
+ "rozet": "6 ÖRNEK · 1 KURAL",
+ "basliklar": [
+  "MUTFAK",
+  "ANSWER"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi Türk mutfağı derken Turkish kitchen der. Ama yemekleri anlatırken asıl kelime cuisine. Peki kitchen ne zaman?"
+  ],
+  [
+   "hoca",
+   "",
+   "Türk mutfağı. Burada bir odadan değil, yemeklerden bahsediyorsun.",
+   [
+    "Turkish …",
+    "Turkish cuisine",
+    "Türk mutfağı"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Turkish cuisine. Bir ülkenin yemekleri ve pişirme tarzı cuisine. I love Turkish cuisine."
+  ],
+  [
+   "hoca",
+   "",
+   "Büyük bir mutfak. Bu sefer evdeki oda.",
+   [
+    "a big …",
+    "a big kitchen",
+    "büyük bir mutfak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "A big kitchen. Yemek yaptığın oda kitchen. They have a big kitchen."
+  ],
+  [
+   "hoca",
+   "",
+   "İtalyan mutfağı. Makarna, pizza.",
+   [
+    "Italian …",
+    "Italian cuisine",
+    "İtalyan mutfağı"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Italian cuisine. Pasta is a big part of Italian cuisine."
+  ],
+  [
+   "hoca",
+   "",
+   "Mutfağı temizlemek. Tezgâh, lavabo, yerler.",
+   [
+    "clean the …",
+    "clean the kitchen",
+    "mutfağı temizlemek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Clean the kitchen. I cleaned the kitchen after dinner."
+  ],
+  [
+   "hoca",
+   "",
+   "Yöresel mutfak. Bir bölgenin yemekleri.",
+   [
+    "local …",
+    "local cuisine",
+    "yöresel mutfak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Local cuisine. Try the local cuisine."
+  ],
+  [
+   "hoca",
+   "",
+   "Mutfak masası. Masa nerede duruyor?",
+   [
+    "… table",
+    "kitchen table",
+    "mutfak masası"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Kitchen table. Oda, masa, dolap: hepsi kitchen. We eat at the kitchen table."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "cuisine = style of cooking / the food: merriam-webster.com cuisine ('a cooking method used in French cuisine') + dictionary.com cuisine ('Italian cuisine'). kitchen = room: merriam-webster.com kitchen 1 ('a place (such as a room) with cooking facilities'); MW kitchen 3 'a style of cooking: cuisine' anlamını da verir, o yüzden kanca 'yanlış' demiyor, 'asıl kelime cuisine' diyor. Oxford 5000: kitchen A1. 22 Ara.",
+ "tr_dy": 16
+}

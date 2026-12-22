@@ -1,0 +1,181 @@
+{
+ "format": "gramer_quiz",
+ "dosya_no": 51,
+ "seviye": "B1",
+ "konu": "GRAMER QUIZ #1: since/for, look forward to -ing, be used to -ing, stay awake, if I were you (İlayda'nın soruları)",
+ "tur": "yaygin_hata",
+ "seri": "GRAMER QUIZ",
+ "kanca_ekran": "5 SORU: KAÇINI BİLECEKSİN?",
+ "rozet": "5 SORU · 5 SANİYE",
+ "dusunme": 5,
+ "sorular": [
+  {
+   "cumle": "I haven't seen Sarah ___ last summer.",
+   "secenekler": [
+    "for",
+    "since",
+    "during",
+    "from"
+   ],
+   "dogru": 1,
+   "kural": "since + başlangıç · for + süre"
+  },
+  {
+   "cumle": "I'm really looking forward to ___ you again.",
+   "secenekler": [
+    "see",
+    "seeing",
+    "saw",
+    "seen"
+   ],
+   "dogru": 1,
+   "kural": "look forward to + -ing"
+  },
+  {
+   "cumle": "He isn't used to ___ up so early.",
+   "secenekler": [
+    "wake",
+    "woke",
+    "waking",
+    "be waking"
+   ],
+   "dogru": 2,
+   "kural": "be used to (alışkın olmak) + -ing"
+  },
+  {
+   "cumle": "The movie was so boring that I couldn't ___ awake.",
+   "secenekler": [
+    "stay",
+    "hold",
+    "make",
+    "put"
+   ],
+   "dogru": 0,
+   "kural": "stay awake = uyanık kalmak"
+  },
+  {
+   "cumle": "If I ___ you, I would take that job offer.",
+   "secenekler": [
+    "am",
+    "was",
+    "were",
+    "would be"
+   ],
+   "dogru": 2,
+   "kural": "tavsiye: If I were you, …"
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce sınavına hazırlanıyorsan, bu beş soruyu bilmen lazım. Bakalım kaçını bileceksin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Birinci soru. I haven't seen Sarah ... last summer."
+  ],
+  [
+   "hoca",
+   "",
+   "Since. Last summer bir başlangıç noktası. Süre olsaydı, for derdin."
+  ],
+  [
+   "hoca",
+   "",
+   "İkinci soru. I'm really looking forward to ... you again."
+  ],
+  [
+   "hoca",
+   "",
+   "Seeing. Look forward to'dan sonra fiil -ing alır."
+  ],
+  [
+   "hoca",
+   "",
+   "Üçüncü soru. He isn't used to ... up so early."
+  ],
+  [
+   "hoca",
+   "",
+   "Waking. Be used to, alışkın olmak demek. Arkasından fiil -ing alır."
+  ],
+  [
+   "hoca",
+   "",
+   "Dördüncü soru. The movie was so boring that I couldn't ... awake."
+  ],
+  [
+   "hoca",
+   "",
+   "Stay. Stay awake, uyanık kalmak demek."
+  ],
+  [
+   "hoca",
+   "",
+   "Son soru. If I ... you, I would take that job offer."
+  ],
+  [
+   "hoca",
+   "",
+   "Were. Tavsiye verirken kalıp: if I were you. Konuşmada was da duyarsın, ama sınavda doğrusu were."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Skorunu yorumlara yaz."
+  ]
+ ],
+ "kaynak": "since/for: oxfordlearnersdictionaries.com grammar 'present perfect simple with for and since' (since + date/event, for + period). look forward to + -ing: Swan PEU/EGT (learnercraft docugrammar 'Look forward to': 'to' is a preposition) + British Council LearnEnglish. be used to + -ing: learnenglish.britishcouncil.org 'Different uses of used to'. stay awake: oxfordlearnersdictionaries.com awake ('I was finding it hard to stay awake') + merriam-webster.com awake ('I can barely stay awake'); İlayda'nın şıklarındaki keep/remain de dilbilgisel olarak kurulabildiği için şıklar stay/hold/make/put yapıldı. if I were you: Swan PEU 'If I were you' + grammar.cl (Woodward): 'If I was' konuşmada duyulur, standart değil. 22 Ara.",
+ "satir_araliklari": [
+  [
+   0,
+   5.5
+  ],
+  [
+   6.1,
+   9.92
+  ],
+  [
+   10.94,
+   16.13
+  ],
+  [
+   16.84,
+   21.07
+  ],
+  [
+   22.17,
+   26.0
+  ],
+  [
+   26.72,
+   31.21
+  ],
+  [
+   32.38,
+   37.95
+  ],
+  [
+   38.81,
+   44.28
+  ],
+  [
+   45.52,
+   48.69
+  ],
+  [
+   49.38,
+   54.03
+  ],
+  [
+   55.29,
+   63.05
+  ],
+  [
+   63.67,
+   66.19
+  ]
+ ]
+}
