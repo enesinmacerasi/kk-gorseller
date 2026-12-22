@@ -1,5 +1,5 @@
 {
- "dosya_no": 47,
+ "dosya_no": 51,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -13,7 +13,7 @@
   "kelime_farki",
   "argo_deyim"
  ],
- "tur_sonraki": "argo_deyim",
+ "tur_sonraki": "yaygin_hata",
  "yapildi": [
   {
    "no": 1,
@@ -493,6 +493,52 @@
    "tarih": "2026-12-21 21:30",
    "durum": "planlandı",
    "buffer": "6b28cda6f2c012c1b7aedbd7"
+  },
+  {
+   "no": "047",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "B1",
+   "sistem": "B (anlam)",
+   "konu": "ÇOK YORULDUM (anlam): I'm so tired / I'm dead on my feet / I need some rest; 4. 'Bu gece erken yatacağım' boş, yorumda (I'm going to bed early tonight.)",
+   "klasor": "reels/047-cok-yoruldum",
+   "tarih": "2026-12-22 12:15",
+   "durum": "planlandı",
+   "buffer": "6b2a1e7b57f52dcb110726be"
+  },
+  {
+   "no": "048",
+   "tur": "kelime_farki",
+   "format": "tahta",
+   "seri": "phrasal verbs",
+   "seviye": "A2",
+   "konu": "phrasal verbs #2 anlatımlı GET (get on the bus, get in the car, get off the train, get up, get over a cold, get along with)",
+   "klasor": "reels/048-get-binmek",
+   "tarih": "2026-12-22 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b2a1e7c63db521ce12cc26f"
+  },
+  {
+   "no": "049",
+   "tur": "argo_deyim",
+   "format": "karusel",
+   "seviye": "B2",
+   "konu": "break a leg (good luck with your exam, fingers crossed)",
+   "klasor": "karusel/049-break-a-leg",
+   "tarih": "2026-12-22 19:00",
+   "durum": "planlandı",
+   "buffer": "6b2a1e7cb3b57be55d26997e"
+  },
+  {
+   "no": "050",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "her gün duyduğun 20 kelime #11 (scared…strict, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/050-20kelime11",
+   "tarih": "2026-12-22 21:30",
+   "durum": "planlandı",
+   "buffer": "6b2a1e7cb3fbd43a63bea7b4"
   }
  ],
  "kuyruk": {
@@ -519,14 +565,12 @@
    "control vs check"
   ],
   "argo_deyim": [
-   "break a leg",
    "I'm down",
    "no cap",
    "spill the tea",
    "hit the sack"
   ],
   "defter_anlam": [
-   "ÇOK YORULDUM",
    "İNANAMIYORUM",
    "GEÇ KALIYORUM",
    "FARK ETMEZ"
@@ -587,13 +631,19 @@
    "tarih": "2026-12-21",
    "soru": "Fayda kancalı kelime testi 040 31 saatte 24 bin izlenme ve 755 kayıtla kanalın en iyisi oldu. Kelime testlerinde bundan sonra hep fayda kancası (C) mı kullanayım, yoksa A/B ölçümüne devam mı?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-22",
+   "soru": "Fayda kancalı 040 54 saatte 30 bin izlenme/914 kayıt aldı ama aynı kancalı 043 30 saatte 1,5 binde. Yarınki pasaparola dışında, fayda kancasını defter ve tahtaya da uyarlayayım mı (ör. 'Yurt dışında otobüse binerken rezil olmak istemiyorsan…')?",
+   "cevap": null
   }
  ],
  "fikirler": [
   "İlayda: oda betimleme (aynı oda, ses 'önünde/arkasında' der, izleyici hangisi olduğunu bulur) – in front of / behind / next to / between",
   "phrasal verbs #2 adayı: get (get up, get on, get over, get along, get back…) ya da take",
   "Enes 17 Ara 15:43 (AYRI format, defterden bağımsız): yusuftheteacher/ingilizcelws 'İngilizce Cümle Nasıl Kurulur?' – açık gri sade zemin, üstte fincan ikonu + A1-C2 seviye hapları (aktif olan koyu yeşil), büyük Türkçe cümle (ekler renkli: Rahatla-yabilir-sin), altında İngilizce parçalar renkli alt çizgili + küçük Türkçe karşılık (You=sen, can=-ebilir), el imleci işaret eder; soldan ağaç oklarıyla aynı kalıba devam eden seçenekler (Yürüyerek, Uyuyarak, Duş alarak…). ~3.300 beğeni, 1.070 paylaşım. Henüz yapılmadı.",
-  "Enes 17 Ara: defter = beyaz tema liste (pipeline/defter_liste.py): Türkçe cümleler baştan sayfada hazır, hoca sırayla okur (sarı vurgu) ve İngilizcelerini mavi kalemle yazar; SON CÜMLE BOŞ, 'CEVABI YORUMA YAZ'; kanca kısa ('Bunları İngilizce nasıl dersin?'). TALIMAT'a eklenmesi için onay bekleniyor."
+  "Enes 17 Ara: defter = beyaz tema liste (pipeline/defter_liste.py): Türkçe cümleler baştan sayfada hazır, hoca sırayla okur (sarı vurgu) ve İngilizcelerini mavi kalemle yazar; SON CÜMLE BOŞ, 'CEVABI YORUMA YAZ'; kanca kısa ('Bunları İngilizce nasıl dersin?'). TALIMAT'a eklenmesi için onay bekleniyor.",
+  "phrasal verbs #3 adayı: take (take off, take after, take up, take care of) ya da turn (turn on/off/up/down)"
  ],
  "reels_format": "tahta",
  "muzik": "ingilizceofis/ses/muzik_akustik.mp3 (indir_muzik.sh ile iner); ~4 Reels'te 1 müziksiz",
@@ -605,11 +655,12 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "phrasal verbs",
+ "siradaki_reels_seri": "zamanlar",
  "dolu_slotlar": {
-  "2026-12-21 12:15": "044 pasaparola",
-  "2026-12-21 16:00": "045 defter_liste",
-  "2026-12-21 21:30": "046 kelime"
+  "2026-12-22 12:15": "047 defter_liste",
+  "2026-12-22 16:00": "048 tahta",
+  "2026-12-22 19:00": "049 karusel",
+  "2026-12-22 21:30": "050 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -617,7 +668,7 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "044 B1, 045 A2, 046 B2"
+  "son": "047 B1, 048 A2, 049 B2 (karusel), 050 B1"
  },
  "pasaparola_son": "2026-12-21 (044 B1, 12:15); sonraki 2026-12-23",
  "kanca_testi": {
@@ -852,21 +903,42 @@
     "tarih": "2026-12-19 12:15",
     "varyant": "pasaparola istisnası ('İngilizce pasaparola' + rozet 26 HARF · 3 SANİYE)",
     "buffer": "6b2628924d1fecd24a8feaa6",
-    "olcum": null
+    "olcum": {
+     "izlenme": 24372,
+     "kayit": 127,
+     "paylasim": 72,
+     "ort_izleme_sn": 23.58,
+     "saat": 63,
+     "tarih": "2026-12-22"
+    }
    },
    {
     "no": "039",
     "tarih": "2026-12-19 16:00",
     "varyant": "anlatımlı yavaş defter: 'Bunları İngilizce nasıl dersin? Gel, birlikte kuralım.' + ekran “DAHA YEMEDİM” NASIL DENİR? + rozet BİRLİKTE KURALIM (süre yok)",
     "buffer": "6b262893d0c4ec9f2a413c5e",
-    "olcum": null
+    "olcum": {
+     "izlenme": 2104,
+     "kayit": 39,
+     "paylasim": 14,
+     "ort_izleme_sn": 9.72,
+     "saat": 59,
+     "tarih": "2026-12-22"
+    }
    },
    {
     "no": "040",
     "tarih": "2026-12-19 21:30",
     "varyant": "C (fayda + meydan okuma: 'Dizileri altyazısız izlemek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran ALTYAZIYI KAPATABİLİR MİSİN? + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b262893a35e6e409da69289",
-    "olcum": null
+    "olcum": {
+     "izlenme": 30263,
+     "kayit": 914,
+     "paylasim": 223,
+     "ort_izleme_sn": 25.06,
+     "saat": 54,
+     "tarih": "2026-12-22"
+    }
    },
    {
     "no": "041",
@@ -908,6 +980,27 @@
     "tarih": "2026-12-21 21:30",
     "varyant": "C (fayda: 'Yurt dışına çıktığında derdini anlatmak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran DERDİNİ ANLATABİLİR MİSİN? + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b28cda6f2c012c1b7aedbd7",
+    "olcum": null
+   },
+   {
+    "no": "047",
+    "tarih": "2026-12-22 12:15",
+    "varyant": "anlam defteri: 'Çok yoruldum cümlesini kelime kelime çevirme. Gel, birlikte kuralım.' + ekran “ÇOK YORULDUM” NASIL DENİR? + rozet BİRLİKTE KURALIM; müzikli",
+    "buffer": "6b2a1e7b57f52dcb110726be",
+    "olcum": null
+   },
+   {
+    "no": "048",
+    "tarih": "2026-12-22 16:00",
+    "varyant": "B (yaygın hata: 'Çoğu kişi, otobüse binmek için get in the bus der…' + ekran OTOBÜSE “GET IN” DEME + rozet 6 ÖRNEK · 1 FİİL; anlatımlı tahta; MÜZİKSİZ)",
+    "buffer": "6b2a1e7c63db521ce12cc26f",
+    "olcum": null
+   },
+   {
+    "no": "050",
+    "tarih": "2026-12-22 21:30",
+    "varyant": "C (fayda: 'Yabancı bir arkadaşınla rahatça sohbet etmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran SOHBETTE TIKANIYOR MUSUN? + rozet 20 KELİME · 2 SANİYE)",
+    "buffer": "6b2a1e7cb3fbd43a63bea7b4",
     "olcum": null
    }
   ],
@@ -1812,16 +1905,17 @@
     }
    ],
    "bulgu": "Fayda kancalı kelime testi 040 (C) ~31 saatte 24.384 izlenme, 755 kayıt, 189 paylaşım, 24,7 sn izleme: 006'yı kayıtta geçti, kanalın en iyi Reels'i. Aynı kancalı 043 ise ~7 saatte 1.384/15 (henüz erken). Pasaparola 038 ~40 saatte 22.336/121. Hata kancalı (B) kelime testleri 1.500 civarında kaldı."
-  }
+  },
+  "ara_olcum_2026-12-22": "041 (39 sa): 2239 izlenme/53 kayıt/12,2 sn; 043 (30 sa): 1541/23/16,8 sn; 042 metrik henüz yok. 48 saati geçince kayitlar'a işlenecek."
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-21/27",
-  "tahta": 0,
-  "defter": 1,
-  "kelime": 1,
+  "tahta": 1,
+  "defter": 2,
+  "kelime": 2,
   "pasaparola": 1,
-  "not": "21 Ara: pasaparola + defter A + kelime"
+  "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel)"
  },
- "defter_sistemi_sonraki": "B (anlam) – 2026-12-22; sonra A/B dönüşümlü",
- "muziksiz_son": "045 (2026-12-21 defteri); sonraki müziksiz ~4 Reels sonra (049 civarı)"
+ "defter_sistemi_sonraki": "A (kalıp) – 2026-12-23",
+ "muziksiz_son": "048 (2026-12-22 tahta); sonraki müziksiz ~052 civarı"
 }
