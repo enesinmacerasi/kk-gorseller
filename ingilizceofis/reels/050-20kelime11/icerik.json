@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 50,
+ "seviye": "B1",
+ "konu": "HER GÜN DUYDUĞUN 20 KELİME #11 (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "SOHBETTE TIKANIYOR MUSUN?",
+ "ust": "HER GÜN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yabancı bir arkadaşınla rahatça sohbet etmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Scared.",
+   {
+    "en": "Scared",
+    "tr": "korkmuş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Korkmuş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bored.",
+   {
+    "en": "Bored",
+    "tr": "sıkılmış",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sıkılmış.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cancel.",
+   {
+    "en": "Cancel",
+    "tr": "iptal etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Iptal etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tiny.",
+   {
+    "en": "Tiny",
+    "tr": "minicik",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Minicik.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Insist.",
+   {
+    "en": "Insist",
+    "tr": "ısrar etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Israr etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Awful.",
+   {
+    "en": "Awful",
+    "tr": "berbat",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Berbat.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Careless.",
+   {
+    "en": "Careless",
+    "tr": "dikkatsiz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dikkatsiz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Relieved.",
+   {
+    "en": "Relieved",
+    "tr": "rahatlamış",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rahatlamış.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Waste.",
+   {
+    "en": "Waste",
+    "tr": "boşa harcamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Boşa harcamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Appreciate.",
+   {
+    "en": "Appreciate",
+    "tr": "takdir etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Takdir etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fair.",
+   {
+    "en": "Fair",
+    "tr": "adil",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Adil.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cope.",
+   {
+    "en": "Cope",
+    "tr": "başa çıkmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Başa çıkmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wonder.",
+   {
+    "en": "Wonder",
+    "tr": "merak etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Merak etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Frozen.",
+   {
+    "en": "Frozen",
+    "tr": "donmuş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Donmuş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ruin.",
+   {
+    "en": "Ruin",
+    "tr": "mahvetmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mahvetmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Glad.",
+   {
+    "en": "Glad",
+    "tr": "memnun",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Memnun.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tough.",
+   {
+    "en": "Tough",
+    "tr": "zor",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Zor.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Painful.",
+   {
+    "en": "Painful",
+    "tr": "acı verici",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Acı verici.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Odd.",
+   {
+    "en": "Odd",
+    "tr": "tuhaf",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tuhaf.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Strict.",
+   {
+    "en": "Strict",
+    "tr": "katı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Katı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Scared",
+   "korkmuş"
+  ],
+  [
+   "Bored",
+   "sıkılmış"
+  ],
+  [
+   "Cancel",
+   "iptal etmek"
+  ],
+  [
+   "Tiny",
+   "minicik"
+  ],
+  [
+   "Insist",
+   "ısrar etmek"
+  ],
+  [
+   "Awful",
+   "berbat"
+  ],
+  [
+   "Careless",
+   "dikkatsiz"
+  ],
+  [
+   "Relieved",
+   "rahatlamış"
+  ],
+  [
+   "Waste",
+   "boşa harcamak"
+  ],
+  [
+   "Appreciate",
+   "takdir etmek"
+  ],
+  [
+   "Fair",
+   "adil"
+  ],
+  [
+   "Cope",
+   "başa çıkmak"
+  ],
+  [
+   "Wonder",
+   "merak etmek"
+  ],
+  [
+   "Frozen",
+   "donmuş"
+  ],
+  [
+   "Ruin",
+   "mahvetmek"
+  ],
+  [
+   "Glad",
+   "memnun"
+  ],
+  [
+   "Tough",
+   "zor"
+  ],
+  [
+   "Painful",
+   "acı verici"
+  ],
+  [
+   "Odd",
+   "tuhaf"
+  ],
+  [
+   "Strict",
+   "katı"
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): bored A1; scared, awful, fair A2; tiny, careless, waste, appreciate, wonder, frozen, glad, painful, odd B1; cancel, insist, relieved, cope, ruin, tough, strict B2. İkinci İngilizce kaynak: Princeton WordNet 3.0. Türkçe karşılık: FreeDict eng-tur: tiny minicik, insist ısrar etmek, awful berbat, careless dikkatsiz, waste (fiil) boşuna sarfetmek/israf etmek, appreciate kıymet takdir etmek, fair adil, cope başa çıkmak, wonder merak etmek, frozen donmuş, ruin mahvetmek, glad memnun, tough zor, painful ıstırap çektiren (= acı verici), odd acayip (= tuhaf), strict sıkı/sert (= katı kurallar); scared/bored/relieved: FreeDict scare korkutmak, bore can sıkmak, relieve gönlünü ferahlatmak (sıfat hâlleri). 22 Ara."
+}

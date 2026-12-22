@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 47,
+ "konu": "ÇOK YORULDUM (anlam sistemi: 4 farklı cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "sistem": "B (anlam)",
+ "baslik": "ÇOK YORULDUM",
+ "kanca_ekran": "“ÇOK YORULDUM” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Çok yoruldum.",
+   "I'm so tired."
+  ],
+  [
+   "Ayakta duracak hâlim yok.",
+   "I'm dead on my feet."
+  ],
+  [
+   "Biraz dinlenmem lazım.",
+   "I need some rest."
+  ],
+  [
+   "Bu gece erken yatacağım.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çok yoruldum cümlesini kelime kelime çevirme. Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Çok yoruldum."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm so tired."
+  ],
+  [
+   "hoca",
+   "",
+   "Yoruldum geçmiş zaman gibi duruyor. Ama İngilizcede şu anki hâlini söylersin: I'm tired."
+  ],
+  [
+   "hoca",
+   "",
+   "Ayakta duracak hâlim yok."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm dead on my feet."
+  ],
+  [
+   "hoca",
+   "",
+   "Dead burada ölü demek değil. Dead on my feet, ayakta zor duracak kadar yorgunum demek."
+  ],
+  [
+   "hoca",
+   "",
+   "Biraz dinlenmem lazım."
+  ],
+  [
+   "hoca",
+   "",
+   "I need some rest."
+  ],
+  [
+   "hoca",
+   "",
+   "Some, biraz. Rest burada isim, yani dinlenme. Dinlenmeye ihtiyacım var dersin."
+  ],
+  [
+   "hoca",
+   "",
+   "Bu gece erken yatacağım."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Yatmak, go to bed. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I'm going to bed early tonight.",
+ "anlatim": true,
+ "notlar": [
+  "tired = yorgun  (I'm tired: şu anki hâl)",
+  "dead on my feet = çok yorgun  (ölü değil)",
+  "some rest = biraz dinlenme (isim)",
+  "ipucu: yatmak = go to bed"
+ ],
+ "kaynak": "tired: Oxford 5000 (A1, 'feeling that you would like to sleep or rest'). dead on one's feet: merriam-webster.com 'very tired but still standing, working' + dictionary.com 'Extremely weary' (idiom). rest isim: Oxford 5000 rest (noun, A2) + WordNet 'a period of time during which you are not active'. go to bed + present continuous planlı gelecek: dictionaryblog.cambridge.org 2014/06/25. 22 Ara.",
+ "parcalar": [
+  2,
+  1,
+  1,
+  2,
+  1,
+  1,
+  2,
+  1,
+  1,
+  5,
+  1,
+  4
+ ]
+}

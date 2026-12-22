@@ -1,0 +1,94 @@
+{
+ "dosya_no": 49,
+ "konu": "BREAK A LEG",
+ "tur": "argo_deyim",
+ "seviye": "B2",
+ "kanca": "“Break a leg” bacağını kır demek değil.",
+ "sayfalar": [
+  {
+   "kart": [
+    "BREAK A LEG",
+    "“bacağını kır” DEĞİL",
+    false,
+    "SANDIĞIN ANLAM:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Arkadaşım sahneye çıkmadan önce bana “Break a leg!” dedi. Kötü bir şey mi diledi?"
+    ],
+    [
+     "hoca",
+     "Tam tersi! “Bol şans” dedi. Sahneye çıkana söylenen bir dilek."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "BREAK A LEG",
+    "bol şans (sahneye çıkana)",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "İyi de neden bacak kırmak?"
+    ],
+    [
+     "hoca",
+     "Kökeni tam bilinmiyor. Tiyatroda doğrudan “good luck” demenin uğursuzluk getirdiğine inanılır."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "GOOD LUCK WITH YOUR EXAM",
+    "sınavında bol şans",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Sınava girecek arkadaşıma da “Break a leg” diyebilir miyim?"
+    ],
+    [
+     "hoca",
+     "Derler ama asıl yeri sahne. Sınav için en doğalı: “Good luck with your exam!”"
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "FINGERS CROSSED",
+    "umarım iyi olur",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Sonucu bekleyen arkadaşıma ne yazayım?"
+    ],
+    [
+     "hoca",
+     "“Fingers crossed!” ya da “I'll keep my fingers crossed for you.” Umarım istediğin gibi olur demek."
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "SAHNEYE ÇIKANA",
+   "BREAK A LEG!"
+  ],
+  [
+   "SINAVA GİRENE",
+   "GOOD LUCK WITH YOUR EXAM!"
+  ],
+  [
+   "SONUÇ BEKLEYENE",
+   "FINGERS CROSSED!"
+  ]
+ ],
+ "soru": "Arkadaşın yarın konser verecek. İngilizce ne yazarsın? Kaydet, lazım olunca bak.",
+ "kaynak": "break a leg: merriam-webster.com 'used to wish good luck especially to a performer' + dictionary.com 'Good luck!' (origin unclear; örnekler arasında sporcu ve münazara da var) + en.wikipedia.org Break a leg (köken belirsiz; doğrudan 'good luck' demenin uğursuzluk sayıldığı batıl inancı). good luck (with something): oxfordlearnersdictionaries.com luck_1 ('The best of luck with your exams'). fingers crossed: merriam-webster.com cross one's fingers ('to hope for a particular or stated outcome', var. keep one's fingers crossed) + dictionary.com cross one's fingers. 22 Ara."
+}
