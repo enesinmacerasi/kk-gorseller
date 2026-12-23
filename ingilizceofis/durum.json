@@ -1,5 +1,5 @@
 {
- "dosya_no": 53,
+ "dosya_no": 56,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -560,6 +560,40 @@
    "klasor": "reels/052-kitchen-cuisine",
    "tarih": "2026-12-22",
    "durum": "hazır, planlanmadı (Enes'in slot kararı bekleniyor)"
+  },
+  {
+   "no": "053",
+   "tur": "kelime",
+   "format": "pasaparola",
+   "seviye": "A2",
+   "konu": "pasaparola A2 #3: ankle…zero (26 kelime, hepsi o harfle başlıyor; X=x-ray)",
+   "klasor": "reels/053-pasaparola-a2-3",
+   "tarih": "2026-12-23 12:15",
+   "durum": "planlandı",
+   "buffer": "6b2b70c028cbc3d5102036c6"
+  },
+  {
+   "no": "054",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "A2",
+   "sistem": "A (kalıp)",
+   "konu": "…-MEYE ÇALIŞIYORUM: Uyumaya/Anahtarlarımı bulmaya/Odaklanmaya çalışıyorum → I'm trying to sleep/find my keys/focus; 4. 'Seni aramaya çalışıyorum' boş, yorumda (I'm trying to call you.)",
+   "klasor": "reels/054-calisiyorum",
+   "tarih": "2026-12-23 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b2b70c14ea4082c4c4b2e5a"
+  },
+  {
+   "no": "055",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "şarkılarda duyduğun 20 kelime (miss…faith, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/055-sarki-20kelime",
+   "tarih": "2026-12-23 21:30",
+   "durum": "planlandı",
+   "buffer": "6b2b70c2f61c67072206c192"
   }
  ],
  "kuyruk": {
@@ -657,6 +691,11 @@
    "tarih": "2026-12-22",
    "soru": "Fayda kancalı 040 54 saatte 30 bin izlenme/914 kayıt aldı ama aynı kancalı 043 30 saatte 1,5 binde. Yarınki pasaparola dışında, fayda kancasını defter ve tahtaya da uyarlayayım mı (ör. 'Yurt dışında otobüse binerken rezil olmak istemiyorsan…')?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-23",
+   "soru": "Kalıp defteri 045 (used to) 34 saatte 3.865 izlenme/92 kayıtla defterlerin en iyisi oldu; anlam defteri 047 ise 14 saatte 1.616. Defterde A (kalıp) sistemini daha sık (ör. 3 günde 2) yapayım mı, yoksa A/B gün aşırı devam mı?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -678,10 +717,9 @@
  ],
  "siradaki_reels_seri": "zamanlar",
  "dolu_slotlar": {
-  "2026-12-22 12:15": "047 defter_liste",
-  "2026-12-22 16:00": "048 tahta",
-  "2026-12-22 19:00": "049 karusel",
-  "2026-12-22 21:30": "050 kelime"
+  "2026-12-23 12:15": "053 pasaparola",
+  "2026-12-23 16:00": "054 defter_liste",
+  "2026-12-23 21:30": "055 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -689,9 +727,9 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "047 B1, 048 A2, 049 B2 (karusel), 050 B1"
+  "son": "053 A2 (pasaparola), 054 A2, 055 B1"
  },
- "pasaparola_son": "2026-12-21 (044 B1, 12:15); sonraki 2026-12-23",
+ "pasaparola_son": "2026-12-23 (053 A2, 12:15); sonraki 2026-12-25",
  "kanca_testi": {
   "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım. 16 Ara Enes: 'Bunları her gün…' kalıbını beğenmedi → varyant B = yaygın hata merakı (gerçek bir hatayla açar, doğrusunu merak ettirir).",
   "referans": [
@@ -953,11 +991,11 @@
     "varyant": "C (fayda + meydan okuma: 'Dizileri altyazısız izlemek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran ALTYAZIYI KAPATABİLİR MİSİN? + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b262893a35e6e409da69289",
     "olcum": {
-     "izlenme": 30263,
-     "kayit": 914,
-     "paylasim": 223,
-     "ort_izleme_sn": 25.06,
-     "saat": 54,
+     "izlenme": 31857,
+     "kayit": 952,
+     "paylasim": 236,
+     "ort_izleme_sn": 25.25,
+     "saat": 77,
      "tarih": "2026-12-22"
     }
    },
@@ -966,21 +1004,35 @@
     "tarih": "2026-12-20 12:15",
     "varyant": "anlam defteri: 'Canım istemiyor cümlesini kelime kelime çevirme. Gel, birlikte kuralım.' + ekran “CANIM İSTEMİYOR” NASIL DENİR? + rozet BİRLİKTE KURALIM; MÜZİKSİZ",
     "buffer": "6b2779b5cdca2b4c2a6682ac",
-    "olcum": null
+    "olcum": {
+     "izlenme": 2312,
+     "kayit": 54,
+     "paylasim": 7,
+     "ort_izleme_sn": 12.23,
+     "saat": 62,
+     "tarih": "2026-12-22"
+    }
    },
    {
     "no": "042",
     "tarih": "2026-12-20 16:00",
     "varyant": "B (yaygın hata: 'Çoğu kişi, bana söyle demek için say me der…' + ekran “SAY ME” YANLIŞ + rozet 6 ÖRNEK · 1 KURAL; anlatımlı tahta)",
     "buffer": "6b2779b5544619e160eb3149",
-    "olcum": null
+    "olcum": "Buffer metrik vermiyor (metricsUpdatedAt 2026-12-20)"
    },
    {
     "no": "043",
     "tarih": "2026-12-20 21:30",
     "varyant": "C (fayda: 'Yabancı biriyle konuşurken donup kalmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran KONUŞURKEN DONUP KALIYOR MUSUN? + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b2779b6cdca2b4c2a6682ad",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1593,
+     "kayit": 24,
+     "paylasim": 9,
+     "ort_izleme_sn": 17.95,
+     "saat": 53,
+     "tarih": "2026-12-22"
+    }
    },
    {
     "no": "044",
@@ -1022,6 +1074,27 @@
     "tarih": "2026-12-22 21:30",
     "varyant": "C (fayda: 'Yabancı bir arkadaşınla rahatça sohbet etmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran SOHBETTE TIKANIYOR MUSUN? + rozet 20 KELİME · 2 SANİYE)",
     "buffer": "6b2a1e7cb3fbd43a63bea7b4",
+    "olcum": null
+   },
+   {
+    "no": "053",
+    "tarih": "2026-12-23 12:15",
+    "varyant": "pasaparola istisnası ('İngilizce pasaparola' + rozet 26 HARF · 3 SANİYE), A2",
+    "buffer": "6b2b70c028cbc3d5102036c6",
+    "olcum": null
+   },
+   {
+    "no": "054",
+    "tarih": "2026-12-23 16:00",
+    "varyant": "kalıp defteri: 'Bir şeyi yapmaya çalıştığını İngilizce nasıl söylersin? Gel, birlikte kuralım.' + ekran “UYUMAYA ÇALIŞIYORUM” NASIL DENİR? + rozet BİRLİKTE KURALIM; MÜZİKSİZ",
+    "buffer": "6b2b70c14ea4082c4c4b2e5a",
+    "olcum": null
+   },
+   {
+    "no": "055",
+    "tarih": "2026-12-23 21:30",
+    "varyant": "C (fayda: 'İngilizce şarkıları gerçekten anlamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran ŞARKILARI ANLIYOR MUSUN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
+    "buffer": "6b2b70c2f61c67072206c192",
     "olcum": null
    }
   ],
@@ -1927,18 +2000,115 @@
    ],
    "bulgu": "Fayda kancalı kelime testi 040 (C) ~31 saatte 24.384 izlenme, 755 kayıt, 189 paylaşım, 24,7 sn izleme: 006'yı kayıtta geçti, kanalın en iyi Reels'i. Aynı kancalı 043 ise ~7 saatte 1.384/15 (henüz erken). Pasaparola 038 ~40 saatte 22.336/121. Hata kancalı (B) kelime testleri 1.500 civarında kaldı."
   },
-  "ara_olcum_2026-12-22": "041 (39 sa): 2239 izlenme/53 kayıt/12,2 sn; 043 (30 sa): 1541/23/16,8 sn; 042 metrik henüz yok. 48 saati geçince kayitlar'a işlenecek."
+  "ara_olcum_2026-12-22": "041 (39 sa): 2239 izlenme/53 kayıt/12,2 sn; 043 (30 sa): 1541/23/16,8 sn; 042 metrik henüz yok. 48 saati geçince kayitlar'a işlenecek.",
+  "olcum_23_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-22 23:27Z.",
+   "48sa_ustu": [
+    {
+     "no": "043",
+     "izlenme": 1593,
+     "kayit": 24,
+     "paylasim": 9,
+     "ort_izleme_sn": 17.95,
+     "saat": 53
+    },
+    {
+     "no": "041",
+     "izlenme": 2312,
+     "kayit": 54,
+     "paylasim": 7,
+     "ort_izleme_sn": 12.23,
+     "saat": 62
+    },
+    {
+     "no": "040",
+     "izlenme": 31857,
+     "kayit": 952,
+     "paylasim": 236,
+     "ort_izleme_sn": 25.25,
+     "saat": 77
+    },
+    {
+     "no": "039",
+     "izlenme": 2163,
+     "kayit": 42,
+     "paylasim": 14,
+     "ort_izleme_sn": 9.82,
+     "saat": 82
+    },
+    {
+     "no": "038",
+     "izlenme": 24634,
+     "kayit": 129,
+     "paylasim": 78,
+     "ort_izleme_sn": 23.71,
+     "saat": 86
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "044",
+     "izlenme": 1895,
+     "kayit": 31,
+     "paylasim": 12,
+     "ort_izleme_sn": 25.07,
+     "saat": 38
+    },
+    {
+     "no": "045",
+     "izlenme": 3865,
+     "kayit": 92,
+     "paylasim": 11,
+     "ort_izleme_sn": 9.4,
+     "saat": 34,
+     "varyant": "kalıp defteri, müziksiz"
+    },
+    {
+     "no": "046",
+     "izlenme": 1465,
+     "kayit": 12,
+     "paylasim": 1,
+     "ort_izleme_sn": 16.35,
+     "saat": 29
+    },
+    {
+     "no": "047",
+     "izlenme": 1616,
+     "kayit": 26,
+     "paylasim": 23,
+     "ort_izleme_sn": 8.49,
+     "saat": 14
+    },
+    {
+     "no": "048",
+     "izlenme": 1585,
+     "kayit": 28,
+     "paylasim": 3,
+     "ort_izleme_sn": 11.96,
+     "saat": 10
+    },
+    {
+     "no": "050",
+     "izlenme": 1254,
+     "kayit": 20,
+     "paylasim": 3,
+     "ort_izleme_sn": 13.12,
+     "saat": 5
+    }
+   ],
+   "bulgu": "Kalıp defteri 045 (used to, müziksiz) ~34 saatte 3.865 izlenme ve 92 kayıtla defterlerin en iyisi; fayda kancalı kelime testleri 043 (53 sa: 1.593/24) ve 046 (29 sa: 1.465/12) 040'ın (31.857/952) yanına yaklaşmadı: 040'ı kanca değil konu/şans taşımış olabilir."
+  }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-21/27",
   "tahta": 1,
-  "defter": 2,
-  "kelime": 2,
-  "pasaparola": 1,
-  "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel)"
+  "defter": 3,
+  "kelime": 3,
+  "pasaparola": 2,
+  "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime"
  },
- "defter_sistemi_sonraki": "A (kalıp) – 2026-12-23",
- "muziksiz_son": "048 (2026-12-22 tahta); sonraki müziksiz ~052 civarı",
+ "defter_sistemi_sonraki": "B (anlam) – 2026-12-24",
+ "muziksiz_son": "054 (2026-12-23 defter); sonraki müziksiz ~058 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)"
