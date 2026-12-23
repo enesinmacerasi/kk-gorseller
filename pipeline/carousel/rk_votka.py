@@ -32,6 +32,8 @@ def art_tall(liquid, garnish="lime", straw=False):
         d.line((330 * s, 20 * s, 290 * s, 700 * s), fill=(246, 234, 214), width=int(26 * s))
     if garnish == "lime":
         w = art_wheel((70, 110, 35), (150, 196, 70), (205, 228, 140), r=95, seg=8, seed=3)
+    elif garnish == "lemon":
+        w = art_wheel((236, 200, 30), (252, 232, 120), (255, 246, 190), r=95, seg=8, seed=3)
     else:
         w = art_wheel((220, 110, 20), (250, 160, 40), (255, 205, 110), r=110, seg=10, seed=3)
     w = w.crop((0, 0, w.width, w.height // 2 + 4 * S))
