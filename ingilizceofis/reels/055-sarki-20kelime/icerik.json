@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 55,
+ "seviye": "B1",
+ "konu": "ŞARKILARDA DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "ŞARKILARI ANLIYOR MUSUN?",
+ "ust": "ŞARKILARDA DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce şarkıları gerçekten anlamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Miss.",
+   {
+    "en": "Miss",
+    "tr": "özlemek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Özlemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Alive.",
+   {
+    "en": "Alive",
+    "tr": "hayatta",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hayatta.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Forever.",
+   {
+    "en": "Forever",
+    "tr": "sonsuza dek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sonsuza dek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Heal.",
+   {
+    "en": "Heal",
+    "tr": "iyileşmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İyileşmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kiss.",
+   {
+    "en": "Kiss",
+    "tr": "öpmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Öpmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Truth.",
+   {
+    "en": "Truth",
+    "tr": "gerçek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gerçek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pain.",
+   {
+    "en": "Pain",
+    "tr": "acı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Acı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Apart.",
+   {
+    "en": "Apart",
+    "tr": "ayrı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ayrı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Soul.",
+   {
+    "en": "Soul",
+    "tr": "ruh",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ruh.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shine.",
+   {
+    "en": "Shine",
+    "tr": "parlamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Parlamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Suffer.",
+   {
+    "en": "Suffer",
+    "tr": "acı çekmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Acı çekmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Trust.",
+   {
+    "en": "Trust",
+    "tr": "güvenmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Güvenmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Silent.",
+   {
+    "en": "Silent",
+    "tr": "sessiz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sessiz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Innocent.",
+   {
+    "en": "Innocent",
+    "tr": "masum",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Masum.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Passion.",
+   {
+    "en": "Passion",
+    "tr": "tutku",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tutku.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Chase.",
+   {
+    "en": "Chase",
+    "tr": "kovalamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kovalamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Breath.",
+   {
+    "en": "Breath",
+    "tr": "nefes",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Nefes.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Loss.",
+   {
+    "en": "Loss",
+    "tr": "kayıp",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kayıp.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shadow.",
+   {
+    "en": "Shadow",
+    "tr": "gölge",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gölge.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Faith.",
+   {
+    "en": "Faith",
+    "tr": "inanç",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İnanç.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Miss",
+   "özlemek"
+  ],
+  [
+   "Alive",
+   "hayatta"
+  ],
+  [
+   "Forever",
+   "sonsuza dek"
+  ],
+  [
+   "Heal",
+   "iyileşmek"
+  ],
+  [
+   "Kiss",
+   "öpmek"
+  ],
+  [
+   "Truth",
+   "gerçek"
+  ],
+  [
+   "Pain",
+   "acı"
+  ],
+  [
+   "Apart",
+   "ayrı"
+  ],
+  [
+   "Soul",
+   "ruh"
+  ],
+  [
+   "Shine",
+   "parlamak"
+  ],
+  [
+   "Suffer",
+   "acı çekmek"
+  ],
+  [
+   "Trust",
+   "güvenmek"
+  ],
+  [
+   "Silent",
+   "sessiz"
+  ],
+  [
+   "Innocent",
+   "masum"
+  ],
+  [
+   "Passion",
+   "tutku"
+  ],
+  [
+   "Chase",
+   "kovalamak"
+  ],
+  [
+   "Breath",
+   "nefes"
+  ],
+  [
+   "Loss",
+   "kayıp"
+  ],
+  [
+   "Shadow",
+   "gölge"
+  ],
+  [
+   "Faith",
+   "inanç"
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): miss A1; alive, pain A2; forever, kiss, truth, apart, shine, suffer, silent, innocent, passion, breath, loss B1; heal, soul, trust, chase, shadow, faith B2. İkinci İngilizce kaynak: Princeton WordNet 3.0. Türkçe karşılık: FreeDict eng-tur: miss özlemek (şarkı anlamı; kaçırmak da var), alive hayatta/canlı, forever ebediyen (= sonsuza dek), heal iyileşmek, kiss öpmek, truth gerçek, pain acı, apart ayrı, soul ruh, shine parlamak, suffer ıstırap çekmek (= acı çekmek), trust güven (fiil: güvenmek, Oxford fiil B2), silent sessiz, innocent masum, passion tutku, chase kovalama(k), breath nefes, loss kayıp, shadow gölge, faith inanç. Telaffuzu iki türlü okunabilen tear/wound bilerek alınmadı. 23 Ara."
+}

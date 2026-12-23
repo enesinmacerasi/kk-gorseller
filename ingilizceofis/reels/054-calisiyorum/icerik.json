@@ -1,0 +1,115 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 54,
+ "konu": "…-MEYE ÇALIŞIYORUM → I'm trying to … (4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "sistem": "A (kalıp)",
+ "baslik": "YAPMAYA ÇALIŞIYORUM",
+ "kanca_ekran": "“UYUMAYA ÇALIŞIYORUM” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Uyumaya çalışıyorum.",
+   "I'm trying to sleep."
+  ],
+  [
+   "Anahtarlarımı bulmaya çalışıyorum.",
+   "I'm trying to find my keys."
+  ],
+  [
+   "Odaklanmaya çalışıyorum.",
+   "I'm trying to focus."
+  ],
+  [
+   "Seni aramaya çalışıyorum.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bir şeyi yapmaya çalıştığını İngilizce nasıl söylersin? Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Uyumaya çalışıyorum."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm trying to sleep."
+  ],
+  [
+   "hoca",
+   "",
+   "Try to, bir şeyi yapmaya çalıştığını anlatır. To'dan sonra fiil yalın gelir: sleep. Şu an yaptığın için I'm trying diyoruz."
+  ],
+  [
+   "hoca",
+   "",
+   "Anahtarlarımı bulmaya çalışıyorum."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm trying to find my keys."
+  ],
+  [
+   "hoca",
+   "",
+   "Kalıp aynı, sadece fiil değişti. Find, bulmak. Anahtarlarım, my keys."
+  ],
+  [
+   "hoca",
+   "",
+   "Odaklanmaya çalışıyorum."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm trying to focus."
+  ],
+  [
+   "hoca",
+   "",
+   "Yine try to. Focus, odaklanmak. To'yu unutma: trying focus demiyoruz."
+  ],
+  [
+   "hoca",
+   "",
+   "Seni aramaya çalışıyorum."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Telefonla aramak, call. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I'm trying to call you.",
+ "anlatim": true,
+ "notlar": [
+  "try to + yalın fiil = …-meye çalışmak",
+  "find = bulmak · my keys = anahtarlarım",
+  "to'yu unutma (trying focus değil)",
+  "ipucu: aramak (telefonla) = call"
+ ],
+ "kaynak": "try (fiil, A1) 'to make an attempt or effort to do or get something': Oxford 5000 (winterdl veri kopyası, Oxford Learner's tanımı); WordNet 3.0 try.v.01 'make an effort or attempt', örnek 'He tried to shake off his fears' (try + to + yalın fiil); FreeDict eng-tur try = uğraşmak, çalışmak, denemek. find (A1) = bulmak, focus (fiil, A2) 'to give attention… to one particular subject' = odaklanmak (FreeDict 'odak, bir noktaya getirmek'), call (A1) telefonla aramak, sleep (A1): Oxford 5000 + FreeDict. Present continuous (I'm trying) şu an süren eylem. Cambridge/Oxford web sayfaları bu çalışmada açılamadı. 23 Ara.",
+ "muziksiz": true,
+ "parcalar": [
+  4,
+  1,
+  1,
+  5,
+  1,
+  1,
+  6,
+  1,
+  1,
+  4,
+  1,
+  4
+ ]
+}

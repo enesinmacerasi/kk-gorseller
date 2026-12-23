@@ -1,0 +1,313 @@
+{
+ "format": "pasaparola",
+ "dosya_no": 53,
+ "konu": "PASAPAROLA A2 #3 (A'dan Z'ye 26 kelime)",
+ "tur": "kelime",
+ "seviye": "A2",
+ "kanca_ekran": "İNGİLİZCE PASAPAROLA",
+ "seri": "PASAPAROLA",
+ "harfler": [
+  {
+   "harf": "A",
+   "kelime": "ankle",
+   "tr": "ayak bileği",
+   "icinde": false
+  },
+  {
+   "harf": "B",
+   "kelime": "brain",
+   "tr": "beyin",
+   "icinde": false
+  },
+  {
+   "harf": "C",
+   "kelime": "carpet",
+   "tr": "halı",
+   "icinde": false
+  },
+  {
+   "harf": "D",
+   "kelime": "dentist",
+   "tr": "diş hekimi",
+   "icinde": false
+  },
+  {
+   "harf": "E",
+   "kelime": "engineer",
+   "tr": "mühendis",
+   "icinde": false
+  },
+  {
+   "harf": "F",
+   "kelime": "fridge",
+   "tr": "buzdolabı",
+   "icinde": false
+  },
+  {
+   "harf": "G",
+   "kelime": "gift",
+   "tr": "hediye",
+   "icinde": false
+  },
+  {
+   "harf": "H",
+   "kelime": "hero",
+   "tr": "kahraman",
+   "icinde": false
+  },
+  {
+   "harf": "I",
+   "kelime": "impossible",
+   "tr": "imkânsız",
+   "icinde": false
+  },
+  {
+   "harf": "J",
+   "kelime": "jam",
+   "tr": "reçel",
+   "icinde": false
+  },
+  {
+   "harf": "K",
+   "kelime": "knee",
+   "tr": "diz",
+   "icinde": false
+  },
+  {
+   "harf": "L",
+   "kelime": "lawyer",
+   "tr": "avukat",
+   "icinde": false
+  },
+  {
+   "harf": "M",
+   "kelime": "monkey",
+   "tr": "maymun",
+   "icinde": false
+  },
+  {
+   "harf": "N",
+   "kelime": "neck",
+   "tr": "boyun",
+   "icinde": false
+  },
+  {
+   "harf": "O",
+   "kelime": "oven",
+   "tr": "fırın",
+   "icinde": false
+  },
+  {
+   "harf": "P",
+   "kelime": "prison",
+   "tr": "hapishane",
+   "icinde": false
+  },
+  {
+   "harf": "Q",
+   "kelime": "question",
+   "tr": "soru",
+   "icinde": false
+  },
+  {
+   "harf": "R",
+   "kelime": "ring",
+   "tr": "yüzük",
+   "icinde": false
+  },
+  {
+   "harf": "S",
+   "kelime": "salary",
+   "tr": "maaş",
+   "icinde": false
+  },
+  {
+   "harf": "T",
+   "kelime": "twin",
+   "tr": "ikiz",
+   "icinde": false
+  },
+  {
+   "harf": "U",
+   "kelime": "upstairs",
+   "tr": "üst kat",
+   "icinde": false
+  },
+  {
+   "harf": "V",
+   "kelime": "valley",
+   "tr": "vadi",
+   "icinde": false
+  },
+  {
+   "harf": "W",
+   "kelime": "wheel",
+   "tr": "tekerlek",
+   "icinde": false
+  },
+  {
+   "harf": "X",
+   "kelime": "x-ray",
+   "tr": "röntgen",
+   "icinde": false
+  },
+  {
+   "harf": "Y",
+   "kelime": "yesterday",
+   "tr": "dün",
+   "icinde": false
+  },
+  {
+   "harf": "Z",
+   "kelime": "zero",
+   "tr": "sıfır",
+   "icinde": false
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce pasaparola!"
+  ],
+  [
+   "hoca",
+   "",
+   "Ankle."
+  ],
+  [
+   "hoca",
+   "",
+   "Brain."
+  ],
+  [
+   "hoca",
+   "",
+   "Carpet."
+  ],
+  [
+   "hoca",
+   "",
+   "Dentist."
+  ],
+  [
+   "hoca",
+   "",
+   "Engineer."
+  ],
+  [
+   "hoca",
+   "",
+   "Fridge."
+  ],
+  [
+   "hoca",
+   "",
+   "Gift."
+  ],
+  [
+   "hoca",
+   "",
+   "Hero."
+  ],
+  [
+   "hoca",
+   "",
+   "Impossible."
+  ],
+  [
+   "hoca",
+   "",
+   "Jam."
+  ],
+  [
+   "hoca",
+   "",
+   "Knee."
+  ],
+  [
+   "hoca",
+   "",
+   "Lawyer."
+  ],
+  [
+   "hoca",
+   "",
+   "Monkey."
+  ],
+  [
+   "hoca",
+   "",
+   "Neck."
+  ],
+  [
+   "hoca",
+   "",
+   "Oven."
+  ],
+  [
+   "hoca",
+   "",
+   "Prison."
+  ],
+  [
+   "hoca",
+   "",
+   "Question."
+  ],
+  [
+   "hoca",
+   "",
+   "Ring."
+  ],
+  [
+   "hoca",
+   "",
+   "Salary."
+  ],
+  [
+   "hoca",
+   "",
+   "Twin."
+  ],
+  [
+   "hoca",
+   "",
+   "Upstairs."
+  ],
+  [
+   "hoca",
+   "",
+   "Valley."
+  ],
+  [
+   "hoca",
+   "",
+   "Wheel."
+  ],
+  [
+   "hoca",
+   "",
+   "X-ray."
+  ],
+  [
+   "hoca",
+   "",
+   "Yesterday."
+  ],
+  [
+   "hoca",
+   "",
+   "Zero."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): ankle, brain, carpet, dentist, engineer, fridge, gift, hero, impossible, jam, knee, lawyer, monkey, neck, oven, prison, ring (isim), salary, twin, upstairs, valley, wheel, zero A2; question, yesterday A1; x-ray listede yok (X ile başlayan tanıdık kelime; 038b'de vardı ama 038b yayınlanmadı). İkinci İngilizce kaynak: Princeton WordNet 3.0 tanımları. Türkçe karşılık: FreeDict eng-tur: ayak bileği, beyin, halı, diş hekimi, mühendis, buzdolabı, hediye, kahraman, imkansız, reçel, diz, avukat, maymun, boyun, fırın, hapishane, sual (= soru), yüzük (halka veya yüzük takmak; Oxford isim tanımı 'parmağa takılan takı'), maaş, ikiz, üst kat, vadi, tekerlek, röntgen ışını/filmi, dün, sıfır. Hepsi o harfle BAŞLIYOR. 23 Ara.",
+ "giris_ses": "İngilizce pasaparola. (ses_giris.mp3, 023'ten)",
+ "bekleme_sn": 3,
+ "rozet": "26 HARF · 3 SANİYE"
+}
