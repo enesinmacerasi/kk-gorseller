@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 56,
+ "konu": "FARK ETMEZ (anlam sistemi: 4 farklı cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "sistem": "B (anlam)",
+ "baslik": "FARK ETMEZ",
+ "kanca_ekran": "“FARK ETMEZ” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Fark etmez.",
+   "It doesn't matter."
+  ],
+  [
+   "Benim için hava hoş.",
+   "I'm easy."
+  ],
+  [
+   "Bana uyar.",
+   "Works for me."
+  ],
+  [
+   "Hiç umurumda değil.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Fark etmez cümlesini kelime kelime çevirme. Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Fark etmez."
+  ],
+  [
+   "hoca",
+   "",
+   "It doesn't matter."
+  ],
+  [
+   "hoca",
+   "",
+   "Fark etmek notice demek ama burada kullanılmaz. Matter, önemli olmak. Yani önemli değil dersin."
+  ],
+  [
+   "hoca",
+   "",
+   "Benim için hava hoş."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm easy."
+  ],
+  [
+   "hoca",
+   "",
+   "Easy burada kolay değil. Biri sana seçenek sunduğunda, bana fark etmez, sen seç demek."
+  ],
+  [
+   "hoca",
+   "",
+   "Bana uyar."
+  ],
+  [
+   "hoca",
+   "",
+   "Works for me."
+  ],
+  [
+   "hoca",
+   "",
+   "Work burada çalışmak değil, uymak demek. Saat beşte buluşalım mı? Works for me."
+  ],
+  [
+   "hoca",
+   "",
+   "Hiç umurumda değil."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Umursamak, care. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I don't care.",
+ "anlatim": true,
+ "notlar": [
+  "matter = önemli olmak  (notice değil)",
+  "I'm easy = bana fark etmez  (kolay değil)",
+  "work = uymak, işe yaramak",
+  "ipucu: umursamak = care"
+ ],
+ "kaynak": "matter (fiil, A2, cefrpy) WordNet count.v.02 'have weight; have import, carry weight'. I'm easy: Oxford Learner's easy, idiom (informal) 'used to say that you do not have a strong opinion when somebody has offered you a choice' + Merriam-Webster 'will accept what someone else decides' + ihbristol.com potd (informal, spoken). That works for me: gymglish.com 'That's fine with me! That's okay by me!' (UK+US). care (A2) WordNet care.v.01 'feel concern or interest'; I don't care kaba durabilir (nüans açıklamada). 24 Ara.",
+ "parcalar": [
+  3,
+  1,
+  1,
+  5,
+  1,
+  1,
+  4,
+  1,
+  1,
+  3,
+  1,
+  5
+ ]
+}

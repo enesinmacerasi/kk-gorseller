@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 58,
+ "seviye": "B1",
+ "konu": "YILBAŞI FİLMLERİNDE DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "YILBAŞI FİLMLERİNİ ANLIYOR MUSUN?",
+ "ust": "YILBAŞI FİLMLERİNDE DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yılbaşı filmlerini altyazısız izlemek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Snow.",
+   {
+    "en": "Snow",
+    "tr": "kar",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kar.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wish.",
+   {
+    "en": "Wish",
+    "tr": "dilek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dilek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Candle.",
+   {
+    "en": "Candle",
+    "tr": "mum",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mum.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ornament.",
+   {
+    "en": "Ornament",
+    "tr": "süs",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Süs.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Midnight.",
+   {
+    "en": "Midnight",
+    "tr": "gece yarısı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gece yarısı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wrap.",
+   {
+    "en": "Wrap",
+    "tr": "paketlemek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Paketlemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Chimney.",
+   {
+    "en": "Chimney",
+    "tr": "baca",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Baca.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hug.",
+   {
+    "en": "Hug",
+    "tr": "sarılmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sarılmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Joy.",
+   {
+    "en": "Joy",
+    "tr": "neşe",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Neşe.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fireplace.",
+   {
+    "en": "Fireplace",
+    "tr": "şömine",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şömine.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Frost.",
+   {
+    "en": "Frost",
+    "tr": "kırağı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kırağı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Blanket.",
+   {
+    "en": "Blanket",
+    "tr": "battaniye",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Battaniye.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Miracle.",
+   {
+    "en": "Miracle",
+    "tr": "mucize",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mucize.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shiver.",
+   {
+    "en": "Shiver",
+    "tr": "titremek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Titremek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tradition.",
+   {
+    "en": "Tradition",
+    "tr": "gelenek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gelenek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Feast.",
+   {
+    "en": "Feast",
+    "tr": "ziyafet",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ziyafet.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bell.",
+   {
+    "en": "Bell",
+    "tr": "çan",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çan.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Warmth.",
+   {
+    "en": "Warmth",
+    "tr": "sıcaklık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sıcaklık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fireworks.",
+   {
+    "en": "Fireworks",
+    "tr": "havai fişek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Havai fişek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Magic.",
+   {
+    "en": "Magic",
+    "tr": "sihir",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sihir.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Snow",
+   "kar"
+  ],
+  [
+   "Wish",
+   "dilek"
+  ],
+  [
+   "Candle",
+   "mum"
+  ],
+  [
+   "Ornament",
+   "süs"
+  ],
+  [
+   "Midnight",
+   "gece yarısı"
+  ],
+  [
+   "Wrap",
+   "paketlemek"
+  ],
+  [
+   "Chimney",
+   "baca"
+  ],
+  [
+   "Hug",
+   "sarılmak"
+  ],
+  [
+   "Joy",
+   "neşe"
+  ],
+  [
+   "Fireplace",
+   "şömine"
+  ],
+  [
+   "Frost",
+   "kırağı"
+  ],
+  [
+   "Blanket",
+   "battaniye"
+  ],
+  [
+   "Miracle",
+   "mucize"
+  ],
+  [
+   "Shiver",
+   "titremek"
+  ],
+  [
+   "Tradition",
+   "gelenek"
+  ],
+  [
+   "Feast",
+   "ziyafet"
+  ],
+  [
+   "Bell",
+   "çan"
+  ],
+  [
+   "Warmth",
+   "sıcaklık"
+  ],
+  [
+   "Fireworks",
+   "havai fişek"
+  ],
+  [
+   "Magic",
+   "sihir"
+  ]
+ ],
+ "kaynak": "CEFR: cefrpy (CEFR word level data): bell A1; snow, wish, midnight, tradition, joy, blanket, magic A2; candle, miracle, wrap, firework, hug, frost, feast, warmth, shiver B1; ornament, chimney, fireplace B2. İngilizce tanım: Princeton WordNet 3.0 (snow.n.01, wish.n.01 'a specific feeling of desire', candle.n.01, ornament, midnight.n.01, wrap.v.01, chimney.n.01, embrace.v.02 'squeeze (someone) tightly in your arms', joy.n.01, fireplace.n.01, frost.n.01 'ice crystals forming a white deposit', blanket.n.01, miracle.n.01, shiver, tradition.n.01, banquet/feast.n.01, bell.n.01, warmth, firework.n.01 (usually plural), magic.n.01). Oxford veri dosyası bu çalışmada açılamadı. Çok anlamlı resolution/spoil/toast bilerek alınmadı. 24 Ara."
+}

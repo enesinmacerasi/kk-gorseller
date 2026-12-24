@@ -1,0 +1,119 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 57,
+ "seviye": "A2",
+ "konu": "ZAMANLAR #3 anlatımlı: geçmiş zaman olumsuz, didn't + yalın fiil (go, see, eat, buy, come, make)",
+ "tur": "yaygin_hata",
+ "kanca_ekran": "“DIDN'T WENT” YANLIŞ",
+ "seri": "DIDN'T + ?",
+ "rozet": "6 ÖRNEK · 1 KURAL",
+ "basliklar": [
+  "PAST",
+  "NEGATIVE"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi, gitmedim demek için I didn't went der. Ama did varsa fiil yalın kalır. Peki doğrusu ne?"
+  ],
+  [
+   "hoca",
+   "",
+   "I went, gittim. Olumsuzda did not gelir ve went, go hâline döner.",
+   [
+    "I went",
+    "I didn't go",
+    "gitmedim"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I didn't go. I didn't go to work yesterday."
+  ],
+  [
+   "hoca",
+   "",
+   "She saw, gördü. Did geldiyse fiil yalın kalır.",
+   [
+    "She saw",
+    "She didn't see",
+    "görmedi"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "She didn't see. She didn't see the message."
+  ],
+  [
+   "hoca",
+   "",
+   "We ate, yedik. Ate'in yalın hâli ne?",
+   [
+    "We ate",
+    "We didn't eat",
+    "yemedik"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "We didn't eat. We didn't eat lunch."
+  ],
+  [
+   "hoca",
+   "",
+   "He bought, satın aldı. Didn't bought deme.",
+   [
+    "He bought",
+    "He didn't buy",
+    "satın almadı"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "He didn't buy. He didn't buy a ticket."
+  ],
+  [
+   "hoca",
+   "",
+   "They came, geldiler. Kişi değişse de kural aynı.",
+   [
+    "They came",
+    "They didn't come",
+    "gelmediler"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "They didn't come. They didn't come to the party."
+  ],
+  [
+   "hoca",
+   "",
+   "I made, yaptım. Son soru.",
+   [
+    "I made",
+    "I didn't make",
+    "yapmadım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I didn't make. I didn't make a mistake."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "did/didn't + yalın fiil: linguix.com/english/common-mistake/did_past 'After did or didn't, use the base form of the verb.' + perfect-english-grammar.com past-simple-exercise-4 'the most common mistake is to use the simple past form after didn't ... I didn't went instead of I didn't go' + sublearn.com past simple negative 'A very common mistake...'. go/went, see/saw, eat/ate, buy/bought, come/came, make/made: düzensiz fiiller (Oxford 3000 A1). 24 Ara.",
+ "tr_dy": 16
+}
