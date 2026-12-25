@@ -1,0 +1,313 @@
+{
+ "format": "pasaparola",
+ "dosya_no": 59,
+ "konu": "PASAPAROLA B1 #3 (A'dan Z'ye 26 kelime)",
+ "tur": "kelime",
+ "seviye": "B1",
+ "kanca_ekran": "İNGİLİZCE PASAPAROLA",
+ "seri": "PASAPAROLA",
+ "harfler": [
+  {
+   "harf": "A",
+   "kelime": "ambulance",
+   "tr": "ambulans",
+   "icinde": false
+  },
+  {
+   "harf": "B",
+   "kelime": "border",
+   "tr": "sınır",
+   "icinde": false
+  },
+  {
+   "harf": "C",
+   "kelime": "cough",
+   "tr": "öksürük",
+   "icinde": false
+  },
+  {
+   "harf": "D",
+   "kelime": "drawer",
+   "tr": "çekmece",
+   "icinde": false
+  },
+  {
+   "harf": "E",
+   "kelime": "envelope",
+   "tr": "zarf",
+   "icinde": false
+  },
+  {
+   "harf": "F",
+   "kelime": "flour",
+   "tr": "un",
+   "icinde": false
+  },
+  {
+   "harf": "G",
+   "kelime": "garlic",
+   "tr": "sarımsak",
+   "icinde": false
+  },
+  {
+   "harf": "H",
+   "kelime": "hammer",
+   "tr": "çekiç",
+   "icinde": false
+  },
+  {
+   "harf": "I",
+   "kelime": "insurance",
+   "tr": "sigorta",
+   "icinde": false
+  },
+  {
+   "harf": "J",
+   "kelime": "jewel",
+   "tr": "mücevher",
+   "icinde": false
+  },
+  {
+   "harf": "K",
+   "kelime": "kidney",
+   "tr": "böbrek",
+   "icinde": false
+  },
+  {
+   "harf": "L",
+   "kelime": "lung",
+   "tr": "akciğer",
+   "icinde": false
+  },
+  {
+   "harf": "M",
+   "kelime": "mushroom",
+   "tr": "mantar",
+   "icinde": false
+  },
+  {
+   "harf": "N",
+   "kelime": "nephew",
+   "tr": "erkek yeğen",
+   "icinde": false
+  },
+  {
+   "harf": "O",
+   "kelime": "onion",
+   "tr": "soğan",
+   "icinde": false
+  },
+  {
+   "harf": "P",
+   "kelime": "pillow",
+   "tr": "yastık",
+   "icinde": false
+  },
+  {
+   "harf": "Q",
+   "kelime": "quarter",
+   "tr": "çeyrek",
+   "icinde": false
+  },
+  {
+   "harf": "R",
+   "kelime": "rainbow",
+   "tr": "gökkuşağı",
+   "icinde": false
+  },
+  {
+   "harf": "S",
+   "kelime": "spider",
+   "tr": "örümcek",
+   "icinde": false
+  },
+  {
+   "harf": "T",
+   "kelime": "thunder",
+   "tr": "gök gürültüsü",
+   "icinde": false
+  },
+  {
+   "harf": "U",
+   "kelime": "underwear",
+   "tr": "iç çamaşırı",
+   "icinde": false
+  },
+  {
+   "harf": "V",
+   "kelime": "victory",
+   "tr": "zafer",
+   "icinde": false
+  },
+  {
+   "harf": "W",
+   "kelime": "wrist",
+   "tr": "el bileği",
+   "icinde": false
+  },
+  {
+   "harf": "X",
+   "kelime": "Xmas",
+   "tr": "Noel (kısa yazılışı)",
+   "icinde": false
+  },
+  {
+   "harf": "Y",
+   "kelime": "yawn",
+   "tr": "esnemek",
+   "icinde": false
+  },
+  {
+   "harf": "Z",
+   "kelime": "zipper",
+   "tr": "fermuar",
+   "icinde": false
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce pasaparola!"
+  ],
+  [
+   "hoca",
+   "",
+   "Ambulance."
+  ],
+  [
+   "hoca",
+   "",
+   "Border."
+  ],
+  [
+   "hoca",
+   "",
+   "Cough."
+  ],
+  [
+   "hoca",
+   "",
+   "Drawer."
+  ],
+  [
+   "hoca",
+   "",
+   "Envelope."
+  ],
+  [
+   "hoca",
+   "",
+   "Flour."
+  ],
+  [
+   "hoca",
+   "",
+   "Garlic."
+  ],
+  [
+   "hoca",
+   "",
+   "Hammer."
+  ],
+  [
+   "hoca",
+   "",
+   "Insurance."
+  ],
+  [
+   "hoca",
+   "",
+   "Jewel."
+  ],
+  [
+   "hoca",
+   "",
+   "Kidney."
+  ],
+  [
+   "hoca",
+   "",
+   "Lung."
+  ],
+  [
+   "hoca",
+   "",
+   "Mushroom."
+  ],
+  [
+   "hoca",
+   "",
+   "Nephew."
+  ],
+  [
+   "hoca",
+   "",
+   "Onion."
+  ],
+  [
+   "hoca",
+   "",
+   "Pillow."
+  ],
+  [
+   "hoca",
+   "",
+   "Quarter."
+  ],
+  [
+   "hoca",
+   "",
+   "Rainbow."
+  ],
+  [
+   "hoca",
+   "",
+   "Spider."
+  ],
+  [
+   "hoca",
+   "",
+   "Thunder."
+  ],
+  [
+   "hoca",
+   "",
+   "Underwear."
+  ],
+  [
+   "hoca",
+   "",
+   "Victory."
+  ],
+  [
+   "hoca",
+   "",
+   "Wrist."
+  ],
+  [
+   "hoca",
+   "",
+   "Xmas."
+  ],
+  [
+   "hoca",
+   "",
+   "Yawn."
+  ],
+  [
+   "hoca",
+   "",
+   "Zipper."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "İki kaynak: Princeton WordNet 3.0 (İngilizce tanım: ambulance.n.01, boundary_line/border, cough.n.01, drawer.n.01, envelope.n.01, flour.n.01, garlic.n.02, hammer.n.02 el aleti, insurance.n.01, jewel, kidney, lung.n.01, mushroom.n.01, nephew.n.01 'a son of your brother or sister', onion.n.03, pillow.n.01, one-fourth/quarter.n.01, rainbow.n.01, spider.n.01, thunder.n.02, underwear.n.01, victory.n.01, wrist.n.01, Xmas = christmas.n.02, yawn.v.01, zipper (zip, zip fastener)) + FreeDict eng-tur (Türkçe: ambulans, sınır, öksürük, çekmece, zarf, un, sarımsak, çekiç, sigorta, mücevher, böbrek, akciğer, mantar, erkek yeğen, soğan, yastık, çeyrek, gökkuşağı, örümcek, gök gürlemesi, iç çamaşırı, zafer, bilek, '(kıs.) Christmas', esnemek, fermuar). CEFR (cefrpy): ambulance, border, insurance, jewel, lung, nephew, pillow, spider, thunder, victory, wrist B1; drawer, envelope, flour, garlic, mushroom, onion A2; cough, hammer, kidney, rainbow, underwear, yawn B2; quarter A1. Xmas gayriresmî kısa yazılış (X ile başlayan tanıdık kelime; x-ray/xylophone önceden kullanıldı). zipper ABD, İngiliz İngilizcesinde zip. Cambridge bu çalışmada açılamadı. Hepsi o harfle BAŞLIYOR; önceki pasaparolalarla tekrar yok. 25 Ara.",
+ "giris_ses": "İngilizce pasaparola. (ses_giris.mp3, 023'ten)",
+ "bekleme_sn": 3,
+ "rozet": "26 HARF · 3 SANİYE"
+}

@@ -1,0 +1,115 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 60,
+ "konu": "…-MEYİ UNUTTUM → I forgot to … (4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "sistem": "A (kalıp)",
+ "baslik": "YAPMAYI UNUTTUM",
+ "kanca_ekran": "“KAPIYI KİLİTLEMEYİ UNUTTUM” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Kapıyı kilitlemeyi unuttum.",
+   "I forgot to lock the door."
+  ],
+  [
+   "Ekmek almayı unuttum.",
+   "I forgot to buy bread."
+  ],
+  [
+   "Sana söylemeyi unuttum.",
+   "I forgot to tell you."
+  ],
+  [
+   "Faturayı ödemeyi unuttum.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bir şeyi yapmayı unuttuğunu İngilizce nasıl söylersin? Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Kapıyı kilitlemeyi unuttum."
+  ],
+  [
+   "hoca",
+   "",
+   "I forgot to lock the door."
+  ],
+  [
+   "hoca",
+   "",
+   "Forget, unutmak. Geçmişte olduğu için forgot diyoruz. To'dan sonra fiil yalın gelir: lock, kilitlemek."
+  ],
+  [
+   "hoca",
+   "",
+   "Ekmek almayı unuttum."
+  ],
+  [
+   "hoca",
+   "",
+   "I forgot to buy bread."
+  ],
+  [
+   "hoca",
+   "",
+   "Kalıp aynı, sadece fiil değişti. Buy, satın almak. Ekmek, bread."
+  ],
+  [
+   "hoca",
+   "",
+   "Sana söylemeyi unuttum."
+  ],
+  [
+   "hoca",
+   "",
+   "I forgot to tell you."
+  ],
+  [
+   "hoca",
+   "",
+   "Yine forgot to. Tell, söylemek. Sana, you. To'yu unutma: forgot tell demiyoruz."
+  ],
+  [
+   "hoca",
+   "",
+   "Faturayı ödemeyi unuttum."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Ödemek, pay. Fatura, bill. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I forgot to pay the bill.",
+ "anlatim": true,
+ "notlar": [
+  "forgot to + yalın fiil = …-meyi unuttum",
+  "buy = satın almak · bread = ekmek",
+  "to'yu unutma (forgot tell değil)",
+  "ipucu: ödemek = pay · fatura = bill"
+ ],
+ "kaynak": "forget: WordNet 3.0 forget.v.01 'dismiss from the mind; stop remembering' + forget.v.03 'forget to do something' (örnek: 'Don't forget to call the chairman of the board to the meeting!'); FreeDict eng-tur forget (got, gotten) = unutmak, hatırından çıkarmak. forget to + yalın fiil = yapmayı unutmak. lock (FreeDict kilitleme), buy (WordNet buy.v.01 / FreeDict satın almak), bread (ekmek), tell (FreeDict '(told) söylemek'), pay (WordNet pay.v.01 'give money…' / FreeDict '(paid) ödemek'), bill (WordNet bill.n.02 'an itemized statement of money owed', örnek 'he paid his bill and left' / FreeDict fatura, hesap). 'pay the bill' WordNet örneğiyle doğal. Cambridge bu çalışmada açılamadı. 25 Ara.",
+ "muziksiz": true,
+ "parcalar": [
+  3,
+  1,
+  1,
+  6,
+  1,
+  1,
+  6,
+  1,
+  1,
+  7,
+  1,
+  6
+ ]
+}

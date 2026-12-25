@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 62,
+ "seviye": "B1",
+ "konu": "HAVALİMANINDA DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "HAVALİMANINDA KAYBOLUR MUSUN?",
+ "ust": "HAVALİMANINDA DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışında havalimanında kaybolmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Ticket.",
+   {
+    "en": "Ticket",
+    "tr": "bilet",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bilet.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Passport.",
+   {
+    "en": "Passport",
+    "tr": "pasaport",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pasaport.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Runway.",
+   {
+    "en": "Runway",
+    "tr": "pist",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pist.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fasten.",
+   {
+    "en": "Fasten",
+    "tr": "bağlamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bağlamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gate.",
+   {
+    "en": "Gate",
+    "tr": "kapı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kapı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Crew.",
+   {
+    "en": "Crew",
+    "tr": "mürettebat",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mürettebat.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Luggage.",
+   {
+    "en": "Luggage",
+    "tr": "bagaj",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bagaj.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Aisle.",
+   {
+    "en": "Aisle",
+    "tr": "koridor",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Koridor.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Departure.",
+   {
+    "en": "Departure",
+    "tr": "kalkış",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kalkış.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Seat belt.",
+   {
+    "en": "Seat belt",
+    "tr": "emniyet kemeri",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Emniyet kemeri.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Destination.",
+   {
+    "en": "Destination",
+    "tr": "gidilecek yer",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gidilecek yer.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Land.",
+   {
+    "en": "Land",
+    "tr": "inmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Inmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Boarding pass.",
+   {
+    "en": "Boarding pass",
+    "tr": "biniş kartı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Biniş kartı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Security.",
+   {
+    "en": "Security",
+    "tr": "güvenlik",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Güvenlik.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Arrival.",
+   {
+    "en": "Arrival",
+    "tr": "varış",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Varış.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Take off.",
+   {
+    "en": "Take off",
+    "tr": "havalanmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Havalanmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Duty-free.",
+   {
+    "en": "Duty-free",
+    "tr": "gümrüksüz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gümrüksüz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Baggage claim.",
+   {
+    "en": "Baggage claim",
+    "tr": "bagaj alım yeri",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bagaj alım yeri.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Flight.",
+   {
+    "en": "Flight",
+    "tr": "uçuş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Uçuş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Flight attendant.",
+   {
+    "en": "Flight attendant",
+    "tr": "kabin görevlisi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kabin görevlisi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Ticket",
+   "bilet"
+  ],
+  [
+   "Passport",
+   "pasaport"
+  ],
+  [
+   "Runway",
+   "pist"
+  ],
+  [
+   "Fasten",
+   "bağlamak"
+  ],
+  [
+   "Gate",
+   "kapı"
+  ],
+  [
+   "Crew",
+   "mürettebat"
+  ],
+  [
+   "Luggage",
+   "bagaj"
+  ],
+  [
+   "Aisle",
+   "koridor"
+  ],
+  [
+   "Departure",
+   "kalkış"
+  ],
+  [
+   "Seat belt",
+   "emniyet kemeri"
+  ],
+  [
+   "Destination",
+   "gidilecek yer"
+  ],
+  [
+   "Land",
+   "inmek"
+  ],
+  [
+   "Boarding pass",
+   "biniş kartı"
+  ],
+  [
+   "Security",
+   "güvenlik"
+  ],
+  [
+   "Arrival",
+   "varış"
+  ],
+  [
+   "Take off",
+   "havalanmak"
+  ],
+  [
+   "Duty-free",
+   "gümrüksüz"
+  ],
+  [
+   "Baggage claim",
+   "bagaj alım yeri"
+  ],
+  [
+   "Flight",
+   "uçuş"
+  ],
+  [
+   "Flight attendant",
+   "kabin görevlisi"
+  ]
+ ],
+ "kaynak": "CEFR (cefrpy): ticket, passport A1-A2; flight, gate, aisle, land A2; luggage, runway, departure, security, fasten, arrival, destination, attendant B1; crew B2. İngilizce tanım: Princeton WordNet 3.0 (runway 'airstrip', fasten.v.01, gate, crew.n.01 'the men and women who man a vehicle (ship, aircraft)', baggage/luggage.n.01, aisle.n.02 'passageway between seating areas as in a passenger vehicle', departure.n.01, seat_belt.n.01, destination, land (uçak: 'reach or come to rest' ), boarding_card.n.01 'a pass that allows you to board a ship or plane', security.n.01, arrival.n.02, take_off.v.03 'depart from the ground', duty-free.s.01 'exempt from duty', baggage_claim.n.01, steward.n.03 'an attendant on an airplane', flight.n.02). Türkçe: FreeDict eng-tur (bilet, pasaport, pist, bağlamak, kapı, mürettebat, bagaj, ara yol/geçit, kalkış, seat+belt, gidilecek yer, landing = iniş, geçiş/paso, güvenlik, varış, takeoff = havalanma, baggage = bagaj, uçuş, attendant = refakat eden). customs/window seat iki kaynakta doğrulanamadığı için alınmadı; Cambridge bu çalışmada açılamadı. 25 Ara."
+}
