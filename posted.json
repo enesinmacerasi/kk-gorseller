@@ -1442,9 +1442,9 @@
    "n": 67,
    "cocktail": "Çalkala mı karıştır mı (Margarita/Daiquiri vs Martini/Manhattan/Negroni)",
    "hook": "HER KOKTEYLİ ÇALKALAMA! KURALI ÇOK BASİT.",
-   "file": "satis/reel-67-calkala-karistir.mp4",
+   "file": null,
    "script": "pipeline/carousel/reel67.py",
-   "slot": "2026-12-25 18:30",
+   "slot": null,
    "type": "kitap (%20, yapay zeka/barmen notu)",
    "ai": true,
    "barmen_notu": "Meyve suyu, krema, yumurta varsa shaker'da buzla çalkala; sadece içki varsa bardakta buzla karıştır.",
@@ -1452,15 +1452,15 @@
    "kaynak": "americastestkitchen.com/how-tos/10339-shaken-or-stirred-when-and-why-we-use-cocktail-shakers; masterclass.com/articles/when-to-shake-and-when-to-stir-a-cocktail",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r67.json; 579 karakter = 232 kredi; atempo 1.15",
    "caption": "Her kokteyli çalkalama! Kuralı çok basit.\n\nİçinde meyve suyu, krema ya da yumurta varsa shaker'da buzla çalkala. Sadece içki varsa bardakta buzla karıştır. Margarita ve Daiquiri çalkalanır; Martini, Manhattan ve Negroni karıştırılır. Neden? Meyve suyu, krema ve yumurta içkiyle zor karışır; çalkalamak hepsini birleştirir, içine hava katar, kokteyl hafifler ve köpürür. Sadece içkiden oluşan kokteyli çalkalarsan bulanıklaşır, dokusu bozulur. Karıştırınca berrak ve yoğun kalır.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\n\nKaydet, bir dahaki kokteylde lazım olacak. Sen en çok hangi kokteyli yaparsın? Kokteyl seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #barmennotu #martini #kokteyltarifi",
-   "buffer_id": "6b2e1dd72b0a871074b918c4"
+   "iptal": "Enes, 25 Aralık: 'tutan içeriklerin konseptine dön'; Buffer'dan silindi, yayınlanmadı"
   },
   {
    "n": 68,
    "cocktail": "Kir (beyaz şarap + frenk üzümü likörü, kalabalık hâli)",
    "hook": "FRANSIZLAR BEYAZ ŞARABA FRENK ÜZÜMÜ LİKÖRÜ KATAR!",
-   "file": "satis/reel-68-kir.mp4",
+   "file": null,
    "script": "pipeline/carousel/reel68.py",
-   "slot": "2026-12-25 21:00",
+   "slot": null,
    "type": "kitap (Kalabalığa)",
    "ai": false,
    "puf": "Likör kadehin dibine, üstüne soğuk sek beyaz şarap, buzsuz; yoksa böğürtlen/ahududu likörü; köpüklüyle Kir Royale; kalabalıkta likör kadehlere önceden.",
@@ -1468,7 +1468,37 @@
    "kaynak": "en.wikipedia.org/wiki/Kir_(cocktail); diffordsguide.com/encyclopedia/460/cocktails/kir-and-kir-royale-cocktail; saveur.com/article/wine-and-drink/kir",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r68.json; 610 karakter = 244 kredi; atempo 1.208",
    "caption": "Fransızlar beyaz şaraba frenk üzümü likörü katar!\n\nKadehin dibine biraz frenk üzümü likörü koy, üstüne soğuk, sek beyaz şarap doldur. Buz atma, soğuk servis et. Adı Kir: Dijon belediye başkanı Félix Kir, resmi davetlerde misafirlere bunu ikram ederdi; böylece bölgenin şarabını ve likörünü tanıtırdı. Frenk üzümü likörü yoksa böğürtlen ya da ahududu likörü de olur. Köpüklü şarapla yaparsan adı Kir Royale. Kalabalıkta likörü kadehlere önceden koy, şarabı misafir gelince doldur. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, yılbaşı partisinde lazım olacak. Sen beyaz şaraba ne katarsın? Şarap seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #kir #sarapkokteyli #yilbasi",
-   "buffer_id": "6b2e1dd72b0a871074b91b64"
+   "iptal": "Enes, 25 Aralık: 'tutan içeriklerin konseptine dön'; Buffer'dan silindi, yayınlanmadı"
+  },
+  {
+   "n": 69,
+   "cocktail": "Beyaz şarap (buz yerine donmuş üzüm)",
+   "hook": "BEYAZ ŞARABA BUZ ATMA! DONMUŞ ÜZÜM AT.",
+   "file": "satis/reel-69-donmus-uzum.mp4",
+   "script": "pipeline/carousel/reel69.py",
+   "slot": "2026-12-25 18:30",
+   "type": "kitap (%20, yapay zeka/barmen notu)",
+   "ai": true,
+   "barmen_notu": "Üzümü yıka, kurula, tepside aralıklı dondur; kadehe birkaç donmuş üzüm, üstüne şarap; kırmızıya kırmızı üzüm; sonra ye.",
+   "neden": "buz eriyip sulandırır, tadı ve kokuyu kapatır; donmuş üzüm soğutur, sulandırmaz",
+   "kaynak": "decanter.com/learn/advice/put-ice-cubes-in-wine-318618; tastingtable.com/1758711/frozen-grapes-chill-wine-tip; vinepair.com/articles/ice-in-wine-guide-experts",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r69.json; 509 karakter = 204 kredi; atempo 1.03",
+   "caption": "Beyaz şaraba buz atma! Donmuş üzüm at.\n\nÜzümleri yıka, iyice kurula. Tepsiye aralıklı diz, dondurucuda birkaç saat beklet. Kadehe birkaç donmuş üzüm at, üstüne şarabı doldur. Neden? Buz eridikçe şarabı sulandırır, tadını ve kokusunu kapatır. Donmuş üzüm şarabı soğutur ama sulandırmaz. Kırmızı şarapta da olur, ona kırmızı üzüm at. Şarap bitince üzümleri de ye, buz gibi tatlı bir atıştırmalık olur.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\nLansmana özel %20 indirimli.\n\nTarifler 10 yıllık bar şefinden.\n\nKaydet, yılbaşı gecesi lazım olacak. Sen şaraba buz atar mısın? Şarap seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #beyazsarap #barmennotu #yilbasi"
+  },
+  {
+   "n": 70,
+   "cocktail": "Kolabier (bira + kola, Almanya, kalabalık hâli)",
+   "hook": "ALMANLAR BİRAYA KOLA KATAR!",
+   "file": "satis/reel-70-bira-kola.mp4",
+   "script": "pipeline/carousel/reel70.py",
+   "slot": "2026-12-25 21:00",
+   "type": "kitap (Kalabalığa)",
+   "ai": false,
+   "puf": "Soğuk bira, üstüne soğuk kola, hafifçe karıştır; kalabalıkta bira ve kola masada, herkes kendi karıştırsın.",
+   "neden": "Almanya'da 1950'lerden beri; şişede hazırı satılır; Belçika'da da yaygın",
+   "kaynak": "thetakeout.com/1642841/germany-beer-mix-coke-combo; chowhound.com/1831036/coca-cola-soda-beer-drink-combo; matadornetwork.com/nights/the-lowdown-on-german-beer-mixes",
+   "ses": "ElevenLabs eleven_v3, Recep, tek parça; r70.json; 485 karakter = 194 kredi",
+   "caption": "Almanlar biraya kola katar!\n\nUzun bardağa soğuk bira dök, üstüne soğuk kola ekle. Hafifçe karıştır, hemen servis et. Almanya'da adı Kolabier, yani kola bira. 1950'lerden beri içilir, marketlerde şişede hazırı bile satılır. Belçika gibi komşu ülkelerde de yaygın. Kalabalıkta soğuk bira ve kolayı masaya koy, herkes kendi bardağında tadına göre karıştırsın. Ölçüler ve püf noktaları e-kitapta.\n\nYılbaşına özel yeni e-kitabımız \"Kalabalığa Kokteyl\" çıktı: sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Sadece 49,90 TL, tarif başına 1 lira bile değil. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127\n\nKaydet, yılbaşı partisinde lazım olacak. Sen biraya kola katar mısın? Bira seven arkadaşına gönder.\n\n#konusankokteyller #kokteyl #bira #birakokteyli #yilbasi"
   }
  ],
  "schedule": {
@@ -1481,7 +1511,8 @@
   },
   "seslendirme": "ElevenLabs eleven_v3, language_code tr, RECEP (voice_id QAABwpMjK3YR9pYW5FDO), tek parça (tek.py).",
   "verimlilik": "Minimum kredi, kaliteden ödün vermeden: sesi bir kez üret, var olan çizimleri kullan, tek önizleme sayfası, tek render.",
-  "marka": "Enes, 21 Aralık 2026: marka isimleri KATİYEN kullanılmaz (görsel, ses, açıklama, hashtag, konu). Tür adı yazılır: Baileys -> krema likörü. Ayrıntı TALIMAT.md."
+  "marka": "Enes, 21 Aralık 2026: marka isimleri KATİYEN kullanılmaz (görsel, ses, açıklama, hashtag, konu). Tür adı yazılır: Baileys -> krema likörü. Ayrıntı TALIMAT.md.",
+  "konsept": "Enes, 25 Aralık 2026: 'O tutan içeriklerin konseptine dön.' Evde herkesin içtiği içki + mutfakta olan tek ucuz şey; ayrıntı TALIMAT.md 'Tutan konsept'."
  },
  "rankings": [
   {
