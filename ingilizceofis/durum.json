@@ -1,5 +1,5 @@
 {
- "dosya_no": 66,
+ "dosya_no": 67,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -709,6 +709,16 @@
    "tarih": "2026-12-26 21:30",
    "durum": "planlandı",
    "buffer": "6b2f646120526577bbab9f80"
+  },
+  {
+   "no": "066",
+   "tur": "kelime",
+   "format": "telaffuz",
+   "seviye": "B1",
+   "konu": "TELAFFUZ TESTİ #1: sessiz harfler (knife, listen, wednesday, island, salmon, honest, answer, castle, debt, lamb, receipt, muscle, sword, knowledge, psychology), 15 kelime · 3 sn",
+   "klasor": "reels/066-telaffuz1",
+   "tarih": "2026-12-26",
+   "durum": "hazır, planlanmadı (Enes'in onayı ve slot kararı bekleniyor)"
   }
  ],
  "kuyruk": {
@@ -823,6 +833,11 @@
    "tarih": "2026-12-26",
    "soru": "Erişim 5 gündür 1,4-1,8 binde takılı; kanca değişikliği izlenmeyi oynatmıyor. Instagram'ın 'deneme Reels' özelliği (önce takip etmeyenlere gösterilir, iyi giderse takipçilere de çıkar) Buffer'dan açılabiliyor. Yarın bir Reels'i (ör. kelime testi) deneme Reels olarak paylaşıp ölçeyim mi?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-26",
+   "soru": "Telaffuz testinde referanstaki gibi Türkçe harflerle okunuş hapı ('Kamfırtıbıl') olsun mu, yoksa okunuş yazmama kuralı kalsın mı (şu an: okunmayan harf çizili + 'k okunmaz')?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -830,7 +845,8 @@
   "phrasal verbs #2 adayı: get (get up, get on, get over, get along, get back…) ya da take",
   "Enes 17 Ara 15:43 (AYRI format, defterden bağımsız): yusuftheteacher/ingilizcelws 'İngilizce Cümle Nasıl Kurulur?' – açık gri sade zemin, üstte fincan ikonu + A1-C2 seviye hapları (aktif olan koyu yeşil), büyük Türkçe cümle (ekler renkli: Rahatla-yabilir-sin), altında İngilizce parçalar renkli alt çizgili + küçük Türkçe karşılık (You=sen, can=-ebilir), el imleci işaret eder; soldan ağaç oklarıyla aynı kalıba devam eden seçenekler (Yürüyerek, Uyuyarak, Duş alarak…). ~3.300 beğeni, 1.070 paylaşım. Henüz yapılmadı.",
   "Enes 17 Ara: defter = beyaz tema liste (pipeline/defter_liste.py): Türkçe cümleler baştan sayfada hazır, hoca sırayla okur (sarı vurgu) ve İngilizcelerini mavi kalemle yazar; SON CÜMLE BOŞ, 'CEVABI YORUMA YAZ'; kanca kısa ('Bunları İngilizce nasıl dersin?'). TALIMAT'a eklenmesi için onay bekleniyor.",
-  "phrasal verbs #3 adayı: take (take off, take after, take up, take care of) ya da turn (turn on/off/up/down)"
+  "phrasal verbs #3 adayı: take (take off, take after, take up, take care of) ya da turn (turn on/off/up/down)",
+  "Telaffuz testi seri adayları: sessiz harfler #2 (half, calm, hour, climb, whistle…), -ed sonları (asked, wanted, played), sık yanlış vurgu (comfortable, vegetable, chocolate, interesting), th sesi"
  ],
  "reels_format": "tahta",
  "muzik": "ingilizceofis/ses/muzik_akustik.mp3 (indir_muzik.sh ile iner); ~4 Reels'te 1 müziksiz",
@@ -2696,6 +2712,7 @@
  "muziksiz_son": "064 (2026-12-26 tahta); sonraki müziksiz ~068 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
-  "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)"
+  "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
+  "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)"
  ]
 }

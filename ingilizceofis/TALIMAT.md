@@ -196,3 +196,13 @@ TEK fikir sorusu (durum.json sorular'a ekle, cevaplanmışı sorma).
   satir_araliklari = ses.mp3'te her satırın [başlangıç, bitiş] sn'si (kelime.chunks_of parçalarıyla elle eşle; ElevenLabs zamanları kayar).
 - Şık kontrolü: tek doğru cevap olmalı. Başka şık da dilbilgisel olarak kurulabiliyorsa (ör. keep/remain awake) o şık değiştirilir.
 - Hangi sıklıkla döneceği Enes'in kararı (durum.json sorular).
+
+## TELAFFUZ TESTİ formatı (Enes 26 Ara: "bunu da yeni konsept yap, telaffuz testi; aydınlık ve sade arka plan" – referans hikayeli ENGLISH "Telaffuz testi", 20 kelime · 3 sn, 685 kayıt / 321 gönderim)
+- `pipeline/telaffuz.py`, örnek reels/066-telaffuz1 (066.mp4, ~83 sn). Açık mavi-beyaz noktalı zemin, teal "İNGİLİZCEOFİS" hapı; giriş: kırmızı çerçeveli "TELAFFUZ TESTİ" kartı +
+  "Bu kelimeleri doğru okuyabiliyor musun? / Her biri 3 saniye! / Sonra doğrusunu dinle!" + rozet (ilk kare dolu). Her kelime: "SORU n / N", seviye hapı, beyaz kartta mavi kelime,
+  3-2-1 halka (tik), hoca kelimeyi söyler; yeşil "DOĞRUSU" hapı (hoparlör çizimi), okunmayan harf silikleşir + kırmızı çizgi, altında "“k” okunmaz" + Türkçe anlam; altta ilerleme noktaları.
+- OKUNUŞ YAZILMAZ kuralı burada da geçerli (referanstaki "Kamfırtıbıl" hapı yok); Enes onaylarsa icerik.json "okunus_goster": true + kelimeye "okunus" ile açılır (ses yeniden üretilmez).
+- Telaffuz iki kaynakla doğrulanır: CMU Pronouncing Dictionary (pip cmudict) + eSpeak NG en-gb (apt espeak-ng, `espeak-ng -q --ipa -v en-gb kelime`). Kaynak icerik.json'a.
+- Ses: ses.py uret (giriş + N kelime "Knife." + kapanış "Kaçını doğru okudun? Kaydet."); kapanış 2 parça olmalı (timeline n_intro = parça - N - 2). Hoca sesinin kelimeleri doğru
+  söylediği yayından önce dinlenerek kontrol edilir (bu ortamda otomatik ses tanıma yok).
+- Sıklık ve slot: Enes'in kararı (durum.json sorular).
