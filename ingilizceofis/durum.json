@@ -1,5 +1,5 @@
 {
- "dosya_no": 63,
+ "dosya_no": 66,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -674,6 +674,41 @@
    "tarih": "2026-12-25 21:30",
    "durum": "planlandı",
    "buffer": "6b2e15671190b2fe847c19cb"
+  },
+  {
+   "no": "063",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "B1",
+   "sistem": "B (anlam)",
+   "konu": "İNANAMIYORUM (anlam): I can't believe it / No way! / You must be joking; 4. 'Ciddi misin?' boş, yorumda (Are you serious?)",
+   "klasor": "reels/063-inanamiyorum",
+   "tarih": "2026-12-26 12:15",
+   "durum": "planlandı",
+   "buffer": "6b2f646073b72b98a4ffb066"
+  },
+  {
+   "no": "064",
+   "tur": "gunluk_kalip",
+   "format": "tahta",
+   "seri": "günlük kalıplar",
+   "seviye": "A2",
+   "konu": "günlük kalıplar #2 anlatımlı TEXTBOOK→NATIVE (Pretty good, Hang on, I'm starving, I didn't catch that, No idea, I'm heading out)",
+   "klasor": "reels/064-gunluk-kalip2",
+   "tarih": "2026-12-26 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b2f64613b7750b7eadf9e2f"
+  },
+  {
+   "no": "065",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B2",
+   "konu": "iş yerinde duyduğun 20 kelime (boss…unemployed, B1-B2, B2 ağırlıklı), 2 sn",
+   "klasor": "reels/065-is-20kelime",
+   "tarih": "2026-12-26 21:30",
+   "durum": "planlandı",
+   "buffer": "6b2f646120526577bbab9f80"
   }
  ],
  "kuyruk": {
@@ -705,7 +740,6 @@
    "hit the sack"
   ],
   "defter_anlam": [
-   "İNANAMIYORUM",
    "GEÇ KALIYORUM"
   ]
  },
@@ -784,6 +818,11 @@
    "tarih": "2026-12-25",
    "soru": "Pasaparolalar en uzun izlenen format (044/053 ort. ~25 sn) ama izlenme 1,6-2 binde kalıyor; 106 sn uzun. Bir kez 13 harflik (~50 sn) kısa pasaparola deneyip ölçeyim mi?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-26",
+   "soru": "Erişim 5 gündür 1,4-1,8 binde takılı; kanca değişikliği izlenmeyi oynatmıyor. Instagram'ın 'deneme Reels' özelliği (önce takip etmeyenlere gösterilir, iyi giderse takipçilere de çıkar) Buffer'dan açılabiliyor. Yarın bir Reels'i (ör. kelime testi) deneme Reels olarak paylaşıp ölçeyim mi?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -803,12 +842,11 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "günlük kalıplar",
+ "siradaki_reels_seri": "düzensiz fiiller",
  "dolu_slotlar": {
-  "2026-12-25 12:15": "059 pasaparola",
-  "2026-12-25 16:00": "060 defter_liste",
-  "2026-12-25 19:00": "061 karusel",
-  "2026-12-25 21:30": "062 kelime"
+  "2026-12-26 12:15": "063 defter_liste",
+  "2026-12-26 16:00": "064 tahta",
+  "2026-12-26 21:30": "065 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -816,9 +854,9 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "059 B1 (pasaparola), 060 A2 (defter), 061 A2 (karusel), 062 B1 (kelime)"
+  "son": "063 B1 (defter), 064 A2 (tahta), 065 B2 (kelime)"
  },
- "pasaparola_son": "2026-12-25 (059 B1, 12:15); sonraki 2026-12-27",
+ "pasaparola_son": "2026-12-25 (059 B1, 12:15); sonraki 2026-12-27 (sıra A2)",
  "kanca_testi": {
   "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım. 16 Ara Enes: 'Bunları her gün…' kalıbını beğenmedi → varyant B = yaygın hata merakı (gerçek bir hatayla açar, doğrusunu merak ettirir).",
   "referans": [
@@ -1212,21 +1250,42 @@
     "tarih": "2026-12-23 12:15",
     "varyant": "pasaparola istisnası ('İngilizce pasaparola' + rozet 26 HARF · 3 SANİYE), A2",
     "buffer": "6b2b70c028cbc3d5102036c6",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1651,
+     "kayit": 13,
+     "paylasim": 13,
+     "ort_izleme_sn": 25.42,
+     "saat": 69,
+     "tarih": "2026-12-25 20:27Z"
+    }
    },
    {
     "no": "054",
     "tarih": "2026-12-23 16:00",
     "varyant": "kalıp defteri: 'Bir şeyi yapmaya çalıştığını İngilizce nasıl söylersin? Gel, birlikte kuralım.' + ekran “UYUMAYA ÇALIŞIYORUM” NASIL DENİR? + rozet BİRLİKTE KURALIM; MÜZİKSİZ",
     "buffer": "6b2b70c14ea4082c4c4b2e5a",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1671,
+     "kayit": 26,
+     "paylasim": 8,
+     "ort_izleme_sn": 10.06,
+     "saat": 66,
+     "tarih": "2026-12-25 20:27Z"
+    }
    },
    {
     "no": "055",
     "tarih": "2026-12-23 21:30",
     "varyant": "C (fayda: 'İngilizce şarkıları gerçekten anlamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran ŞARKILARI ANLIYOR MUSUN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
     "buffer": "6b2b70c2f61c67072206c192",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1706,
+     "kayit": 23,
+     "paylasim": 16,
+     "ort_izleme_sn": 23.53,
+     "saat": 60,
+     "tarih": "2026-12-25 20:27Z"
+    }
    },
    {
     "no": "056",
@@ -1268,6 +1327,27 @@
     "tarih": "2026-12-25 21:30",
     "varyant": "C (fayda: 'Yurt dışında havalimanında kaybolmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran HAVALİMANINDA KAYBOLUR MUSUN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
     "buffer": "6b2e15671190b2fe847c19cb",
+    "olcum": null
+   },
+   {
+    "no": "063",
+    "tarih": "2026-12-26 12:15",
+    "varyant": "anlam defteri: 'İnanamıyorum cümlesini kelime kelime çevirme. Gel, birlikte kuralım.' + ekran “İNANAMIYORUM” NASIL DENİR? + rozet BİRLİKTE KURALIM; müzikli",
+    "buffer": "6b2f646073b72b98a4ffb066",
+    "olcum": null
+   },
+   {
+    "no": "064",
+    "tarih": "2026-12-26 16:00",
+    "varyant": "B (yaygın hata: 'Çoğu kişi How are you sorusuna hep I'm fine, thank you diye cevap verir…' + ekran HEP “I'M FINE, THANK YOU” MU? + rozet 6 KALIP · GÜNLÜK HÂLİ; anlatımlı tahta; MÜZİKSİZ)",
+    "buffer": "6b2f64613b7750b7eadf9e2f",
+    "olcum": null
+   },
+   {
+    "no": "065",
+    "tarih": "2026-12-26 21:30",
+    "varyant": "C (fayda: 'İngilizce bir iş görüşmesinde ya da toplantıda zorlanmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran İŞ İNGİLİZCEN YETER Mİ? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
+    "buffer": "6b2f646120526577bbab9f80",
     "olcum": null
    }
   ],
@@ -2499,18 +2579,121 @@
     }
    ],
    "bulgu": "045 (used to) dışında son 6 günün bütün Reels'leri 1,2-2 bin izlenmede; izleyiciyi en uzun tutanlar pasaparola (044/053 ~25 sn) ve tema kelime testi (055 23,5 sn), en kısa tutan anlatımlı tahta 057 (8 sn). Karusel 049 213 erişimde kaldı."
+  },
+  "olcum_26_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-25 20:27Z (saat = şimdiye göre).",
+   "48sa_ustu": [
+    {
+     "no": "053",
+     "izlenme": 1651,
+     "kayit": 13,
+     "paylasim": 13,
+     "ort_izleme_sn": 25.42,
+     "saat": 69
+    },
+    {
+     "no": "054",
+     "izlenme": 1671,
+     "kayit": 26,
+     "paylasim": 8,
+     "ort_izleme_sn": 10.06,
+     "saat": 66
+    },
+    {
+     "no": "055",
+     "izlenme": 1706,
+     "kayit": 23,
+     "paylasim": 16,
+     "ort_izleme_sn": 23.53,
+     "saat": 60
+    },
+    {
+     "no": "050",
+     "izlenme": 1373,
+     "kayit": 25,
+     "paylasim": 3,
+     "saat": 84
+    },
+    {
+     "no": "048",
+     "izlenme": 1759,
+     "kayit": 30,
+     "paylasim": 3,
+     "saat": 90
+    },
+    {
+     "no": "047",
+     "izlenme": 1760,
+     "kayit": 25,
+     "paylasim": 23,
+     "saat": 93
+    },
+    {
+     "no": "045",
+     "izlenme": 3958,
+     "kayit": 95,
+     "paylasim": 11,
+     "saat": 114
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "056",
+     "izlenme": 1515,
+     "kayit": 15,
+     "saat": 45
+    },
+    {
+     "no": "057",
+     "izlenme": 1369,
+     "kayit": 14,
+     "saat": 42
+    },
+    {
+     "no": "058",
+     "izlenme": 1446,
+     "kayit": 16,
+     "saat": 36
+    },
+    {
+     "no": "059",
+     "izlenme": 1395,
+     "kayit": 9,
+     "saat": 21
+    },
+    {
+     "no": "060",
+     "izlenme": 1662,
+     "kayit": 29,
+     "saat": 18
+    },
+    {
+     "no": "062",
+     "izlenme": 377,
+     "kayit": 3,
+     "saat": 12
+    },
+    {
+     "no": "061",
+     "format": "karusel",
+     "izlenme": 187,
+     "kayit": 1,
+     "saat": 15
+    }
+   ],
+   "bulgu": "21 Ara'dan beri 045 (3.958) dışında bütün Reels 1,35-1,76 bin izlenmede; kanca türü (A/B/C, defter, pasaparola) izlenmeyi değiştirmiyor, sadece izleme süresini: pasaparola ve tema kelime ~24-25 sn, defter/tahta ~10-12 sn. En çok kayıt yine kalıp defterinde (054: 26, 060: 18 saatte 29)."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-21/27",
-  "tahta": 2,
-  "defter": 5,
-  "kelime": 5,
+  "tahta": 3,
+  "defter": 6,
+  "kelime": 6,
   "pasaparola": 3,
-  "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel)"
+  "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime"
  },
- "defter_sistemi_sonraki": "B (anlam) – 2026-12-26",
- "muziksiz_son": "060 (2026-12-25 defter); sonraki müziksiz ~064 civarı",
+ "defter_sistemi_sonraki": "A (kalıp) – 2026-12-27",
+ "muziksiz_son": "064 (2026-12-26 tahta); sonraki müziksiz ~068 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)"
