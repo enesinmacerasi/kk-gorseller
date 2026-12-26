@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 63,
+ "konu": "İNANAMIYORUM (anlam sistemi: 4 farklı cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "sistem": "B (anlam)",
+ "baslik": "İNANAMIYORUM",
+ "kanca_ekran": "“İNANAMIYORUM” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "İnanamıyorum.",
+   "I can't believe it."
+  ],
+  [
+   "Yok artık!",
+   "No way!"
+  ],
+  [
+   "Şaka yapıyorsun herhalde.",
+   "You must be joking."
+  ],
+  [
+   "Ciddi misin?",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İnanamıyorum cümlesini kelime kelime çevirme. Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "İnanamıyorum."
+  ],
+  [
+   "hoca",
+   "",
+   "I can't believe it."
+  ],
+  [
+   "hoca",
+   "",
+   "İnanmak, believe. İnanamamak, can't believe. İngilizcede neye inanamadığını da söylersin, o yüzden sona it gelir."
+  ],
+  [
+   "hoca",
+   "",
+   "Yok artık!"
+  ],
+  [
+   "hoca",
+   "",
+   "No way!"
+  ],
+  [
+   "hoca",
+   "",
+   "Way burada yol değil. Çok şaşırınca söylenir. Yok artık, olamaz demek."
+  ],
+  [
+   "hoca",
+   "",
+   "Şaka yapıyorsun herhalde."
+  ],
+  [
+   "hoca",
+   "",
+   "You must be joking."
+  ],
+  [
+   "hoca",
+   "",
+   "Must burada zorunda değil. Tahmin anlatır, herhalde demek. Joke, şaka yapmak."
+  ],
+  [
+   "hoca",
+   "",
+   "Ciddi misin?"
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Ciddi, serious. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "Are you serious?",
+ "anlatim": true,
+ "notlar": [
+  "can't believe = inanamamak, sona it gelir",
+  "no way = yok artık, olamaz  (yol değil)",
+  "must = herhalde  (tahmin, zorunda değil)",
+  "ipucu: ciddi = serious"
+ ],
+ "kaynak": "believe (A1) WordNet believe.v.01 'accept as true' + FreeDict inanmak. No way (informal, şaşkınlık/olmaz): dictionary.com 'no way' + Wiktionary no_way (girişler arama ile doğrulandı). You must be joking: Merriam-Webster idiom 'you/he/she must be joking' (şaşkınlık, inanmama) + WordNet joke.v.01 + FreeDict şaka yapmak. must (tahmin): Oxford 3000 must A2/B1. serious (B1) WordNet serious.a.01 + FreeDict ciddi. Cambridge/Oxford sayfaları bu çalışmada açılamadı. 26 Ara.",
+ "parcalar": [
+  3,
+  1,
+  1,
+  6,
+  1,
+  1,
+  4,
+  1,
+  1,
+  5,
+  1,
+  4
+ ]
+}

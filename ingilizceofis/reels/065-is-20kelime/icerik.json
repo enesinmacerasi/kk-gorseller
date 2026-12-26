@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 65,
+ "seviye": "B2",
+ "konu": "İŞ YERİNDE DUYDUĞUN 20 KELİME (B1-B2 karışık, B2 ağırlıklı)",
+ "kanca_ekran": "İŞ İNGİLİZCEN YETER Mİ?",
+ "ust": "İŞ YERİNDE DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce bir iş görüşmesinde ya da toplantıda zorlanmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Boss.",
+   {
+    "en": "Boss",
+    "tr": "patron",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Patron.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Meeting.",
+   {
+    "en": "Meeting",
+    "tr": "toplantı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Toplantı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Promotion.",
+   {
+    "en": "Promotion",
+    "tr": "terfi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Terfi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Colleague.",
+   {
+    "en": "Colleague",
+    "tr": "iş arkadaşı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İş arkadaşı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Resign.",
+   {
+    "en": "Resign",
+    "tr": "istifa etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İstifa etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Day off.",
+   {
+    "en": "Day off",
+    "tr": "izin günü",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İzin günü.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Salary.",
+   {
+    "en": "Salary",
+    "tr": "maaş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Maaş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Negotiate.",
+   {
+    "en": "Negotiate",
+    "tr": "pazarlık etmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pazarlık etmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shift.",
+   {
+    "en": "Shift",
+    "tr": "vardiya",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Vardiya.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Interview.",
+   {
+    "en": "Interview",
+    "tr": "mülakat",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mülakat.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Applicant.",
+   {
+    "en": "Applicant",
+    "tr": "başvuran",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Başvuran.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hire.",
+   {
+    "en": "Hire",
+    "tr": "işe almak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İşe almak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Deadline.",
+   {
+    "en": "Deadline",
+    "tr": "son teslim tarihi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Son teslim tarihi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Overtime.",
+   {
+    "en": "Overtime",
+    "tr": "fazla mesai",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fazla mesai.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Client.",
+   {
+    "en": "Client",
+    "tr": "müşteri",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Müşteri.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Get fired.",
+   {
+    "en": "Get fired",
+    "tr": "kovulmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kovulmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Employee.",
+   {
+    "en": "Employee",
+    "tr": "çalışan",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çalışan.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Contract.",
+   {
+    "en": "Contract",
+    "tr": "sözleşme",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sözleşme.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Retire.",
+   {
+    "en": "Retire",
+    "tr": "emekli olmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Emekli olmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Unemployed.",
+   {
+    "en": "Unemployed",
+    "tr": "işsiz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İşsiz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Boss",
+   "patron"
+  ],
+  [
+   "Meeting",
+   "toplantı"
+  ],
+  [
+   "Promotion",
+   "terfi"
+  ],
+  [
+   "Colleague",
+   "iş arkadaşı"
+  ],
+  [
+   "Resign",
+   "istifa etmek"
+  ],
+  [
+   "Day off",
+   "izin günü"
+  ],
+  [
+   "Salary",
+   "maaş"
+  ],
+  [
+   "Negotiate",
+   "pazarlık etmek"
+  ],
+  [
+   "Shift",
+   "vardiya"
+  ],
+  [
+   "Interview",
+   "mülakat"
+  ],
+  [
+   "Applicant",
+   "başvuran"
+  ],
+  [
+   "Hire",
+   "işe almak"
+  ],
+  [
+   "Deadline",
+   "son teslim tarihi"
+  ],
+  [
+   "Overtime",
+   "fazla mesai"
+  ],
+  [
+   "Client",
+   "müşteri"
+  ],
+  [
+   "Get fired",
+   "kovulmak"
+  ],
+  [
+   "Employee",
+   "çalışan"
+  ],
+  [
+   "Contract",
+   "sözleşme"
+  ],
+  [
+   "Retire",
+   "emekli olmak"
+  ],
+  [
+   "Unemployed",
+   "işsiz"
+  ]
+ ],
+ "kaynak": "CEFR (cefrpy): meeting A1; boss, interview, retire, fire A2; promotion, negotiate, hire, deadline, unemployed B1; colleague, resign, salary, shift, applicant, overtime, client, contract B2 (workload C2 olduğu için alınmadı). İngilizce tanım: Princeton WordNet 3.0 (boss.n.03, meeting, promotion.n.02 'act of raising in rank or position', colleague.n.01, vacate.v.01 'leave (a job, post, or position) voluntarily', day_off.n.01, wage.n.01, negociate.v.06 'discuss the terms of an arrangement', shift.n.03 'the time period during which you are at work', interview.v.03, applicant.n.01, hire.v.01, deadline.n.01, overtime.n.01, customer.n.01, displace.v.03 'terminate the employment of', employee.n.01, contract.n.01, retire.v.01, unemployed.a.01). Türkçe: FreeDict eng-tur (patron, toplantı, terfi, mesai arkadaşı, maaş, müzakere etmek, vardiya, mülakat, başvuran kimse, ücretle tutmak, son teslim tarihi, iş saatlerinden fazla çalışma, müşteri, işçi/memur, sözleşme→mukavele/kontrat, emekliye ayrılmak, işsiz); resign ve day off FreeDict'te yok, WordNet + cefrpy. Cambridge/Oxford sayfaları bu çalışmada açılamadı. 26 Ara."
+}

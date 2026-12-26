@@ -1,0 +1,123 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 64,
+ "seviye": "A2",
+ "seri": "GÜNLÜK HÂLİ",
+ "konu": "GÜNLÜK KALIPLAR #2 anlatımlı TEXTBOOK→NATIVE (Pretty good, Hang on, I'm starving, I didn't catch that, No idea, I'm heading out)",
+ "tur": "gunluk_kalip",
+ "kanca_ekran": "HEP “I'M FINE, THANK YOU” MU?",
+ "rozet": "6 KALIP · GÜNLÜK HÂLİ",
+ "basliklar": [
+  "TEXTBOOK",
+  "NATIVE"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi How are you sorusuna hep I'm fine, thank you diye cevap verir. Yanlış değil ama ders kitabı gibi durur. Peki günlük konuşmada ne denir?"
+  ],
+  [
+   "hoca",
+   "",
+   "I'm fine, thank you. Yanlış değil ama ders kitabı gibi durur. Günlük hâli?",
+   [
+    "I'm fine, thank you.",
+    "Pretty good.",
+    "iyiyim, fena değil"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Pretty good. How are you? Pretty good, thanks."
+  ],
+  [
+   "hoca",
+   "",
+   "Wait a minute. Birini kısa süre bekletirken ne dersin?",
+   [
+    "Wait a minute.",
+    "Hang on.",
+    "bir saniye, bekle"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Hang on. Hang on, I'm coming."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm very hungry. Çok acıktığını abartarak söyle.",
+   [
+    "I'm very hungry.",
+    "I'm starving.",
+    "açlıktan ölüyorum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I'm starving. I'm starving, let's eat."
+  ],
+  [
+   "hoca",
+   "",
+   "I don't understand. Birinin dediğini duyamadıysan? Catch burada yakalamak değil.",
+   [
+    "I don't understand.",
+    "I didn't catch that.",
+    "duyamadım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I didn't catch that. Sorry, I didn't catch that."
+  ],
+  [
+   "hoca",
+   "",
+   "I don't know. Hiç fikrin yoksa kısaca ne dersin?",
+   [
+    "I don't know.",
+    "No idea.",
+    "hiç bilmiyorum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "No idea. Where are my keys? No idea."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm leaving now. Evden ya da işten çıkarken?",
+   [
+    "I'm leaving now.",
+    "I'm heading out.",
+    "çıkıyorum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I'm heading out. I'm heading out, see you later."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "hang on (wait a short time): Oxford Learner's hang-on + Merriam-Webster 'hold/hang on a minute' (girişler arama ile doğrulandı) + FreeDict 'Wait a minute! = Bir dakika!'. catch = duymak/anlamak: WordNet catch.v.02 'perceive with the senses quickly' + Oxford Learner's catch_1 + FreeDict. starving (informal, çok aç): Merriam-Webster 'be starving/starved' + WordNet starve.v.01 'be hungry'. no idea: FreeDict '(I) have no idea = Hiç bir fikrim yok' + WordNet idea. head out (ayrılmak, çıkmak): Merriam-Webster 'head out' + WordNet head.v.01 'to go or travel towards' (AmE'de daha yaygın, BrE'de de kullanılır). Pretty good: pretty = oldukça (zarf), günlük cevap. Cambridge sayfaları bu çalışmada açılamadı. 26 Ara.",
+ "tr_dy": 16,
+ "sol_genislik": 270,
+ "sag_genislik": 275,
+ "xq": 405,
+ "min_sz": 30
+}
