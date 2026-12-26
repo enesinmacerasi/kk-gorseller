@@ -131,7 +131,7 @@
   [
    "hoca",
    "",
-   "İngilizcede bazı harfler yazılır ama okunmaz. Çoğu kişi yine de okur. Bakalım sen bu 15 kelimeyi doğru okuyabiliyor musun?"
+   "(ses_giris.mp3) Telaffuz testi! Bu kelimeleri doğru okuyabiliyor musun? Her biri üç saniye! Sonra doğrusunu dinle! — eski giriş ses.mp3'te duruyor, kullanılmıyor"
   ],
   [
    "hoca",
@@ -214,5 +214,6 @@
    "Kaçını doğru okudun? Kaydet."
   ]
  ],
- "kaynak": "Okunmayan harfler iki kaynakla: CMU Pronouncing Dictionary (ABD; knife N AY1 F, listen L IH1 S AH0 N, wednesday W EH1 N Z D IY0, island AY1 L AH0 N D, salmon S AE1 M AH0 N, honest AA1 N AH0 S T, answer AE1 N S ER0, castle K AE1 S AH0 L, debt D EH1 T, lamb L AE1 M, receipt R IH0 S IY1 T, muscle M AH1 S AH0 L, sword S AO1 R D, knowledge N AA1 L AH0 JH, psychology S AY0 K AA1 L AH0 JH IY0) + eSpeak NG en-gb IPA (aynı sessiz harfler; İngiliz ve Amerikan telaffuzunda da okunmuyor). Türkçe anlam: FreeDict eng-tur. 26 Ara."
+ "kaynak": "Okunmayan harfler iki kaynakla: CMU Pronouncing Dictionary (ABD; knife N AY1 F, listen L IH1 S AH0 N, wednesday W EH1 N Z D IY0, island AY1 L AH0 N D, salmon S AE1 M AH0 N, honest AA1 N AH0 S T, answer AE1 N S ER0, castle K AE1 S AH0 L, debt D EH1 T, lamb L AE1 M, receipt R IH0 S IY1 T, muscle M AH1 S AH0 L, sword S AO1 R D, knowledge N AA1 L AH0 JH, psychology S AY0 K AA1 L AH0 JH IY0) + eSpeak NG en-gb IPA (aynı sessiz harfler; İngiliz ve Amerikan telaffuzunda da okunmuyor). Türkçe anlam: FreeDict eng-tur. 26 Ara.",
+ "kanca_not": "Enes 26 Ara: kanca referansın birebir aynısı (ses ve ekran), tasarım bizim"
 }

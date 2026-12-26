@@ -26,10 +26,16 @@ def timeline(folder, n):
     n_intro = len(ch) - n - 2
     assert n_intro >= 1, (len(ch), n)
     place, t, prev_b = [], 0.0, None
-    for a, b in ch[:n_intro]:
-        if prev_b is not None: t += min(0.25, a - prev_b)
-        place.append((0, a, b, t)); t += b - a; prev_b = b
-    intro_end = t
+    gp = os.path.join(folder, "ses_giris.mp3")
+    if os.path.exists(gp):   # Enes 26 Ara: kanca referansın birebir aynısı, ayrı kayıt (ses_giris.mp3)
+        gch = P.chunks(gp); a, b = gch[0][0], gch[-1][1]
+        place.append((1, a, b, 0.0)); t = b - a
+        intro_end = [round(x - a, 2) for x, _ in gch]
+    else:
+        for a, b in ch[:n_intro]:
+            if prev_b is not None: t += min(0.25, a - prev_b)
+            place.append((0, a, b, t)); t += b - a; prev_b = b
+        intro_end = [0.0, 0.0, 0.8, 1.8]
     t = max(t + 0.5, 6.0)               # giriş yazıları okunsun
     words = []
     for i in range(n):
@@ -134,8 +140,9 @@ def render(folder, out, muzik=None):
             bw, bh = 880, 190; yy = 420 - (1 - k) * 30
             shadow_card(img, (CX - bw / 2, yy - bh / 2, CX + bw / 2, yy + bh / 2), 30, outline=RED, ow=8)
             f = KX.B(150); s = "TELAFFUZ TESTİ"; d = ImageDraw.Draw(img); d.text((CX - d.textlength(s, font=f) / 2, yy - 84), s, font=f, fill=RED)
-            lines = [(-1, [("Bu kelimeleri ", NAVY), ("doğru", BLUE)]), (-1, [("okuyabiliyor musun?", NAVY)]),
-                     (0.8, [("Her biri ", NAVY), ("3 saniye!", RED)]), (1.8, [("Sonra doğrusunu ", NAVY), ("dinle!", GREEN)])]
+            G = INTRO_END + [0.0] * 4
+            lines = [(G[1] - .1, [("Bu kelimeleri ", NAVY), ("doğru", BLUE)]), (G[1] + .5, [("okuyabiliyor musun?", NAVY)]),
+                     (G[2] - .1, [("Her biri ", NAVY), ("3 saniye!", RED)]), (G[3] - .1, [("Sonra doğrusunu ", NAVY), ("dinle!", GREEN)])]
             fl = F(FW, 64)
             for q, (t0, parts) in enumerate(lines):
                 a = ease((t - t0) / 0.3)
@@ -143,7 +150,7 @@ def render(folder, out, muzik=None):
                 tw = sum(d.textlength(p, font=fl) for p, _ in parts); x = CX - tw / 2; y = 640 + q * 100 + (q >= 2) * 40 + (1 - a) * 18
                 for p, col in parts:
                     fade_text(img, (x, y), p, fl, col, a); x += d.textlength(p, font=fl)
-            if c.get("rozet"):
+            if c.get("rozet") and not os.path.exists(os.path.join(folder, "ses_giris.mp3")):
                 a = ease((t + 1.0) / 0.3); lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
                 pill(lay, 1170 + (1 - a) * 20, c["rozet"], KX.B(64), (255, 196, 90, int(255 * a)), (25, 25, 25, int(255 * a)))
                 img.alpha_composite(lay)

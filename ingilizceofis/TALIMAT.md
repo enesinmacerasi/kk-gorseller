@@ -201,6 +201,9 @@ TEK fikir sorusu (durum.json sorular'a ekle, cevaplanmışı sorma).
 - `pipeline/telaffuz.py`, örnek reels/066-telaffuz1 (066.mp4, ~83 sn). Açık mavi-beyaz noktalı zemin, teal "İNGİLİZCEOFİS" hapı; giriş: kırmızı çerçeveli "TELAFFUZ TESTİ" kartı +
   "Bu kelimeleri doğru okuyabiliyor musun? / Her biri 3 saniye! / Sonra doğrusunu dinle!" + rozet (ilk kare dolu). Her kelime: "SORU n / N", seviye hapı, beyaz kartta mavi kelime,
   3-2-1 halka (tik), hoca kelimeyi söyler; yeşil "DOĞRUSU" hapı (hoparlör çizimi), okunmayan harf silikleşir + kırmızı çizgi, altında "“k” okunmaz" + Türkçe anlam; altta ilerleme noktaları.
+- KANCA (Enes 26 Ara: "kanca çok kötü, kancayı birebir kopyala, tasarımı birebir kopyalama"): referansın kancası AYNEN: ses "Telaffuz testi! Bu kelimeleri doğru
+  okuyabiliyor musun? Her biri üç saniye! Sonra doğrusunu dinle!" (ayrı kayıt ses_giris.mp3, 4 parça); ekranda ilk karede sadece "TELAFFUZ TESTİ" kartı, satırlar sesle
+  birlikte gelir ("Bu kelimeleri doğru / okuyabiliyor musun?", "Her biri 3 saniye!", "Sonra doğrusunu dinle!"); rozet, "çoğu kişi…" girişi YOK. Tasarım bizim kalır.
 - OKUNUŞ YAZILMAZ kuralı burada da geçerli (referanstaki "Kamfırtıbıl" hapı yok); Enes onaylarsa icerik.json "okunus_goster": true + kelimeye "okunus" ile açılır (ses yeniden üretilmez).
 - Telaffuz iki kaynakla doğrulanır: CMU Pronouncing Dictionary (pip cmudict) + eSpeak NG en-gb (apt espeak-ng, `espeak-ng -q --ipa -v en-gb kelime`). Kaynak icerik.json'a.
 - Ses: ses.py uret (giriş + N kelime "Knife." + kapanış "Kaçını doğru okudun? Kaydet."); kapanış 2 parça olmalı (timeline n_intro = parça - N - 2). Hoca sesinin kelimeleri doğru
