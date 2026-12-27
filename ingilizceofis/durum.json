@@ -881,7 +881,7 @@
   {
    "tarih": "2026-12-27",
    "soru": "Tasarım standardı: 5 tasarımdan (1 Tahta neon, 2 Aydınlık kart, 3 Defter kağıdı, 4 Pop blok, 5 Gece cam) hangisi, anlatıcı kızın 5 varyantından (K1-K5) hangisi? Örnekler ingilizceofis/tasarim/ (pipeline/tasarim_ornek.py, anlatici_ornek.py).",
-   "cevap": null
+   "cevap": "Enes 28 Ara: genel tema AYDINLIK KART; hocalar her konsepte farklı (kelime K3, pasaparola K4, defter K2, tablo K1, telaffuz/quiz K5). TALIMAT STANDART TASARIM bölümü."
   }
  ],
  "fikirler": [
@@ -2902,5 +2902,6 @@
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
   "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)"
- ]
+ ],
+ "tasarim": "aydınlık kart (pipeline/kart.py, kart_*.py) – Enes 28 Ara"
 }
