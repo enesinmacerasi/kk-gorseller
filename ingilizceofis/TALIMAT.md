@@ -32,6 +32,22 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 
 - Başlamadan durum.json `dolu_slotlar`a bak: o gün dolu olan slot için içerik üretme/planlama.
 
+## STANDART TASARIM = AYDINLIK KART (Enes, 28 Aralık – bütün eski görünümlerin YERİNE; ses/zamanlama akışları aynı kalır)
+- Enes 27-28 Ara: "genel tema aydınlık kart olsun; hocaları her konsepte farklı yap; her videonun başında anlatıcı kız gözüksün,
+  video başlayınca gitsin". Ortak modül `pipeline/kart.py`: açık noktalı zemin (format rengi), koyu "İNGİLİZCEOFİS" hapı, Bebas başlık +
+  seviye hapı, ortada renkli kalın kenarlı beyaz kart (60,380)-(1020,1400), alt ~450 px boş. Konsepte göre sadece RENK ve HOCA değişir:
+  kelime testi teal + K3 kitaplı hoca · pasaparola mavi + K4 çubuklu hoca · defter mercan + K2 topuzlu hoca · tablo (tahta) yeşil +
+  K1 tahta hocası · telaffuz/gramer quiz mor + K5 rozet hoca (bu ikisi henüz kart düzenine geçmedi; geçene kadar eski pipeline).
+- GİRİŞ: kanca sesi boyunca hoca (ağzı sesle oynar) + beyaz kanca balonu (kanca_ekran, altında rozet); ilk içerik satırından ~0,5 sn önce
+  hoca aşağı kayarak çıkar, başlık ve kart gelir. İçerik sırasında hoca YOK.
+- Render komutları (ses ve hazırlık adımları eskisiyle aynı, sadece son komut değişir):
+  kelime testi `python3 kart_kelime.py <klasör> reels/<NNN>.mp4 ses/muzik_akustik.mp3` · pasaparola `python3 kart_pasaparola.py …` ·
+  defter (defter_liste, A/B) önce `defter_liste.py ders <klasör>`, sonra `python3 kart_defter.py …` · tablo (tahta, anlatımlı ya da değil)
+  `python3 kart_tahta.py …` (ekrandaki başlık: icerik.json "baslik_ekran", yoksa seri adı). Önizleme her birinde ONLY=… ile.
+  Uzun cümleli tahta_kart.py formatı kart düzenine geçene kadar kullanılmaz; o konular kart_tahta tablosuyla yapılır.
+- Örnekler: ingilizceofis/tasarim/kart_*.mp4. Eski kelime.py / pasaparola.py / defter_liste.py / tahta.py render'ı artık kullanılmaz
+  (zamanlama fonksiyonları kart_* tarafından çağrılır, dosyalar silinmez).
+
 ## KURULUM
 1. Depo enesinmacerasi/kk-gorseller (add_repo push) klonla. `pip install --break-system-packages -q fonttools pillow numpy scipy`.
    `bash sesler/indir.sh` (pop/vuus efektleri). `bash ingilizceofis/ses/indir_muzik.sh` (arka plan müziği, depoda yok). Fontlar ingilizceofis/fonts.
