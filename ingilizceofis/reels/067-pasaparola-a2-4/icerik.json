@@ -1,0 +1,313 @@
+{
+ "format": "pasaparola",
+ "dosya_no": 67,
+ "konu": "PASAPAROLA A2 #4 (A'dan Z'ye 26 kelime)",
+ "tur": "kelime",
+ "seviye": "A2",
+ "kanca_ekran": "İNGİLİZCE PASAPAROLA",
+ "seri": "PASAPAROLA",
+ "harfler": [
+  {
+   "harf": "A",
+   "kelime": "architect",
+   "tr": "mimar",
+   "icinde": false
+  },
+  {
+   "harf": "B",
+   "kelime": "bone",
+   "tr": "kemik",
+   "icinde": false
+  },
+  {
+   "harf": "C",
+   "kelime": "coast",
+   "tr": "sahil",
+   "icinde": false
+  },
+  {
+   "harf": "D",
+   "kelime": "desert",
+   "tr": "çöl",
+   "icinde": false
+  },
+  {
+   "harf": "E",
+   "kelime": "engine",
+   "tr": "motor",
+   "icinde": false
+  },
+  {
+   "harf": "F",
+   "kelime": "frog",
+   "tr": "kurbağa",
+   "icinde": false
+  },
+  {
+   "harf": "G",
+   "kelime": "gold",
+   "tr": "altın",
+   "icinde": false
+  },
+  {
+   "harf": "H",
+   "kelime": "heart",
+   "tr": "kalp",
+   "icinde": false
+  },
+  {
+   "harf": "I",
+   "kelime": "invitation",
+   "tr": "davetiye",
+   "icinde": false
+  },
+  {
+   "harf": "J",
+   "kelime": "jacket",
+   "tr": "ceket",
+   "icinde": false
+  },
+  {
+   "harf": "K",
+   "kelime": "key",
+   "tr": "anahtar",
+   "icinde": false
+  },
+  {
+   "harf": "L",
+   "kelime": "lemon",
+   "tr": "limon",
+   "icinde": false
+  },
+  {
+   "harf": "M",
+   "kelime": "manager",
+   "tr": "müdür",
+   "icinde": false
+  },
+  {
+   "harf": "N",
+   "kelime": "noise",
+   "tr": "gürültü",
+   "icinde": false
+  },
+  {
+   "harf": "O",
+   "kelime": "ocean",
+   "tr": "okyanus",
+   "icinde": false
+  },
+  {
+   "harf": "P",
+   "kelime": "plate",
+   "tr": "tabak",
+   "icinde": false
+  },
+  {
+   "harf": "Q",
+   "kelime": "quality",
+   "tr": "kalite",
+   "icinde": false
+  },
+  {
+   "harf": "R",
+   "kelime": "rock",
+   "tr": "kaya",
+   "icinde": false
+  },
+  {
+   "harf": "S",
+   "kelime": "spoon",
+   "tr": "kaşık",
+   "icinde": false
+  },
+  {
+   "harf": "T",
+   "kelime": "tool",
+   "tr": "alet",
+   "icinde": false
+  },
+  {
+   "harf": "U",
+   "kelime": "uncle",
+   "tr": "amca, dayı",
+   "icinde": false
+  },
+  {
+   "harf": "V",
+   "kelime": "voice",
+   "tr": "ses",
+   "icinde": false
+  },
+  {
+   "harf": "W",
+   "kelime": "wind",
+   "tr": "rüzgâr",
+   "icinde": false
+  },
+  {
+   "harf": "X",
+   "kelime": "box",
+   "tr": "kutu",
+   "icinde": true
+  },
+  {
+   "harf": "Y",
+   "kelime": "yellow",
+   "tr": "sarı",
+   "icinde": false
+  },
+  {
+   "harf": "Z",
+   "kelime": "zoo",
+   "tr": "hayvanat bahçesi",
+   "icinde": false
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce pasaparola!"
+  ],
+  [
+   "hoca",
+   "",
+   "Architect."
+  ],
+  [
+   "hoca",
+   "",
+   "Bone."
+  ],
+  [
+   "hoca",
+   "",
+   "Coast."
+  ],
+  [
+   "hoca",
+   "",
+   "Desert."
+  ],
+  [
+   "hoca",
+   "",
+   "Engine."
+  ],
+  [
+   "hoca",
+   "",
+   "Frog."
+  ],
+  [
+   "hoca",
+   "",
+   "Gold."
+  ],
+  [
+   "hoca",
+   "",
+   "Heart."
+  ],
+  [
+   "hoca",
+   "",
+   "Invitation."
+  ],
+  [
+   "hoca",
+   "",
+   "Jacket."
+  ],
+  [
+   "hoca",
+   "",
+   "Key."
+  ],
+  [
+   "hoca",
+   "",
+   "Lemon."
+  ],
+  [
+   "hoca",
+   "",
+   "Manager."
+  ],
+  [
+   "hoca",
+   "",
+   "Noise."
+  ],
+  [
+   "hoca",
+   "",
+   "Ocean."
+  ],
+  [
+   "hoca",
+   "",
+   "Plate."
+  ],
+  [
+   "hoca",
+   "",
+   "Quality."
+  ],
+  [
+   "hoca",
+   "",
+   "Rock."
+  ],
+  [
+   "hoca",
+   "",
+   "Spoon."
+  ],
+  [
+   "hoca",
+   "",
+   "Tool."
+  ],
+  [
+   "hoca",
+   "",
+   "Uncle."
+  ],
+  [
+   "hoca",
+   "",
+   "Voice."
+  ],
+  [
+   "hoca",
+   "",
+   "Wind."
+  ],
+  [
+   "hoca",
+   "",
+   "Box."
+  ],
+  [
+   "hoca",
+   "",
+   "Yellow."
+  ],
+  [
+   "hoca",
+   "",
+   "Zoo."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "CEFR + İngilizce tanım: Oxford 5000 (winterdl veri kopyası): architect, bone, coast, desert (isim), engine, frog, gold, heart, invitation, lemon, manager, noise, ocean, plate, quality, rock (isim), spoon, tool, voice, wind (isim) A2; jacket, key, uncle, box, yellow A1; zoo listede yok, cefrpy A1. cefrpy ikinci CEFR kontrolü: wind/quality A2, noise/box A1, engine B1. İkinci İngilizce kaynak: Princeton WordNet 3.0 (architect.n.01, bone.n.01, seashore.n.01 'the shore of a sea or ocean', desert.n.01, engine.n.01 'motor that converts thermal energy…', frog.n.01, gold.n.03, heart.n.02 organ, invitation.n.01, jacket.n.01, key.n.01, lemon.n.01, director.n.01/manager, noise.n.01, ocean.n.01, plate (Oxford isim 'yemek koyulan düz tabak'), quality.n.02, rock.n.01, spoon.n.01, tool.n.01, uncle.n.01, voice.n.02, wind.n.01, box.n.01, yellow.n.01, menagerie.n.02 = zoo). Türkçe: FreeDict eng-tur: mimar, kemik (isim girişi), sahil/deniz kıyısı, çöl, makina (motor: WordNet 'motor'), kurbağa, altın, kalp/yürek, davet/davetname (= davetiye), ceket, anahtar (Oxford isim), limon, müdür, okyanus, tabak, nitelik (kalite TDK), kaya, kaşık, alet, amca/dayı, ses, kutu, sarı (renk), hayvanat bahçesi; noise ve wind (isim) FreeDict'te ayrı giriş çıkmadı → gürültü/rüzgâr WordNet + Oxford tanımıyla. X harfi İÇİNDE (box). Önceki 7 pasaparola ve tüm kelime testleriyle tekrar yok. 27 Ara.",
+ "giris_ses": "İngilizce pasaparola. (ses_giris.mp3, 023'ten)",
+ "bekleme_sn": 3,
+ "rozet": "26 HARF · 3 SANİYE"
+}

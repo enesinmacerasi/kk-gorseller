@@ -1,0 +1,115 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 68,
+ "konu": "…-MAYA ALIŞTIM → I'm used to + -ing (4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "sistem": "A (kalıp)",
+ "baslik": "YAPMAYA ALIŞTIM",
+ "kanca_ekran": "“ERKEN KALKMAYA ALIŞTIM” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Erken kalkmaya alıştım.",
+   "I'm used to getting up early."
+  ],
+  [
+   "Yalnız yaşamaya alıştım.",
+   "I'm used to living alone."
+  ],
+  [
+   "Soğuğa alıştım.",
+   "I'm used to the cold."
+  ],
+  [
+   "Gece çalışmaya alıştım.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Bir şeye alıştığını İngilizce nasıl söylersin? Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Erken kalkmaya alıştım."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm used to getting up early."
+  ],
+  [
+   "hoca",
+   "",
+   "Alıştım, yani artık alışkınım: I'm used to. Dikkat, to'dan sonra fiilin sonuna ing gelir: get up, kalkmak. Getting up."
+  ],
+  [
+   "hoca",
+   "",
+   "Yalnız yaşamaya alıştım."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm used to living alone."
+  ],
+  [
+   "hoca",
+   "",
+   "Kalıp aynı, sadece fiil değişti. Live, yaşamak. Living. Yalnız, alone."
+  ],
+  [
+   "hoca",
+   "",
+   "Soğuğa alıştım."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm used to the cold."
+  ],
+  [
+   "hoca",
+   "",
+   "To'dan sonra isim de gelebilir: the cold, soğuk. I used to ile karıştırma, o eskiden demek."
+  ],
+  [
+   "hoca",
+   "",
+   "Gece çalışmaya alıştım."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Çalışmak, work. Gece, at night. Fiile ing eklemeyi unutma. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I'm used to working at night.",
+ "anlatim": true,
+ "notlar": [
+  "be used to + fiil-ing = …-maya alışkınım",
+  "live, living · alone = yalnız",
+  "isim de olur · I used to = eskiden",
+  "ipucu: çalışmak = work · gece = at night"
+ ],
+ "kaynak": "be used to: Oxford 5000 'used' sıfat B1 'familiar with something because you do it or experience it often', kalıp 'used to doing something', örnek 'I'm not used to eating so much at lunchtime.'; Princeton WordNet 3.0 accustomed.a.01 '(often followed by to) in the habit of or adapted to', örnek 'accustomed to doing her own work'; FreeDict eng-tur used: 'used to alışmış', 'alışık'. Ayrım: used to (modal, Oxford A2) 'geçmişte sürekli olan' (I used to live in London) ≠ be used to + -ing. get up (WordNet arise.v.03), live, alone (Oxford A2 'without any other people'; FreeDict 'yalnız, tek başına'), the cold (WordNet cold.n.03 'the sensation produced by low temperatures', örnek 'he shivered from the cold'), work, at night (WordNet night.n.01). Cambridge bu çalışmada açılamadı. 27 Ara.",
+ "muziksiz": true,
+ "parcalar": [
+  2,
+  1,
+  1,
+  8,
+  1,
+  1,
+  7,
+  1,
+  1,
+  5,
+  1,
+  7
+ ]
+}

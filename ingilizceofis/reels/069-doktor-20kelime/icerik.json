@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 69,
+ "seviye": "B1",
+ "konu": "DOKTORDA DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "DOKTORA DERDİNİ ANLATABİLİR MİSİN?",
+ "ust": "DOKTORDA DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışında doktora derdini anlatabilmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Sick.",
+   {
+    "en": "Sick",
+    "tr": "hasta",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hasta.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fever.",
+   {
+    "en": "Fever",
+    "tr": "ateş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ateş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pharmacy.",
+   {
+    "en": "Pharmacy",
+    "tr": "eczane",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Eczane.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Prescription.",
+   {
+    "en": "Prescription",
+    "tr": "reçete",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Reçete.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Pill.",
+   {
+    "en": "Pill",
+    "tr": "hap",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hap.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sneeze.",
+   {
+    "en": "Sneeze",
+    "tr": "hapşırmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hapşırmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Treatment.",
+   {
+    "en": "Treatment",
+    "tr": "tedavi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tedavi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dizzy.",
+   {
+    "en": "Dizzy",
+    "tr": "başı dönen",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Başı dönen.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rash.",
+   {
+    "en": "Rash",
+    "tr": "kızarıklık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kızarıklık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Painkiller.",
+   {
+    "en": "Painkiller",
+    "tr": "ağrı kesici",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ağrı kesici.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Surgery.",
+   {
+    "en": "Surgery",
+    "tr": "ameliyat",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ameliyat.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sore throat.",
+   {
+    "en": "Sore throat",
+    "tr": "boğaz ağrısı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Boğaz ağrısı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Injection.",
+   {
+    "en": "Injection",
+    "tr": "iğne",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Iğne.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Stomachache.",
+   {
+    "en": "Stomachache",
+    "tr": "mide ağrısı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mide ağrısı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Swollen.",
+   {
+    "en": "Swollen",
+    "tr": "şişmiş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şişmiş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Symptom.",
+   {
+    "en": "Symptom",
+    "tr": "belirti",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Belirti.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bandage.",
+   {
+    "en": "Bandage",
+    "tr": "sargı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sargı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Vomit.",
+   {
+    "en": "Vomit",
+    "tr": "kusmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kusmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Blood test.",
+   {
+    "en": "Blood test",
+    "tr": "kan tahlili",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kan tahlili.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wound.",
+   {
+    "en": "Wound",
+    "tr": "yara",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yara.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Sick",
+   "hasta"
+  ],
+  [
+   "Fever",
+   "ateş"
+  ],
+  [
+   "Pharmacy",
+   "eczane"
+  ],
+  [
+   "Prescription",
+   "reçete"
+  ],
+  [
+   "Pill",
+   "hap"
+  ],
+  [
+   "Sneeze",
+   "hapşırmak"
+  ],
+  [
+   "Treatment",
+   "tedavi"
+  ],
+  [
+   "Dizzy",
+   "başı dönen"
+  ],
+  [
+   "Rash",
+   "kızarıklık"
+  ],
+  [
+   "Painkiller",
+   "ağrı kesici"
+  ],
+  [
+   "Surgery",
+   "ameliyat"
+  ],
+  [
+   "Sore throat",
+   "boğaz ağrısı"
+  ],
+  [
+   "Injection",
+   "iğne"
+  ],
+  [
+   "Stomachache",
+   "mide ağrısı"
+  ],
+  [
+   "Swollen",
+   "şişmiş"
+  ],
+  [
+   "Symptom",
+   "belirti"
+  ],
+  [
+   "Bandage",
+   "sargı"
+  ],
+  [
+   "Vomit",
+   "kusmak"
+  ],
+  [
+   "Blood test",
+   "kan tahlili"
+  ],
+  [
+   "Wound",
+   "yara"
+  ]
+ ],
+ "kaynak": "CEFR: Oxford 5000 (winterdl): symptom, treatment B1; fever, pill, surgery, wound B2; prescription, injection C1. cefrpy: sick, fever A1; pill, dizzy, stomachache A2; pharmacy, prescription, sore, symptom, bandage, swollen, surgery, treatment B1; sneeze, injection, rash, vomit, wound B2; painkiller C2 (günlük, tanıdık). İngilizce tanım: Princeton WordNet 3.0 (fever.n.01, drugstore.n.01 'a retail shop where medicine… are sold', prescription.n.01/prescription_drug, pill.n.02, sneeze.v.01, treatment.n.01, dizzy.s.01, rash.n.01 'any red eruption of the skin', analgesic.n.01 = painkiller, surgery.n.01, sore_throat.n.01, injection.n.02, stomachache.n.01, swell.v.01 → swollen, symptom.n.01, bandage.n.01, vomit.v, blood_test.n.01, wound.n.01) + Oxford 5000 tanımları (fever, pill, prescription, symptom, surgery, treatment, injection, wound). Türkçe: FreeDict eng-tur: ateş, eczane, reçete, hap, hapşırmak, tedavi, başı dönen, isilik/kızıllık (→ kızarıklık), ağrı dindirici ilaç (→ ağrı kesici), ameliyathane/cerrahlık (→ ameliyat, Oxford 'medical treatment… cutting open'), enjeksiyon (→ iğne), şişmiş, belirti, sargı, kusmak; sick, sore throat, stomachache, blood test, wound (isim) FreeDict'te çıkmadı → WordNet + Oxford tanımıyla. Stomachache AmE, BrE'de stomach ache da yazılır. Daha önceki kelime testleri ve pasaparolalarla tekrar yok. 27 Ara."
+}
