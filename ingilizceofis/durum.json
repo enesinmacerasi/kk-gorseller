@@ -877,6 +877,11 @@
    "tarih": "2026-12-27",
    "soru": "Havalimanı kelime testi (062) 36 saatte 31 kayıt/19 paylaşım aldı, yılbaşı filmleri (058) 60 saatte 16 kayıtta kaldı. Kelime testlerinde 'yurt dışında işine yarar' temalarına (otel, restoran, alışveriş, doktor) ağırlık vereyim mi?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-27",
+   "soru": "Tasarım standardı: 5 tasarımdan (1 Tahta neon, 2 Aydınlık kart, 3 Defter kağıdı, 4 Pop blok, 5 Gece cam) hangisi, anlatıcı kızın 5 varyantından (K1-K5) hangisi? Örnekler ingilizceofis/tasarim/ (pipeline/tasarim_ornek.py, anlatici_ornek.py).",
+   "cevap": null
   }
  ],
  "fikirler": [
