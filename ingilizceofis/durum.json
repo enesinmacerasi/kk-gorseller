@@ -1,5 +1,5 @@
 {
- "dosya_no": 67,
+ "dosya_no": 70,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -719,6 +719,40 @@
    "klasor": "reels/066-telaffuz1",
    "tarih": "2026-12-26",
    "durum": "hazır, planlanmadı (Enes'in onayı ve slot kararı bekleniyor)"
+  },
+  {
+   "no": "067",
+   "tur": "kelime",
+   "format": "pasaparola",
+   "seviye": "A2",
+   "konu": "pasaparola A2 #4: architect…zoo (25 kelime o harfle başlıyor; X=box, içinde X)",
+   "klasor": "reels/067-pasaparola-a2-4",
+   "tarih": "2026-12-27 12:15",
+   "durum": "planlandı",
+   "buffer": "6b30b41cb240e18b874948f2"
+  },
+  {
+   "no": "068",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "B1",
+   "sistem": "A (kalıp)",
+   "konu": "…-MAYA ALIŞTIM: Erken kalkmaya/Yalnız yaşamaya/Soğuğa alıştım → I'm used to getting up early/living alone/the cold; 4. 'Gece çalışmaya alıştım' boş, yorumda (I'm used to working at night.)",
+   "klasor": "reels/068-alistim",
+   "tarih": "2026-12-27 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b30b41cb240e18b874948f3"
+  },
+  {
+   "no": "069",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "doktorda duyduğun 20 kelime (sick…wound, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/069-doktor-20kelime",
+   "tarih": "2026-12-27 21:30",
+   "durum": "planlandı",
+   "buffer": "6b30b41db240e18b874948f5"
   }
  ],
  "kuyruk": {
@@ -838,6 +872,11 @@
    "tarih": "2026-12-26",
    "soru": "Telaffuz testinde referanstaki gibi Türkçe harflerle okunuş hapı ('Kamfırtıbıl') olsun mu, yoksa okunuş yazmama kuralı kalsın mı (şu an: okunmayan harf çizili + 'k okunmaz')?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-27",
+   "soru": "Havalimanı kelime testi (062) 36 saatte 31 kayıt/19 paylaşım aldı, yılbaşı filmleri (058) 60 saatte 16 kayıtta kaldı. Kelime testlerinde 'yurt dışında işine yarar' temalarına (otel, restoran, alışveriş, doktor) ağırlık vereyim mi?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -860,9 +899,9 @@
  ],
  "siradaki_reels_seri": "düzensiz fiiller",
  "dolu_slotlar": {
-  "2026-12-26 12:15": "063 defter_liste",
-  "2026-12-26 16:00": "064 tahta",
-  "2026-12-26 21:30": "065 kelime"
+  "2026-12-27 12:15": "067 pasaparola",
+  "2026-12-27 16:00": "068 defter_liste",
+  "2026-12-27 21:30": "069 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -870,9 +909,9 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "063 B1 (defter), 064 A2 (tahta), 065 B2 (kelime)"
+  "son": "067 A2 (pasaparola), 068 B1 (defter), 069 B1 (kelime)"
  },
- "pasaparola_son": "2026-12-25 (059 B1, 12:15); sonraki 2026-12-27 (sıra A2)",
+ "pasaparola_son": "2026-12-27 (067 A2, 12:15); sonraki 2026-12-29 (sıra B1)",
  "kanca_testi": {
   "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım. 16 Ara Enes: 'Bunları her gün…' kalıbını beğenmedi → varyant B = yaygın hata merakı (gerçek bir hatayla açar, doğrusunu merak ettirir).",
   "referans": [
@@ -1308,21 +1347,42 @@
     "tarih": "2026-12-24 12:15",
     "varyant": "anlam defteri: 'Fark etmez cümlesini kelime kelime çevirme. Gel, birlikte kuralım.' + ekran “FARK ETMEZ” NASIL DENİR? + rozet BİRLİKTE KURALIM; müzikli",
     "buffer": "6b2cc25519ced2050a9a7372",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1555,
+     "kayit": 15,
+     "paylasim": 2,
+     "ort_izleme_sn": 10.73,
+     "saat": 69,
+     "tarih": "2026-12-26 19:28Z"
+    }
    },
    {
     "no": "057",
     "tarih": "2026-12-24 16:00",
     "varyant": "B (yaygın hata: 'Çoğu kişi, gitmedim demek için I didn't went der…' + ekran “DIDN'T WENT” YANLIŞ + rozet 6 ÖRNEK · 1 KURAL; anlatımlı tahta; MÜZİKSİZ)",
     "buffer": "6b2cc25519ced2050a9a7386",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1401,
+     "kayit": 16,
+     "paylasim": 6,
+     "ort_izleme_sn": 8.86,
+     "saat": 66,
+     "tarih": "2026-12-26 19:28Z"
+    }
    },
    {
     "no": "058",
     "tarih": "2026-12-24 21:30",
     "varyant": "C (fayda: 'Yılbaşı filmlerini altyazısız izlemek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran YILBAŞI FİLMLERİNİ ANLIYOR MUSUN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
     "buffer": "6b2cc25619ced2050a9a73dd",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1476,
+     "kayit": 16,
+     "paylasim": 6,
+     "ort_izleme_sn": 15.8,
+     "saat": 60,
+     "tarih": "2026-12-26 19:28Z"
+    }
    },
    {
     "no": "059",
@@ -1364,6 +1424,27 @@
     "tarih": "2026-12-26 21:30",
     "varyant": "C (fayda: 'İngilizce bir iş görüşmesinde ya da toplantıda zorlanmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran İŞ İNGİLİZCEN YETER Mİ? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
     "buffer": "6b2f646120526577bbab9f80",
+    "olcum": null
+   },
+   {
+    "no": "067",
+    "tarih": "2026-12-27 12:15",
+    "varyant": "pasaparola istisnası ('İngilizce pasaparola' + rozet 26 HARF · 3 SANİYE), A2",
+    "buffer": "6b30b41cb240e18b874948f2",
+    "olcum": null
+   },
+   {
+    "no": "068",
+    "tarih": "2026-12-27 16:00",
+    "varyant": "kalıp defteri: 'Bir şeye alıştığını İngilizce nasıl söylersin? Gel, birlikte kuralım.' + ekran “ERKEN KALKMAYA ALIŞTIM” NASIL DENİR? + rozet BİRLİKTE KURALIM; MÜZİKSİZ",
+    "buffer": "6b30b41cb240e18b874948f3",
+    "olcum": null
+   },
+   {
+    "no": "069",
+    "tarih": "2026-12-27 21:30",
+    "varyant": "C (fayda: 'Yurt dışında doktora derdini anlatabilmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran DOKTORA DERDİNİ ANLATABİLİR MİSİN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
+    "buffer": "6b30b41db240e18b874948f5",
     "olcum": null
    }
   ],
@@ -2698,18 +2779,120 @@
     }
    ],
    "bulgu": "21 Ara'dan beri 045 (3.958) dışında bütün Reels 1,35-1,76 bin izlenmede; kanca türü (A/B/C, defter, pasaparola) izlenmeyi değiştirmiyor, sadece izleme süresini: pasaparola ve tema kelime ~24-25 sn, defter/tahta ~10-12 sn. En çok kayıt yine kalıp defterinde (054: 26, 060: 18 saatte 29)."
+  },
+  "olcum_27_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-26 19:28Z (saat = şimdiye göre).",
+   "48sa_ustu": [
+    {
+     "no": "056",
+     "izlenme": 1555,
+     "kayit": 15,
+     "paylasim": 2,
+     "ort_izleme_sn": 10.73,
+     "saat": 69
+    },
+    {
+     "no": "057",
+     "izlenme": 1401,
+     "kayit": 16,
+     "paylasim": 6,
+     "ort_izleme_sn": 8.86,
+     "saat": 66
+    },
+    {
+     "no": "058",
+     "izlenme": 1476,
+     "kayit": 16,
+     "paylasim": 6,
+     "ort_izleme_sn": 15.8,
+     "saat": 60
+    },
+    {
+     "no": "055",
+     "izlenme": 1725,
+     "kayit": 23,
+     "paylasim": 16,
+     "saat": 84
+    },
+    {
+     "no": "054",
+     "izlenme": 1702,
+     "kayit": 26,
+     "paylasim": 8,
+     "saat": 90
+    },
+    {
+     "no": "053",
+     "izlenme": 1675,
+     "kayit": 13,
+     "paylasim": 14,
+     "saat": 93
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "059",
+     "izlenme": 1445,
+     "kayit": 8,
+     "paylasim": 1,
+     "ort_izleme_sn": 20.43,
+     "saat": 45
+    },
+    {
+     "no": "060",
+     "izlenme": 2044,
+     "kayit": 35,
+     "paylasim": 6,
+     "ort_izleme_sn": 12.39,
+     "saat": 42
+    },
+    {
+     "no": "061",
+     "format": "karusel",
+     "izlenme": 288,
+     "kayit": 3,
+     "saat": 39
+    },
+    {
+     "no": "062",
+     "izlenme": 1597,
+     "kayit": 31,
+     "paylasim": 19,
+     "ort_izleme_sn": 16.69,
+     "saat": 36
+    },
+    {
+     "no": "063",
+     "izlenme": 1504,
+     "kayit": 21,
+     "saat": 21
+    },
+    {
+     "no": "064",
+     "izlenme": 1561,
+     "kayit": 28,
+     "saat": 18
+    },
+    {
+     "no": "065",
+     "izlenme": 255,
+     "kayit": 0,
+     "saat": 12
+    }
+   ],
+   "bulgu": "060 kalıp defteri (forgot to) 42 saatte 2.044 izlenme/35 kayıtla 045'ten beri en iyisi; 056-058 (48 sa+) 1,4-1,55 binde. Tema kelime testlerinde seyahat (062 havalimanı: 36 saatte 31 kayıt, 19 paylaşım) yılbaşı filmlerini (058: 60 saatte 16 kayıt) geçti."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-21/27",
   "tahta": 3,
-  "defter": 6,
-  "kelime": 6,
-  "pasaparola": 3,
-  "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime"
+  "defter": 7,
+  "kelime": 7,
+  "pasaparola": 4,
+  "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
  },
- "defter_sistemi_sonraki": "A (kalıp) – 2026-12-27",
- "muziksiz_son": "064 (2026-12-26 tahta); sonraki müziksiz ~068 civarı",
+ "defter_sistemi_sonraki": "B (anlam) – 2026-12-28",
+ "muziksiz_son": "068 (2026-12-27 defter); sonraki müziksiz ~072 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
