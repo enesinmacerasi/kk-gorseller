@@ -226,3 +226,8 @@ TEK fikir sorusu (durum.json sorular'a ekle, cevaplanmışı sorma).
 - Ses: ses.py uret (giriş + N kelime "Knife." + kapanış "Kaçını doğru okudun? Kaydet."); kapanış 2 parça olmalı (timeline n_intro = parça - N - 2). Hoca sesinin kelimeleri doğru
   söylediği yayından önce dinlenerek kontrol edilir (bu ortamda otomatik ses tanıma yok).
 - Sıklık ve slot: Enes'in kararı (durum.json sorular).
+
+## DİZİ TAHMİN formatı (Enes 29 Ara: "bu dizi anlatma konsepti tutuyor, bizim topuzlu hoca anlatsın" – ONAY BEKLİYOR, onaysız planlama)
+- `pipeline/dizi_ses.py` (ses + kelime zamanları) → `pipeline/kart_dizi.py`, örnek reels/073-dizi-tahmin1 (073.mp4, ~55 sn). Türkçe kanca → 10 İngilizce ipucu
+  (belirsizden belirgine, B1) → Türkçe kapanış. Topuzlu hoca (K2) video boyunca ekranda; üstte kendi çizimlerimiz, "kelime = Türkçesi" hapı, kelime kelime altyazı.
+- Dizinin adı videoda ve açıklamada SÖYLENMEZ. Afiş, sahne, oyuncu yüzü, replik KULLANILMAZ. Olay örgüsü kaynakla doğrulanır.

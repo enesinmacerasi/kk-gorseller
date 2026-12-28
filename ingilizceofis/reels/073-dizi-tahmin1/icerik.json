@@ -1,0 +1,77 @@
+{
+ "format": "dizi_tahmin",
+ "dosya_no": 73,
+ "seviye": "B1",
+ "tur": "dinleme",
+ "konu": "İngilizce anlatılan Türk dizisini tahmin et #1 (cevap: Aşk-ı Memnu)",
+ "cevap": "Aşk-ı Memnu",
+ "kanca_ekran": "HANGİ TÜRK DİZİSİ?",
+ "rozet": "10 İPUCU · İNGİLİZCE",
+ "baslik_ekran": "HANGİ TÜRK DİZİSİ?",
+ "giris": "Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?",
+ "kapanis": "Diziyi bildin mi? Kaçıncı ipucunda bildiğini yorumlara yaz.",
+ "kapanis_ekran": "KAÇINCI İPUCUNDA BİLDİN?",
+ "ipuclari": [
+  {
+   "en": "Okay, there is this huge mansion by the sea in Istanbul.",
+   "kelime": "mansion",
+   "tr": "konak, yalı",
+   "sahne": "yali"
+  },
+  {
+   "en": "A rich widower lives there with his two children.",
+   "kelime": "widower",
+   "tr": "eşi ölmüş adam",
+   "sahne": "aile"
+  },
+  {
+   "en": "One day, he marries a beautiful woman. She is much younger than him.",
+   "kelime": "much younger",
+   "tr": "çok daha genç",
+   "sahne": "dugun"
+  },
+  {
+   "en": "And her mother? She is furious! Because she wanted to marry him herself.",
+   "kelime": "furious",
+   "tr": "çok öfkeli",
+   "sahne": "anne"
+  },
+  {
+   "en": "But wait, there is a bigger problem. His handsome nephew lives in the same house.",
+   "kelime": "nephew",
+   "tr": "erkek yeğen",
+   "sahne": "yegen"
+  },
+  {
+   "en": "And yes, the young wife and the nephew fall in love.",
+   "kelime": "fall in love",
+   "tr": "âşık olmak",
+   "sahne": "ask"
+  },
+  {
+   "en": "They meet in secret, and they lie to everyone.",
+   "kelime": "in secret",
+   "tr": "gizlice",
+   "sahne": "gizli"
+  },
+  {
+   "en": "Then it gets worse. To hide the affair, the nephew gets engaged to someone else in the house!",
+   "kelime": "get engaged",
+   "tr": "nişanlanmak",
+   "sahne": "yuzuk"
+  },
+  {
+   "en": "The driver finds out everything. Now he has a very big secret.",
+   "kelime": "find out",
+   "tr": "öğrenmek",
+   "sahne": "sofor"
+  },
+  {
+   "en": "And you know what? Millions of people watched the last episode.",
+   "kelime": "last episode",
+   "tr": "son bölüm",
+   "sahne": "tv"
+  }
+ ],
+ "kaynak": "Olay örgüsü: Wikipedia 'Aşk-ı Memnu (2008 TV series)' (dul iş adamı, iki çocuk, Boğaz'da yalı; çok daha genç eş; annesinin onunla evlenme planı; 'nephew' olarak anılan genç akraba aynı evde; yasak ilişki; ilişkiyi gizlemek için nişan; şoför ilişkiyi öğrenir; final izlenme rekoru). Format referansı: Enes'in gönderdiği 'İngilizce anlattığım Türk dizisini tahmin et' Reels'i. 29 Ara."
+}

@@ -1,5 +1,5 @@
 {
- "dosya_no": 73,
+ "dosya_no": 74,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -788,6 +788,16 @@
    "tarih": "2026-12-28 21:30",
    "durum": "planlandı",
    "buffer": "6b320673da623337d27dedb6"
+  },
+  {
+   "no": "073",
+   "tur": "dinleme",
+   "format": "dizi_tahmin",
+   "seviye": "B1",
+   "konu": "İngilizce anlatılan Türk dizisini tahmin et #1 (cevap Aşk-ı Memnu; videoda/açıklamada söylenmez)",
+   "klasor": "reels/073-dizi-tahmin1",
+   "tarih": "2026-12-29",
+   "durum": "hazır, planlanmadı (Enes'in onayı ve slot kararı bekleniyor)"
   }
  ],
  "kuyruk": {
@@ -3100,7 +3110,8 @@
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
-  "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)"
+  "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)",
+  "073 dizi tahmin #1 (reels/073.mp4, 55 sn) – onaysız planlama"
  ],
  "tasarim": "aydınlık kart (pipeline/kart.py, kart_*.py) – Enes 28 Ara"
 }

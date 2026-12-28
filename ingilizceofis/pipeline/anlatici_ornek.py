@@ -72,6 +72,7 @@ def flat_girl(style, t=0.0, mouth=0.3, wave=0.0):
         sx, sy = cx + 190, top + 470; hx, hy = cx + 330 + math.sin(wave * 9) * 30, top + 180
         d.line([P(sx, sy), P(cx + 300, top + 380)], fill=ol or tc2, width=84 * K); d.line([P(sx, sy), P(cx + 300, top + 380)], fill=tc, width=70 * K)
         d.line([P(cx + 300, top + 380), P(hx, hy + 40)], fill=ol or tc2, width=78 * K); d.line([P(cx + 300, top + 380), P(hx, hy + 40)], fill=tc, width=64 * K)
+        E(cx + 267, top + 347, cx + 333, top + 413, fill=tc)  # dirsek boşluğu
         E(hx - 40, hy - 40, hx + 40, hy + 40, fill=SKIN, outline=ol, width=lw)
     if prop == "book":
         RR(cx - 230, top + 560, cx + 230, top + 820, 14, fill=style.get("book", (60, 110, 200)))
