@@ -763,7 +763,8 @@
    "konu": "GEÇ KALIYORUM (anlam): I'm running late / I'm stuck in traffic / I'll be there in ten minutes; 4. 'Bensiz başlayın' boş, yorumda (Start without me.)",
    "klasor": "reels/070-gec-kaliyorum",
    "tarih": "2026-12-28 12:15",
-   "durum": "planlandı"
+   "durum": "planlandı",
+   "buffer": "6b320672ff2c8162dabeb1b2"
   },
   {
    "no": "071",
@@ -774,7 +775,8 @@
    "konu": "düzensiz fiiller #4 anlatımlı (lose, pay, drive, know, leave, feel; ipucu + örnek cümle)",
    "klasor": "reels/071-duzensiz4-anlatim",
    "tarih": "2026-12-28 16:00",
-   "durum": "planlandı (müziksiz)"
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b32067231208f43e1e3a5fc"
   },
   {
    "no": "072",
@@ -784,7 +786,8 @@
    "konu": "otelde duyduğun 20 kelime (lobby…reservation, B1 ağırlıklı), 2 sn",
    "klasor": "reels/072-otel-20kelime",
    "tarih": "2026-12-28 21:30",
-   "durum": "planlandı"
+   "durum": "planlandı",
+   "buffer": "6b320673da623337d27dedb6"
   }
  ],
  "kuyruk": {
@@ -912,6 +915,11 @@
    "tarih": "2026-12-27",
    "soru": "Tasarım standardı: 5 tasarımdan (1 Tahta neon, 2 Aydınlık kart, 3 Defter kağıdı, 4 Pop blok, 5 Gece cam) hangisi, anlatıcı kızın 5 varyantından (K1-K5) hangisi? Örnekler ingilizceofis/tasarim/ (pipeline/tasarim_ornek.py, anlatici_ornek.py).",
    "cevap": "Enes 28 Ara: genel tema AYDINLIK KART; hocalar her konsepte farklı (kelime K3, pasaparola K4, defter K2, tablo K1, telaffuz/quiz K5). TALIMAT STANDART TASARIM bölümü."
+  },
+  {
+   "tarih": "2026-12-28",
+   "soru": "Kalıp defterleri (060 forgot to, 068 I'm used to) anlam defterlerinden belirgin iyi gidiyor (068 ilk 5 saatte 3.265 izlenme/83 kayıt). A/B dönüşümünü bırakıp defteri haftada 5 kalıp + 2 anlam yapayım mı?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -1501,21 +1509,21 @@
     "no": "070",
     "tarih": "2026-12-28 12:15",
     "varyant": "anlam defteri: 'Geç kalıyorum cümlesini kelime kelime çevirme. Gel, birlikte kuralım.' + ekran “GEÇ KALIYORUM” NASIL DENİR? + rozet BİRLİKTE KURALIM; müzikli; aydınlık kart K2",
-    "buffer": null,
+    "buffer": "6b320672ff2c8162dabeb1b2",
     "olcum": null
    },
    {
     "no": "071",
     "tarih": "2026-12-28 16:00",
     "varyant": "B (yaygın hata: 'Çoğu kişi losed der. Ama İngilizcede böyle bir kelime yok. Doğrusu ne?' + ekran LOSED DİYE BİR KELİME YOK + rozet 6 FİİL · 6 ÖRNEK; anlatımlı tahta; MÜZİKSİZ; aydınlık kart K1)",
-    "buffer": null,
+    "buffer": "6b32067231208f43e1e3a5fc",
     "olcum": null
    },
    {
     "no": "072",
     "tarih": "2026-12-28 21:30",
     "varyant": "C (fayda: 'Yurt dışında bir otelde zorlanmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran OTELDE ZORLANIR MISIN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler; aydınlık kart K3)",
-    "buffer": null,
+    "buffer": "6b320673da623337d27dedb6",
     "olcum": null
    }
   ],
