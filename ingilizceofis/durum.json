@@ -2,10 +2,10 @@
  "dosya_no": 74,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
-  "reels_1": "12:15",
-  "reels_2": "16:00",
-  "reels_3": "21:30",
-  "karusel": "19:00 (sadece Salı ve Cuma)"
+  "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
+  "yerine_gun (Sal Cum Paz)": "12:15 dizi, 16:00 defter, 21:30 kelime",
+  "karusel": "19:00 (sadece Salı ve Cuma)",
+  "baslangic": "2026-12-30"
  },
  "tur_sirasi": [
   "yaygin_hata",
@@ -796,8 +796,10 @@
    "seviye": "B1",
    "konu": "İngilizce anlatılan Türk dizisini tahmin et #1 (cevap Aşk-ı Memnu; videoda/açıklamada söylenmez)",
    "klasor": "reels/073-dizi-tahmin1",
-   "tarih": "2026-12-29",
-   "durum": "hazır, planlanmadı (Enes'in onayı ve slot kararı bekleniyor)"
+   "tarih": "2026-12-30 19:00",
+   "durum": "planlandı (ek video)",
+   "buffer": "6b32e1fc26472f34b88cad3c",
+   "cevap": "Aşk-ı Memnu"
   }
  ],
  "kuyruk": {
@@ -828,7 +830,27 @@
    "spill the tea",
    "hit the sack"
   ],
-  "defter_anlam": []
+  "defter_anlam": [],
+  "dizi": [
+   "Avrupa Yakası",
+   "Ezel",
+   "Leyla ile Mecnun",
+   "Muhteşem Yüzyıl",
+   "Yaprak Dökümü",
+   "Kurtlar Vadisi",
+   "Kiralık Aşk",
+   "Çocuklar Duymasın",
+   "Behzat Ç.",
+   "Kuzey Güney",
+   "Yalan Dünya",
+   "Arka Sokaklar",
+   "Medcezir",
+   "İçerde",
+   "Ekmek Teknesi",
+   "Diriliş: Ertuğrul",
+   "İşler Güçler",
+   "Hekimoğlu"
+  ]
  },
  "sorular": [
   {
@@ -954,7 +976,8 @@
  "dolu_slotlar": {
   "2026-12-28 12:15": "070 defter_liste",
   "2026-12-28 16:00": "071 tahta",
-  "2026-12-28 21:30": "072 kelime"
+  "2026-12-28 21:30": "072 kelime",
+  "2026-12-30 19:00": "073 dizi_tahmin"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -964,7 +987,7 @@
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
   "son": "070 A2 (defter), 071 A2 (tahta), 072 B1 (kelime)"
  },
- "pasaparola_son": "2026-12-27 (067 A2, 12:15); sonraki 2026-12-29 (sıra B1)",
+ "pasaparola_son": "2026-12-27 (067 A2, 12:15); son kez 2026-12-29 (sıra B1), sonra KALKTI (Enes 29 Ara) – yerine dizi tahmin",
  "kanca_testi": {
   "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım. 16 Ara Enes: 'Bunları her gün…' kalıbını beğenmedi → varyant B = yaygın hata merakı (gerçek bir hatayla açar, doğrusunu merak ettirir).",
   "referans": [
@@ -1534,6 +1557,13 @@
     "tarih": "2026-12-28 21:30",
     "varyant": "C (fayda: 'Yurt dışında bir otelde zorlanmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran OTELDE ZORLANIR MISIN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler; aydınlık kart K3)",
     "buffer": "6b320673da623337d27dedb6",
+    "olcum": null
+   },
+   {
+    "no": "073",
+    "tarih": "2026-12-30 19:00",
+    "varyant": "dizi tahmin: 'Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?' + ekran HANGİ TÜRK DİZİSİ? + rozet 10 İPUCU · İNGİLİZCE; hoca hep ekranda; müzikli",
+    "buffer": "6b32e1fc26472f34b88cad3c",
     "olcum": null
    }
   ],
@@ -3110,8 +3140,7 @@
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
-  "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)",
-  "073 dizi tahmin #1 (reels/073.mp4, 55 sn) – onaysız planlama"
+  "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)"
  ],
  "tasarim": "aydınlık kart (pipeline/kart.py, kart_*.py) – Enes 28 Ara"
 }

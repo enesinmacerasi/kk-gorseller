@@ -11,7 +11,7 @@ from kart import W, H, F, BEBAS, FIRA, FIRA_B, INK, WHITE
 FPS = 30; GAP = .12; Q = 2
 BX = (110, 372, 970, 862); CW, CH = BX[2] - BX[0], BX[3] - BX[1]
 SK = (242, 200, 166); OL = (44, 32, 30); RED = (222, 60, 70); GOLD = (250, 200, 70)
-OUT = "/tmp/kart_dizi_frames"
+OUT = "/tmp/kart_dizi_frames"; EK = {}
 
 
 class C:
@@ -63,6 +63,7 @@ def ev(c, x, y, w, h, isik=(255, 226, 140)):
 
 def sahne(ad, t):
     s = math.sin
+    if ad in EK: return EK[ad](t).im.resize((CW, CH), Image.LANCZOS)  # bölüme özel çizim: <klasör>/sahne_ek.py
     if ad == "yali":
         c = C((190, 226, 246)); c.e(730, 80, 42, 42, GOLD); c.e(180 + t * 8, 90, 60, 22, WHITE); c.e(225 + t * 8, 74, 44, 26, WHITE)
         c.p([(0, 300), (160, 190), (330, 290), (560, 180), (860, 300), (860, 360), (0, 360)], (134, 186, 140)); ev(c, 230, 170, 400, 180)
@@ -114,10 +115,11 @@ def sahne(ad, t):
         c.r(x + 10, 284, x + 500, 384, (30, 34, 44), 34); c.e(x + 486, 322, 13, 13, GOLD)
         for wx in (x + 120, x + 390): c.e(wx, 386, 46, 46, (20, 20, 24)); c.e(wx, 386, 20, 20, (190, 190, 196))
         kisi(c, 690, 262, 1.15, (52, 60, 84), (40, 28, 24), yuz="saskin", bak=-1); c.r(622, 96, 758, 138, (24, 28, 44), 16); c.r(612, 132, 750, 146, (12, 14, 24), 7); c.t(690, 60 + s(t * 7) * 5, "!", 84, RED)
-    else:
+    elif ad == "tv":
         c = C((44, 40, 66)); g = int(20 * s(t * 5)); c.r(230, 60, 630, 300, (18, 18, 24), 20); c.r(248, 78, 612, 282, (120 + g, 160 + g, 210 + g), 10); c.t(430, 164, "SON", 90, WHITE); c.t(430, 238, "BÖLÜM", 60, WHITE); c.r(380, 300, 480, 322, (18, 18, 24))
         for i in range(9):
             x = 50 + i * 95; y = 424 + (i % 2) * 14 + s(t * 4 + i) * 4; c.e(x, y, 34, 38, [(90, 60, 44), (40, 30, 30), (128, 80, 44)][i % 3]); c.r(x - 48, y + 32, x + 48, 520, [(200, 90, 90), (80, 130, 180), (90, 160, 110), (190, 150, 70)][i % 4], 24)
+    else: raise KeyError(f"sahne yok: {ad} (sahne_ek.py'ye ekle)")
     return c.im.resize((CW, CH), Image.LANCZOS)
 
 
@@ -132,7 +134,7 @@ def hazirla(folder):
     q = 0; IP = []; W2 = parts["ipucu"][1]
     for x in c["ipuclari"]:
         n = len(x["en"].split()); ws = W2[q:q + n]; assert " ".join(w for w, _, _ in ws) == x["en"], x["en"]; q += n; IP.append(dict(x, ws=ws))
-    for i, x in enumerate(IP): x["t0"] = x["ws"][0][1] - .1; x["t1"] = IP[i + 1]["ws"][0][1] - .1 if i < 9 else parts["kapanis"][0]
+    for i, x in enumerate(IP): x["t0"] = x["ws"][0][1] - .1; x["t1"] = IP[i + 1]["ws"][0][1] - .1 if i + 1 < len(IP) else parts["kapanis"][0]
     def grup(ws):  # cümle sonunda böl, uzun cümleyi dengeli parçalara ayır (~27 harf)
         G, c_ = [], []
         for w in ws:
@@ -205,6 +207,9 @@ def _yer(g, x, y):
 
 if __name__ == "__main__":
     folder, out = sys.argv[1:3]; muz = sys.argv[3] if len(sys.argv) > 3 else None
+    ekp = folder + "/sahne_ek.py"   # SAHNE = {"ad": lambda t: C yüzeyi}; C, kisi, ev, kalp hazır gelir
+    if os.path.exists(ekp):
+        ns = dict(C=C, kisi=kisi, ev=ev, kalp=kalp, math=math, RED=RED, GOLD=GOLD, WHITE=WHITE, OL=OL, SK=SK); exec(compile(open(ekp).read(), ekp, "exec"), ns); EK.update(ns["SAHNE"])
     hazirla_cache = hazirla(folder); TT = hazirla_cache[5]; os.makedirs(OUT, exist_ok=True)
     for f in os.listdir(OUT): os.remove(OUT + "/" + f)
     only = [int(float(x) * FPS) for x in os.environ.get("ONLY", "").split(",") if x]

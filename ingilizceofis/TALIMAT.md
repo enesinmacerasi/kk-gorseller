@@ -18,9 +18,13 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 ## GÜNLÜK DÜZEN (Europe/Istanbul) – BÜYÜME ODAKLI (Enes, 14 Aralık: "karuselleri azaltalım, çok ilgi çekmiyor; kanalın büyümesine yönelik")
 - Veri (Buffer, 11-14 Ara): karusel erişimi 26-52 (4 karusel), Reels 1.100-21.600. En iyiler: kelime testi "Her gün duyduğun 20 kelime, 2 sn" 26.170 izlenme /
   530 kayıt / 155 paylaşım; "Günlük hayatın 30 fiili, 2 sn" 5.639. Tahta tabloları 1.200-1.500'de kaldı.
-- HER GÜN 3 REELS: 12:15 · 16:00 · 21:30 (aralar ≥3 sa). KARUSEL sadece haftada 2 (Salı ve Cuma 19:00); diğer günler 19:00 boş.
+- **GÜNCEL DÜZEN (Enes, 29 Aralık – 30 Aralık'tan itibaren, aşağıdaki 3 Reels/pasaparola satırlarının YERİNE):** her gün 1 DİZİ TAHMİN Reels'i; PASAPAROLA ARTIK YOK.
+  · Pzt, Çar, Per, Cmt (EK gün, 4 Reels): 12:15 defter · 16:00 tahta · 19:00 DİZİ · 21:30 kelime testi.
+  · Sal, Cum, Paz (pasaparolanın YERİNE, 3 Reels): 12:15 DİZİ · 16:00 defter · 21:30 kelime testi; Sal ve Cum 19:00 karusel aynen.
+  · 29 Aralık eski düzende (pasaparola B1). 30 Aralık 19:00 dizi (073) zaten planlı, o gün yeni dizi ÜRETME.
+- (ESKİ) HER GÜN 3 REELS: 12:15 · 16:00 · 21:30 (aralar ≥3 sa). KARUSEL sadece haftada 2 (Salı ve Cuma 19:00); diğer günler 19:00 boş.
 - Reels format karışımı (büyüme için ağırlık): kelime testi (kelime.py, N kelime 2 sn, karışık seviye) her gün 1 · defter/çeviri mantığı HER GÜN 1
-  (Enes 16 Ara: "defterde cümle işlerini sıklaştıralım, ilgi görüyor") · 3. slot: pasaparola iki günde bir, arada kalan günlerde tahta/tahta_kart
+  (Enes 16 Ara: "defterde cümle işlerini sıklaştıralım, ilgi görüyor") · 3. slot: (pasaparola 30 Ara'dan itibaren kalktı, bkz. GÜNCEL DÜZEN) pasaparola iki günde bir, arada kalan günlerde tahta/tahta_kart
   (anlatımlı). Aynı format aynı gün iki kez olmaz. Defter cümleleri her gün farklı yapı (zaman, olumsuz, soru, modal…) ve seviye.
 - KANCA TESTİ (Enes 14 Ara: "kancalara çalış"): ses kalıbı (Bunları her gün … Peki … biliyor musun?) aynen kalır; ilk karede ekrana SAYI + SÜRE rozeti eklenir
   (ör. "20 KELİME · 2 SANİYE", "26 HARF · 3 SANİYE"; en iyi iki videonun ortak noktası). Açıklamanın ilk satırı da sayı + süre + "kaçını biliyorsun?".
@@ -134,7 +138,7 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
 - UZUN CÜMLELİ TAHTA (phrasal verbs, örnek cümleli seriler): tablo DEĞİL, `pipeline/tahta_kart.py` (format "tahta_kart"): tahtada tek büyük kart,
   üstte ifade, altına örnek cümle (en fazla 2 satır) + Türkçesi, altta küçük liste. icerik.json/ses akışı tahta ile aynı. Örnek: reels/020b.mp4 (020'nin yeni düzeni).
   Kısa ifadeli tablolar (I play → I'll play, make/do) tahta.py tablosuyla devam.
-- PASAPAROLA formatı: `pipeline/pasaparola.py`, örnek reels/023-pasaparola-a2 (23.mp4, ~62 sn). A-Z her harfe bir kelime, Türkçe ipucu + harf kutuları
+- PASAPAROLA formatı (Enes 29 Ara: 30 Aralık'tan itibaren PAYLAŞILMAZ, yerine dizi tahmin; format arşivde kalır): `pipeline/pasaparola.py`, örnek reels/023-pasaparola-a2 (23.mp4, ~62 sn). A-Z her harfe bir kelime, Türkçe ipucu + harf kutuları
   (eş anlamlı karışmasın diye harf sayısı görünür), geri sayım, hoca sadece İngilizce kelimeyi söyler. X/Z gibi harflerde "İÇİNDE X VAR" (icinde: true).
   KANCA İSTİSNASI (Enes, 14 Ara): pasaparolada "Bunları her gün…" kalıbı KULLANILMAZ; giriş sesi sadece "İngilizce pasaparola!" (ses_giris.mp3),
   ekran kancası "İNGİLİZCE PASAPAROLA". Her harfe 3 sn düşünme süresi (THINK=3, sadece pasaparola; saniyede bir tik). 26 harfte video ~106 sn.
@@ -227,7 +231,16 @@ TEK fikir sorusu (durum.json sorular'a ekle, cevaplanmışı sorma).
   söylediği yayından önce dinlenerek kontrol edilir (bu ortamda otomatik ses tanıma yok).
 - Sıklık ve slot: Enes'in kararı (durum.json sorular).
 
-## DİZİ TAHMİN formatı (Enes 29 Ara: "bu dizi anlatma konsepti tutuyor, bizim topuzlu hoca anlatsın" – ONAY BEKLİYOR, onaysız planlama)
-- `pipeline/dizi_ses.py` (ses + kelime zamanları) → `pipeline/kart_dizi.py`, örnek reels/073-dizi-tahmin1 (073.mp4, ~55 sn). Türkçe kanca → 10 İngilizce ipucu
-  (belirsizden belirgine, B1) → Türkçe kapanış. Topuzlu hoca (K2) video boyunca ekranda; üstte kendi çizimlerimiz, "kelime = Türkçesi" hapı, kelime kelime altyazı.
-- Dizinin adı videoda ve açıklamada SÖYLENMEZ. Afiş, sahne, oyuncu yüzü, replik KULLANILMAZ. Olay örgüsü kaynakla doğrulanır.
+## DİZİ TAHMİN formatı (Enes 29 Ara: "Çok güzel olmuş… bundan sonra her güne bir dizi videosu" – ONAYLI, HER GÜN 1; slotlar GÜNLÜK DÜZEN / GÜNCEL DÜZEN'de)
+- Örnek reels/073-dizi-tahmin1 (073.mp4, ~55 sn). Türkçe kanca → 10 İngilizce ipucu (belirsizden belirgine; ilk 3 ipucu diziyi ele vermez, son 3'ü bilen herkese söyletir) → Türkçe kapanış.
+  Topuzlu hoca (K2) video boyunca ekranda; üstte kendi çizimlerimiz, "kelime = Türkçesi" hapı, kelime kelime altyazı. Toplam İngilizce ~110-125 kelime, kısa ve günlük cümleler, B1.
+- Kanca ve kapanış aynen kalır: "Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?" / "Diziyi bildin mi? Kaçıncı ipucunda bildiğini yorumlara yaz."
+- Akış: icerik.json (073'ten kopyala: ipuclari = {en, kelime, tr, sahne}; "kelime"nin ilk sözcüğü cümlede aynen geçmeli ki hap zamanında çıksın) →
+  `ELEVENLABS_API_KEY=… python3 dizi_ses.py <klasör>` (3 parça, bir kez; ~320 kredi) → `ONLY=2,6,… python3 kart_dizi.py <klasör> x` ile 10 sahneye de bak (/tmp/kart_dizi_frames) →
+  `python3 kart_dizi.py <klasör> reels/<NNN>.mp4 ../ses/muzik_akustik.mp3`.
+- ÇİZİMLER: her ipucuna uygun sahne. Hazır olanlar: yali, aile, dugun, anne, yegen, ask, gizli, yuzuk, sofor, tv. Diziye özel sahneler <klasör>/sahne_ek.py içine yazılır
+  (SAHNE = {"ad": fonksiyon(t) -> C}; C, kisi, ev, kalp hazır gelir; 860x490). Aynı on sahne her gün tekrar edilmez, her dizide en az 6 yeni çizim.
+- YASAK: dizinin adı videoda ve açıklamada SÖYLENMEZ; afiş, sahne görüntüsü, logo, oyuncu/karakter benzetmesi, dizi müziği ve replik KULLANILMAZ; karakter adı geçmez.
+  Cinsel şiddet, intihar, çocukla ilgili romantik konu anlatılmaz; bunun merkezde olduğu dizi seçilmez.
+- Olay örgüsünün her ipucu en az bir kaynaktan (Wikipedia vb.) açılıp doğrulanır, emin olunmayan ipucu atılır. Sözcük anlamları ÜÇ TUR KONTROL'deki gibi.
+- Diziler durum.json kuyruk.dizi'den sırayla; yapılan dizi tekrar edilmez (yapildi "cevap"). Son mesajda Enes'e cevabı da yaz. Açıklama: 073'ün kalıbı, cevap yok.
