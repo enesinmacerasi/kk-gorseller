@@ -1,0 +1,120 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 71,
+ "seviye": "A2",
+ "seri": "DÜZENSİZ FİİLLER",
+ "baslik_ekran": "DÜZENSİZ FİİLLER",
+ "konu": "DÜZENSİZ FİİLLER #4 anlatımlı (lose, pay, drive, know, leave, feel; ipucu + örnek cümle)",
+ "tur": "yaygin_hata",
+ "kanca_ekran": "LOSED DİYE BİR KELİME YOK",
+ "rozet": "6 FİİL · 6 ÖRNEK",
+ "basliklar": [
+  "PRESENT",
+  "PAST"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi losed der. Ama İngilizcede böyle bir kelime yok. Doğrusu ne?"
+  ],
+  [
+   "hoca",
+   "",
+   "Lose, kaybetmek. Losed değil.",
+   [
+    "lose",
+    "lost",
+    "kaybetmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Lost. I lost my keys."
+  ],
+  [
+   "hoca",
+   "",
+   "Pay, ödemek. Dikkat, yazılışı değişir.",
+   [
+    "pay",
+    "paid",
+    "ödemek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Paid. I paid the bill."
+  ],
+  [
+   "hoca",
+   "",
+   "Drive, araba sürmek. Drived değil.",
+   [
+    "drive",
+    "drove",
+    "araba sürmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Drove. She drove to work."
+  ],
+  [
+   "hoca",
+   "",
+   "Know, bilmek. Knowed değil.",
+   [
+    "know",
+    "knew",
+    "bilmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Knew. I knew it!"
+  ],
+  [
+   "hoca",
+   "",
+   "Leave, ayrılmak. Leaved değil.",
+   [
+    "leave",
+    "left",
+    "ayrılmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Left. Sol ile aynı yazılır. He left early."
+  ],
+  [
+   "hoca",
+   "",
+   "Feel, hissetmek. Feeled değil.",
+   [
+    "feel",
+    "felt",
+    "hissetmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Felt. I felt better."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "muziksiz": true,
+ "kaynak": "Geçmiş hâller: FreeDict eng-tur başlıkları (lose '(lost) kaybetmek', drive '(drove, driven) sürmek', know '(knew, known) bilmek', leave '(left) bırakmak, kalkmak', feel '(felt) hissetmek') + Princeton WordNet 3.0 fiil kayıtları (lose.v.01, pay.v.01, drive.v.01, know.v.01, leave.v.01, feel.v.01) + Purdue OWL irregular verbs (paid). *losed/drived/knowed/leaved/feeled* standart İngilizcede yok. 'payed' sadece denizcilikte (pay out a rope) geçer, para için paid; bu yüzden kancada değil 'yazılışı değişir' denir. left = ayrıldı / sol aynı yazılış. CEFR (cefrpy/Oxford 3000): know, pay A1; lose, drive, leave, feel A2. 28 Ara."
+}

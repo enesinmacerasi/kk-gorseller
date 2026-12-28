@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 72,
+ "seviye": "B1",
+ "konu": "OTELDE DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "OTELDE ZORLANIR MISIN?",
+ "ust": "OTELDE DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışında bir otelde zorlanmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Lobby.",
+   {
+    "en": "Lobby",
+    "tr": "lobi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Lobi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sea view.",
+   {
+    "en": "Sea view",
+    "tr": "deniz manzarası",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Deniz manzarası.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Double room.",
+   {
+    "en": "Double room",
+    "tr": "çift kişilik oda",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çift kişilik oda.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Vacancy.",
+   {
+    "en": "Vacancy",
+    "tr": "boş oda",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Boş oda.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Check out.",
+   {
+    "en": "Check out",
+    "tr": "çıkış yapmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çıkış yapmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mattress.",
+   {
+    "en": "Mattress",
+    "tr": "şilte",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şilte.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fully booked.",
+   {
+    "en": "Fully booked",
+    "tr": "tamamen dolu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tamamen dolu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Elevator.",
+   {
+    "en": "Elevator",
+    "tr": "asansör",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Asansör.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Complaint.",
+   {
+    "en": "Complaint",
+    "tr": "şikâyet",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şikâyet.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Wake-up call.",
+   {
+    "en": "Wake-up call",
+    "tr": "uyandırma servisi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Uyandırma servisi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hanger.",
+   {
+    "en": "Hanger",
+    "tr": "askı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Askı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Heating.",
+   {
+    "en": "Heating",
+    "tr": "ısıtma",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Isıtma.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tip.",
+   {
+    "en": "Tip",
+    "tr": "bahşiş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bahşiş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Housekeeping.",
+   {
+    "en": "Housekeeping",
+    "tr": "kat hizmetleri",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kat hizmetleri.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Spacious.",
+   {
+    "en": "Spacious",
+    "tr": "geniş",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Geniş.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Air conditioning.",
+   {
+    "en": "Air conditioning",
+    "tr": "klima",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Klima.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bed sheet.",
+   {
+    "en": "Bed sheet",
+    "tr": "çarşaf",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çarşaf.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Stay.",
+   {
+    "en": "Stay",
+    "tr": "konaklamak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Konaklamak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Staff.",
+   {
+    "en": "Staff",
+    "tr": "personel",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Personel.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Reservation.",
+   {
+    "en": "Reservation",
+    "tr": "rezervasyon",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rezervasyon.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Lobby",
+   "lobi"
+  ],
+  [
+   "Sea view",
+   "deniz manzarası"
+  ],
+  [
+   "Double room",
+   "çift kişilik oda"
+  ],
+  [
+   "Vacancy",
+   "boş oda"
+  ],
+  [
+   "Check out",
+   "çıkış yapmak"
+  ],
+  [
+   "Mattress",
+   "şilte"
+  ],
+  [
+   "Fully booked",
+   "tamamen dolu"
+  ],
+  [
+   "Elevator",
+   "asansör"
+  ],
+  [
+   "Complaint",
+   "şikâyet"
+  ],
+  [
+   "Wake-up call",
+   "uyandırma servisi"
+  ],
+  [
+   "Hanger",
+   "askı"
+  ],
+  [
+   "Heating",
+   "ısıtma"
+  ],
+  [
+   "Tip",
+   "bahşiş"
+  ],
+  [
+   "Housekeeping",
+   "kat hizmetleri"
+  ],
+  [
+   "Spacious",
+   "geniş"
+  ],
+  [
+   "Air conditioning",
+   "klima"
+  ],
+  [
+   "Bed sheet",
+   "çarşaf"
+  ],
+  [
+   "Stay",
+   "konaklamak"
+  ],
+  [
+   "Staff",
+   "personel"
+  ],
+  [
+   "Reservation",
+   "rezervasyon"
+  ]
+ ],
+ "kaynak": "Otel anlamları: Oxford Learner's vacancy (2) 'a room that is available in a hotel' ('we have no vacancies', Holidays C1); housekeeping (2) 'the department in a hotel… responsible for cleaning the rooms' + Merriam-Webster housekeeping 1b 'the department or employees responsible for doing such work'; wake-up call: Oxford Learner's (AmE) 1a 'a telephone call that you arrange… in a hotel, in order to wake you up' + Merriam-Webster 1. WordNet 3.0: anteroom.n.01 (lobby 'a large entrance or reception room'), check_out.v.02 'announce one's departure from a hotel', mattress.n.01, elevator.n.01 (AmE; BrE lift), complaint.n.03, hanger.n.02, heating_system.n.01, gratuity.n.01 (tip), roomy.s.01 (spacious 'of buildings and rooms having ample space'), air_conditioner.n.01, sheet.n.03 'bed linen', stay.v (konaklamak), staff.n.01, reservation (yer ayırtma). FreeDict eng-tur: yatak/şilte, asansör, şikâyet, askı/elbise askısı, ısıtma, geniş/ferah, çarşaf, kalmak/geçici olarak ikamet etmek, yer ayırtma. fully booked = 'booked up' (dictionary.com) tamamen dolu; sea view, double room otel ifadeleri. CEFR (cefrpy): complaint, elevator, heating, stay, staff A2; vacancy, tip, reservation, double B1; lobby, hanger B2; mattress, housekeeping, spacious C1-C2 (otel bağlamında tanıdık). Önceki kelime testleri/pasaparolalarla tekrar yok (towel, guest, pillow, blanket, safe, noisy, deposit, refund elendi). 28 Ara."
+}

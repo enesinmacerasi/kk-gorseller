@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 70,
+ "konu": "GEÇ KALIYORUM (anlam sistemi: 4 farklı cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "sistem": "B (anlam)",
+ "baslik": "GEÇ KALIYORUM",
+ "kanca_ekran": "“GEÇ KALIYORUM” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Geç kalıyorum.",
+   "I'm running late."
+  ],
+  [
+   "Trafiğe takıldım.",
+   "I'm stuck in traffic."
+  ],
+  [
+   "On dakikaya oradayım.",
+   "I'll be there in ten minutes."
+  ],
+  [
+   "Bensiz başlayın.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Geç kalıyorum cümlesini kelime kelime çevirme. Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Geç kalıyorum."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm running late."
+  ],
+  [
+   "hoca",
+   "",
+   "Run burada koşmak değil. Run late, programın gerisinde kalmak, yani geç kalmak. Yoldaysan bunu söylersin."
+  ],
+  [
+   "hoca",
+   "",
+   "Trafiğe takıldım."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm stuck in traffic."
+  ],
+  [
+   "hoca",
+   "",
+   "Takıldım dedik ama geçmiş zaman kullanmıyoruz, çünkü hâlâ trafikteyiz. Stuck, takılıp kalmış demek."
+  ],
+  [
+   "hoca",
+   "",
+   "On dakikaya oradayım."
+  ],
+  [
+   "hoca",
+   "",
+   "I'll be there in ten minutes."
+  ],
+  [
+   "hoca",
+   "",
+   "In ten minutes, on dakika sonra. Burada in, içinde değil, sonra demek. Oradayım, I'll be there."
+  ],
+  [
+   "hoca",
+   "",
+   "Bensiz başlayın."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Başlamak, start. Bensiz, without me. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "Start without me.",
+ "anlatim": true,
+ "notlar": [
+  "run late = geç kalmak  (koşmak değil)",
+  "stuck = takılıp kalmış · hâlâ trafikte",
+  "in ten minutes = on dakika sonra",
+  "ipucu: başlamak = start · bensiz = without me"
+ ],
+ "kaynak": "run late: Merriam-Webster 'run late' 'to arrive and/or leave later than the time that is expected', örnek 'I have to hurry. I'm running late.' + Oxford Learner's late_2 'I'm running late for school.'. stuck: Oxford Learner's stuck_1 'unable to move or to be moved', örnek 'We were stuck in traffic for over an hour.' + FreeDict eng-tur stuck 'sıkışmış, takılmış, yolda kalmak' + WordNet traffic_jam.n.01. in + süre (bundan sonra): Oxford Learner's 'in' prep. 'after a particular length of time'; I'll be there (will, A1-A2). without: FreeDict '-sız, -meden' + Oxford 3000 A2; start: WordNet start.v.01 + FreeDict başlamak; emir kipi Start without me (günlük, doğal). 28 Ara.",
+ "parcalar": [
+  2,
+  1,
+  1,
+  6,
+  1,
+  1,
+  5,
+  1,
+  1,
+  6,
+  1,
+  6
+ ]
+}

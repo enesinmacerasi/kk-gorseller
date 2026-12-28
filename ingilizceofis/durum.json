@@ -1,5 +1,5 @@
 {
- "dosya_no": 70,
+ "dosya_no": 73,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "reels_1": "12:15",
@@ -753,6 +753,38 @@
    "tarih": "2026-12-27 21:30",
    "durum": "planlandı",
    "buffer": "6b30b41db240e18b874948f5"
+  },
+  {
+   "no": "070",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "A2",
+   "sistem": "B (anlam)",
+   "konu": "GEÇ KALIYORUM (anlam): I'm running late / I'm stuck in traffic / I'll be there in ten minutes; 4. 'Bensiz başlayın' boş, yorumda (Start without me.)",
+   "klasor": "reels/070-gec-kaliyorum",
+   "tarih": "2026-12-28 12:15",
+   "durum": "planlandı"
+  },
+  {
+   "no": "071",
+   "tur": "yaygin_hata",
+   "format": "tahta",
+   "seri": "düzensiz fiiller",
+   "seviye": "A2",
+   "konu": "düzensiz fiiller #4 anlatımlı (lose, pay, drive, know, leave, feel; ipucu + örnek cümle)",
+   "klasor": "reels/071-duzensiz4-anlatim",
+   "tarih": "2026-12-28 16:00",
+   "durum": "planlandı (müziksiz)"
+  },
+  {
+   "no": "072",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "otelde duyduğun 20 kelime (lobby…reservation, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/072-otel-20kelime",
+   "tarih": "2026-12-28 21:30",
+   "durum": "planlandı"
   }
  ],
  "kuyruk": {
@@ -783,9 +815,7 @@
    "spill the tea",
    "hit the sack"
   ],
-  "defter_anlam": [
-   "GEÇ KALIYORUM"
-  ]
+  "defter_anlam": []
  },
  "sorular": [
   {
@@ -902,11 +932,11 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "düzensiz fiiller",
+ "siradaki_reels_seri": "sık hatalar",
  "dolu_slotlar": {
-  "2026-12-27 12:15": "067 pasaparola",
-  "2026-12-27 16:00": "068 defter_liste",
-  "2026-12-27 21:30": "069 kelime"
+  "2026-12-28 12:15": "070 defter_liste",
+  "2026-12-28 16:00": "071 tahta",
+  "2026-12-28 21:30": "072 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -914,7 +944,7 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "067 A2 (pasaparola), 068 B1 (defter), 069 B1 (kelime)"
+  "son": "070 A2 (defter), 071 A2 (tahta), 072 B1 (kelime)"
  },
  "pasaparola_son": "2026-12-27 (067 A2, 12:15); sonraki 2026-12-29 (sıra B1)",
  "kanca_testi": {
@@ -1394,21 +1424,36 @@
     "tarih": "2026-12-25 12:15",
     "varyant": "pasaparola istisnası ('İngilizce pasaparola' + rozet 26 HARF · 3 SANİYE), B1",
     "buffer": "6b2e15669150bd720a24150f",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1491,
+     "kayit": 9,
+     "paylasim": 1,
+     "saat": 70
+    }
    },
    {
     "no": "060",
     "tarih": "2026-12-25 16:00",
     "varyant": "kalıp defteri: 'Bir şeyi yapmayı unuttuğunu İngilizce nasıl söylersin? Gel, birlikte kuralım.' + ekran “KAPIYI KİLİTLEMEYİ UNUTTUM” NASIL DENİR? + rozet BİRLİKTE KURALIM; MÜZİKSİZ",
     "buffer": "6b2e15661190b2fe847c19c8",
-    "olcum": null
+    "olcum": {
+     "izlenme": 2126,
+     "kayit": 37,
+     "paylasim": 7,
+     "saat": 66
+    }
    },
    {
     "no": "062",
     "tarih": "2026-12-25 21:30",
     "varyant": "C (fayda: 'Yurt dışında havalimanında kaybolmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran HAVALİMANINDA KAYBOLUR MUSUN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
     "buffer": "6b2e15671190b2fe847c19cb",
-    "olcum": null
+    "olcum": {
+     "izlenme": 1651,
+     "kayit": 33,
+     "paylasim": 20,
+     "saat": 60
+    }
    },
    {
     "no": "063",
@@ -1450,6 +1495,27 @@
     "tarih": "2026-12-27 21:30",
     "varyant": "C (fayda: 'Yurt dışında doktora derdini anlatabilmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran DOKTORA DERDİNİ ANLATABİLİR MİSİN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler)",
     "buffer": "6b30b41db240e18b874948f5",
+    "olcum": null
+   },
+   {
+    "no": "070",
+    "tarih": "2026-12-28 12:15",
+    "varyant": "anlam defteri: 'Geç kalıyorum cümlesini kelime kelime çevirme. Gel, birlikte kuralım.' + ekran “GEÇ KALIYORUM” NASIL DENİR? + rozet BİRLİKTE KURALIM; müzikli; aydınlık kart K2",
+    "buffer": null,
+    "olcum": null
+   },
+   {
+    "no": "071",
+    "tarih": "2026-12-28 16:00",
+    "varyant": "B (yaygın hata: 'Çoğu kişi losed der. Ama İngilizcede böyle bir kelime yok. Doğrusu ne?' + ekran LOSED DİYE BİR KELİME YOK + rozet 6 FİİL · 6 ÖRNEK; anlatımlı tahta; MÜZİKSİZ; aydınlık kart K1)",
+    "buffer": null,
+    "olcum": null
+   },
+   {
+    "no": "072",
+    "tarih": "2026-12-28 21:30",
+    "varyant": "C (fayda: 'Yurt dışında bir otelde zorlanmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran OTELDE ZORLANIR MISIN? + rozet 20 KELİME · 2 SANİYE; tema kelimeler; aydınlık kart K3)",
+    "buffer": null,
     "olcum": null
    }
   ],
@@ -2886,18 +2952,143 @@
     }
    ],
    "bulgu": "060 kalıp defteri (forgot to) 42 saatte 2.044 izlenme/35 kayıtla 045'ten beri en iyisi; 056-058 (48 sa+) 1,4-1,55 binde. Tema kelime testlerinde seyahat (062 havalimanı: 36 saatte 31 kayıt, 19 paylaşım) yılbaşı filmlerini (058: 60 saatte 16 kayıt) geçti."
+  },
+  "olcum_28_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-27 18:28Z (saat = şimdiye göre, 28 Ara 06:47Z).",
+   "48sa_ustu": [
+    {
+     "no": "062",
+     "izlenme": 1651,
+     "kayit": 33,
+     "paylasim": 20,
+     "ort_izleme_sn": 17.09,
+     "saat": 60
+    },
+    {
+     "no": "060",
+     "izlenme": 2126,
+     "kayit": 37,
+     "paylasim": 7,
+     "ort_izleme_sn": 12.67,
+     "saat": 66
+    },
+    {
+     "no": "059",
+     "izlenme": 1491,
+     "kayit": 9,
+     "paylasim": 1,
+     "ort_izleme_sn": 21.08,
+     "saat": 70
+    },
+    {
+     "no": "061",
+     "format": "karusel",
+     "izlenme": 349,
+     "kayit": 3,
+     "saat": 63
+    },
+    {
+     "no": "058",
+     "izlenme": 1500,
+     "kayit": 17,
+     "paylasim": 6,
+     "ort_izleme_sn": 15.69,
+     "saat": 84
+    },
+    {
+     "no": "057",
+     "izlenme": 1427,
+     "kayit": 16,
+     "paylasim": 6,
+     "ort_izleme_sn": 8.96,
+     "saat": 90
+    },
+    {
+     "no": "056",
+     "izlenme": 1573,
+     "kayit": 15,
+     "paylasim": 2,
+     "ort_izleme_sn": 10.75,
+     "saat": 94
+    },
+    {
+     "no": "055",
+     "izlenme": 1749,
+     "kayit": 23,
+     "paylasim": 16,
+     "ort_izleme_sn": 23.51,
+     "saat": 108
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "063",
+     "izlenme": 1614,
+     "kayit": 22,
+     "paylasim": 6,
+     "ort_izleme_sn": 10.39,
+     "saat": 46
+    },
+    {
+     "no": "064",
+     "izlenme": 1730,
+     "kayit": 30,
+     "paylasim": 9,
+     "ort_izleme_sn": 9.92,
+     "saat": 42
+    },
+    {
+     "no": "065",
+     "izlenme": 2226,
+     "kayit": 60,
+     "paylasim": 21,
+     "ort_izleme_sn": 22.41,
+     "saat": 36
+    },
+    {
+     "no": "067",
+     "izlenme": 264,
+     "kayit": 2,
+     "paylasim": 0,
+     "ort_izleme_sn": 20.69,
+     "saat": 22,
+     "not": "ölçüm anında ~9 sa"
+    },
+    {
+     "no": "068",
+     "izlenme": 3265,
+     "kayit": 83,
+     "paylasim": 10,
+     "ort_izleme_sn": 12.31,
+     "saat": 18,
+     "not": "ölçüm anında ~5 sa"
+    },
+    {
+     "no": "069",
+     "not": "metrik yok"
+    }
+   ],
+   "bulgu": "068 kalıp defteri (I'm used to) ölçüm anında ~5 saatte 3.265 izlenme/83 kayıt: 045'ten beri en hızlı; kalıp defterleri (060: 2.126/37, 068) anlam defterlerini (056, 063: ~1,6 bin) geçiyor. Tema kelime testleri 'fayda' kancasıyla tutarlı (065 iş: 36 sa'te 2.226/60 kayıt/21 paylaşım; 062 havalimanı 60 sa'te 1.651/33/20)."
   }
  },
  "haftalik_format_sayaci": {
-  "hafta": "2026-12-21/27",
-  "tahta": 3,
-  "defter": 7,
-  "kelime": 7,
-  "pasaparola": 4,
-  "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
+  "hafta": "2026-12-28/2027-01-03",
+  "tahta": 1,
+  "defter": 1,
+  "kelime": 1,
+  "pasaparola": 0,
+  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün)",
+  "onceki": {
+   "hafta": "2026-12-21/27",
+   "tahta": 3,
+   "defter": 7,
+   "kelime": 7,
+   "pasaparola": 4,
+   "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
+  }
  },
- "defter_sistemi_sonraki": "B (anlam) – 2026-12-28",
- "muziksiz_son": "068 (2026-12-27 defter); sonraki müziksiz ~072 civarı",
+ "defter_sistemi_sonraki": "A (kalıp) – 2026-12-29",
+ "muziksiz_son": "071 (2026-12-28 tahta); sonraki müziksiz ~075 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
