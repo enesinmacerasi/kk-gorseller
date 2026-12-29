@@ -1706,7 +1706,8 @@
   "seslendirme": "ElevenLabs eleven_v3, language_code tr, RECEP (voice_id QAABwpMjK3YR9pYW5FDO), tek parça (tek.py).",
   "verimlilik": "Minimum kredi, kaliteden ödün vermeden: sesi bir kez üret, var olan çizimleri kullan, tek önizleme sayfası, tek render.",
   "marka": "Enes, 21 Aralık 2026: marka isimleri KATİYEN kullanılmaz (görsel, ses, açıklama, hashtag, konu). Tür adı yazılır: Baileys -> krema likörü. Ayrıntı TALIMAT.md.",
-  "konsept": "Enes, 25 Aralık 2026: 'O tutan içeriklerin konseptine dön.' Evde herkesin içtiği içki + mutfakta olan tek ucuz şey; ayrıntı TALIMAT.md 'Tutan konsept'."
+  "konsept": "Enes, 25 Aralık 2026: 'O tutan içeriklerin konseptine dön.' Evde herkesin içtiği içki + mutfakta olan tek ucuz şey; ayrıntı TALIMAT.md 'Tutan konsept'.",
+  "klasik": "Enes, 30 Aralık 2026: 'Klasik tariflerden şaşma bi daha eğer klasik kokteyl tarifi veriyorsan.' Adı olan klasik kokteylde tüm klasik malzemeler eksiksiz; evde bulunmayan malzeme gerekiyorsa o kokteyl seçilmez. Ayrıntı TALIMAT.md."
  },
  "rankings": [
   {

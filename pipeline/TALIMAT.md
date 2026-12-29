@@ -24,6 +24,7 @@ Konu testi (Enes'in 19 Aralık tepkisi): bu içkiyi Türkiye'de insanlar içiyor
 - "Karıştırma, gazı kaçmasın" ve benzeri gaz uyarıları artık kullanılmaz (10 Reels'te tekrarlandı; örnek gündeki viski soda ve Mimosa kancaları da tekrar edilmez). Son 10 Reels'in püf noktası ve "neden"i tekrar edilmez (posted.json reels).
 - Zorlama benzetme ve abartı yok ("elmalı turta olur" gibi). Sade söyle: ne ekleniyor, tada ne katıyor ("biraz tarçın eklersen aromalar daha iyi ortaya çıkar").
 - "Dikme" ve "kenara tak" yazılmaz. Süsleme, içkiye bir şey katmıyorsa adım yapılmaz.
+- **Klasik tariften şaşma** (Enes, 30 Aralık 2026: "Klasik tariflerden şaşma bi daha eğer klasik kokteyl tarifi veriyorsan"; Reels 81 Bloody Mary'de worcestershire sosu, acı sos ve kereviz sapı atlanınca yorum geldi): adı olan klasik bir kokteyl (Bloody Mary, Tom Collins, Bee's Knees gibi) anlatılıyorsa klasik tarifin malzemelerinin hepsi ses, ekran ve açıklamada eksiksiz verilir; sadeleştirme, eksiltme, ikame yok. Klasik tarif evde bulunmayan malzeme istiyorsa ve bu yüzden tutan konsepte uymuyorsa o kokteyl seçilmez, başka konu seçilir. Ölçü yine yazılmaz.
 - Her adım gerçekten işe yaramalı: adım sayısını doldurmak için uyarı ekleme, üç iyi adım yeter. Sesi üretmeden önce metni bir barmen gibi oku; bar arkasında söylenmeyecek cümleyi değiştir.
 
 ## AÇIKLAMALAR (12 Aralık'taki gibi)
