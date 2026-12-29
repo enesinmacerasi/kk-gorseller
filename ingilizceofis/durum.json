@@ -3,8 +3,8 @@
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
-  "yerine_gun (Sal Cum Paz)": "12:15 dizi, 16:00 defter, 21:30 kelime",
-  "karusel": "19:00 (sadece Salı ve Cuma)",
+  "yerine_gun (Sal Cum Paz)": "12:15 dizi, 16:00 defter, 21:30 kelime; Sal ve Cum ayrıca 19:00 dizi",
+  "karusel": "YOK (Enes 29 Ara: karusel yerine dizi). Sal ve Cum 19:00 = 2. dizi",
   "baslangic": "2026-12-30"
  },
  "tur_sirasi": [
@@ -13,7 +13,7 @@
   "kelime_farki",
   "argo_deyim"
  ],
- "tur_sonraki": "argo_deyim",
+ "tur_sonraki": "kelime_farki",
  "yapildi": [
   {
    "no": 1,
@@ -796,8 +796,8 @@
    "seviye": "B1",
    "konu": "İngilizce anlatılan Türk dizisini tahmin et #1 (cevap Aşk-ı Memnu; videoda/açıklamada söylenmez)",
    "klasor": "reels/073-dizi-tahmin1",
-   "tarih": "2026-12-30 19:00",
-   "durum": "planlandı (ek video)",
+   "tarih": "2026-12-29 19:00",
+   "durum": "planlandı (Enes 29 Ara: karusel yerine)",
    "buffer": "6b32e1fc26472f34b88cad3c",
    "cevap": "Aşk-ı Memnu"
   },
@@ -831,8 +831,8 @@
    "seviye": "B1",
    "konu": "fabric ≠ fabrika (factory, fabric = kumaş, a car plant)",
    "klasor": "karusel/076-fabric",
-   "tarih": "2026-12-29 19:00",
-   "durum": "planlandı",
+   "tarih": "-",
+   "durum": "Buffer taslağı, paylaşılmadı (Enes 29 Ara: karusel yerine dizi; karusel kalktı)",
    "buffer": "6b3358737ea0379e22210433"
   },
   {
@@ -861,6 +861,7 @@
    "Görüşürüz çeşitleri"
   ],
   "kelime_farki": [
+   "fabric ≠ fabrika (076 karuseli hazır, Buffer taslağı – karusel düzeni dönerse kullanılabilir)",
    "nervous ≠ sinirli (012 karuseli hazır, iptal edildi – kullanılabilir)",
    "agenda ≠ ajanda",
    "etiquette ≠ etiket",
@@ -1026,10 +1027,9 @@
   "2026-12-28 12:15": "070 defter_liste",
   "2026-12-28 16:00": "071 tahta",
   "2026-12-28 21:30": "072 kelime",
-  "2026-12-30 19:00": "073 dizi_tahmin",
   "2026-12-29 12:15": "074 pasaparola",
   "2026-12-29 16:00": "075 defter_liste",
-  "2026-12-29 19:00": "076 karusel",
+  "2026-12-29 19:00": "073 dizi_tahmin (30 Ara'dan alındı; 076 karusel taslağa çekildi)",
   "2026-12-29 21:30": "077 kelime"
  },
  "seviye_dagilimi": {
@@ -1614,7 +1614,7 @@
    },
    {
     "no": "073",
-    "tarih": "2026-12-30 19:00",
+    "tarih": "2026-12-29 19:00",
     "varyant": "dizi tahmin: 'Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?' + ekran HANGİ TÜRK DİZİSİ? + rozet 10 İPUCU · İNGİLİZCE; hoca hep ekranda; müzikli",
     "buffer": "6b32e1fc26472f34b88cad3c",
     "olcum": null
@@ -1636,7 +1636,7 @@
    {
     "no": "076",
     "tarih": "2026-12-29 19:00",
-    "varyant": "karusel zıtlık: '“Fabric” fabrika demek değil.'",
+    "varyant": "karusel zıtlık: '“Fabric” fabrika demek değil.' – İPTAL (taslak)",
     "buffer": "6b3358737ea0379e22210433",
     "olcum": null
    },
@@ -3326,7 +3326,7 @@
   "defter": 2,
   "kelime": 2,
   "pasaparola": 1,
-  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime (+ karusel)",
+  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine)",
   "onceki": {
    "hafta": "2026-12-21/27",
    "tahta": 3,
@@ -3335,7 +3335,8 @@
    "pasaparola": 4,
    "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
   },
-  "karusel": 1
+  "karusel": 0,
+  "dizi": 1
  },
  "defter_sistemi_sonraki": "B (anlam) – 2026-12-30",
  "muziksiz_son": "075 (2026-12-29 defter); sonraki müziksiz ~079 civarı",

@@ -20,9 +20,10 @@ ona sohbette yazdığın İngilizce ifadelerin yanına Türkçesini koy.
   530 kayıt / 155 paylaşım; "Günlük hayatın 30 fiili, 2 sn" 5.639. Tahta tabloları 1.200-1.500'de kaldı.
 - **GÜNCEL DÜZEN (Enes, 29 Aralık – 30 Aralık'tan itibaren, aşağıdaki 3 Reels/pasaparola satırlarının YERİNE):** her gün 1 DİZİ TAHMİN Reels'i; PASAPAROLA ARTIK YOK.
   · Pzt, Çar, Per, Cmt (EK gün, 4 Reels): 12:15 defter · 16:00 tahta · 19:00 DİZİ · 21:30 kelime testi.
-  · Sal, Cum, Paz (pasaparolanın YERİNE, 3 Reels): 12:15 DİZİ · 16:00 defter · 21:30 kelime testi; Sal ve Cum 19:00 karusel aynen.
-  · 29 Aralık eski düzende (pasaparola B1). 30 Aralık 19:00 dizi (073) zaten planlı, o gün yeni dizi ÜRETME.
-- (ESKİ) HER GÜN 3 REELS: 12:15 · 16:00 · 21:30 (aralar ≥3 sa). KARUSEL sadece haftada 2 (Salı ve Cuma 19:00); diğer günler 19:00 boş.
+  · Sal, Cum, Paz (pasaparolanın YERİNE, 3 Reels): 12:15 DİZİ · 16:00 defter · 21:30 kelime testi; Sal ve Cum 19:00'da KARUSEL YERİNE 2. DİZİ
+    (Enes 29 Ara: "karusel yerine diziyi paylaş" – her zaman; KARUSEL ARTIK YOK, o günler 2 dizi: 12:15 ve 19:00, farklı diziler).
+  · 29 Aralık: 073 dizi 30 Ara'dan 29 Ara 19:00'a alındı (076 karusel Buffer'da taslak). 30 Aralık 19:00 dizisi NORMAL ÜRETİLİR.
+- (ESKİ) HER GÜN 3 REELS: 12:15 · 16:00 · 21:30 (aralar ≥3 sa). KARUSEL sadece haftada 2 (Salı ve Cuma 19:00) – 29 Ara'dan itibaren KALKTI, yerine dizi.
 - Reels format karışımı (büyüme için ağırlık): kelime testi (kelime.py, N kelime 2 sn, karışık seviye) her gün 1 · defter/çeviri mantığı HER GÜN 1
   (Enes 16 Ara: "defterde cümle işlerini sıklaştıralım, ilgi görüyor") · 3. slot: (pasaparola 30 Ara'dan itibaren kalktı, bkz. GÜNCEL DÜZEN) pasaparola iki günde bir, arada kalan günlerde tahta/tahta_kart
   (anlatımlı). Aynı format aynı gün iki kez olmaz. Defter cümleleri her gün farklı yapı (zaman, olumsuz, soru, modal…) ve seviye.
