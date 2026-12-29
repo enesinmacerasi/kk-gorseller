@@ -1,5 +1,5 @@
 {
- "dosya_no": 74,
+ "dosya_no": 78,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
@@ -13,7 +13,7 @@
   "kelime_farki",
   "argo_deyim"
  ],
- "tur_sonraki": "kelime_farki",
+ "tur_sonraki": "argo_deyim",
  "yapildi": [
   {
    "no": 1,
@@ -800,6 +800,51 @@
    "durum": "planlandı (ek video)",
    "buffer": "6b32e1fc26472f34b88cad3c",
    "cevap": "Aşk-ı Memnu"
+  },
+  {
+   "no": "074",
+   "tur": "kelime",
+   "format": "pasaparola",
+   "seviye": "B1",
+   "konu": "pasaparola B1 #4 (son pasaparola): arrow…zebra (X=fox, içinde X)",
+   "klasor": "reels/074-pasaparola-b1-4",
+   "tarih": "2026-12-29 12:15",
+   "durum": "planlandı",
+   "buffer": "6b3358735a6ad1030a2aa418"
+  },
+  {
+   "no": "075",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "A2",
+   "sistem": "A (kalıp)",
+   "konu": "…-EBİLİR MİYİM?: Burada oturabilir/Pencereyi açabilir/Sana bir şey sorabilir miyim → Can I sit here/open the window/ask you something?; 4. 'Kartla ödeyebilir miyim?' boş, yorumda (Can I pay by card?)",
+   "klasor": "reels/075-yapabilir-miyim",
+   "tarih": "2026-12-29 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b3358737cf40506c8813919"
+  },
+  {
+   "no": "076",
+   "tur": "kelime_farki",
+   "format": "karusel",
+   "seviye": "B1",
+   "konu": "fabric ≠ fabrika (factory, fabric = kumaş, a car plant)",
+   "klasor": "karusel/076-fabric",
+   "tarih": "2026-12-29 19:00",
+   "durum": "planlandı",
+   "buffer": "6b3358737ea0379e22210433"
+  },
+  {
+   "no": "077",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "restoranda duyduğun 20 kelime (waiter…sparkling water, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/077-restoran-20kelime",
+   "tarih": "2026-12-29 21:30",
+   "durum": "planlandı",
+   "buffer": "6b33587413c76ae062265ed9"
   }
  ],
  "kuyruk": {
@@ -818,7 +863,6 @@
   "kelime_farki": [
    "nervous ≠ sinirli (012 karuseli hazır, iptal edildi – kullanılabilir)",
    "agenda ≠ ajanda",
-   "fabric ≠ fabrika",
    "etiquette ≠ etiket",
    "pension ≠ pansiyon",
    "eventually ≠ eventüel",
@@ -952,6 +996,11 @@
    "tarih": "2026-12-28",
    "soru": "Kalıp defterleri (060 forgot to, 068 I'm used to) anlam defterlerinden belirgin iyi gidiyor (068 ilk 5 saatte 3.265 izlenme/83 kayıt). A/B dönüşümünü bırakıp defteri haftada 5 kalıp + 2 anlam yapayım mı?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-29",
+   "soru": "071 (düzensiz fiiller #4 tahta) 28 Ara 16:00'da Buffer yetki hatası yüzünden paylaşılamadı (sonraki Reels gitti). Yarın 16:00 tahta slotuna yeni tahta yerine hazır 071'i koyayım mı?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -977,7 +1026,11 @@
   "2026-12-28 12:15": "070 defter_liste",
   "2026-12-28 16:00": "071 tahta",
   "2026-12-28 21:30": "072 kelime",
-  "2026-12-30 19:00": "073 dizi_tahmin"
+  "2026-12-30 19:00": "073 dizi_tahmin",
+  "2026-12-29 12:15": "074 pasaparola",
+  "2026-12-29 16:00": "075 defter_liste",
+  "2026-12-29 19:00": "076 karusel",
+  "2026-12-29 21:30": "077 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -985,9 +1038,9 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "070 A2 (defter), 071 A2 (tahta), 072 B1 (kelime)"
+  "son": "074 B1 (pasaparola), 075 A2 (defter), 076 B1 (karusel), 077 B1 (kelime)"
  },
- "pasaparola_son": "2026-12-27 (067 A2, 12:15); son kez 2026-12-29 (sıra B1), sonra KALKTI (Enes 29 Ara) – yerine dizi tahmin",
+ "pasaparola_son": "2026-12-29 (074 B1, 12:15) – SON pasaparola; 30 Ara'dan itibaren KALKTI (Enes 29 Ara), yerine dizi tahmin",
  "kanca_testi": {
   "not": "Enes 14 Ara: kancalara çalış. Varyant A = ses kalıbı + ekranda SAYI·SÜRE rozeti. Ölçüm: 48 sa sonra izlenme/kayıt/paylaşım. 16 Ara Enes: 'Bunları her gün…' kalıbını beğenmedi → varyant B = yaygın hata merakı (gerçek bir hatayla açar, doğrusunu merak ettirir).",
   "referans": [
@@ -1564,6 +1617,34 @@
     "tarih": "2026-12-30 19:00",
     "varyant": "dizi tahmin: 'Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?' + ekran HANGİ TÜRK DİZİSİ? + rozet 10 İPUCU · İNGİLİZCE; hoca hep ekranda; müzikli",
     "buffer": "6b32e1fc26472f34b88cad3c",
+    "olcum": null
+   },
+   {
+    "no": "074",
+    "tarih": "2026-12-29 12:15",
+    "varyant": "pasaparola istisnası ('İngilizce pasaparola' + rozet 26 HARF · 3 SANİYE), B1, son pasaparola",
+    "buffer": "6b3358735a6ad1030a2aa418",
+    "olcum": null
+   },
+   {
+    "no": "075",
+    "tarih": "2026-12-29 16:00",
+    "varyant": "kalıp defteri: 'İzin isterken İngilizce nasıl sorarsın? Gel, birlikte kuralım.' + ekran “BURADA OTURABİLİR MİYİM?” NASIL DENİR? + rozet BİRLİKTE KURALIM; MÜZİKSİZ; aydınlık kart K2",
+    "buffer": "6b3358737cf40506c8813919",
+    "olcum": null
+   },
+   {
+    "no": "076",
+    "tarih": "2026-12-29 19:00",
+    "varyant": "karusel zıtlık: '“Fabric” fabrika demek değil.'",
+    "buffer": "6b3358737ea0379e22210433",
+    "olcum": null
+   },
+   {
+    "no": "077",
+    "tarih": "2026-12-29 21:30",
+    "varyant": "C (fayda: 'Yurt dışında bir restoranda menüyü anlamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran MENÜYÜ ANLAR MISIN? + rozet 20 KELİME · 2 SANİYE; aydınlık kart K3)",
+    "buffer": "6b33587413c76ae062265ed9",
     "olcum": null
    }
   ],
@@ -3117,15 +3198,135 @@
     }
    ],
    "bulgu": "068 kalıp defteri (I'm used to) ölçüm anında ~5 saatte 3.265 izlenme/83 kayıt: 045'ten beri en hızlı; kalıp defterleri (060: 2.126/37, 068) anlam defterlerini (056, 063: ~1,6 bin) geçiyor. Tema kelime testleri 'fayda' kancasıyla tutarlı (065 iş: 36 sa'te 2.226/60 kayıt/21 paylaşım; 062 havalimanı 60 sa'te 1.651/33/20)."
+  },
+  "olcum_29_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-28 17:28Z (saat = yayından ölçüm anına değil, 29 Ara 06:35Z'ye göre).",
+   "48sa_ustu": [
+    {
+     "no": "065",
+     "izlenme": 2291,
+     "kayit": 60,
+     "paylasim": 21,
+     "ort_izleme_sn": 22.23,
+     "saat": 60
+    },
+    {
+     "no": "064",
+     "izlenme": 1773,
+     "kayit": 31,
+     "paylasim": 9,
+     "ort_izleme_sn": 10.27,
+     "saat": 66
+    },
+    {
+     "no": "063",
+     "izlenme": 1687,
+     "kayit": 25,
+     "paylasim": 6,
+     "ort_izleme_sn": 10.79,
+     "saat": 69
+    },
+    {
+     "no": "062",
+     "izlenme": 1691,
+     "kayit": 34,
+     "paylasim": 20,
+     "ort_izleme_sn": 17.28,
+     "saat": 84
+    },
+    {
+     "no": "061",
+     "format": "karusel",
+     "izlenme": 373,
+     "kayit": 3,
+     "saat": 86
+    },
+    {
+     "no": "060",
+     "izlenme": 2173,
+     "kayit": 40,
+     "paylasim": 7,
+     "ort_izleme_sn": 12.8,
+     "saat": 90
+    },
+    {
+     "no": "059",
+     "izlenme": 1519,
+     "kayit": 9,
+     "paylasim": 1,
+     "ort_izleme_sn": 21.2,
+     "saat": 93
+    },
+    {
+     "no": "058",
+     "izlenme": 1521,
+     "kayit": 17,
+     "paylasim": 8,
+     "ort_izleme_sn": 15.77,
+     "saat": 108
+    },
+    {
+     "no": "057",
+     "izlenme": 1459,
+     "kayit": 16,
+     "paylasim": 6,
+     "ort_izleme_sn": 9.05,
+     "saat": 114
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "068",
+     "izlenme": 5361,
+     "kayit": 158,
+     "paylasim": 33,
+     "ort_izleme_sn": 14.64,
+     "saat": 42
+    },
+    {
+     "no": "067",
+     "izlenme": 309,
+     "kayit": 2,
+     "paylasim": 0,
+     "ort_izleme_sn": 22.65,
+     "saat": 45
+    },
+    {
+     "no": "069",
+     "izlenme": 231,
+     "kayit": 3,
+     "paylasim": 0,
+     "ort_izleme_sn": 11.89,
+     "saat": 36
+    },
+    {
+     "no": "070",
+     "izlenme": 7069,
+     "kayit": 169,
+     "paylasim": 23,
+     "ort_izleme_sn": 10.89,
+     "saat": 21,
+     "not": "ölçüm anında ~8 sa"
+    },
+    {
+     "no": "071",
+     "not": "PAYLAŞILMADI: Buffer 28 Ara 16:00 'lost authorization' hatası (post error); 072 18:33'te gitti"
+    },
+    {
+     "no": "072",
+     "not": "metrik yok"
+    }
+   ],
+   "bulgu": "Defterler açık ara önde: 070 anlam defteri (Geç kalıyorum) ölçümde ~8 saatte 7.069 izlenme/169 kayıt, 068 kalıp 5.361/158/33; anlam-kalıp farkı kapandı. Aynı dönemde 067 pasaparola (309) ve 069 doktor kelime testi (231) çok düşük kaldı."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-28/2027-01-03",
   "tahta": 1,
-  "defter": 1,
-  "kelime": 1,
-  "pasaparola": 0,
-  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün)",
+  "defter": 2,
+  "kelime": 2,
+  "pasaparola": 1,
+  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime (+ karusel)",
   "onceki": {
    "hafta": "2026-12-21/27",
    "tahta": 3,
@@ -3133,10 +3334,11 @@
    "kelime": 7,
    "pasaparola": 4,
    "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
-  }
+  },
+  "karusel": 1
  },
- "defter_sistemi_sonraki": "A (kalıp) – 2026-12-29",
- "muziksiz_son": "071 (2026-12-28 tahta); sonraki müziksiz ~075 civarı",
+ "defter_sistemi_sonraki": "B (anlam) – 2026-12-30",
+ "muziksiz_son": "075 (2026-12-29 defter); sonraki müziksiz ~079 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
