@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 77,
+ "seviye": "B1",
+ "konu": "RESTORANDA DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "MENÜYÜ ANLAR MISIN?",
+ "ust": "RESTORANDA DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışında bir restoranda menüyü anlamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Waiter.",
+   {
+    "en": "Waiter",
+    "tr": "garson",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Garson.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dessert.",
+   {
+    "en": "Dessert",
+    "tr": "tatlı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tatlı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cutlery.",
+   {
+    "en": "Cutlery",
+    "tr": "çatal bıçak takımı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çatal bıçak takımı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bill.",
+   {
+    "en": "Bill",
+    "tr": "hesap",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hesap.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Napkin.",
+   {
+    "en": "Napkin",
+    "tr": "peçete",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Peçete.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Starter.",
+   {
+    "en": "Starter",
+    "tr": "başlangıç yemeği",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Başlangıç yemeği.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Raw.",
+   {
+    "en": "Raw",
+    "tr": "çiğ",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çiğ.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fork.",
+   {
+    "en": "Fork",
+    "tr": "çatal",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çatal.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Side dish.",
+   {
+    "en": "Side dish",
+    "tr": "garnitür",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Garnitür.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Grilled.",
+   {
+    "en": "Grilled",
+    "tr": "ızgara",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Izgara.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Leftovers.",
+   {
+    "en": "Leftovers",
+    "tr": "artan yemek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Artan yemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Order.",
+   {
+    "en": "Order",
+    "tr": "sipariş vermek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sipariş vermek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tap water.",
+   {
+    "en": "Tap water",
+    "tr": "musluk suyu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Musluk suyu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sour.",
+   {
+    "en": "Sour",
+    "tr": "ekşi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ekşi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Service charge.",
+   {
+    "en": "Service charge",
+    "tr": "servis ücreti",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Servis ücreti.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Main course.",
+   {
+    "en": "Main course",
+    "tr": "ana yemek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ana yemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Takeaway.",
+   {
+    "en": "Takeaway",
+    "tr": "paket servis",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Paket servis.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Boiled.",
+   {
+    "en": "Boiled",
+    "tr": "haşlanmış",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Haşlanmış.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Portion.",
+   {
+    "en": "Portion",
+    "tr": "porsiyon",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Porsiyon.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sparkling water.",
+   {
+    "en": "Sparkling water",
+    "tr": "maden suyu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Maden suyu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Waiter",
+   "garson"
+  ],
+  [
+   "Dessert",
+   "tatlı"
+  ],
+  [
+   "Cutlery",
+   "çatal bıçak takımı"
+  ],
+  [
+   "Bill",
+   "hesap"
+  ],
+  [
+   "Napkin",
+   "peçete"
+  ],
+  [
+   "Starter",
+   "başlangıç yemeği"
+  ],
+  [
+   "Raw",
+   "çiğ"
+  ],
+  [
+   "Fork",
+   "çatal"
+  ],
+  [
+   "Side dish",
+   "garnitür"
+  ],
+  [
+   "Grilled",
+   "ızgara"
+  ],
+  [
+   "Leftovers",
+   "artan yemek"
+  ],
+  [
+   "Order",
+   "sipariş vermek"
+  ],
+  [
+   "Tap water",
+   "musluk suyu"
+  ],
+  [
+   "Sour",
+   "ekşi"
+  ],
+  [
+   "Service charge",
+   "servis ücreti"
+  ],
+  [
+   "Main course",
+   "ana yemek"
+  ],
+  [
+   "Takeaway",
+   "paket servis"
+  ],
+  [
+   "Boiled",
+   "haşlanmış"
+  ],
+  [
+   "Portion",
+   "porsiyon"
+  ],
+  [
+   "Sparkling water",
+   "maden suyu"
+  ]
+ ],
+ "kaynak": "Oxford Learner's: starter 'a small dish of food that is served before the main course' (BrE; AmE appetizer), takeaway 'a meal that you buy at this type of restaurant' (BrE; AmE takeout), cutlery 'knives, forks and spoons, used for eating' (BrE; AmE flatware/silverware), service charge (BrE) 'added to a bill in a restaurant… to pay for the work of the staff', side dish 'a small amount of food, for example a salad, served with the main course', leftover 'that has not been eaten'. EnglishClub restoran sözlüğü: bill (US check) 'Can we have the bill, please?', main course, dessert, side dish, service charge. Princeton WordNet 3.0: waiter.n.01, dessert.n.01, cutlery.n.02, bill.n.02, napkin.n.01, raw (çiğ), fork.n.01, side_dish.n.01, broiled.s.01 'cooked by radiant heat (as over a grill)', leftovers.n.01 'food remaining from a previous meal', order (sipariş), tap_water.n.01, sourness, service_charge.n.01, entree.n.01 'the principal dish of a meal', takeout.n.01, boil.v.02, portion (bir tabak yemek), soda_water.n.01 (sparkling water). FreeDict eng-tur: garson, tatlı, peçete, çiğ, çatal, ısmarlamak/sipariş etmek, ekşi, porsiyon. CEFR (cefrpy): waiter A1; fork, napkin, dessert, raw, bill, order, grilled, boiled A2; sour, takeaway B1; portion B2; leftovers, cutlery C2 (restoran bağlamında sık); çok kelimeliler: main course A2, tap water/side dish/sparkling water B1, service charge B2 (tahmini). Önceki kelime testleri ve pasaparolalarla tekrar yok (tip, recipe, spicy, delicious, refund, receipt, queue elendi). 29 Ara."
+}

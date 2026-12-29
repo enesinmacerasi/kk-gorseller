@@ -1,0 +1,313 @@
+{
+ "format": "pasaparola",
+ "dosya_no": 74,
+ "konu": "PASAPAROLA B1 #4 (A'dan Z'ye 26 kelime)",
+ "tur": "kelime",
+ "seviye": "B1",
+ "kanca_ekran": "İNGİLİZCE PASAPAROLA",
+ "seri": "PASAPAROLA",
+ "harfler": [
+  {
+   "harf": "A",
+   "kelime": "arrow",
+   "tr": "ok",
+   "icinde": false
+  },
+  {
+   "harf": "B",
+   "kelime": "bucket",
+   "tr": "kova",
+   "icinde": false
+  },
+  {
+   "harf": "C",
+   "kelime": "cage",
+   "tr": "kafes",
+   "icinde": false
+  },
+  {
+   "harf": "D",
+   "kelime": "drum",
+   "tr": "davul",
+   "icinde": false
+  },
+  {
+   "harf": "E",
+   "kelime": "earring",
+   "tr": "küpe",
+   "icinde": false
+  },
+  {
+   "harf": "F",
+   "kelime": "feather",
+   "tr": "kuş tüyü",
+   "icinde": false
+  },
+  {
+   "harf": "G",
+   "kelime": "glove",
+   "tr": "eldiven",
+   "icinde": false
+  },
+  {
+   "harf": "H",
+   "kelime": "honey",
+   "tr": "bal",
+   "icinde": false
+  },
+  {
+   "harf": "I",
+   "kelime": "ink",
+   "tr": "mürekkep",
+   "icinde": false
+  },
+  {
+   "harf": "J",
+   "kelime": "jar",
+   "tr": "kavanoz",
+   "icinde": false
+  },
+  {
+   "harf": "K",
+   "kelime": "kettle",
+   "tr": "çaydanlık",
+   "icinde": false
+  },
+  {
+   "harf": "L",
+   "kelime": "leaf",
+   "tr": "yaprak",
+   "icinde": false
+  },
+  {
+   "harf": "M",
+   "kelime": "mud",
+   "tr": "çamur",
+   "icinde": false
+  },
+  {
+   "harf": "N",
+   "kelime": "nest",
+   "tr": "kuş yuvası",
+   "icinde": false
+  },
+  {
+   "harf": "O",
+   "kelime": "olive",
+   "tr": "zeytin",
+   "icinde": false
+  },
+  {
+   "harf": "P",
+   "kelime": "pumpkin",
+   "tr": "bal kabağı",
+   "icinde": false
+  },
+  {
+   "harf": "Q",
+   "kelime": "quantity",
+   "tr": "miktar",
+   "icinde": false
+  },
+  {
+   "harf": "R",
+   "kelime": "rubbish",
+   "tr": "çöp",
+   "icinde": false
+  },
+  {
+   "harf": "S",
+   "kelime": "scissors",
+   "tr": "makas",
+   "icinde": false
+  },
+  {
+   "harf": "T",
+   "kelime": "tent",
+   "tr": "çadır",
+   "icinde": false
+  },
+  {
+   "harf": "U",
+   "kelime": "universe",
+   "tr": "evren",
+   "icinde": false
+  },
+  {
+   "harf": "V",
+   "kelime": "volcano",
+   "tr": "yanardağ",
+   "icinde": false
+  },
+  {
+   "harf": "W",
+   "kelime": "wool",
+   "tr": "yün",
+   "icinde": false
+  },
+  {
+   "harf": "X",
+   "kelime": "fox",
+   "tr": "tilki",
+   "icinde": true
+  },
+  {
+   "harf": "Y",
+   "kelime": "yolk",
+   "tr": "yumurta sarısı",
+   "icinde": false
+  },
+  {
+   "harf": "Z",
+   "kelime": "zebra",
+   "tr": "zebra",
+   "icinde": false
+  }
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizce pasaparola!"
+  ],
+  [
+   "hoca",
+   "",
+   "Arrow."
+  ],
+  [
+   "hoca",
+   "",
+   "Bucket."
+  ],
+  [
+   "hoca",
+   "",
+   "Cage."
+  ],
+  [
+   "hoca",
+   "",
+   "Drum."
+  ],
+  [
+   "hoca",
+   "",
+   "Earring."
+  ],
+  [
+   "hoca",
+   "",
+   "Feather."
+  ],
+  [
+   "hoca",
+   "",
+   "Glove."
+  ],
+  [
+   "hoca",
+   "",
+   "Honey."
+  ],
+  [
+   "hoca",
+   "",
+   "Ink."
+  ],
+  [
+   "hoca",
+   "",
+   "Jar."
+  ],
+  [
+   "hoca",
+   "",
+   "Kettle."
+  ],
+  [
+   "hoca",
+   "",
+   "Leaf."
+  ],
+  [
+   "hoca",
+   "",
+   "Mud."
+  ],
+  [
+   "hoca",
+   "",
+   "Nest."
+  ],
+  [
+   "hoca",
+   "",
+   "Olive."
+  ],
+  [
+   "hoca",
+   "",
+   "Pumpkin."
+  ],
+  [
+   "hoca",
+   "",
+   "Quantity."
+  ],
+  [
+   "hoca",
+   "",
+   "Rubbish."
+  ],
+  [
+   "hoca",
+   "",
+   "Scissors."
+  ],
+  [
+   "hoca",
+   "",
+   "Tent."
+  ],
+  [
+   "hoca",
+   "",
+   "Universe."
+  ],
+  [
+   "hoca",
+   "",
+   "Volcano."
+  ],
+  [
+   "hoca",
+   "",
+   "Wool."
+  ],
+  [
+   "hoca",
+   "",
+   "Fox."
+  ],
+  [
+   "hoca",
+   "",
+   "Yolk."
+  ],
+  [
+   "hoca",
+   "",
+   "Zebra."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "İki kaynak: Princeton WordNet 3.0 (arrow.n.02 'a projectile with a straight thin shaft and an arrowhead', bucket.n.01, cage.n.01, drum.n.01, earring.n.01, feather.n.01, glove.n.02, honey.n.01, ink.n.01, jar.n.01 'a vessel with a wide mouth and without handles', kettle.n.01, leaf.n.01, mud.n.01, nest.n.01, olive.n.01, pumpkin.n.02, quantity (measure.n.02 'how much there is'), rubbish.n.01 'worthless material that is to be disposed of', scissors.n.01, tent.n.01, universe.n.01, volcano.n.02, wool.n.02, fox.n.01, egg_yolk.n.01, zebra.n.01) + FreeDict eng-tur (ok, kova, kafes, davul, küpe, tüy, eldiven, bal, mürekkep, çaydanlık, yaprak, çamur, yuva/kuş yuvası, zeytin, balkabağı, miktar, çerçöp, makas, çadır, evren, yanardağ, yün, tilki, yumurta sarısı, zebra). jar ve kettle için Oxford Learner's: jar 'a round glass container, with a lid, used for storing food, especially jam, honey' (kavanoz), kettle 'a container with a lid, a handle and a spout, used for boiling water' (çaydanlık; elektrikli su ısıtıcısı da kettle). rubbish İngiliz İngilizcesi (ABD trash/garbage). CEFR (cefrpy): arrow, cage, ink, jar, kettle, mud, quantity, rubbish, tent, universe, volcano B1; chin yok; feather, glove, honey, earring, scissors, wool A2; bucket, drum, leaf A1; nest, olive, pumpkin, fox, zebra B2; yolk C2 (ipucu açık). X harfi İÇİNDE (fox). Hepsi o harfle başlıyor; önceki pasaparola ve kelime testleriyle tekrar yok. 29 Ara.",
+ "giris_ses": "İngilizce pasaparola. (ses_giris.mp3, 023'ten)",
+ "bekleme_sn": 3,
+ "rozet": "26 HARF · 3 SANİYE"
+}

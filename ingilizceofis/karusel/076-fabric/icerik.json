@@ -1,0 +1,98 @@
+{
+ "dosya_no": 76,
+ "konu": "FABRIC ≠ FABRİKA",
+ "tur": "kelime_farki",
+ "kanca": "“Fabric” fabrika demek değil.",
+ "sayfalar": [
+  {
+   "kart": [
+    "WORKS IN A FABRIC",
+    "fabrikada çalışıyor DEĞİL",
+    false,
+    "FABRİKA DİYE KULLANDIĞIN:"
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Hocam, yabancı bir arkadaşa “My dad works in a fabric.” dedim. Bir kumaşın içinde mi çalışıyor diye güldü."
+    ],
+    [
+     "hoca",
+     "Haklı. “Fabric” fabrika değil, kumaş demek."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "FACTORY",
+    "fabrika",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Peki fabrikaya ne diyeceğim?"
+    ],
+    [
+     "hoca",
+     "“Factory.” My dad works in a factory. Babam fabrikada çalışıyor."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "THIS FABRIC IS SOFT",
+    "bu kumaş yumuşak",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Fabric'i nerede kullanırım?"
+    ],
+    [
+     "hoca",
+     "Kumaştan bahsederken: “This fabric is very soft.” Bu kumaş çok yumuşak."
+    ]
+   ]
+  },
+  {
+   "kart": [
+    "A CAR PLANT",
+    "otomobil fabrikası",
+    true
+   ],
+   "konusma": [
+    [
+     "ogr",
+     "Haberlerde “plant” da duydum, bitki değil mi?"
+    ],
+    [
+     "hoca",
+     "Bitki demek ama büyük fabrikaya da “plant” denir: a car plant, otomobil fabrikası."
+    ]
+   ]
+  }
+ ],
+ "ozet": [
+  [
+   "FABRİKA",
+   "FACTORY"
+  ],
+  [
+   "KUMAŞ",
+   "FABRIC"
+  ],
+  [
+   "OTOMOBİL FABRİKASI",
+   "A CAR PLANT"
+  ],
+  [
+   "YUMUŞAK KUMAŞ",
+   "SOFT FABRIC"
+  ]
+ ],
+ "soru": "Sen hiç “fabric” dedin mi? Yorumlara yaz. Kaydet, lazım olunca bak.",
+ "kaynak": "fabric: Oxford Learner's 1 'material made by weaving wool, cotton, silk, etc., used for making clothes, curtains' + Merriam-Webster 4a cloth ('The curtains are made of expensive fabric.') + WordNet fabric.n.01 + FreeDict eng-tur kumaş. factory: Oxford Learner's 'a building or group of buildings where goods are made, mainly by machine' ('a car factory'), FreeDict fabrika. plant: Oxford Learner's factory eş anlamlılar kutusu 'a factory or place where… an industrial process takes place' ('a manufacturing plant'; car/chemical factory/plant) + WordNet plant.n.01 'buildings for carrying on industrial labor'. 29 Ara.",
+ "seviye": "B1"
+}

@@ -1,0 +1,115 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 75,
+ "konu": "…-EBİLİR MİYİM? → Can I + fiil? (izin isteme, 4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "sistem": "A (kalıp)",
+ "baslik": "YAPABİLİR MİYİM?",
+ "kanca_ekran": "“BURADA OTURABİLİR MİYİM?” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Burada oturabilir miyim?",
+   "Can I sit here?"
+  ],
+  [
+   "Pencereyi açabilir miyim?",
+   "Can I open the window?"
+  ],
+  [
+   "Sana bir şey sorabilir miyim?",
+   "Can I ask you something?"
+  ],
+  [
+   "Kartla ödeyebilir miyim?",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İzin isterken İngilizce nasıl sorarsın? Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Burada oturabilir miyim?"
+  ],
+  [
+   "hoca",
+   "",
+   "Can I sit here?"
+  ],
+  [
+   "hoca",
+   "",
+   "Oturabilir miyim, yani izin istiyorum: Can I. Soru olduğu için can başa gelir, sonra I, sonra fiil yalın hâliyle: sit, oturmak."
+  ],
+  [
+   "hoca",
+   "",
+   "Pencereyi açabilir miyim?"
+  ],
+  [
+   "hoca",
+   "",
+   "Can I open the window?"
+  ],
+  [
+   "hoca",
+   "",
+   "Kalıp aynı, sadece fiil değişti. Open, açmak. Daha kibar söylemek istersen can yerine could de: Could I open the window?"
+  ],
+  [
+   "hoca",
+   "",
+   "Sana bir şey sorabilir miyim?"
+  ],
+  [
+   "hoca",
+   "",
+   "Can I ask you something?"
+  ],
+  [
+   "hoca",
+   "",
+   "Ask, sormak. Something, bir şey. Sana, you: kimden sorduğunu fiilden hemen sonra söylersin."
+  ],
+  [
+   "hoca",
+   "",
+   "Kartla ödeyebilir miyim?"
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Ödemek, pay. Kartla, by card. Can ile başlamayı unutma. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "Can I pay by card?",
+ "anlatim": true,
+ "muziksiz": true,
+ "notlar": [
+  "Can I + fiil = …-ebilir miyim? · sit = oturmak",
+  "open = açmak · daha kibar: Could I…?",
+  "ask you = sana sormak · something = bir şey",
+  "ipucu: ödemek = pay · kartla = by card"
+ ],
+ "kaynak": "can (modal) izin isteme: Oxford Learner's can 'used to ask permission' (örnek 'Can I read your newspaper?'), could daha kibar ('Could I use your phone?'); Princeton WordNet 3.0 sit.v.01, open.v.01, ask.v.01 'make a request for information', pay.v.01; FreeDict eng-tur can '-ebilmek', sit 'oturmak', open 'açmak', ask 'sormak', pay 'ödemek'. 'pay by card': Oxford Learner's card 'to pay by credit card' kalıbı; 'with a card' da kullanılır. 'Can I ask you something?' günlük, doğal (dolaylı nesne you fiilden sonra). 29 Ara.",
+ "parcalar": [
+  3,
+  1,
+  1,
+  8,
+  1,
+  1,
+  7,
+  1,
+  2,
+  5,
+  1,
+  7
+ ]
+}
