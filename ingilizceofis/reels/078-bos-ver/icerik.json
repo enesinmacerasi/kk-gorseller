@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 78,
+ "konu": "BOŞ VER (anlam sistemi: 4 farklı cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "B1",
+ "sistem": "B (anlam)",
+ "baslik": "BOŞ VER",
+ "kanca_ekran": "“BOŞ VER” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Boş ver, önemli değil.",
+   "Never mind, it's not important."
+  ],
+  [
+   "Kafana takma.",
+   "Don't worry about it."
+  ],
+  [
+   "Bırak peşini.",
+   "Let it go."
+  ],
+  [
+   "Unut gitsin.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Boş ver cümlesini kelime kelime çevirme. Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Boş ver, önemli değil."
+  ],
+  [
+   "hoca",
+   "",
+   "Never mind, it's not important."
+  ],
+  [
+   "hoca",
+   "",
+   "Never mind, boş ver demek. Mind burada akıl değil, önemsemek. Bir şeyi anlatmaktan vazgeçince söylersin."
+  ],
+  [
+   "hoca",
+   "",
+   "Kafana takma."
+  ],
+  [
+   "hoca",
+   "",
+   "Don't worry about it."
+  ],
+  [
+   "hoca",
+   "",
+   "Kafa kelimesi hiç yok. Kafana takma, yani endişelenme: don't worry. Neyi takmamasını söylediğin için sona about it gelir."
+  ],
+  [
+   "hoca",
+   "",
+   "Bırak peşini."
+  ],
+  [
+   "hoca",
+   "",
+   "Let it go."
+  ],
+  [
+   "hoca",
+   "",
+   "Peş kelimesi de yok. Let it go, bırak gitsin. Biri bir şeye takılıp kalmışsa söylersin."
+  ],
+  [
+   "hoca",
+   "",
+   "Unut gitsin."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Unutmak, forget. Başına just koyabilirsin. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "Just forget about it.",
+ "anlatim": true,
+ "notlar": [
+  "never mind = boş ver · mind: önemsemek",
+  "worry = endişelenmek · “kafa” çevrilmez",
+  "let it go = bırak peşini, takılma",
+  "ipucu: unutmak = forget · başına just"
+ ],
+ "kaynak": "never mind: Cambridge Dictionary 'never mind' 'used to tell someone not to worry or that something is not important' + Merriam-Webster 'never mind' 'used to tell someone not to worry about something'; mind (v.) 'to be annoyed or worried by something' (Oxford Learner's mind_2 / WordNet mind.v.01 'be offended or bothered by'). don't worry about it: Oxford Learner's worry_1 'to keep thinking about unpleasant things that might happen…', 'Don't worry about it.' örnek kalıp + FreeDict eng-tur worry 'endişelenmek, kaygılanmak'. let it go: Cambridge 'let something go' (idiom) 'to stop thinking about something' + Merriam-Webster 'let go' 'to stop thinking about or being upset about'. forget about it: Oxford Learner's forget 'forget about something' (A1-A2) + FreeDict forget 'unutmak'. Dört cümle dört ayrı yapı: never mind + sıfat cümlesi, olumsuz emir + about, let + nesne + fiil, just + emir. 30 Ara.",
+ "parcalar": [
+  4,
+  2,
+  2,
+  6,
+  1,
+  1,
+  6,
+  1,
+  1,
+  5,
+  1,
+  5
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 81,
+ "seviye": "B1",
+ "konu": "ALIŞVERİŞTE DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "KASADA NE DEDİ?",
+ "ust": "ALIŞVERİŞTE DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışında alışveriş yaparken zorlanmak istemiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Customer.",
+   {
+    "en": "Customer",
+    "tr": "müşteri",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Müşteri.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cash.",
+   {
+    "en": "Cash",
+    "tr": "nakit",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Nakit.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Discount.",
+   {
+    "en": "Discount",
+    "tr": "indirim",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Indirim.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Warranty.",
+   {
+    "en": "Warranty",
+    "tr": "garanti",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Garanti.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Size.",
+   {
+    "en": "Size",
+    "tr": "beden",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Beden.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fitting room.",
+   {
+    "en": "Fitting room",
+    "tr": "deneme kabini",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Deneme kabini.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Browse.",
+   {
+    "en": "Browse",
+    "tr": "göz gezdirmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Göz gezdirmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Coin.",
+   {
+    "en": "Coin",
+    "tr": "madeni para",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Madeni para.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Out of stock.",
+   {
+    "en": "Out of stock",
+    "tr": "stokta yok",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Stokta yok.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cashier.",
+   {
+    "en": "Cashier",
+    "tr": "kasiyer",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kasiyer.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Brand.",
+   {
+    "en": "Brand",
+    "tr": "marka",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Marka.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Purchase.",
+   {
+    "en": "Purchase",
+    "tr": "satın almak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Satın almak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Try on.",
+   {
+    "en": "Try on",
+    "tr": "denemek (giysi)",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Denemek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Shopping cart.",
+   {
+    "en": "Shopping cart",
+    "tr": "alışveriş arabası",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Alışveriş arabası.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sold out.",
+   {
+    "en": "Sold out",
+    "tr": "tükendi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tükendi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Price tag.",
+   {
+    "en": "Price tag",
+    "tr": "fiyat etiketi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fiyat etiketi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Checkout.",
+   {
+    "en": "Checkout",
+    "tr": "kasa",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kasa.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Basket.",
+   {
+    "en": "Basket",
+    "tr": "sepet",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sepet.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Exchange.",
+   {
+    "en": "Exchange",
+    "tr": "değiştirmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Değiştirmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Second-hand.",
+   {
+    "en": "Second-hand",
+    "tr": "ikinci el",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ikinci el.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Customer",
+   "müşteri"
+  ],
+  [
+   "Cash",
+   "nakit"
+  ],
+  [
+   "Discount",
+   "indirim"
+  ],
+  [
+   "Warranty",
+   "garanti"
+  ],
+  [
+   "Size",
+   "beden"
+  ],
+  [
+   "Fitting room",
+   "deneme kabini"
+  ],
+  [
+   "Browse",
+   "göz gezdirmek"
+  ],
+  [
+   "Coin",
+   "madeni para"
+  ],
+  [
+   "Out of stock",
+   "stokta yok"
+  ],
+  [
+   "Cashier",
+   "kasiyer"
+  ],
+  [
+   "Brand",
+   "marka"
+  ],
+  [
+   "Purchase",
+   "satın almak"
+  ],
+  [
+   "Try on",
+   "denemek (giysi)"
+  ],
+  [
+   "Shopping cart",
+   "alışveriş arabası"
+  ],
+  [
+   "Sold out",
+   "tükendi"
+  ],
+  [
+   "Price tag",
+   "fiyat etiketi"
+  ],
+  [
+   "Checkout",
+   "kasa"
+  ],
+  [
+   "Basket",
+   "sepet"
+  ],
+  [
+   "Exchange",
+   "değiştirmek"
+  ],
+  [
+   "Second-hand",
+   "ikinci el"
+  ]
+ ],
+ "kaynak": "Oxford Learner's: fitting room (BrE) 'a room in a shop where you can put on clothes to see how they look' (AmE dressing room), try on 'to put on a piece of clothing to see if it fits and how it looks', out of stock 'not available in a shop', sold out 'all the tickets/goods have been sold', checkout 'the place where you pay for the things that you are buying in a supermarket', browse 'to look at a lot of things in a shop, usually without buying', second-hand 'not new; owned by somebody else before', shopping cart (AmE; BrE shopping trolley), warranty 'a written agreement in which a company selling something promises to repair or replace it if there is a problem'. Princeton WordNet 3.0: customer.n.01, cash.n.01, discount.n.01, guarantee.n.01, size.n.02 (giyim ölçüsü), dressing_room.n.01, browse, coin.n.01, out_of_stock.s.01, cashier.n.02, trade_name.n.01, purchase, try_on.v.01, shopping_cart.n.01, price_tag.n.01, checkout.n.03 'a counter in a supermarket where you pay', basket.n.01, exchange.n.03 'the act of changing one thing for another', secondhand.s.02 'previously used or owned by another'. FreeDict eng-tur: müşteri, nakit para, fiyat indirimi, garanti, beden (elbise), madeni para, kasiyer, marka, satın almak, sepet, değiştirmek, kullanılmış/elden düşme. CEFR (cefrpy): size A1; customer, cash, coin, brand, basket, exchange A2; discount, warranty, checkout B1; browse, purchase B2; cashier C2 (mağaza bağlamında sık); çok kelimeliler fitting room/try on/sold out/out of stock B1, price tag/shopping cart A2-B1 (tahmini). Önceki kelime testleri ve pasaparolalarla tekrar yok (bargain, change, wallet, loose, tight, afford, shelf, cheap, expensive, gift, receipt, refund, queue elendi). 30 Ara."
+}

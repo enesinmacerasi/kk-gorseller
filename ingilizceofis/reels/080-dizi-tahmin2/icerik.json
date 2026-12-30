@@ -1,0 +1,77 @@
+{
+ "format": "dizi_tahmin",
+ "dosya_no": 80,
+ "seviye": "B1",
+ "tur": "dinleme",
+ "konu": "İngilizce anlatılan Türk dizisini tahmin et #2 (cevap: Avrupa Yakası)",
+ "cevap": "Avrupa Yakası",
+ "kanca_ekran": "HANGİ TÜRK DİZİSİ?",
+ "rozet": "10 İPUCU · İNGİLİZCE",
+ "baslik_ekran": "HANGİ TÜRK DİZİSİ?",
+ "giris": "Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?",
+ "kapanis": "Diziyi bildin mi? Kaçıncı ipucunda bildiğini yorumlara yaz.",
+ "kapanis_ekran": "KAÇINCI İPUCUNDA BİLDİN?",
+ "ipuclari": [
+  {
+   "en": "Okay, this is a comedy show, and it is set in a rich neighborhood in Istanbul.",
+   "kelime": "neighborhood",
+   "tr": "semt, mahalle",
+   "sahne": "semt"
+  },
+  {
+   "en": "A woman really loves her job. Her career always comes first.",
+   "kelime": "career",
+   "tr": "kariyer",
+   "sahne": "kariyer"
+  },
+  {
+   "en": "Her father is a very traditional man.",
+   "kelime": "traditional",
+   "tr": "geleneksel",
+   "sahne": "baba"
+  },
+  {
+   "en": "The family also runs a dairy shop.",
+   "kelime": "dairy shop",
+   "tr": "sütçü dükkânı",
+   "sahne": "sutcu"
+  },
+  {
+   "en": "She is divorced, and her ex-husband is a photographer.",
+   "kelime": "divorced",
+   "tr": "boşanmış",
+   "sahne": "bosanma"
+  },
+  {
+   "en": "Oh, and she works as an editor at a fashion magazine.",
+   "kelime": "editor",
+   "tr": "editör",
+   "sahne": "dergi"
+  },
+  {
+   "en": "And don't forget the doorman and his family. They live in the same building.",
+   "kelime": "doorman",
+   "tr": "kapıcı",
+   "sahne": "kapici"
+  },
+  {
+   "en": "Her boss thinks he is very important. But actually, he is a lonely man.",
+   "kelime": "lonely",
+   "tr": "yalnız",
+   "sahne": "patron"
+  },
+  {
+   "en": "Her brother is spoiled. He hates working and just wants to have fun.",
+   "kelime": "spoiled",
+   "tr": "şımarık",
+   "sahne": "tembel"
+  },
+  {
+   "en": "It was on TV for six seasons, from 2004 to 2009.",
+   "kelime": "six seasons",
+   "tr": "altı sezon",
+   "sahne": "tv"
+  }
+ ],
+ "kaynak": "Olay örgüsü: en.wikipedia 'Avrupa Yakası' (Turkish sitcom, ATV, 11 Şubat 2004 – 24 Haziran 2009, 6 sezon, 190 bölüm; Nişantaşı; 'works as an editor at a fashion magazine'; fotoğrafçı eski eş 'one of its photographers who was also Aslı's previous husband'; dergi genel müdürü patron; aile 'Dairy Bar' işletir; kapıcı ailesi aynı apartmanda) + Küre Ansiklopedi 'Avrupa Yakası (Dizi)' ('İstanbul'un Nişantaşı semtinde geçen dizi'; kariyerine odaklanan kadın; 'geleneksel değerlere bağlı' baba; 'çalışmayı pek sevmeyen, eğlenceye düşkün, şımarık' erkek kardeş; patron 'kendini olduğundan daha değerli gören ama gerçekte yalnız bir adam'). Sözcükler: neighborhood (FreeDict 'semt, mahalle'; WordNet; B1), career (FreeDict 'meslek hayatı'; B1), traditional (FreeDict 'geleneksel'; A2), dairy (FreeDict 'sütçü dükkânı'; WordNet dairy; B1), divorced (WordNet divorced.s.01; Oxford Learner's B1), editor (FreeDict 'editör'; A2), doorman (WordNet doorkeeper 'someone who guards an entrance'; Oxford Learner's doorman), lonely (FreeDict 'yalnız, kimsesiz'; A1-B1), spoiled (Oxford Learner's spoiled 'a spoiled child is rude and badly behaved because they are given everything they ask for'; Cambridge spoilt/spoiled), season (Oxford Learner's season 'a series of television programmes on the same subject'). Karakter adı, dizi adı, oyuncu, replik, afiş kullanılmadı. 30 Ara."
+}

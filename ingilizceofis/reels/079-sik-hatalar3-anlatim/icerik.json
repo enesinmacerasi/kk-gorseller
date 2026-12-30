@@ -1,0 +1,120 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 79,
+ "seviye": "A2",
+ "seri": "SIK HATALAR",
+ "baslik_ekran": "SIK HATALAR",
+ "konu": "SIK HATALAR #3 anlatımlı (I have 25 years, make a photo, I am born, informations, depend of, how many money)",
+ "tur": "yaygin_hata",
+ "kanca_ekran": "YAŞ “HAVE” İLE SÖYLENMEZ",
+ "rozet": "6 HATA · 6 DOĞRU",
+ "basliklar": [
+  "WRONG",
+  "RIGHT"
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi I have 25 years der. Ama İngilizcede yaş have ile söylenmez. Doğrusu ne?"
+  ],
+  [
+   "hoca",
+   "",
+   "I have 25 years. Türkçedeki gibi yaşa sahip olmazsın.",
+   [
+    "I have 25 years",
+    "I'm 25",
+    "25 yaşındayım"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I'm 25. Yaş be ile söylenir: I'm 25 years old."
+  ],
+  [
+   "hoca",
+   "",
+   "Make a photo. Fotoğraf çekerken make kullanılmaz.",
+   [
+    "make a photo",
+    "take a photo",
+    "fotoğraf çekmek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Take a photo. Can you take a photo of us?"
+  ],
+  [
+   "hoca",
+   "",
+   "I am born. Doğmak geçmişte kaldı.",
+   [
+    "I am born",
+    "I was born",
+    "doğdum"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I was born. I was born in 1995."
+  ],
+  [
+   "hoca",
+   "",
+   "Informations. Bu kelime çoğul eki almaz.",
+   [
+    "informations",
+    "information",
+    "bilgi"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Information. Thanks for the information."
+  ],
+  [
+   "hoca",
+   "",
+   "Depend of. Türkçede -e bağlı deriz, of gelmez.",
+   [
+    "depend of",
+    "depend on",
+    "-e bağlı olmak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Depend on. It depends on the weather."
+  ],
+  [
+   "hoca",
+   "",
+   "How many money. Para sayılmaz, many olmaz.",
+   [
+    "how many money",
+    "how much money",
+    "ne kadar para"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "How much money? How much money do you need?"
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "muziksiz": true,
+ "kaynak": "Yaş: Oxford Learner's old_1 'used to talk about the age of somebody/something: He's 25 years old.' + Cambridge Grammar 'Age: We use be, not have: I'm 25 / She's 25 years old (not I have 25 years)'. take a photo: Oxford Learner's photo 'take a photo (of somebody/something)' + Cambridge 'take a photo'; *make a photo* standart değil. be born: Oxford Learner's born 'be born: to come out of your mother's body at the beginning of your life: I was born in 1990.' + Merriam-Webster born. information: Oxford Learner's information [uncountable] 'a piece of information (NOT an information)' + Cambridge information [U]; FreeDict 'bilgi'. depend on: Oxford Learner's depend 'depend on/upon somebody/something… It depends on the weather.' + Cambridge depend on. money [U]: Oxford Learner's money uncountable; how much ile sorulur (Cambridge Grammar 'How much / how many': much + uncountable). CEFR (cefrpy/Oxford 3000): photo, money A1; information, depend A2. Önceki sık hatalar #1-#2 (011, 035) ile tekrar yok. 30 Ara."
+}
