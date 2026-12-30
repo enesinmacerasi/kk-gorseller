@@ -1,5 +1,5 @@
 {
- "dosya_no": 78,
+ "dosya_no": 82,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
@@ -845,13 +845,57 @@
    "tarih": "2026-12-29 21:30",
    "durum": "planlandı",
    "buffer": "6b33587413c76ae062265ed9"
+  },
+  {
+   "no": "078",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "B1",
+   "sistem": "B (anlam)",
+   "konu": "BOŞ VER (anlam): Never mind, it's not important / Don't worry about it / Let it go; 4. 'Unut gitsin' boş, yorumda (Just forget about it.)",
+   "klasor": "reels/078-bos-ver",
+   "tarih": "2026-12-30 12:15",
+   "durum": "planlandı",
+   "buffer": "6b34aab483506ddadd216ddc"
+  },
+  {
+   "no": "079",
+   "tur": "yaygin_hata",
+   "format": "tahta",
+   "seri": "sık hatalar",
+   "seviye": "A2",
+   "konu": "sık hatalar #3 anlatımlı (I have 25 years→I'm 25, make→take a photo, I am→was born, informations→information, depend of→on, how many→how much money)",
+   "klasor": "reels/079-sik-hatalar3-anlatim",
+   "tarih": "2026-12-30 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b34aab4ee76f8b08e587301"
+  },
+  {
+   "no": "080",
+   "tur": "dinleme",
+   "format": "dizi_tahmin",
+   "seviye": "B1",
+   "konu": "İngilizce anlatılan Türk dizisini tahmin et #2 (cevap Avrupa Yakası; videoda/açıklamada söylenmez)",
+   "klasor": "reels/080-dizi-tahmin2",
+   "tarih": "2026-12-30 19:00",
+   "durum": "planlandı",
+   "buffer": "6b34aab4f825697b22a2137a",
+   "cevap": "Avrupa Yakası"
+  },
+  {
+   "no": "081",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "alışverişte duyduğun 20 kelime (customer…second-hand, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/081-alisveris-20kelime",
+   "tarih": "2026-12-30 21:30",
+   "durum": "planlandı",
+   "buffer": "6b34aab5ee76f8b08e587302"
   }
  ],
  "kuyruk": {
-  "yaygin_hata": [
-   "I have 25 years -> I'm 25",
-   "make a photo -> take a photo"
-  ],
+  "yaygin_hata": [],
   "gunluk_kalip": [
    "Hesap lütfen (check/bill)",
    "Rica ederim (you're welcome / no worries)",
@@ -877,7 +921,6 @@
   ],
   "defter_anlam": [],
   "dizi": [
-   "Avrupa Yakası",
    "Ezel",
    "Leyla ile Mecnun",
    "Muhteşem Yüzyıl",
@@ -1002,6 +1045,11 @@
    "tarih": "2026-12-29",
    "soru": "071 (düzensiz fiiller #4 tahta) 28 Ara 16:00'da Buffer yetki hatası yüzünden paylaşılamadı (sonraki Reels gitti). Yarın 16:00 tahta slotuna yeni tahta yerine hazır 071'i koyayım mı?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-30",
+   "soru": "En iyi iki video defter: 070 anlam defteri (~31 saatte 9.024 izlenme, 244 kayıt) ve 068 kalıp defteri (5.746, 174). EK günlerde (Pzt/Çar/Per/Cmt) 16:00 tahtanın yerine ikinci bir defter koyayım mı (biri kalıp, biri anlam)?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -1022,7 +1070,7 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "sık hatalar",
+ "siradaki_reels_seri": "karıştırılan çiftler",
  "dolu_slotlar": {
   "2026-12-28 12:15": "070 defter_liste",
   "2026-12-28 16:00": "071 tahta",
@@ -1030,7 +1078,11 @@
   "2026-12-29 12:15": "074 pasaparola",
   "2026-12-29 16:00": "075 defter_liste",
   "2026-12-29 19:00": "073 dizi_tahmin (30 Ara'dan alındı; 076 karusel taslağa çekildi)",
-  "2026-12-29 21:30": "077 kelime"
+  "2026-12-29 21:30": "077 kelime",
+  "2026-12-30 12:15": "078 defter_liste",
+  "2026-12-30 16:00": "079 tahta",
+  "2026-12-30 19:00": "080 dizi_tahmin",
+  "2026-12-30 21:30": "081 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -1038,7 +1090,7 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "074 B1 (pasaparola), 075 A2 (defter), 076 B1 (karusel), 077 B1 (kelime)"
+  "son": "078 B1 (defter), 079 A2 (tahta), 080 B1 (dizi), 081 B1 (kelime)"
  },
  "pasaparola_son": "2026-12-29 (074 B1, 12:15) – SON pasaparola; 30 Ara'dan itibaren KALKTI (Enes 29 Ara), yerine dizi tahmin",
  "kanca_testi": {
@@ -3318,15 +3370,111 @@
     }
    ],
    "bulgu": "Defterler açık ara önde: 070 anlam defteri (Geç kalıyorum) ölçümde ~8 saatte 7.069 izlenme/169 kayıt, 068 kalıp 5.361/158/33; anlam-kalıp farkı kapandı. Aynı dönemde 067 pasaparola (309) ve 069 doktor kelime testi (231) çok düşük kaldı."
+  },
+  "olcum_30_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-29 16:28Z (saat = yayından 30 Ara 06:35Z'ye).",
+   "48sa_ustu": [
+    {
+     "no": "069",
+     "izlenme": 268,
+     "kayit": 4,
+     "paylasim": 0,
+     "ort_izleme_sn": 14.64,
+     "saat": 60
+    },
+    {
+     "no": "068",
+     "izlenme": 5746,
+     "kayit": 174,
+     "paylasim": 34,
+     "ort_izleme_sn": 14.78,
+     "saat": 66
+    },
+    {
+     "no": "067",
+     "izlenme": 359,
+     "kayit": 3,
+     "paylasim": 0,
+     "ort_izleme_sn": 24.74,
+     "saat": 69
+    },
+    {
+     "no": "065",
+     "izlenme": 2322,
+     "kayit": 61,
+     "paylasim": 21,
+     "ort_izleme_sn": 22.45,
+     "saat": 84
+    },
+    {
+     "no": "064",
+     "izlenme": 1793,
+     "kayit": 31,
+     "paylasim": 9,
+     "ort_izleme_sn": 10.34,
+     "saat": 90
+    },
+    {
+     "no": "063",
+     "izlenme": 1730,
+     "kayit": 25,
+     "paylasim": 6,
+     "ort_izleme_sn": 10.83,
+     "saat": 93
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "070",
+     "izlenme": 9024,
+     "kayit": 244,
+     "paylasim": 34,
+     "ort_izleme_sn": 11.7,
+     "saat": 45,
+     "not": "ölçüm anında ~31 sa"
+    },
+    {
+     "no": "072",
+     "not": "metrik yok"
+    },
+    {
+     "no": "074",
+     "izlenme": 1276,
+     "kayit": 12,
+     "paylasim": 0,
+     "ort_izleme_sn": 16.91,
+     "saat": 21
+    },
+    {
+     "no": "075",
+     "izlenme": 1600,
+     "kayit": 14,
+     "paylasim": 3,
+     "ort_izleme_sn": 9.96,
+     "saat": 18
+    },
+    {
+     "no": "073",
+     "izlenme": 40,
+     "ort_izleme_sn": 21.87,
+     "saat": 14,
+     "not": "ölçüm anında ~20 dk"
+    },
+    {
+     "no": "077",
+     "not": "metrik yok"
+    }
+   ],
+   "bulgu": "Anlam defteri 070 (geç kalıyorum) ölçüm anında ~31 saatte 9.024 izlenme / 244 kayıt ile 040'tan beri kanalın en iyisi; 068 kalıp defteri 5.746 / 174. İki defter türü de kelime testlerinin (0,3-2,3 bin) çok üstünde; 067 pasaparola ve 069 doktor testi 27 Ara'da 270-360 izlenmede kaldı."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-28/2027-01-03",
-  "tahta": 1,
-  "defter": 2,
-  "kelime": 2,
+  "tahta": 2,
+  "defter": 3,
+  "kelime": 3,
   "pasaparola": 1,
-  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine)",
+  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün)",
   "onceki": {
    "hafta": "2026-12-21/27",
    "tahta": 3,
@@ -3336,10 +3484,10 @@
    "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
   },
   "karusel": 0,
-  "dizi": 1
+  "dizi": 2
  },
- "defter_sistemi_sonraki": "B (anlam) – 2026-12-30",
- "muziksiz_son": "075 (2026-12-29 defter); sonraki müziksiz ~079 civarı",
+ "defter_sistemi_sonraki": "A (kalıp) – 2026-12-31",
+ "muziksiz_son": "079 (2026-12-30 tahta); sonraki müziksiz ~083 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
