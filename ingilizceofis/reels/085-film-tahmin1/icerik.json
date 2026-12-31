@@ -1,0 +1,77 @@
+{
+ "format": "dizi_tahmin",
+ "dosya_no": 85,
+ "seviye": "B1",
+ "tur": "dinleme",
+ "konu": "İngilizce anlatılan ünlü yabancı filmi tahmin et #1 (cevap: Titanic, 1997; Ezel doğrulanamadığı için Enes 31 Ara: 'yabancı ünlü bir film için yap')",
+ "cevap": "Titanic (1997)",
+ "kanca_ekran": "HANGİ FİLM?",
+ "rozet": "10 İPUCU · İNGİLİZCE",
+ "baslik_ekran": "HANGİ FİLM?",
+ "giris": "Sana çok ünlü bir filmi İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?",
+ "kapanis": "Filmi bildin mi? Kaçıncı ipucunda bildiğini yorumlara yaz.",
+ "kapanis_ekran": "KAÇINCI İPUCUNDA BİLDİN?",
+ "ipuclari": [
+  {
+   "en": "This story begins at the bottom of the ocean. A team is looking for treasure.",
+   "kelime": "treasure",
+   "tr": "hazine",
+   "sahne": "deniz"
+  },
+  {
+   "en": "They find an old safe. Inside, there is only a drawing of a young woman.",
+   "kelime": "safe",
+   "tr": "kasa",
+   "sahne": "kasa"
+  },
+  {
+   "en": "Then an old woman calls and says: that woman is me.",
+   "kelime": "old woman",
+   "tr": "yaşlı kadın",
+   "sahne": "yasli"
+  },
+  {
+   "en": "When she was young, she was engaged to a rich man. She didn't love him.",
+   "kelime": "engaged",
+   "tr": "nişanlı",
+   "sahne": "yuzuk"
+  },
+  {
+   "en": "Her family had money problems, so her mother wanted this marriage.",
+   "kelime": "money problems",
+   "tr": "para sorunları",
+   "sahne": "para"
+  },
+  {
+   "en": "Then she meets a poor artist. He won his ticket in a card game.",
+   "kelime": "artist",
+   "tr": "sanatçı, ressam",
+   "sahne": "ressam"
+  },
+  {
+   "en": "He draws a picture of her, and they fall in love.",
+   "kelime": "draws",
+   "tr": "çizer",
+   "sahne": "cizim"
+  },
+  {
+   "en": "But at night, the huge ship hits an iceberg.",
+   "kelime": "iceberg",
+   "tr": "buzdağı",
+   "sahne": "buzdagi"
+  },
+  {
+   "en": "Women and children go to the lifeboats first. He stays in the freezing water.",
+   "kelime": "lifeboats",
+   "tr": "cankurtaran filikaları",
+   "sahne": "filika"
+  },
+  {
+   "en": "At the end, she drops a necklace into the sea. The movie won eleven Oscars.",
+   "kelime": "necklace",
+   "tr": "kolye",
+   "sahne": "kolye"
+  }
+ ],
+ "kaynak": "Olay örgüsü: en.wikipedia 'Titanic (1997 film)' (31 Ara okundu): 'treasure hunter Brock Lovett and his team explore the wreck… hoping to find a necklace… Instead, they recover a safe containing a drawing of a young woman wearing the necklace'; 'centenarian Rose… contacts Lovett, revealing she is the woman in the drawing'; 'loveless engagement… the marriage will resolve their financial problems'; 'a poor nomadic artist… wins two third-class tickets… in a poker game'; 'the ship's collision with an iceberg'; 'women and children are prioritized for the lifeboats'; 'Jack dies from hypothermia'; 'drops it into the sea above the wreck'; 'won eleven' Academy Awards. Kurgudaki intihar sahnesi kullanılmadı (YASAK), çizim sahnesi sadece 'draws a picture of her'. Sözcükler (WordNet 3.0 + FreeDict eng-tur): treasure 'hazine', safe (strongbox 'kasa'), engaged 'nişanlı', artist 'sanatçı', draw 'çizmek', iceberg 'buzdağı', lifeboat 'cankurtaran sandalı/filika', necklace 'kolye', freezing 'çok soğuk'. Film adı, karakter adı, oyuncu, afiş, replik, film müziği kullanılmadı; çizimler genel (gemi, buzdağı, filika). 31 Ara."
+}
