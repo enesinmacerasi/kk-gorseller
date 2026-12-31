@@ -1,5 +1,5 @@
 {
- "dosya_no": 82,
+ "dosya_no": 85,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
@@ -13,7 +13,7 @@
   "kelime_farki",
   "argo_deyim"
  ],
- "tur_sonraki": "kelime_farki",
+ "tur_sonraki": "argo_deyim",
  "yapildi": [
   {
    "no": 1,
@@ -892,6 +892,41 @@
    "tarih": "2026-12-30 21:30",
    "durum": "planlandı",
    "buffer": "6b34aab5ee76f8b08e587302"
+  },
+  {
+   "no": "082",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "A2",
+   "sistem": "A (kalıp)",
+   "konu": "YENİ YILDA …-ECEĞİM: Daha çok spor yapacağım/Sigarayı bırakacağım/Daha çok kitap okuyacağım → I'm going to exercise more/quit smoking/read more books; 4. 'İngilizce öğreneceğim' boş, yorumda (I'm going to learn English.)",
+   "klasor": "reels/082-yeni-yil-planlari",
+   "tarih": "2026-12-31 12:15",
+   "durum": "planlandı",
+   "buffer": "6b35fcd4066df54c82ecc28a"
+  },
+  {
+   "no": "083",
+   "tur": "kelime_farki",
+   "format": "tahta",
+   "seri": "karıştırılan çiftler",
+   "seviye": "A2",
+   "konu": "karıştırılan çiftler #4 anlatımlı: borrow/lend (lend me your pen, borrow a book, lend him money, borrow your car, borrow it from, lend it to)",
+   "klasor": "reels/083-borrow-lend",
+   "tarih": "2026-12-31 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b35fcd51ce30ac4b7544e0e"
+  },
+  {
+   "no": "084",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B2",
+   "konu": "ev kiralarken duyduğun 20 kelime (balcony…move out, B1-B2), 2 sn",
+   "klasor": "reels/084-ev-kiralama-20kelime",
+   "tarih": "2026-12-31 21:30",
+   "durum": "planlandı",
+   "buffer": "6b35fcd5897ea29066ec46a6"
   }
  ],
  "kuyruk": {
@@ -921,7 +956,7 @@
   ],
   "defter_anlam": [],
   "dizi": [
-   "Ezel",
+   "Ezel (31 Ara'da web erişimi olmadığı için yapılamadı, sıradaki)",
    "Leyla ile Mecnun",
    "Muhteşem Yüzyıl",
    "Yaprak Dökümü",
@@ -1050,6 +1085,11 @@
    "tarih": "2026-12-30",
    "soru": "En iyi iki video defter: 070 anlam defteri (~31 saatte 9.024 izlenme, 244 kayıt) ve 068 kalıp defteri (5.746, 174). EK günlerde (Pzt/Çar/Per/Cmt) 16:00 tahtanın yerine ikinci bir defter koyayım mı (biri kalıp, biri anlam)?",
    "cevap": null
+  },
+  {
+   "tarih": "2026-12-31",
+   "soru": "31 Ara dizi (Ezel) yapılamadı: bu çalışmada web sayfalarına erişim izni yoktu, olay örgüsü doğrulanamadı; 19:00 boş kaldı. Dizi günlerinde web erişimi kapalı kalırsa o slotu hazır bekleyen videolardan biriyle (051 gramer quiz / 052 kitchen-cuisine / 066 telaffuz) doldurayım mı, boş mu bırakayım?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -1070,7 +1110,7 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "karıştırılan çiftler",
+ "siradaki_reels_seri": "phrasal verbs",
  "dolu_slotlar": {
   "2026-12-28 12:15": "070 defter_liste",
   "2026-12-28 16:00": "071 tahta",
@@ -1082,7 +1122,11 @@
   "2026-12-30 12:15": "078 defter_liste",
   "2026-12-30 16:00": "079 tahta",
   "2026-12-30 19:00": "080 dizi_tahmin",
-  "2026-12-30 21:30": "081 kelime"
+  "2026-12-30 21:30": "081 kelime",
+  "2026-12-31 12:15": "082 defter_liste",
+  "2026-12-31 16:00": "083 tahta",
+  "2026-12-31 21:30": "084 kelime",
+  "2026-12-31 19:00": "BOŞ – dizi üretilmedi (olay örgüsü doğrulanamadı: web erişimi yok)"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -1090,7 +1134,7 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "078 B1 (defter), 079 A2 (tahta), 080 B1 (dizi), 081 B1 (kelime)"
+  "son": "082 A2 (defter), 083 A2 (tahta), 084 B2 (kelime)"
  },
  "pasaparola_son": "2026-12-29 (074 B1, 12:15) – SON pasaparola; 30 Ara'dan itibaren KALKTI (Enes 29 Ara), yerine dizi tahmin",
  "kanca_testi": {
@@ -1697,6 +1741,27 @@
     "tarih": "2026-12-29 21:30",
     "varyant": "C (fayda: 'Yurt dışında bir restoranda menüyü anlamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran MENÜYÜ ANLAR MISIN? + rozet 20 KELİME · 2 SANİYE; aydınlık kart K3)",
     "buffer": "6b33587413c76ae062265ed9",
+    "olcum": null
+   },
+   {
+    "no": "082",
+    "tarih": "2026-12-31 12:15",
+    "varyant": "kalıp defteri: 'Yeni yıl planını İngilizce nasıl söylersin? Gel, birlikte kuralım.' + ekran “DAHA ÇOK SPOR YAPACAĞIM” NASIL DENİR? + rozet BİRLİKTE KURALIM; müzikli; K2",
+    "buffer": "6b35fcd4066df54c82ecc28a",
+    "olcum": null
+   },
+   {
+    "no": "083",
+    "tarih": "2026-12-31 16:00",
+    "varyant": "B (yaygın hata: 'Çoğu kişi, bana ödünç ver demek için borrow me der. Ama bu yanlış. Doğrusu ne?' + ekran “BORROW ME” YANLIŞ + rozet 6 ÖRNEK · 1 KURAL; anlatımlı tahta; MÜZİKSİZ; K1)",
+    "buffer": "6b35fcd51ce30ac4b7544e0e",
+    "olcum": null
+   },
+   {
+    "no": "084",
+    "tarih": "2026-12-31 21:30",
+    "varyant": "C (fayda: 'Yurt dışında ev kiralamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran EV SAHİBİNİ ANLAR MISIN? + rozet 20 KELİME · 2 SANİYE; K3)",
+    "buffer": "6b35fcd5897ea29066ec46a6",
     "olcum": null
    }
   ],
@@ -3466,15 +3531,120 @@
     }
    ],
    "bulgu": "Anlam defteri 070 (geç kalıyorum) ölçüm anında ~31 saatte 9.024 izlenme / 244 kayıt ile 040'tan beri kanalın en iyisi; 068 kalıp defteri 5.746 / 174. İki defter türü de kelime testlerinin (0,3-2,3 bin) çok üstünde; 067 pasaparola ve 069 doktor testi 27 Ara'da 270-360 izlenmede kaldı."
+  },
+  "olcum_31_ara": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-30 15:28Z (saat = yayından 31 Ara 06:50Z'ye). 072 ve 080-081 metrik yok; 071 Buffer yetki hatası.",
+   "48sa_ustu": [
+    {
+     "no": "070",
+     "izlenme": 9256,
+     "kayit": 252,
+     "paylasim": 34,
+     "ort_izleme_sn": 12.09,
+     "saat": 70
+    },
+    {
+     "no": "068",
+     "izlenme": 5986,
+     "kayit": 177,
+     "paylasim": 34,
+     "ort_izleme_sn": 14.84,
+     "saat": 90
+    },
+    {
+     "no": "069",
+     "izlenme": 286,
+     "kayit": 4,
+     "paylasim": 0,
+     "ort_izleme_sn": 14.44,
+     "saat": 84
+    },
+    {
+     "no": "067",
+     "izlenme": 387,
+     "kayit": 3,
+     "paylasim": 0,
+     "ort_izleme_sn": 26.28,
+     "saat": 94
+    },
+    {
+     "no": "065",
+     "izlenme": 2344,
+     "kayit": 62,
+     "paylasim": 21,
+     "ort_izleme_sn": 22.74,
+     "saat": 108
+    },
+    {
+     "no": "064",
+     "izlenme": 1826,
+     "kayit": 32,
+     "paylasim": 9,
+     "ort_izleme_sn": 10.76,
+     "saat": 114
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "077",
+     "izlenme": 3186,
+     "kayit": 96,
+     "paylasim": 14,
+     "ort_izleme_sn": 30.63,
+     "saat": 36
+    },
+    {
+     "no": "073",
+     "varyant": "dizi tahmin",
+     "izlenme": 2158,
+     "kayit": 5,
+     "paylasim": 9,
+     "ort_izleme_sn": 19.84,
+     "saat": 39
+    },
+    {
+     "no": "075",
+     "izlenme": 1966,
+     "kayit": 20,
+     "paylasim": 5,
+     "ort_izleme_sn": 10.52,
+     "saat": 42
+    },
+    {
+     "no": "074",
+     "izlenme": 1327,
+     "kayit": 13,
+     "paylasim": 0,
+     "ort_izleme_sn": 17.05,
+     "saat": 46
+    },
+    {
+     "no": "078",
+     "izlenme": 1734,
+     "kayit": 29,
+     "paylasim": 8,
+     "ort_izleme_sn": 10.77,
+     "saat": 22
+    },
+    {
+     "no": "079",
+     "izlenme": 1376,
+     "kayit": 8,
+     "paylasim": 0,
+     "ort_izleme_sn": 10.66,
+     "saat": 18
+    }
+   ],
+   "bulgu": "Restoran kelime testi 077 ~36 saatte 3.186 izlenme, 96 kayıt ve 30,6 sn ortalama izlemeyle kelime testlerinin en iyisi (069 doktor: 286); ilk dizi tahmin 073 2.158 izlenme ve 19,8 sn izleme aldı ama sadece 5 kayıt: izleniyor, kaydedilmiyor."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-28/2027-01-03",
-  "tahta": 2,
-  "defter": 3,
-  "kelime": 3,
+  "tahta": 3,
+  "defter": 4,
+  "kelime": 4,
   "pasaparola": 1,
-  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün)",
+  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün); 31 Ara: defter A + tahta + kelime (dizi atlandı: Ezel olay örgüsü doğrulanamadı)",
   "onceki": {
    "hafta": "2026-12-21/27",
    "tahta": 3,
@@ -3486,8 +3656,8 @@
   "karusel": 0,
   "dizi": 2
  },
- "defter_sistemi_sonraki": "A (kalıp) – 2026-12-31",
- "muziksiz_son": "079 (2026-12-30 tahta); sonraki müziksiz ~083 civarı",
+ "defter_sistemi_sonraki": "B (anlam) – 2027-01-01",
+ "muziksiz_son": "083 (2026-12-31 tahta); sonraki müziksiz ~087 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
