@@ -1,5 +1,5 @@
 {
- "dosya_no": 85,
+ "dosya_no": 86,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
@@ -927,6 +927,18 @@
    "tarih": "2026-12-31 21:30",
    "durum": "planlandı",
    "buffer": "6b35fcd5897ea29066ec46a6"
+  },
+  {
+   "no": "085",
+   "tur": "dinleme",
+   "format": "dizi_tahmin",
+   "seviye": "B1",
+   "konu": "İngilizce anlatılan ünlü yabancı filmi tahmin et #1 (cevap Titanic 1997; videoda/açıklamada söylenmez) – Ezel doğrulanamadığı için",
+   "klasor": "reels/085-film-tahmin1",
+   "tarih": "2026-12-31 19:00",
+   "durum": "planlandı (Enes 31 Ara: 'Ezel'i yapamıyorsan yabancı ünlü bir film için yap')",
+   "buffer": "6b36066b066df54c82f10166",
+   "cevap": "Titanic (1997)"
   }
  ],
  "kuyruk": {
@@ -956,7 +968,7 @@
   ],
   "defter_anlam": [],
   "dizi": [
-   "Ezel (31 Ara'da web erişimi olmadığı için yapılamadı, sıradaki)",
+   "Ezel",
    "Leyla ile Mecnun",
    "Muhteşem Yüzyıl",
    "Yaprak Dökümü",
@@ -973,7 +985,8 @@
    "Diriliş: Ertuğrul",
    "İşler Güçler",
    "Hekimoğlu"
-  ]
+  ],
+  "film": []
  },
  "sorular": [
   {
@@ -1089,7 +1102,7 @@
   {
    "tarih": "2026-12-31",
    "soru": "31 Ara dizi (Ezel) yapılamadı: bu çalışmada web sayfalarına erişim izni yoktu, olay örgüsü doğrulanamadı; 19:00 boş kaldı. Dizi günlerinde web erişimi kapalı kalırsa o slotu hazır bekleyen videolardan biriyle (051 gramer quiz / 052 kitchen-cuisine / 066 telaffuz) doldurayım mı, boş mu bırakayım?",
-   "cevap": null
+   "cevap": "Enes 31 Ara: 'Yabancı ünlü bir film için yap Ezel'i yapamıyorsan' → 085 Titanic 19:00. Kalıcı kural mı olsun, sorulacak."
   }
  ],
  "fikirler": [
@@ -1126,7 +1139,7 @@
   "2026-12-31 12:15": "082 defter_liste",
   "2026-12-31 16:00": "083 tahta",
   "2026-12-31 21:30": "084 kelime",
-  "2026-12-31 19:00": "BOŞ – dizi üretilmedi (olay örgüsü doğrulanamadı: web erişimi yok)"
+  "2026-12-31 19:00": "085 dizi_tahmin (film: Titanic, Ezel yerine)"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -1762,6 +1775,13 @@
     "tarih": "2026-12-31 21:30",
     "varyant": "C (fayda: 'Yurt dışında ev kiralamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran EV SAHİBİNİ ANLAR MISIN? + rozet 20 KELİME · 2 SANİYE; K3)",
     "buffer": "6b35fcd5897ea29066ec46a6",
+    "olcum": null
+   },
+   {
+    "no": "085",
+    "tarih": "2026-12-31 19:00",
+    "varyant": "film tahmin: 'Sana çok ünlü bir filmi İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?' + ekran HANGİ FİLM? + rozet 10 İPUCU · İNGİLİZCE; hoca hep ekranda; müzikli",
+    "buffer": "6b36066b066df54c82f10166",
     "olcum": null
    }
   ],
@@ -3644,7 +3664,7 @@
   "defter": 4,
   "kelime": 4,
   "pasaparola": 1,
-  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün); 31 Ara: defter A + tahta + kelime (dizi atlandı: Ezel olay örgüsü doğrulanamadı)",
+  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün); 31 Ara: defter A + tahta + kelime + film tahmin 085 (Ezel doğrulanamadı, Enes: yabancı film)",
   "onceki": {
    "hafta": "2026-12-21/27",
    "tahta": 3,
@@ -3654,7 +3674,7 @@
    "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
   },
   "karusel": 0,
-  "dizi": 2
+  "dizi": 3
  },
  "defter_sistemi_sonraki": "B (anlam) – 2027-01-01",
  "muziksiz_son": "083 (2026-12-31 tahta); sonraki müziksiz ~087 civarı",
