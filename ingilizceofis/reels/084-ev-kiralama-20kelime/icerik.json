@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 84,
+ "seviye": "B2",
+ "konu": "EV KİRALARKEN DUYDUĞUN 20 KELİME (B1-B2 karışık)",
+ "kanca_ekran": "EV SAHİBİNİ ANLAR MISIN?",
+ "ust": "EV KİRALARKEN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışında ev kiralamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Balcony.",
+   {
+    "en": "Balcony",
+    "tr": "balkon",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Balkon.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Landlord.",
+   {
+    "en": "Landlord",
+    "tr": "ev sahibi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ev sahibi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Stairs.",
+   {
+    "en": "Stairs",
+    "tr": "merdiven",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Merdiven.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Deposit.",
+   {
+    "en": "Deposit",
+    "tr": "depozito",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Depozito.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tenant.",
+   {
+    "en": "Tenant",
+    "tr": "kiracı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kiracı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Furnished.",
+   {
+    "en": "Furnished",
+    "tr": "eşyalı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Eşyalı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Laundry.",
+   {
+    "en": "Laundry",
+    "tr": "çamaşır",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çamaşır.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Plumber.",
+   {
+    "en": "Plumber",
+    "tr": "tesisatçı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Tesisatçı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Move in.",
+   {
+    "en": "Move in",
+    "tr": "eve taşınmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Eve taşınmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Lease.",
+   {
+    "en": "Lease",
+    "tr": "kira sözleşmesi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kira sözleşmesi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Doorbell.",
+   {
+    "en": "Doorbell",
+    "tr": "kapı zili",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kapı zili.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Leak.",
+   {
+    "en": "Leak",
+    "tr": "sızıntı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sızıntı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Roommate.",
+   {
+    "en": "Roommate",
+    "tr": "ev arkadaşı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ev arkadaşı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Utilities.",
+   {
+    "en": "Utilities",
+    "tr": "faturalar (su, elektrik)",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Faturalar.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Basement.",
+   {
+    "en": "Basement",
+    "tr": "bodrum",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bodrum.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Real estate agent.",
+   {
+    "en": "Real estate agent",
+    "tr": "emlakçı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Emlakçı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mold.",
+   {
+    "en": "Mold",
+    "tr": "küf",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Küf.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Monthly.",
+   {
+    "en": "Monthly",
+    "tr": "aylık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Aylık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "For rent.",
+   {
+    "en": "For rent",
+    "tr": "kiralık",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kiralık.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Move out.",
+   {
+    "en": "Move out",
+    "tr": "evden çıkmak",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Evden çıkmak.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Balcony",
+   "balkon"
+  ],
+  [
+   "Landlord",
+   "ev sahibi"
+  ],
+  [
+   "Stairs",
+   "merdiven"
+  ],
+  [
+   "Deposit",
+   "depozito"
+  ],
+  [
+   "Tenant",
+   "kiracı"
+  ],
+  [
+   "Furnished",
+   "eşyalı"
+  ],
+  [
+   "Laundry",
+   "çamaşır"
+  ],
+  [
+   "Plumber",
+   "tesisatçı"
+  ],
+  [
+   "Move in",
+   "eve taşınmak"
+  ],
+  [
+   "Lease",
+   "kira sözleşmesi"
+  ],
+  [
+   "Doorbell",
+   "kapı zili"
+  ],
+  [
+   "Leak",
+   "sızıntı"
+  ],
+  [
+   "Roommate",
+   "ev arkadaşı"
+  ],
+  [
+   "Utilities",
+   "faturalar (su, elektrik)"
+  ],
+  [
+   "Basement",
+   "bodrum"
+  ],
+  [
+   "Real estate agent",
+   "emlakçı"
+  ],
+  [
+   "Mold",
+   "küf"
+  ],
+  [
+   "Monthly",
+   "aylık"
+  ],
+  [
+   "For rent",
+   "kiralık"
+  ],
+  [
+   "Move out",
+   "evden çıkmak"
+  ]
+ ],
+ "kaynak": "Princeton WordNet 3.0: balcony.n.02, landlord.n.01 'a landowner who leases to others', stairs.n.01, deposit (kira teminatı; FreeDict 'depozito, teminat akçesi'), tenant.n.01 'someone who pays rent to use land or a building', furnished.a.01 / furnish.v.02 'provide or equip with furniture', laundry.n.01 'garments… that can be cleaned', plumber.n.01 'installs and repairs pipes', move_in.v.03 'move into a new house or office', lease.n.02 'a contract granting use or occupation of property', doorbell.n.01, leak.n.01 'an accidental hole that allows something (fluid…) to enter or escape', roommate.n.01, utility.n.03 'the service (electric power or water…) provided by a public utility', basement.n.01, real_estate_broker.n.01, mold (FreeDict 'küf'; AmE yazımı, BrE mould), monthly.s.01, move_out.v.02 'move out of one's old house'. FreeDict eng-tur: balkon, kiraya veren mal sahibi, (çoğ.) merdiven, depozito, kiracı, döşemek/döşeli, çamaşır (laundry: çamaşır yıkama, kirli çamaşır), su borusu tesisatçısı, kira kontratı, sızıntı, bodrum katı, emlâkçı (realtor), küf, aylık, kira (rent). CEFR (cefrpy): balcony/stairs A2, landlord/furnished/basement/monthly B1, deposit/laundry/plumber/lease/leak/roommate/utility/mold B2. Önceki kelime testleri/pasaparolalarla tekrar yok (rent, bill, contract, elevator, heating, key, neighbor, noise, repair, rubbish, spacious elendi). Not: 31 Ara'da Oxford/Cambridge sayfalarına bu ortamdan erişilemedi. 31 Ara."
+}

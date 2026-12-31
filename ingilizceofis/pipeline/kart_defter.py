@@ -66,7 +66,7 @@ def render(folder, out, muzik=None):
                     for j, ln in enumerate(NL[k]): K.reveal_text(L, (TX, y + 148 + j * 42), ln, fNT, p["ok"], max(0, min(1, (t - b) / 1.0 * len(NL[k]) - j)))
         img.alpha_composite(L)
         lk = Z[2 + G * (n - 1)]
-        if t >= lk + 0.4: S.big_chip(img, min(y1 - 70, ys[-1] + hs[-1] + 60), "CEVABI YORUMA YAZ", t - lk - 0.4, size=80)
+        if t >= lk + 0.4: S.big_chip(img, min(y1 - (0 if AN else 70), ys[-1] + hs[-1] + 60), "CEVABI YORUMA YAZ", t - lk - 0.4, size=80)
         img.convert("RGB").save(os.path.join(fr, f"{i:05d}.jpg"), quality=90)
     if only: print("önizleme", round(t_exit, 2), Z); return
     vid = "/tmp/kart_defter_v.mp4"

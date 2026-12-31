@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 82,
+ "konu": "YENİ YIL PLANLARI: …-ECEĞİM → I'm going to + fiil (plan, 4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "sistem": "A (kalıp)",
+ "baslik": "YENİ YILDA …-ECEĞİM",
+ "kanca_ekran": "“DAHA ÇOK SPOR YAPACAĞIM” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Daha çok spor yapacağım.",
+   "I'm going to exercise more."
+  ],
+  [
+   "Sigarayı bırakacağım.",
+   "I'm going to quit smoking."
+  ],
+  [
+   "Daha çok kitap okuyacağım.",
+   "I'm going to read more books."
+  ],
+  [
+   "İngilizce öğreneceğim.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yeni yıl planını İngilizce nasıl söylersin? Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Daha çok spor yapacağım."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm going to exercise more."
+  ],
+  [
+   "hoca",
+   "",
+   "Yapacağım, yani bir planın var: I'm going to. Sonra fiil yalın hâliyle gelir: exercise, spor yapmak. Daha çok, more, en sona gelir."
+  ],
+  [
+   "hoca",
+   "",
+   "Sigarayı bırakacağım."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm going to quit smoking."
+  ],
+  [
+   "hoca",
+   "",
+   "Kalıp aynı, sadece fiil değişti. Quit, bırakmak. Bıraktığın şey bir alışkanlıksa ing takısı alır: smoking."
+  ],
+  [
+   "hoca",
+   "",
+   "Daha çok kitap okuyacağım."
+  ],
+  [
+   "hoca",
+   "",
+   "I'm going to read more books."
+  ],
+  [
+   "hoca",
+   "",
+   "Read, okumak. Burada more, kitaptan önce gelir: more books, daha çok kitap."
+  ],
+  [
+   "hoca",
+   "",
+   "İngilizce öğreneceğim."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Öğrenmek, learn. I'm going to ile başlamayı unutma. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I'm going to learn English.",
+ "anlatim": true,
+ "notlar": [
+  "I'm going to + fiil = …-eceğim (plan) · exercise = spor yapmak",
+  "quit = bırakmak · quit + -ing: quit smoking",
+  "read = okumak · more books = daha çok kitap",
+  "ipucu: öğrenmek = learn"
+ ],
+ "kaynak": "going to + fiil plan/niyet: Princeton WordNet 3.0 örnekleri (shakily.r.02 \"I'm going to make you a cup of tea\", cold_feet.n.01 \"I was going to tell him\"); exercise: WordNet exercise.n.01 'exerting your muscles… to keep fit', exercise.v.04 'works out'; FreeDict eng-tur exercise 'talim, uygulama'. quit + -ing: WordNet discontinue.v.01 'put an end to a state or an activity' ('Quit teasing your little brother'), cold_turkey.n.02 'he quit smoking cold turkey'; FreeDict quit 'bırakmak, vazgeçmek'. read, book, learn: WordNet + FreeDict (okumak, kitap, öğrenmek). CEFR (cefrpy): exercise A2, quit B1, read/book/learn A1. Not: 31 Ara'da Oxford/Cambridge sayfalarına bu ortamdan erişilemedi; iki kaynak WordNet + FreeDict. 31 Ara.",
+ "parcalar": [
+  3,
+  1,
+  1,
+  9,
+  1,
+  1,
+  6,
+  1,
+  1,
+  6,
+  1,
+  5
+ ]
+}

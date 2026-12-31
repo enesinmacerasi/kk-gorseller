@@ -1,0 +1,120 @@
+{
+ "format": "tahta",
+ "anlatim": true,
+ "dosya_no": 83,
+ "seviye": "A2",
+ "seri": "BORROW MU LEND Mİ?",
+ "baslik_ekran": "BORROW MU LEND Mİ?",
+ "konu": "KARIŞTIRILAN ÇİFTLER #4 anlatımlı: borrow / lend (lend me your pen, borrow a book, lend him money, borrow your car, borrow it from, lend it to)",
+ "tur": "kelime_farki",
+ "kanca_ekran": "“BORROW ME” YANLIŞ",
+ "rozet": "6 ÖRNEK · 1 KURAL",
+ "basliklar": [
+  "BORROW/LEND",
+  "ANSWER"
+ ],
+ "muziksiz": true,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Çoğu kişi, bana ödünç ver demek için borrow me der. Ama bu yanlış. Doğrusu ne?"
+  ],
+  [
+   "hoca",
+   "",
+   "Bana kalemini ödünç ver. Kalemi veren sensin.",
+   [
+    "… me your pen",
+    "lend me your pen",
+    "bana kalemini ödünç ver"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Lend me your pen. Veren kişi lend kullanır. Can you lend me your pen?"
+  ],
+  [
+   "hoca",
+   "",
+   "Kütüphaneden kitap ödünç almak. Bu sefer alan sensin.",
+   [
+    "… a book",
+    "borrow a book",
+    "kitap ödünç almak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Borrow a book. Alan kişi borrow kullanır. I borrowed a book from the library."
+  ],
+  [
+   "hoca",
+   "",
+   "Ona para ödünç vermek. Parayı veren sensin.",
+   [
+    "… him money",
+    "lend him money",
+    "ona para ödünç vermek"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Lend him money. Geçmiş hâli lent. I lent him some money."
+  ],
+  [
+   "hoca",
+   "",
+   "Arabanı ödünç alabilir miyim? Arabayı alan benim.",
+   [
+    "Can I … your car?",
+    "Can I borrow your car?",
+    "arabanı ödünç alabilir miyim?"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Can I borrow your car? I'll bring it back tomorrow."
+  ],
+  [
+   "hoca",
+   "",
+   "Bir arkadaştan ödünç almak. Kimden aldığını from ile söylersin.",
+   [
+    "… it from a friend",
+    "borrow it from a friend",
+    "arkadaştan ödünç almak"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "Borrow it from a friend. I borrowed this jacket from a friend."
+  ],
+  [
+   "hoca",
+   "",
+   "Sana ödünç verebilirim. Kime verdiğini to ile söylersin.",
+   [
+    "I can … it to you",
+    "I can lend it to you",
+    "sana ödünç verebilirim"
+   ]
+  ],
+  [
+   "hoca",
+   "",
+   "I can lend it to you. Kural basit: alan borrow, veren lend."
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kaynak": "borrow = ödünç almak: Princeton WordNet 3.0 borrow.v.01 'get temporarily' ('May I borrow your lawn mower?'; coolly.r.01 'borrowed a knife from his brigade Major'); FreeDict eng-tur borrow 'ödünç almak, borç almak'. lend = ödünç vermek: WordNet lend.v.02 'give temporarily; let have for a limited time' ('I will lend you my car', 'loan me some money'); FreeDict eng-tur lend '(lent) ödünç vermek'. Geçmiş hâli lent: FreeDict '(lent)'. 'borrow me' kurulmaz: borrow kişiyi nesne almaz, kimden aldığın from ile (WordNet örnekleri). CEFR (cefrpy): borrow A1-A2, lend A2. Not: 31 Ara'da Oxford/Cambridge sayfalarına bu ortamdan erişilemedi; iki kaynak WordNet + FreeDict. Önceki karıştırılan çiftler (make/do, say/tell, kitchen/cuisine) ile tekrar yok. 31 Ara."
+}
