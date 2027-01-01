@@ -1,5 +1,5 @@
 {
- "dosya_no": 86,
+ "dosya_no": 90,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
@@ -939,6 +939,53 @@
    "durum": "planlandı (Enes 31 Ara: 'Ezel'i yapamıyorsan yabancı ünlü bir film için yap')",
    "buffer": "6b36066b066df54c82f10166",
    "cevap": "Titanic (1997)"
+  },
+  {
+   "no": "086",
+   "tur": "dinleme",
+   "format": "dizi_tahmin",
+   "seviye": "B1",
+   "konu": "İngilizce anlatılan Türk dizisini tahmin et #3 (cevap Ezel; videoda/açıklamada söylenmez)",
+   "klasor": "reels/086-dizi-tahmin3",
+   "tarih": "2027-01-01 12:15",
+   "durum": "planlandı",
+   "buffer": "6b374e167dc5efb2731511d9",
+   "cevap": "Ezel"
+  },
+  {
+   "no": "087",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "A2",
+   "sistem": "B (anlam)",
+   "konu": "KUSURA BAKMA (anlam): Sorry I'm late / My bad / Sorry, I didn't mean that; 4. 'Bir daha olmayacak' boş, yorumda (It won't happen again.)",
+   "klasor": "reels/087-kusura-bakma",
+   "tarih": "2027-01-01 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b374e17392b2fb2d38e0d13"
+  },
+  {
+   "no": "088",
+   "tur": "dinleme",
+   "format": "dizi_tahmin",
+   "seviye": "B1",
+   "konu": "İngilizce anlatılan Türk dizisini tahmin et #4 (cevap Leyla ile Mecnun; videoda/açıklamada söylenmez)",
+   "klasor": "reels/088-dizi-tahmin4",
+   "tarih": "2027-01-01 19:00",
+   "durum": "planlandı (Cuma 2. dizi, karusel yerine)",
+   "buffer": "6b374e175871fb99d5468485",
+   "cevap": "Leyla ile Mecnun"
+  },
+  {
+   "no": "089",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B1",
+   "konu": "bankada duyduğun 20 kelime (account…cheque, B1 ağırlıklı), 2 sn",
+   "klasor": "reels/089-banka-20kelime",
+   "tarih": "2027-01-01 21:30",
+   "durum": "planlandı",
+   "buffer": "6b374e184ded4d9c91ce3d0f"
   }
  ],
  "kuyruk": {
@@ -946,7 +993,6 @@
   "gunluk_kalip": [
    "Hesap lütfen (check/bill)",
    "Rica ederim (you're welcome / no worries)",
-   "Kusura bakma",
    "Hayırlı olsun",
    "Eline sağlık",
    "Görüşürüz çeşitleri"
@@ -968,8 +1014,6 @@
   ],
   "defter_anlam": [],
   "dizi": [
-   "Ezel",
-   "Leyla ile Mecnun",
    "Muhteşem Yüzyıl",
    "Yaprak Dökümü",
    "Kurtlar Vadisi",
@@ -1103,6 +1147,11 @@
    "tarih": "2026-12-31",
    "soru": "31 Ara dizi (Ezel) yapılamadı: bu çalışmada web sayfalarına erişim izni yoktu, olay örgüsü doğrulanamadı; 19:00 boş kaldı. Dizi günlerinde web erişimi kapalı kalırsa o slotu hazır bekleyen videolardan biriyle (051 gramer quiz / 052 kitchen-cuisine / 066 telaffuz) doldurayım mı, boş mu bırakayım?",
    "cevap": "Enes 31 Ara: 'Yabancı ünlü bir film için yap Ezel'i yapamıyorsan' → 085 Titanic 19:00. Kalıcı kural mı olsun, sorulacak."
+  },
+  {
+   "tarih": "2027-01-01",
+   "soru": "Dizi tahmin videoları çok izleniyor ama az kaydediliyor (080: 4.492 izlenme / 14 kayıt). Sonuna 'bu 8 kelimeyi kaydet' diye kısa bir kelime listesi ekranı koyalım mı?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -1139,7 +1188,11 @@
   "2026-12-31 12:15": "082 defter_liste",
   "2026-12-31 16:00": "083 tahta",
   "2026-12-31 21:30": "084 kelime",
-  "2026-12-31 19:00": "085 dizi_tahmin (film: Titanic, Ezel yerine)"
+  "2026-12-31 19:00": "085 dizi_tahmin (film: Titanic, Ezel yerine)",
+  "2027-01-01 12:15": "086 dizi_tahmin (Ezel)",
+  "2027-01-01 16:00": "087 defter_liste B",
+  "2027-01-01 19:00": "088 dizi_tahmin (Leyla ile Mecnun)",
+  "2027-01-01 21:30": "089 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -1147,7 +1200,7 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "082 A2 (defter), 083 A2 (tahta), 084 B2 (kelime)"
+  "son": "087 A2 (defter), 088 B1 (dizi), 089 B1 (kelime)"
  },
  "pasaparola_son": "2026-12-29 (074 B1, 12:15) – SON pasaparola; 30 Ara'dan itibaren KALKTI (Enes 29 Ara), yerine dizi tahmin",
  "kanca_testi": {
@@ -1782,6 +1835,34 @@
     "tarih": "2026-12-31 19:00",
     "varyant": "film tahmin: 'Sana çok ünlü bir filmi İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?' + ekran HANGİ FİLM? + rozet 10 İPUCU · İNGİLİZCE; hoca hep ekranda; müzikli",
     "buffer": "6b36066b066df54c82f10166",
+    "olcum": null
+   },
+   {
+    "no": "086",
+    "tarih": "2027-01-01 12:15",
+    "varyant": "dizi tahmin: 'Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?' + ekran HANGİ TÜRK DİZİSİ? + rozet 10 İPUCU · İNGİLİZCE; hoca hep ekranda; müzikli",
+    "buffer": "6b374e167dc5efb2731511d9",
+    "olcum": null
+   },
+   {
+    "no": "087",
+    "tarih": "2027-01-01 16:00",
+    "varyant": "anlam defteri: 'Kusura bakma cümlesini kelime kelime çevirme. Gel, birlikte kuralım.' + ekran “KUSURA BAKMA” NASIL DENİR? + rozet BİRLİKTE KURALIM; MÜZİKSİZ; K2",
+    "buffer": "6b374e17392b2fb2d38e0d13",
+    "olcum": null
+   },
+   {
+    "no": "088",
+    "tarih": "2027-01-01 19:00",
+    "varyant": "dizi tahmin (086 ile aynı kanca); müzikli",
+    "buffer": "6b374e175871fb99d5468485",
+    "olcum": null
+   },
+   {
+    "no": "089",
+    "tarih": "2027-01-01 21:30",
+    "varyant": "C (fayda: 'Yurt dışında bankada işini halletmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran BANKACIYI ANLAR MISIN? + rozet 20 KELİME · 2 SANİYE; K3)",
+    "buffer": "6b374e184ded4d9c91ce3d0f",
     "olcum": null
    }
   ],
@@ -3656,15 +3737,121 @@
     }
    ],
    "bulgu": "Restoran kelime testi 077 ~36 saatte 3.186 izlenme, 96 kayıt ve 30,6 sn ortalama izlemeyle kelime testlerinin en iyisi (069 doktor: 286); ilk dizi tahmin 073 2.158 izlenme ve 19,8 sn izleme aldı ama sadece 5 kayıt: izleniyor, kaydedilmiyor."
+  },
+  "olcum_1_oca": {
+   "not": "list_posts includeMetrics, metrikler 2026-12-31 14:29Z (saat = yayından 1 Oca 07:30Z'ye). 072, 084, 085 metrik yok.",
+   "48sa_ustu": [
+    {
+     "no": "077",
+     "izlenme": 3344,
+     "kayit": 97,
+     "paylasim": 16,
+     "ort_izleme_sn": 30.32,
+     "saat": 61
+    },
+    {
+     "no": "073",
+     "izlenme": 2391,
+     "kayit": 5,
+     "paylasim": 9,
+     "ort_izleme_sn": 19.8,
+     "saat": 64,
+     "varyant": "dizi tahmin"
+    },
+    {
+     "no": "075",
+     "izlenme": 2014,
+     "kayit": 20,
+     "paylasim": 5,
+     "ort_izleme_sn": 10.48,
+     "saat": 66
+    },
+    {
+     "no": "074",
+     "izlenme": 1361,
+     "kayit": 13,
+     "paylasim": 0,
+     "ort_izleme_sn": 16.99,
+     "saat": 70
+    },
+    {
+     "no": "070",
+     "izlenme": 9459,
+     "kayit": 254,
+     "paylasim": 35,
+     "ort_izleme_sn": 12.08,
+     "saat": 94
+    },
+    {
+     "no": "068",
+     "izlenme": 6070,
+     "kayit": 181,
+     "paylasim": 34,
+     "ort_izleme_sn": 14.81,
+     "saat": 114
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "078",
+     "izlenme": 2102,
+     "kayit": 37,
+     "paylasim": 8,
+     "ort_izleme_sn": 10.75,
+     "saat": 46
+    },
+    {
+     "no": "079",
+     "izlenme": 1753,
+     "kayit": 12,
+     "paylasim": 3,
+     "ort_izleme_sn": 10.62,
+     "saat": 42
+    },
+    {
+     "no": "080",
+     "izlenme": 4492,
+     "kayit": 14,
+     "paylasim": 4,
+     "ort_izleme_sn": 23.06,
+     "saat": 40,
+     "varyant": "dizi tahmin"
+    },
+    {
+     "no": "081",
+     "izlenme": 1563,
+     "kayit": 25,
+     "paylasim": 3,
+     "ort_izleme_sn": 13.67,
+     "saat": 37
+    },
+    {
+     "no": "082",
+     "izlenme": 1164,
+     "kayit": 7,
+     "paylasim": 3,
+     "ort_izleme_sn": 6.13,
+     "saat": 22
+    },
+    {
+     "no": "083",
+     "izlenme": 932,
+     "kayit": 25,
+     "paylasim": 2,
+     "ort_izleme_sn": 10.05,
+     "saat": 18
+    }
+   ],
+   "bulgu": "İkinci dizi tahmin 080 (Avrupa Yakası) ölçümde ~24 saatte 4.492 izlenme ve 23 sn ortalama izlemeyle son haftanın defterler dışındaki en iyisi (073: 2.391); ama iki dizi videosu da az kaydediliyor (14 ve 5). Defterler kayıtta önde: 070 254, 068 181."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-28/2027-01-03",
   "tahta": 3,
-  "defter": 4,
-  "kelime": 4,
+  "defter": 5,
+  "kelime": 5,
   "pasaparola": 1,
-  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün); 31 Ara: defter A + tahta + kelime + film tahmin 085 (Ezel doğrulanamadı, Enes: yabancı film)",
+  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün); 31 Ara: defter A + tahta + kelime + film tahmin 085 (Ezel doğrulanamadı, Enes: yabancı film); 1 Oca: dizi 086 Ezel + defter B + dizi 088 Leyla ile Mecnun (Cuma 2. dizi) + kelime",
   "onceki": {
    "hafta": "2026-12-21/27",
    "tahta": 3,
@@ -3674,10 +3861,10 @@
    "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
   },
   "karusel": 0,
-  "dizi": 3
+  "dizi": 5
  },
- "defter_sistemi_sonraki": "B (anlam) – 2027-01-01",
- "muziksiz_son": "083 (2026-12-31 tahta); sonraki müziksiz ~087 civarı",
+ "defter_sistemi_sonraki": "A (kalıp) – 2027-01-02",
+ "muziksiz_son": "087 (2027-01-01 defter); sonraki müziksiz ~091 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
