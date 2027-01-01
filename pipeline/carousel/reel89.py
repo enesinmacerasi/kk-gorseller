@@ -1,4 +1,4 @@
-"""Reels 89 (1 Ocak 2027 15:30, e-kitaplar, indirimsiz sade kapanış): 'VOTKAYI MEYVE SUYU YERİNE SODAYLA İÇ! LİMON SIK.'
+"""Reels 89 (1 Ocak 2027 15:30, e-kitaplar, kapanış %5 indirim (Enes, 1 Ocak 2027)): 'VOTKAYI MEYVE SUYU YERİNE SODAYLA İÇ! LİMON SIK.'
 Kaynak: healthline.com/health/food-nutrition/vodka-calories (votka 'Sugar: 0 g'; portakal suyu 1 bardak 117 kalori, 20,3 g şeker;
 'soda water or club soda with a squeeze of lemon or lime' düşük şekerli karışım), vinepair.com/articles/calorie-count-in-every-spirit-
 and-cocktail-ingredient (club soda 0 kalori, portakal suyu 13 kalori/oz). Ölçü YOK, marka YOK, gaz uyarısı YOK. Ses r89.
@@ -73,28 +73,28 @@ def frame(fi):
             u = min(1, (lt - 1.0) / .8); paste_c(img, tall(.82, 6, t, 1.4, slices=1 if u >= 1 else 0, bub=True, drop=None if u >= 1 else u), PX, 1300 + bob * .3)
             if lt > 1.9: label(img, PX, 1790, "LİMON", 80)
     elif sc == 4:
-        if lt < 3.26:
+        if lt < 3.36:
             slide(img, 170, "MEYVE SUYUNDA", B(170), CREAM, lt, 0, -1); pop(img, 425, "ŞEKER VE KALORİ VAR", B(140), ACC, lt, .5, rot=-2, pulse=.02)
             paste_c(img, rot(CT, 6 * math.sin(t * 2.5)), PX - 250, 1200 + bob)
             paste_c(img, rot(SB, -6 * math.sin(t * 2.5)), PX + 250, 1200 - bob)
             d = ImageDraw.Draw(img)
             if lt > .9: xmark(d, PX - 250, 850, 90)
-            if lt > 2.38:
+            if lt > 2.51:
                 check(d, PX + 250, 850, 90); label(img, PX + 250, 1700, "SODADA YOK", 74)
             return punch(img, lt)
-        if lt < 5.0:
-            slide(img, 170, "VOTKANIN TADI", B(170), CREAM, lt, 3.26, -1); pop(img, 425, "TEMİZ KALIR", B(170), ACC, lt, 3.6, rot=-2, pulse=.02)
+        if lt < 5.16:
+            slide(img, 170, "VOTKANIN TADI", B(170), CREAM, lt, 3.36, -1); pop(img, 425, "TEMİZ KALIR", B(170), ACC, lt, 3.7, rot=-2, pulse=.02)
             paste_c(img, rot(tall(.82, 6, t, 1.1, slices=1, bub=True), 3 * math.sin(t * 3)), PX, 1250 + bob)
             paste_c(img, rot(VB, 8 * math.sin(t * 2)), PX - 330, 1200 - bob)
-            return punch(img, lt - 3.26)
-        slide(img, 170, "LİMON DA", B(170), CREAM, lt, 5.0, -1); pop(img, 425, "FERAHLIK KATAR", B(160), ACC, lt, 5.3, rot=-2, pulse=.02)
+            return punch(img, lt - 3.36)
+        slide(img, 170, "LİMON DA", B(170), CREAM, lt, 5.16, -1); pop(img, 425, "FERAHLIK KATAR", B(160), ACC, lt, 5.46, rot=-2, pulse=.02)
         for k, x in enumerate((PX - 300, PX, PX + 300)):
-            if lt > 5.2 + k * .25: paste_c(img, rot(LW, 10 * math.sin(t * 3 + k)), x, 1250 + 20 * math.sin(t * 3 + k))
-        return punch(img, lt - 5.0)
+            if lt > 5.36 + k * .25: paste_c(img, rot(LW, 10 * math.sin(t * 3 + k)), x, 1250 + 20 * math.sin(t * 3 + k))
+        return punch(img, lt - 5.16)
     else:
-        cta_kitaplar_sade(img, lt); parade(img, lt, t, tall(.82, 5, t, .42, slices=1))
+        cta_kitaplar_sade(img, lt, indirim="%5"); parade(img, lt, t, tall(.82, 5, t, .42, slices=1))
     return punch(img, lt)
 
 
 go(frame, SC, "reel89_frames", OUT, ONLY, [("kadeh", 0, .2, .4, .5), ("pop", 0, 1.0, .3, .5)] + [("buz", 1, .05 + k * .15, .15, .5) for k in range(6)] +
-   [("dokme", 1, 1.0, .8, .6), ("kopuk_dokme", 2, .2, 1.4, .65), ("plop", 3, 1.75, .3, .5), ("kadeh", 4, .5, .3, .4), ("serefe", 4, 5.3, .8, .45)])
+   [("dokme", 1, 1.0, .8, .6), ("kopuk_dokme", 2, .2, 1.4, .65), ("plop", 3, 1.75, .3, .5), ("kadeh", 4, .5, .3, .4), ("serefe", 4, 5.46, .8, .45)])

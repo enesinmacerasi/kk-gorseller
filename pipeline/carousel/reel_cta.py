@@ -46,7 +46,7 @@ _BKX, _BKY = 520 * _k, 455 * _k  # afişteki kitap yeri (poster koordinatı)
 _TGX, _TGY = 300 * _k, 835 * _k
 
 
-def cta_yilbasi(img, lt, ai=False, fiyat=True):
+def cta_yilbasi(img, lt, ai=False, fiyat=True, indirim=None):
     """Reels kapanışı = final afişi; kitap sağa sola kıpır kıpır sallanır, fiyat etiketi nabız gibi atar, alt bantta YENİ E-KİTAP.
     ai=True (her 4 paylaşımda bir): afişin üstünde '10 YILLIK BAR ŞEFİNDEN' (Enes, 7 Aralık: yapay zeka kısmı kaldırıldı)"""
     k = _ease(lt / .45)
@@ -62,8 +62,9 @@ def cta_yilbasi(img, lt, ai=False, fiyat=True):
         img.alpha_composite(bs, (int(cx - b.width / 2 + 16), int(cy - b.height / 2 + 22)))
         img.alpha_composite(b, (int(cx - b.width / 2), int(cy - b.height / 2)))
         ks = 1 + .06 * math.sin(2 * math.pi * 1.6 * lt)
-        if not fiyat: ks = 0  # 1 Ocak 2027: kampanya bitti, fiyat etiketi yok (Enes'e soruldu)
-        if ks: t = _tg.resize((int(_tg.width * ks), int(_tg.height * ks)), Image.LANCZOS)
+        if not fiyat and not indirim: ks = 0  # 1 Ocak 2027: kampanya bitti, fiyat etiketi yok
+        tg0 = _indirim_tag(indirim) if (indirim and not fiyat) else _tg
+        if ks: t = tg0.resize((int(tg0.width * ks), int(tg0.height * ks)), Image.LANCZOS)
         tx, ty = x0 + _TGX + _tg.width / 2, y0 + _TGY + _tg.height / 2
         if ks: img.alpha_composite(t, (int(tx - t.width / 2), int(ty - t.height / 2)))
     if ai and lt > .5:
@@ -76,6 +77,17 @@ def cta_yilbasi(img, lt, ai=False, fiyat=True):
         if l2:
             while d.textlength(l2, font=f2) > 1000: f2 = FI(f2.size - 2)
             d.text((540 - d.textlength(l2, font=f2) / 2, 1450), l2, font=f2, fill=CREAM)
+
+
+_ITAG = {}
+
+
+def _indirim_tag(txt):
+    """Enes, 1 Ocak 2027: '%5 indirim kalsın' (üç kitapta da); fiyat etiketi yerine yuvarlak indirim etiketi"""
+    if txt not in _ITAG:
+        t = _Y.price_tag(150, l1="", l2=txt, l3="İNDİRİM")
+        _ITAG[txt] = t.resize((int(t.width * _k / _S), int(t.height * _k / _S)), Image.LANCZOS)
+    return _ITAG[txt]
 
 
 _CMT = {}
@@ -241,7 +253,7 @@ def _sade_card():
     return L
 
 
-def cta_kitaplar_sade(img, lt, ai=False):
+def cta_kitaplar_sade(img, lt, ai=False, indirim=None):
     """indirimsiz e-kitaplar kapanışı: üstte E-KİTAPLAR başlığı, iki kapak kayarak gelir ve kıpırdar, altta link hapı.
     ai=True: '10 YILLIK BAR ŞEFİNDEN' bandı"""
     d = ImageDraw.Draw(img); k = _ease(lt / .45)
@@ -253,6 +265,10 @@ def cta_kitaplar_sade(img, lt, ai=False):
     c = c.rotate(1.5 * math.sin(lt * 3), expand=True, resample=Image.BICUBIC)
     sc = min(1, 980 / c.width); c = c.resize((int(c.width * sc), int(c.height * sc)), Image.LANCZOS)
     img.alpha_composite(c, (int(540 - c.width / 2), int(560 + (1 - k) * 200 + 8 * math.sin(lt * 4))))
+    if indirim and lt > .35:
+        tg = _indirim_tag(indirim); ks = 1.25 * (1 + .06 * math.sin(2 * math.pi * 1.6 * lt)) * _ease((lt - .35) / .3)
+        tg = tg.resize((max(1, int(tg.width * ks)), max(1, int(tg.height * ks))), Image.LANCZOS)
+        img.alpha_composite(tg, (int(860 - tg.width / 2), int(1230 - tg.height / 2)))
     d = ImageDraw.Draw(img)
     if ai and lt > .5:
         l1 = "10 YILLIK BAR ŞEFİNDEN"; f1 = B(70); w1 = d.textlength(l1, font=f1)

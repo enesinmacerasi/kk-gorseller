@@ -1,4 +1,4 @@
-"""Reels 90 (1 Ocak 2027 18:30, e-kitaplar, barmen notu, indirimsiz sade kapanış): 'VİSKİDEN SONRA TURŞU SUYU İÇ!' (pickleback)
+"""Reels 90 (1 Ocak 2027 18:30, e-kitaplar, barmen notu, kapanış %5 indirim (Enes, 1 Ocak 2027)): 'VİSKİDEN SONRA TURŞU SUYU İÇ!' (pickleback)
 Kaynak: punchdrink.com/articles/who-invented-the-pickleback-jameson-whiskey-shot (Bushwick Country Club, Brooklyn, barmen Reggie Cunningham,
 2006; 'a dram of whiskey was chased by a shot of straight pickle brine'), mentalfloss.com/food/alcohol/brief-history-pickleback-shot (Mart 2006,
 Brooklyn; 'they completely cut the taste'), diffordsguide.com/cocktails/recipe/2894/pickleback (viski ve soğuk salatalık turşusu suyu iki ayrı
@@ -94,26 +94,26 @@ def frame(fi):
         if lt > .4: label(img, PX - 230, 1650, "ÖNCE", 70)
         if lt > 1.6: label(img, PX + 230, 1650, "SONRA", 70)
     elif sc == 4:
-        if lt < 1.34:
+        if lt < 1.47:
             slide(img, 170, "ADI", B(170), CREAM, lt, 0, -1); pop(img, 425, "PICKLEBACK", B(200), ACC, lt, .2, rot=-2, pulse=.02)
             paste_c(img, rot(small(.7, WHI, t, 1.2), 5 * math.sin(t * 3)), PX - 160, 1250 + bob)
             paste_c(img, rot(small(.7, BRINE, t, 1.2), -5 * math.sin(t * 3)), PX + 160, 1250 - bob)
             return punch(img, lt)
-        if lt < 3.82:
-            skyline(img, lt - 1.34)
-            slide(img, 170, "2006, NEW YORK", B(170), CREAM, lt, 1.34, -1); pop(img, 425, "BİR BARDA DOĞDU", B(160), ACC, lt, 1.7, rot=-2, pulse=.02)
+        if lt < 4.11:
+            skyline(img, lt - 1.47)
+            slide(img, 170, "2006, NEW YORK", B(170), CREAM, lt, 1.47, -1); pop(img, 425, "BİR BARDA DOĞDU", B(160), ACC, lt, 1.83, rot=-2, pulse=.02)
             paste_c(img, rot(small(.7, WHI, t, 1.0), 5 * math.sin(t * 3)), PX - 120, 1700 + bob * .5)
             paste_c(img, rot(small(.7, BRINE, t, 1.0), -5 * math.sin(t * 3)), PX + 120, 1700 - bob * .5)
-            return punch(img, lt - 1.34)
-        slide(img, 170, "TUZU VE EKŞİLİĞİ", B(170), CREAM, lt, 3.82, -1); pop(img, 425, "VİSKİNİN SERT TADINI BASTIRIR", B(110), ACC, lt, 4.2, rot=-2, pulse=.02)
+            return punch(img, lt - 1.47)
+        slide(img, 170, "TUZU VE EKŞİLİĞİ", B(170), CREAM, lt, 4.11, -1); pop(img, 425, "VİSKİNİN SERT TADINI BASTIRIR", B(110), ACC, lt, 4.5, rot=-2, pulse=.02)
         paste_c(img, rot(PJ, 6 * math.sin(t * 2.4)), PX + 220, 1200 - bob)
         paste_c(img, rot(small(.7, WHI, t, 1.3), -6 * math.sin(t * 2)), PX - 240, 1250 + bob)
-        if lt > 6.56: check(ImageDraw.Draw(img), PX - 240, 900, 90)
-        return punch(img, lt - 3.82)
+        if lt > 6.75: check(ImageDraw.Draw(img), PX - 240, 900, 90)
+        return punch(img, lt - 4.11)
     else:
-        cta_kitaplar_sade(img, lt, ai=True); parade(img, lt, t, small(.7, BRINE, t, .5))
+        cta_kitaplar_sade(img, lt, ai=True, indirim="%5"); parade(img, lt, t, small(.7, BRINE, t, .5))
     return punch(img, lt)
 
 
 go(frame, SC, "reel90_frames", OUT, ONLY, [("kadeh", 0, .2, .4, .5), ("pop", 0, 1.0, .3, .5), ("dokme", 1, .3, 1.0, .55),
-   ("kapak", 2, .0, .5, .5), ("dokme_kavanoz", 2, .3, 1.0, .5), ("kadeh", 3, .5, .3, .4), ("kadeh", 3, 1.9, .3, .4), ("kadeh", 4, .2, .3, .4), ("serefe", 4, 6.6, .8, .45)])
+   ("kapak", 2, .0, .5, .5), ("dokme_kavanoz", 2, .3, 1.0, .5), ("kadeh", 3, .5, .3, .4), ("kadeh", 3, 1.9, .3, .4), ("kadeh", 4, .2, .3, .4), ("serefe", 4, 6.8, .8, .45)])

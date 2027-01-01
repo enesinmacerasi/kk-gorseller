@@ -10,9 +10,9 @@ Her gün bu günün aynısı gibi yapılır. Satış getiren 5 Reels'in (cin ton
 | Saat | Paylaşım | Örnek | Kapanış |
 |---|---|---|---|
 | 12:30 | Karusel, SIRALAMA (5 sayfa) | "Manhattan, viski kolanın 2 katından sert." (rk_viski.py) | TARİF |
-| 15:30 | Reels | "Mimosa yaparken önce portakal suyunu dökme!" (reel21.py, ses r21b) | e-kitaplar (indirimsiz): `cta_kitaplar_sade(img, lt)` |
-| 18:30 | Reels, barmen notu | "Viski sodayı çok karıştırma, gazı kaçar!" (reel23.py, r23) | e-kitaplar (indirimsiz): `cta_kitaplar_sade(img, lt, ai=True)` |
-| 21:00 | Reels | "İspanyollar şaraba kola katar!" (reel22.py, r22) | Kalabalığa Kokteyl (fiyatsız): `cta_yilbasi(img, lt, fiyat=False)` |
+| 15:30 | Reels | "Mimosa yaparken önce portakal suyunu dökme!" (reel21.py, ses r21b) | e-kitaplar, %5: `cta_kitaplar_sade(img, lt, indirim="%5")` |
+| 18:30 | Reels, barmen notu | "Viski sodayı çok karıştırma, gazı kaçar!" (reel23.py, r23) | e-kitaplar, %5: `cta_kitaplar_sade(img, lt, ai=True, indirim="%5")` |
+| 21:00 | Reels | "İspanyollar şaraba kola katar!" (reel22.py, r22) | Kalabalığa Kokteyl, %5: `cta_yilbasi(img, lt, fiyat=False, indirim="%5")` |
 
 Her çalışmada: BUGÜN 15:30, 18:30, 21:00 ve YARIN 12:30.
 
@@ -29,14 +29,14 @@ Konu testi (Enes'in 19 Aralık tepkisi): bu içkiyi Türkiye'de insanlar içiyor
 
 ## AÇIKLAMALAR (12 Aralık'taki gibi)
 Sıra: kanca cümlesi, 2-5 cümle yapılış ve neden, satış paragrafı, "Kaydet, ..." + soru + "X seven arkadaşına gönder.", 5 hashtag. 18:30'da "Kaydet"ten önce ayrı satır: "Tarifler 10 yıllık bar şefinden."
-- 15:30 ve 18:30: Ölçüler, yapılış ve barmen notları "100 Klasik Kokteyl" e-kitabında. Yanında da "Evde Kokteyl": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller
-- 21:00: "Ölçüler ve püf noktaları e-kitapta." + "Kalabalığa Kokteyl": sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127
+- 15:30 ve 18:30: Ölçüler, yapılış ve barmen notları "100 Klasik Kokteyl" e-kitabında. Yanında da "Evde Kokteyl": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisi de %5 indirimli. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller
+- 21:00: "Ölçüler ve püf noktaları e-kitapta." + "Kalabalığa Kokteyl": sangria, punch ve parti kokteyllerinden 50 tarif, hepsi 10 kişilik. Şimdi %5 indirimli. Linki profilin açıklama kısmında: shopier.com/konusankokteyller/53810127
 - 12:30: kanca, "Klasik tariflere göre, buzun suyu dahil yaklaşık değerler:" + liste, "Ücretsiz 5 yeni tarif için yorumlara TARİF yaz, göndereyim.", "Kaydet, ...", 5 hashtag. ("DM" yazılmaz; otomatik cevap yoruma bağlı.)
-- Seslendirme kapanışları: e-kitaplar -> "Ölçüler Yüz Klasik Kokteyl kitabında, yanında Evde Kokteyl rehberi var. Linki profilin açıklamasında." Kalabalığa -> "Kalabalığa Kokteyl'de on kişilik elli parti tarifi var. Linki profilin açıklamasında."
+- Seslendirme kapanışları: e-kitaplar -> "Ölçüler Yüz Klasik Kokteyl kitabında, yanında Evde Kokteyl rehberi var. İkisi de yüzde beş indirimli. Linki profilin açıklamasında." Kalabalığa -> "Kalabalığa Kokteyl'de on kişilik elli parti tarifi var, şimdi yüzde beş indirimli. Linki profilin açıklamasında."
 - Geri sayım ("son X gün"), video ortası kitap rozeti (book_badges), 2. satır kitap cümlesi YOK (12 Aralık'ta yoktu). Render'da REEL_DATE verme.
 - **MARKA ADI KATİYEN YOK** (Enes, 21 Aralık 2026: "Marka isimlerini katiyen kullanma bi daha"): görsel, şişe etiketi, ses, açıklama, hashtag, alt metin, konu seçimi. İçkinin türünü yaz: krema likörü, kahve likörü, otlu likör, portakal likörü, hindistan cevizi likörü, rom, kola. Adında marka geçen kokteyl de seçilmez (Aperol Spritz, Jägerbomb gibi). Kokteyl adları (Cuba Libre, B-52) ve tür adları (amaretto, sambuca, limoncello) marka değildir. Paylaşımdan önce metinleri ve ekran yazılarını marka için tara; şüphede tür adını kullan.
 - Ölçü (ml, kaşık, shot, oran) yazılmaz ve söylenmez: 12 Aralık'ta da yoktu, ölçüler kitapta satılıyor.
-- **Kampanya bitti** (Enes, 1 Ocak 2027: "İndirim sona erdi, bugün yılbaşı oldu"): %20 indirim, "lansmana özel", "yılbaşına özel" ve 49,90 TL fiyatı görselde, seste ve açıklamada YOK. `cta_kitaplar` (içinde %20 var) ve fiyatlı `cta_yilbasi` kullanılmaz; örnek: reel89/90/91. Yeni kampanya ya da fiyat için Enes'in yeni kararı gerekir. Görev isteminde %20 yazsa da bu karar geçerlidir.
+- **İndirim %5** (Enes, 1 Ocak 2027: "İndirim sona erdi, bugün yılbaşı oldu" ve "%5 indirim kalsın sadece"; üç kitapta da: 100 Klasik Kokteyl, Evde Kokteyl, Kalabalığa Kokteyl). %20, "lansmana özel", "yılbaşına özel" ve fiyat (49,90 TL vb.) görselde, seste ve açıklamada YOK; sadece "%5 indirimli". `cta_kitaplar` (içinde %20 var) ve fiyatlı `cta_yilbasi` kullanılmaz; örnek: reel89/90/91. Görev isteminde %20 yazsa da bu karar geçerlidir.
 
 ## NASIL YAPILIR (teknik)
 1. `bash pipeline/setup.sh`, `bash sesler/indir.sh`; betikler /home/claude/carousel'de çalışır. posted.json'un reels ve rankings listelerine bak.

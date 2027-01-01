@@ -1,4 +1,4 @@
-"""Reels 91 (1 Ocak 2027 21:00, Kalabalığa Kokteyl, fiyatsız kapanış): 'ÇİNLİLER VİSKİYE YEŞİL ÇAY KATAR!'
+"""Reels 91 (1 Ocak 2027 21:00, Kalabalığa Kokteyl, %5 indirim kapanışı (Enes, 1 Ocak 2027)): 'ÇİNLİLER VİSKİYE YEŞİL ÇAY KATAR!'
 Kaynak: scmp.com/magazines/post-magazine/food-drink/article/3237038 (Hong Kong karaoke odalarında 2000'lerde harmanlanmış viski + tatlı şişe
 yeşil çay; plastik sürahide soğuk yeşil çay, kırık buz ve viski masaya gelir; 'easier to drink than neat scotch', 'tempering the sharp edge'),
 thebeijinger.com/blog/2015/08/07/crossing-every-tea-scotch-stimulating-way-whisky (Çin'deki kulüp ve KTV'lerde sürahiyle içilen klasik
@@ -81,7 +81,7 @@ def frame(fi):
         if lt < 1.3: bottle_pour(img, WB, (PX + 20, 820), lt, t_in=0, t_tilt=.1, t_back=1.0, t_out=1.3, stream=((PX, 1120), WHI))
         else: stir(img, PX - 20, 1300, lt)
     elif sc == 4:
-        if lt < 2.79:
+        if lt < 2.92:
             slide(img, 170, "HONG KONG'DA", B(170), CREAM, lt, 0, -1); pop(img, 425, "KARAOKE ODALARINA SÜRAHİYLE GELİR", B(96), ACC, lt, .5, rot=-2, pulse=.02)
             paste_c(img, rot(MIC, 12 * math.sin(t * 3)), PX - 280, 1250 + bob)
             paste_c(img, rot(jug(.8, MIX, 3, t, 1.1, frost=1), -3 * math.sin(t * 2.5)), PX + 150, 1250 - bob)
@@ -90,23 +90,23 @@ def frame(fi):
                 ph = (t * .9 + k * .33) % 1; nx, ny = PX - 380 + 60 * k, 940 - 220 * ph
                 d.ellipse((nx, ny, nx + 34, ny + 26), fill=ACC); d.line((nx + 31, ny + 12, nx + 31, ny - 60), fill=ACC, width=7); d.line((nx + 31, ny - 60, nx + 58, ny - 44), fill=ACC, width=7)
             return punch(img, lt)
-        if lt < 4.6:
-            slide(img, 170, "HERKES KENDİ", B(170), CREAM, lt, 2.79, -1); pop(img, 425, "BARDAĞINI DOLDURUR", B(140), ACC, lt, 3.1, rot=-2, pulse=.02)
+        if lt < 5.03:
+            slide(img, 170, "HERKES KENDİ", B(170), CREAM, lt, 2.92, -1); pop(img, 425, "BARDAĞINI DOLDURUR", B(140), ACC, lt, 3.23, rot=-2, pulse=.02)
             paste_c(img, rot(jug(.6, MIX, 2, t, .9, frost=1), 2 * math.sin(t * 2)), PX, 1050)
             for k, x in enumerate((PX - 340, PX - 115, PX + 115, PX + 340)):
-                v = ease((lt - 2.9 - k * .25) / .5); paste_c(img, tall(.75 * v, MIX, t + k, .62), x, 1560 + 10 * math.sin(t * 3 + k))
-            return punch(img, lt - 2.79)
-        slide(img, 170, "TATLI ÇAY VİSKİNİN", B(150), CREAM, lt, 4.6, -1); pop(img, 425, "KESKİNLİĞİNİ ALIR", B(160), ACC, lt, 4.9, rot=-2, pulse=.02)
+                v = ease((lt - 3.03 - k * .25) / .5); paste_c(img, tall(.75 * v, MIX, t + k, .62), x, 1560 + 10 * math.sin(t * 3 + k))
+            return punch(img, lt - 2.92)
+        slide(img, 170, "TATLI ÇAY VİSKİNİN", B(150), CREAM, lt, 5.03, -1); pop(img, 425, "KESKİNLİĞİNİ ALIR", B(160), ACC, lt, 5.33, rot=-2, pulse=.02)
         paste_c(img, rot(WB, 6 * math.sin(t * 2.4)), PX - 240, 1180 - bob)
         paste_c(img, rot(tall(.78, MIX, t, 1.0), -3 * math.sin(t * 2)), PX + 220, 1220 + bob)
         d = ImageDraw.Draw(img); d.text((PX - 30, 1080), "+", font=B(140), fill=ACC)
-        if lt > 6.93: label(img, PX, 1790, "DAHA KOLAY İÇİLİR", 80); check(ImageDraw.Draw(img), PX + 220, 820, 80)
-        return punch(img, lt - 4.6)
+        if lt > 7.21: label(img, PX, 1790, "DAHA KOLAY İÇİLİR", 80); check(ImageDraw.Draw(img), PX + 220, 820, 80)
+        return punch(img, lt - 5.03)
     else:
-        cta_yilbasi(img, lt, fiyat=False); parade(img, lt, t, tall(.78, MIX, t, .42))
+        cta_yilbasi(img, lt, fiyat=False, indirim="%5"); parade(img, lt, t, tall(.78, MIX, t, .42))
     return punch(img, lt)
 
 
 go(frame, SC, "reel91_frames", OUT, ONLY, [("kadeh", 0, .2, .4, .5), ("pop", 0, 1.0, .3, .5), ("dokme_kavanoz", 1, .3, 1.2, .55), ("plop", 1, 2.0, .3, .5),
    ("plop", 1, 2.3, .3, .5)] + [("buz", 2, .05 + k * .25, .2, .5) for k in range(3)] +
-   [("dokme_kavanoz", 2, .9, 1.2, .55), ("dokme", 3, .2, .9, .6), ("kadeh", 4, 3.0, .3, .4), ("serefe", 4, 7.0, .8, .45)])
+   [("dokme_kavanoz", 2, .9, 1.2, .55), ("dokme", 3, .2, .9, .6), ("kadeh", 4, 3.0, .3, .4), ("serefe", 4, 7.3, .8, .45)])
