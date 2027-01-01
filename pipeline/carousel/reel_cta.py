@@ -46,7 +46,7 @@ _BKX, _BKY = 520 * _k, 455 * _k  # afişteki kitap yeri (poster koordinatı)
 _TGX, _TGY = 300 * _k, 835 * _k
 
 
-def cta_yilbasi(img, lt, ai=False):
+def cta_yilbasi(img, lt, ai=False, fiyat=True):
     """Reels kapanışı = final afişi; kitap sağa sola kıpır kıpır sallanır, fiyat etiketi nabız gibi atar, alt bantta YENİ E-KİTAP.
     ai=True (her 4 paylaşımda bir): afişin üstünde '10 YILLIK BAR ŞEFİNDEN' (Enes, 7 Aralık: yapay zeka kısmı kaldırıldı)"""
     k = _ease(lt / .45)
@@ -62,9 +62,10 @@ def cta_yilbasi(img, lt, ai=False):
         img.alpha_composite(bs, (int(cx - b.width / 2 + 16), int(cy - b.height / 2 + 22)))
         img.alpha_composite(b, (int(cx - b.width / 2), int(cy - b.height / 2)))
         ks = 1 + .06 * math.sin(2 * math.pi * 1.6 * lt)
-        t = _tg.resize((int(_tg.width * ks), int(_tg.height * ks)), Image.LANCZOS)
+        if not fiyat: ks = 0  # 1 Ocak 2027: kampanya bitti, fiyat etiketi yok (Enes'e soruldu)
+        if ks: t = _tg.resize((int(_tg.width * ks), int(_tg.height * ks)), Image.LANCZOS)
         tx, ty = x0 + _TGX + _tg.width / 2, y0 + _TGY + _tg.height / 2
-        img.alpha_composite(t, (int(tx - t.width / 2), int(ty - t.height / 2)))
+        if ks: img.alpha_composite(t, (int(tx - t.width / 2), int(ty - t.height / 2)))
     if ai and lt > .5:
         d = ImageDraw.Draw(img); k = _ease((lt - .5) / .35)
         f1, f2 = B(78), FI(44)
@@ -219,3 +220,46 @@ def book_badges(img, t, SC, kind, mid_scene=2):
     """kanca sahnesinde 0,6-3,8 sn ve videonun ortasındaki adım sahnesinin (varsayılan SC[2]) başında 3,2 sn rozet; kapanışta yok"""
     book_badge(img, t - .6, kind)
     book_badge(img, t - (SC[mid_scene][0] + .3), kind)
+
+
+# ---- E-KİTAPLAR SADE kapanışı (1 Ocak 2027: %20 ve yılbaşı kampanyası 31 Aralık'ta bitti; Enes karar verene kadar indirimsiz) ----
+_SADE = {}
+
+
+def _sade_card():
+    if "c" in _SADE: return _SADE["c"]
+    A = "/home/claude/book/assets/"; H = 640
+    cv = [Image.open(A + f).convert("RGBA") for f in ("cover_klasik.png", "cover_evde.png")]
+    cv = [c.resize((int(c.width * H / c.height), H), Image.LANCZOS) for c in cv]
+    L = Image.new("RGBA", (cv[0].width + cv[1].width + 60, H + 120), (0, 0, 0, 0))
+    for i, (c, a) in enumerate(zip(cv, (5, -5))):
+        r = c.rotate(a, expand=True, resample=Image.BICUBIC)
+        sh = Image.new("RGBA", r.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 170), (0, 0), r); sh = sh.filter(ImageFilter.GaussianBlur(18))
+        x = 10 + i * (cv[0].width - 10)
+        L.alpha_composite(sh, (x + 16, 60)); L.alpha_composite(r, (x, 40 + i * 20))
+    _SADE["c"] = L
+    return L
+
+
+def cta_kitaplar_sade(img, lt, ai=False):
+    """indirimsiz e-kitaplar kapanışı: üstte E-KİTAPLAR başlığı, iki kapak kayarak gelir ve kıpırdar, altta link hapı.
+    ai=True: '10 YILLIK BAR ŞEFİNDEN' bandı"""
+    d = ImageDraw.Draw(img); k = _ease(lt / .45)
+    _ctext(d, 170, "ÖLÇÜLER VE BARMEN NOTLARI", B(104), CREAM, maxw=980)
+    t1 = "E-KİTAPLARDA"; f = B(int(150 * (1 + .04 * math.sin(2 * math.pi * 1.6 * lt)))); w = d.textlength(t1, font=f)
+    d.rounded_rectangle((540 - w / 2 - 30, 300, 540 + w / 2 + 30, 300 + f.size * 1.08), 26, fill=GREEN)
+    d.text((540 - w / 2, 306), t1, font=f, fill=INK)
+    c = _sade_card().copy(); c.putalpha(c.split()[3].point(lambda v: int(v * k)))
+    c = c.rotate(1.5 * math.sin(lt * 3), expand=True, resample=Image.BICUBIC)
+    sc = min(1, 980 / c.width); c = c.resize((int(c.width * sc), int(c.height * sc)), Image.LANCZOS)
+    img.alpha_composite(c, (int(540 - c.width / 2), int(560 + (1 - k) * 200 + 8 * math.sin(lt * 4))))
+    d = ImageDraw.Draw(img)
+    if ai and lt > .5:
+        l1 = "10 YILLIK BAR ŞEFİNDEN"; f1 = B(70); w1 = d.textlength(l1, font=f1)
+        d.rounded_rectangle((540 - w1 / 2 - 28, 1390, 540 + w1 / 2 + 28, 1390 + 86), 24, fill=GOLD)
+        d.text((540 - w1 / 2, 1397), l1, font=f1, fill=INK)
+    if lt > 1.2:
+        t2 = "LİNKİ PROFİLİN AÇIKLAMA KISMINDA"; f2 = B(64); w2 = d.textlength(t2, font=f2); kk_ = _ease((lt - 1.2) / .3)
+        y = 1540 + (1 - kk_) * 80
+        d.rounded_rectangle((540 - w2 / 2 - 34, y, 540 + w2 / 2 + 34, y + 96), 36, fill=CREAM)
+        d.text((540 - w2 / 2, y + 14), t2, font=f2, fill=INK)
