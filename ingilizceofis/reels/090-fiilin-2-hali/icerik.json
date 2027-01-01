@@ -1,0 +1,115 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 90,
+ "konu": "FİİLİN 2. HALİ NE DEMEK? (gramer anlatımı, defter düzeni; kanca şipşak English referansından, Enes 1 Oca)",
+ "tur": "gramer",
+ "seviye": "A2",
+ "sistem": "gramer (2. hal)",
+ "baslik": "FİİLİN 2. HALİ",
+ "kanca_ekran": "FİİLİN 2. HALİ NE DEMEK?",
+ "rozet": "SONUNA KADAR İZLE, EZBER YOK!",
+ "cumleler": [
+  [
+   "Her gün çalışırım.",
+   "I work every day."
+  ],
+  [
+   "Dün çalıştım.",
+   "I worked yesterday."
+  ],
+  [
+   "Dün sinemaya gittim.",
+   "I went to the cinema yesterday."
+  ],
+  [
+   "Dün kahve içtim.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "İngilizcede fiillerin ikinci hali ne demek? Sonuna kadar izle, ezber yok!"
+  ],
+  [
+   "hoca",
+   "",
+   "Her gün çalışırım."
+  ],
+  [
+   "hoca",
+   "",
+   "I work every day."
+  ],
+  [
+   "hoca",
+   "",
+   "Bu, fiilin birinci hali, yani yalın hali: work. Her gün yaptığın işleri anlatırken kullanırsın."
+  ],
+  [
+   "hoca",
+   "",
+   "Dün çalıştım."
+  ],
+  [
+   "hoca",
+   "",
+   "I worked yesterday."
+  ],
+  [
+   "hoca",
+   "",
+   "İşte ikinci hal: worked. Geçmişte olup bitmiş bir işi anlatır. Düzenli fiiller sonuna sadece e de eki alır."
+  ],
+  [
+   "hoca",
+   "",
+   "Dün sinemaya gittim."
+  ],
+  [
+   "hoca",
+   "",
+   "I went to the cinema yesterday."
+  ],
+  [
+   "hoca",
+   "",
+   "Go düzensiz bir fiil, ikinci hali tamamen değişir: went. Ama dikkat, olumsuz cümlede ikinci hal kullanılmaz: I didn't go."
+  ],
+  [
+   "hoca",
+   "",
+   "Dün kahve içtim."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. İçmek, drink. Bu da düzensiz bir fiil. İkinci hali ne? Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "I drank coffee yesterday.",
+ "anlatim": true,
+ "notlar": [
+  "1. hal = yalın hal: work",
+  "2. hal = geçmiş · work + ed",
+  "go → went · olumsuzda: didn't go",
+  "ipucu: içmek = drink · düzensiz fiil"
+ ],
+ "kaynak": "Fiil hâlleri (V1 yalın / V2 past simple / V3 past participle): Oxford Learner's Grammar past simple; work-worked düzenli (-ed), go-went düzensiz (FreeDict go: 'went, gone'), drink (FreeDict 'drank, drunk' içmek). Olumsuzda did + yalın fiil: I didn't go (Cambridge Grammar 'past simple negative: did not + infinitive'). cinema BrE (AmE: the movies). Kanca Enes'in 1 Oca'da gönderdiği şipşak English Reels'inden ('İngilizcede fiillerin ikinci hali ne demek?' / 'Sonuna kadar izle, ezber yok!'); tasarım bizim aydınlık kart. 1 Oca 2027.",
+ "parcalar": [
+  3,
+  1,
+  1,
+  5,
+  1,
+  1,
+  4,
+  1,
+  1,
+  7,
+  1,
+  6
+ ],
+ "etiket": "GRAMER"
+}

@@ -1,5 +1,5 @@
 {
- "dosya_no": 90,
+ "dosya_no": 92,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
@@ -986,6 +986,28 @@
    "tarih": "2027-01-01 21:30",
    "durum": "planlandı",
    "buffer": "6b374e184ded4d9c91ce3d0f"
+  },
+  {
+   "no": "090",
+   "tur": "gramer",
+   "format": "defter_liste",
+   "seviye": "A2",
+   "sistem": "gramer (2. hal)",
+   "konu": "FİİLİN 2. HALİ NE DEMEK? (work/worked, go/went, didn't go; 4. 'Dün kahve içtim' yorumda: I drank coffee yesterday.) – şipşak kancası",
+   "klasor": "reels/090-fiilin-2-hali",
+   "tarih": "-",
+   "durum": "örnek hazır, planlanmadı (slot Enes'in kararı)"
+  },
+  {
+   "no": "091",
+   "tur": "dinleme",
+   "format": "dizi_tahmin",
+   "alt_format": "b1_hikaye",
+   "seviye": "B1",
+   "konu": "B1 hikâye #1: fırıncı Lily ve yaşlı adam (cevap: yaşlı adam gazete yazarı) – şipşak kancası",
+   "klasor": "reels/091-b1-hikaye1",
+   "tarih": "-",
+   "durum": "örnek hazır, planlanmadı (slot Enes'in kararı)"
   }
  ],
  "kuyruk": {
@@ -1151,6 +1173,11 @@
   {
    "tarih": "2027-01-01",
    "soru": "Dizi tahmin videoları çok izleniyor ama az kaydediliyor (080: 4.492 izlenme / 14 kayıt). Sonuna 'bu 8 kelimeyi kaydet' diye kısa bir kelime listesi ekranı koyalım mı?",
+   "cevap": null
+  },
+  {
+   "tarih": "2027-01-01",
+   "soru": "Yeni iki format (090 'Fiilin 2. hali ne demek?', 091 'Bu hikâyeyi anlayabiliyorsan B1') hangi günlerde ve hangi slotlarda dönsün?",
    "cevap": null
   }
  ],
@@ -3868,7 +3895,9 @@
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
-  "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)"
+  "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)",
+  "090 fiilin 2. hali (reels/090.mp4, 44 sn)",
+  "091 B1 hikâye #1 (reels/091.mp4, 46 sn)"
  ],
  "tasarim": "aydınlık kart (pipeline/kart.py, kart_*.py) – Enes 28 Ara"
 }

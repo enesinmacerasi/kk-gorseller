@@ -182,7 +182,7 @@ def kare(i):
         B = Image.new("RGBA", (W, H), (0, 0, 0, 0)); AN.hook_bubble(B, c["kanca_ekran"], c["rozet"], p["main"], 230); K.fade_layer(B, 1 - k / .4); img.alpha_composite(B)
     if t >= ti - .1:
         lt = t - ti + .1; n = max([j for j, x in enumerate(IP) if x["t0"] <= t] or [0]); x = IP[n]; son = t >= tk
-        S.head(img, c["baslik_ekran"], f"SEVİYE {c['seviye']} · İPUCU {n + 1} / {len(IP)}", lt)
+        S.head(img, c["baslik_ekran"], f"SEVİYE {c['seviye']} · {c.get("sayac", "İPUCU")} {n + 1} / {len(IP)}", lt)
         q = K.back((lt if n == 0 else t - x["t0"]) / .3); bw = .86 + .14 * min(1.03, q)
         sh = sahne(x["sahne"], t - x["t0"]) if not son else None
         if son:

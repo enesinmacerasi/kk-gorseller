@@ -1,0 +1,79 @@
+{
+ "format": "dizi_tahmin",
+ "alt_format": "b1_hikaye",
+ "dosya_no": 91,
+ "seviye": "B1",
+ "tur": "dinleme",
+ "konu": "B1 hikâye #1: fırıncı Lily ve yaşlı adam (kanca şipşak English referansından, Enes 1 Oca; anlatan bizim topuzlu hoca)",
+ "kanca_ekran": "BU HİKÂYEYİ ANLAYABİLİYOR MUSUN?",
+ "rozet": "İNGİLİZCEN B1 SEVİYESİNDE OLABİLİR",
+ "baslik_ekran": "BU HİKÂYEYİ ANLIYOR MUSUN?",
+ "sayac": "CÜMLE",
+ "giris": "Bu hikâyeyi anlayabiliyorsan, İngilizcen B1 seviyesinde olabilir!",
+ "kapanis": "Hikâyeyi anladın mı? Yaşlı adam aslında kimdi? Cevabını yorumlara yaz.",
+ "kapanis_ekran": "YAŞLI ADAM KİMDİ?",
+ "ipuclari": [
+  {
+   "en": "Lily has a small bakery in a quiet town.",
+   "kelime": "bakery",
+   "tr": "fırın, pastane",
+   "sahne": "firin"
+  },
+  {
+   "en": "Every morning, she gets up at five and bakes fresh bread.",
+   "kelime": "bakes",
+   "tr": "fırında pişirir",
+   "sahne": "ekmek"
+  },
+  {
+   "en": "One rainy morning, an old man comes in, but he doesn't have any money.",
+   "kelime": "rainy",
+   "tr": "yağmurlu",
+   "sahne": "yagmur"
+  },
+  {
+   "en": "He looks hungry and tired, so Lily gives him a warm loaf for free.",
+   "kelime": "for free",
+   "tr": "bedava",
+   "sahne": "ikram"
+  },
+  {
+   "en": "The man thanks her and leaves without telling his name.",
+   "kelime": "without",
+   "tr": "-meden, -sız",
+   "sahne": "kapi"
+  },
+  {
+   "en": "A few weeks later, a newspaper writes an article about her bakery.",
+   "kelime": "article",
+   "tr": "makale, yazı",
+   "sahne": "gazete"
+  },
+  {
+   "en": "Suddenly, there is a long queue outside her door every day.",
+   "kelime": "queue",
+   "tr": "kuyruk, sıra",
+   "sahne": "kuyruk"
+  },
+  {
+   "en": "Lily doesn't understand why, until she reads the article.",
+   "kelime": "until",
+   "tr": "-e kadar",
+   "sahne": "okuma"
+  },
+  {
+   "en": "The old man was the writer, and he wrote about her kindness.",
+   "kelime": "kindness",
+   "tr": "iyilik, nezaket",
+   "sahne": "yazar"
+  },
+  {
+   "en": "Now Lily is very busy, but she still gives free bread to people in need.",
+   "kelime": "in need",
+   "tr": "ihtiyacı olan",
+   "sahne": "mutlu"
+  }
+ ],
+ "cevap": "gazetede yazı yazan yazar (the writer)",
+ "kaynak": "Özgün hikâye (bizim). Sözcükler FreeDict eng-tur + WordNet 3.0: bakery 'fırın, ekmekçi dükkânı', bake 'fırında pişirmek', rainy 'yağmurlu', loaf 'ekmek somunu', for free (bedava; Oxford Learner's free 'without payment'), without, article 'makale, yazı', queue 'sıra bekleyen insan dizisi, kuyruk' (BrE; AmE line), until, kindness 'iyilik', in need (ihtiyaç içinde). CEFR (cefrpy) çoğu A2-B1. Kanca Enes'in 1 Oca'da gönderdiği şipşak English Reels'inden ('Bu hikayeyi anlayabiliyorsan İngilizcen B1 seviyesinde olabilir!'); karakter, isim ve tasarım bizim. 1 Oca 2027."
+}

@@ -245,3 +245,14 @@ TEK fikir sorusu (durum.json sorular'a ekle, cevaplanmışı sorma).
   Cinsel şiddet, intihar, çocukla ilgili romantik konu anlatılmaz; bunun merkezde olduğu dizi seçilmez.
 - Olay örgüsünün her ipucu en az bir kaynaktan (Wikipedia vb.) açılıp doğrulanır, emin olunmayan ipucu atılır. Sözcük anlamları ÜÇ TUR KONTROL'deki gibi.
 - Diziler durum.json kuyruk.dizi'den sırayla; yapılan dizi tekrar edilmez (yapildi "cevap"). Son mesajda Enes'e cevabı da yaz. Açıklama: 073'ün kalıbı, cevap yok.
+
+## YENİ FORMATLAR (Enes 1 Oca 2027: şipşak English'in iki Reels'i – "bu iki kancayı ve içeriği kopyala", "çöp adam olmasın, bizim hoca anlatsın"; KALICI format, gün/slot Enes'in kararı, durum.json sorular)
+- Kanca birebir, tasarım bizim (aydınlık kart, bizim hocalar); referansın markası, karakteri (Jenny), çizimi kullanılmaz.
+- A) FİİLİN 2. HALİ / GRAMER ANLATIMI (defter düzeni, kart_defter.py, K2): SES "İngilizcede fiillerin ikinci hali ne demek? Sonuna kadar izle, ezber yok!"
+  EKRAN kanca_ekran "FİİLİN 2. HALİ NE DEMEK?" + rozet "SONUNA KADAR İZLE, EZBER YOK!"; icerik.json "etiket": "GRAMER" (seviye hapında ANLAM/KALIP yerine).
+  4 cümle: yalın hâl örneği → düzenli 2. hal (-ed) → düzensiz 2. hal + olumsuzda didn't + yalın → son cümle yorumda. Akış defter_liste ile aynı (ses.py uret → parcalar → defter_liste.py ders → kart_defter.py).
+  Örnek reels/090-fiilin-2-hali (090.mp4). Aynı kancayla sonraki konular: fiilin 3. hali, -ing hali, will/going to farkı… ("İngilizcede fiillerin üçüncü hali ne demek?").
+- B) B1 HİKÂYE (dizi tahmin düzeni, kart_dizi.py, K2 hoca hep ekranda): SES "Bu hikâyeyi anlayabiliyorsan, İngilizcen B1 seviyesinde olabilir!"
+  EKRAN kanca_ekran "BU HİKÂYEYİ ANLAYABİLİYOR MUSUN?" + rozet "İNGİLİZCEN B1 SEVİYESİNDE OLABİLİR"; icerik.json "sayac": "CÜMLE" (İPUCU yerine).
+  10 cümle, ~115-125 kelime, B1, özgün hikâye (sonunda küçük sürpriz); kapanışta anlama sorusu ("Yaşlı adam aslında kimdi? Cevabını yorumlara yaz.", kapanis_ekran soru).
+  Her cümlede bir "kelime = Türkçesi" hapı. Akış dizi tahminle aynı (dizi_ses.py → sahne_ek.py en az 6 yeni çizim → kart_dizi.py). Örnek reels/091-b1-hikaye1 (091.mp4).

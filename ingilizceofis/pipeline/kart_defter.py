@@ -31,7 +31,7 @@ def render(folder, out, muzik=None):
         hs.append(h_)
     ys, y = [], y0 + 50
     for h_ in hs: ys.append(y); y += h_
-    chip = f"SEVİYE {c['seviye']} · {'KALIP' if 'A' in c.get('sistem', 'A')[:1] else 'ANLAM'}" if c.get("seviye") else "BİRLİKTE KURALIM"
+    chip = (f"SEVİYE {c['seviye']} · " + (c.get("etiket") or ('KALIP' if 'A' in c.get('sistem', 'A')[:1] else 'ANLAM'))) if c.get("seviye") else "BİRLİKTE KURALIM"
     fr = "/tmp/kart_defter_frames"; os.makedirs(fr, exist_ok=True)
     for f_ in os.listdir(fr): os.remove(os.path.join(fr, f_))
     N = int(TT * FPS); only = [float(v) for v in os.environ.get("ONLY", "").split(",") if v]
