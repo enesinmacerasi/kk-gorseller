@@ -1,0 +1,77 @@
+{
+ "format": "dizi_tahmin",
+ "dosya_no": 88,
+ "seviye": "B1",
+ "tur": "dinleme",
+ "konu": "İngilizce anlatılan Türk dizisini tahmin et #4 (cevap: Leyla ile Mecnun; videoda/açıklamada söylenmez)",
+ "cevap": "Leyla ile Mecnun",
+ "kanca_ekran": "HANGİ TÜRK DİZİSİ?",
+ "rozet": "10 İPUCU · İNGİLİZCE",
+ "baslik_ekran": "HANGİ TÜRK DİZİSİ?",
+ "giris": "Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?",
+ "kapanis": "Diziyi bildin mi? Kaçıncı ipucunda bildiğini yorumlara yaz.",
+ "kapanis_ekran": "KAÇINCI İPUCUNDA BİLDİN?",
+ "ipuclari": [
+  {
+   "en": "Okay, this is a strange comedy, and it is set in an old neighborhood in Istanbul.",
+   "kelime": "strange",
+   "tr": "tuhaf, garip",
+   "sahne": "mahalle"
+  },
+  {
+   "en": "A young man lives there with his family. His father drives an unreliable taxi.",
+   "kelime": "unreliable",
+   "tr": "güvenilmez",
+   "sahne": "taksi"
+  },
+  {
+   "en": "The local grocer is his father's childhood friend.",
+   "kelime": "grocer",
+   "tr": "bakkal",
+   "sahne": "bakkal"
+  },
+  {
+   "en": "The young man falls in love with a girl at first sight.",
+   "kelime": "at first sight",
+   "tr": "ilk görüşte",
+   "sahne": "ask"
+  },
+  {
+   "en": "And here is the funny part: they were born in the same hospital.",
+   "kelime": "born",
+   "tr": "doğmuş",
+   "sahne": "hastane"
+  },
+  {
+   "en": "Because of a shortage, the two babies shared one crib.",
+   "kelime": "crib",
+   "tr": "bebek yatağı",
+   "sahne": "besik"
+  },
+  {
+   "en": "His best friend waves at ships and waits for his father to come back.",
+   "kelime": "waves",
+   "tr": "el sallar",
+   "sahne": "gemi"
+  },
+  {
+   "en": "Another friend is a thief, but he calls himself an artist.",
+   "kelime": "thief",
+   "tr": "hırsız",
+   "sahne": "hirsiz"
+  },
+  {
+   "en": "The boy and the girl have the names of a famous old love story.",
+   "kelime": "love story",
+   "tr": "aşk hikâyesi",
+   "sahne": "masal"
+  },
+  {
+   "en": "It started on TRT in 2011, and years later it came back online.",
+   "kelime": "came back",
+   "tr": "geri döndü",
+   "sahne": "tablet"
+  }
+ ],
+ "kaynak": "Olay örgüsü: en.wikipedia 'Leyla and Mecnun' (1 Oca okundu, saklı kopya 2026-09-04): 'surreal, absurdist comedy', İstanbul; Mecnun 'lives in an historic Istanbul neighborhood'; aynı hastanede doğup 'because of a shortage' aynı beşiği paylaşırlar; ilk görüşte âşık olur; 'Iskender, Mecnun's father, drives an unreliable taxi'; mahalle bakkalı babanın çocukluk arkadaşı; çocukluk arkadaşı 'waiting for his father to return', geçen gemilere el sallar; diğer arkadaş hırsız ve 'performance artist'; Leyla ve Mecnun aşk hikâyesinin parodisi; TRT 1 (2011–2013, 3 sezon), Exxen (2021–2023, 4.–7. sezon). Sözcükler (FreeDict eng-tur + WordNet 3.0): strange 'tuhaf, garip', unreliable 'güvenilmez', grocer 'bakkal', at first sight (WN 'immediately; it was love at first sight'), born 'doğmuş', crib (WN 'baby bed with high sides'; FreeDict 'çocuk karyolası'), wave 'el sallamak', thief 'hırsız', love story, come back 'geri dönmek'. Dizi adı (yalnızca 'ünlü eski bir aşk hikâyesi' ipucu), karakter adı, oyuncu, afiş, replik, dizi müziği kullanılmadı. 1 Oca 2027."
+}

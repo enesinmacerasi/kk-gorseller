@@ -1,0 +1,77 @@
+{
+ "format": "dizi_tahmin",
+ "dosya_no": 86,
+ "seviye": "B1",
+ "tur": "dinleme",
+ "konu": "İngilizce anlatılan Türk dizisini tahmin et #3 (cevap: Ezel; videoda/açıklamada söylenmez)",
+ "cevap": "Ezel",
+ "kanca_ekran": "HANGİ TÜRK DİZİSİ?",
+ "rozet": "10 İPUCU · İNGİLİZCE",
+ "baslik_ekran": "HANGİ TÜRK DİZİSİ?",
+ "giris": "Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?",
+ "kapanis": "Diziyi bildin mi? Kaçıncı ipucunda bildiğini yorumlara yaz.",
+ "kapanis_ekran": "KAÇINCI İPUCUNDA BİLDİN?",
+ "ipuclari": [
+  {
+   "en": "Okay, this is a crime drama, and the story starts in Istanbul in the nineties.",
+   "kelime": "crime drama",
+   "tr": "suç draması",
+   "sahne": "sehir"
+  },
+  {
+   "en": "A young man has two best friends and a girlfriend. He wants to marry her.",
+   "kelime": "marry",
+   "tr": "evlenmek",
+   "sahne": "yuzuk"
+  },
+  {
+   "en": "One night, someone robs a casino, and a security guard dies.",
+   "kelime": "robs",
+   "tr": "soyar",
+   "sahne": "casino"
+  },
+  {
+   "en": "His friends and his girlfriend betray him. He goes to prison for a crime he didn't commit.",
+   "kelime": "betray",
+   "tr": "ihanet etmek",
+   "sahne": "parmaklik"
+  },
+  {
+   "en": "In prison, an old man treats him like his own son.",
+   "kelime": "treats",
+   "tr": "davranır",
+   "sahne": "dayi"
+  },
+  {
+   "en": "Years later, everyone thinks he is dead, but he escapes.",
+   "kelime": "escapes",
+   "tr": "kaçar",
+   "sahne": "kacis"
+  },
+  {
+   "en": "He gets plastic surgery. Now he has a new face and a new name.",
+   "kelime": "plastic surgery",
+   "tr": "estetik ameliyat",
+   "sahne": "ameliyat"
+  },
+  {
+   "en": "Then he comes back to Istanbul for revenge.",
+   "kelime": "revenge",
+   "tr": "intikam",
+   "sahne": "intikam"
+  },
+  {
+   "en": "The story is based on a famous novel, The Count of Monte Cristo.",
+   "kelime": "novel",
+   "tr": "roman",
+   "sahne": "kitap"
+  },
+  {
+   "en": "It was on TV for two seasons, from 2009 to 2011.",
+   "kelime": "two seasons",
+   "tr": "iki sezon",
+   "sahne": "tv"
+  }
+ ],
+ "kaynak": "Olay örgüsü: en.wikipedia 'Ezel (TV series)' (1 Oca okundu, saklı kopya 2026-09-21): Türk suç draması, Show TV (28 Eyl 2009–18 Oca 2010) sonra ATV (25 Oca 2010–20 Haz 2011), 2 sezon, 71 bölüm; çerçeve hikâye 1997 İstanbul; 'Betrayed by his trusted friends and the woman he loved, Ömer Uçar returns as Ezel to exact his vengeance'; iki yakın arkadaş + nişanlı; kumarhane soygunu, güvenlik görevlisi öldürülür; 'Ömer went to jail for the crime he didn't commit the day after he proposed'; cezaevinde yaşlı akıl hocası 'treated Ömer like one of his sons'; öldü sanılır, kaçar, 'had full plastic surgery', yeni ad; Dumas'nın The Count of Monte Cristo romanından uyarlama. Sözcükler (FreeDict eng-tur + WordNet 3.0): crime 'suç', marry 'evlenmek', rob 'soymak', betray 'ihanet etmek', treat 'davranmak, muamele etmek' (WN treat.v.01 'interact in a certain way'), escape 'kaçmak, firar etmek', plastic surgery (WN 'surgery concerned with therapeutic or cosmetic reformation of tissue'; Türkçesi estetik/plastik cerrahi ameliyatı), revenge 'öç, intikam', novel 'roman', season (Oxford Learner's: dizi sezonu). Dizi adı, karakter adı, oyuncu, afiş, replik, dizi müziği kullanılmadı; şiddet ayrıntısı verilmedi ('a security guard dies'). 1 Oca 2027."
+}

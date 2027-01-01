@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 87,
+ "konu": "KUSURA BAKMA (anlam sistemi: 4 farklı cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "sistem": "B (anlam)",
+ "baslik": "KUSURA BAKMA",
+ "kanca_ekran": "“KUSURA BAKMA” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Kusura bakma, geç kaldım.",
+   "Sorry I'm late."
+  ],
+  [
+   "Kusura bakma, benim hatam.",
+   "My bad."
+  ],
+  [
+   "Kusura bakma, öyle demek istemedim.",
+   "Sorry, I didn't mean that."
+  ],
+  [
+   "Bir daha olmayacak.",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Kusura bakma cümlesini kelime kelime çevirme. Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Kusura bakma, geç kaldım."
+  ],
+  [
+   "hoca",
+   "",
+   "Sorry I'm late."
+  ],
+  [
+   "hoca",
+   "",
+   "Kusur kelimesi yok. Sorry ile başla, sonra ne olduğunu söyle. Geç kaldım dersin ama şu an geç olduğun için I'm late."
+  ],
+  [
+   "hoca",
+   "",
+   "Kusura bakma, benim hatam."
+  ],
+  [
+   "hoca",
+   "",
+   "My bad."
+  ],
+  [
+   "hoca",
+   "",
+   "Sadece iki kelime: my bad, benim hatam. Samimi bir söz, arkadaşlarına söylersin. Resmi bir yerde kullanma."
+  ],
+  [
+   "hoca",
+   "",
+   "Kusura bakma, öyle demek istemedim."
+  ],
+  [
+   "hoca",
+   "",
+   "Sorry, I didn't mean that."
+  ],
+  [
+   "hoca",
+   "",
+   "Demek istemek iki kelime ama İngilizcede tek fiil: mean. Geçmiş ve olumsuz olduğu için didn't mean."
+  ],
+  [
+   "hoca",
+   "",
+   "Bir daha olmayacak."
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Olmak burada happen. Gelecek zaman ve olumsuz. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "It won't happen again.",
+ "anlatim": true,
+ "notlar": [
+  "sorry + ne oldu · “kusur” çevrilmez",
+  "my bad = benim hatam · samimi",
+  "mean = demek istemek · didn't mean",
+  "ipucu: olmak = happen · gelecek, olumsuz"
+ ],
+ "kaynak": "sorry: FreeDict eng-tur 'I'm sorry, but I can't come. Özür dilerim' + WordNet sorry.a.01 'feeling or expressing regret'; be late: FreeDict late 'geç, geç kalınmış' + WordNet late 'later than usual or than expected' (Sorry I'm late = kalıp). my bad: Oxford Learner's bad_2 idiom '(especially North American English, informal) used when you are admitting that something is your fault or that you have made a mistake', örnek 'I'm sorry—my bad.' + Dictionary.com (American Heritage Idioms) 'my bad, my fault! my mistake!' + Phrase Finder 'My mistake - I'm to blame' (slang). mean: FreeDict 'kastetmek, demek istemek' ('What do you mean by it? Ne demek istiyorsun?'). happen: FreeDict 'olmak, vaki olmak, meydana gelmek' + WordNet happen.v.01 'come to pass'; It won't happen again = gelecek zaman olumsuz (will not → won't). Dört cümle dört ayrı yapı: sorry + cümle (şimdiki), kalıplaşmış samimi söz, geçmiş olumsuz, gelecek olumsuz. 1 Oca 2027.",
+ "parcalar": [
+  3,
+  1,
+  1,
+  5,
+  2,
+  1,
+  5,
+  1,
+  1,
+  6,
+  1,
+  4
+ ]
+}

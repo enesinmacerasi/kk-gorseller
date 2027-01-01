@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 89,
+ "seviye": "B1",
+ "konu": "BANKADA DUYDUĞUN 20 KELİME (B1 ağırlıklı, karışık)",
+ "kanca_ekran": "BANKACIYI ANLAR MISIN?",
+ "ust": "BANKADA DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışında bankada işini halletmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Account.",
+   {
+    "en": "Account",
+    "tr": "hesap",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hesap.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "ATM.",
+   {
+    "en": "ATM",
+    "tr": "bankamatik",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bankamatik.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Password.",
+   {
+    "en": "Password",
+    "tr": "şifre",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şifre.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Withdraw.",
+   {
+    "en": "Withdraw",
+    "tr": "para çekmek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Para çekmek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Branch.",
+   {
+    "en": "Branch",
+    "tr": "şube",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Şube.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mortgage.",
+   {
+    "en": "Mortgage",
+    "tr": "konut kredisi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Konut kredisi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Interest.",
+   {
+    "en": "Interest",
+    "tr": "faiz",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Faiz.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "ID card.",
+   {
+    "en": "ID card",
+    "tr": "kimlik kartı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kimlik kartı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Savings.",
+   {
+    "en": "Savings",
+    "tr": "birikim",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Birikim.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fee.",
+   {
+    "en": "Fee",
+    "tr": "masraf, ücret",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Masraf.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Balance.",
+   {
+    "en": "Balance",
+    "tr": "bakiye",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bakiye.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Credit card.",
+   {
+    "en": "Credit card",
+    "tr": "kredi kartı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kredi kartı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Teller.",
+   {
+    "en": "Teller",
+    "tr": "vezne görevlisi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Vezne görevlisi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Signature.",
+   {
+    "en": "Signature",
+    "tr": "imza",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "İmza.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bank statement.",
+   {
+    "en": "Bank statement",
+    "tr": "hesap özeti",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hesap özeti.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Currency.",
+   {
+    "en": "Currency",
+    "tr": "para birimi",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Para birimi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Loan.",
+   {
+    "en": "Loan",
+    "tr": "kredi, borç",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kredi.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Debit card.",
+   {
+    "en": "Debit card",
+    "tr": "banka kartı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Banka kartı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Transfer.",
+   {
+    "en": "Transfer",
+    "tr": "havale",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Havale.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Cheque.",
+   {
+    "en": "Cheque",
+    "tr": "çek",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çek.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Account",
+   "hesap"
+  ],
+  [
+   "ATM",
+   "bankamatik"
+  ],
+  [
+   "Password",
+   "şifre"
+  ],
+  [
+   "Withdraw",
+   "para çekmek"
+  ],
+  [
+   "Branch",
+   "şube"
+  ],
+  [
+   "Mortgage",
+   "konut kredisi"
+  ],
+  [
+   "Interest",
+   "faiz"
+  ],
+  [
+   "ID card",
+   "kimlik kartı"
+  ],
+  [
+   "Savings",
+   "birikim"
+  ],
+  [
+   "Fee",
+   "masraf, ücret"
+  ],
+  [
+   "Balance",
+   "bakiye"
+  ],
+  [
+   "Credit card",
+   "kredi kartı"
+  ],
+  [
+   "Teller",
+   "vezne görevlisi"
+  ],
+  [
+   "Signature",
+   "imza"
+  ],
+  [
+   "Bank statement",
+   "hesap özeti"
+  ],
+  [
+   "Currency",
+   "para birimi"
+  ],
+  [
+   "Loan",
+   "kredi, borç"
+  ],
+  [
+   "Debit card",
+   "banka kartı"
+  ],
+  [
+   "Transfer",
+   "havale"
+  ],
+  [
+   "Cheque",
+   "çek"
+  ]
+ ],
+ "kaynak": "Princeton WordNet 3.0: account (bank account), automatic teller machine 'an unattended machine… that dispenses money when a personal coded card is used' [syn ATM], withdraw (FreeDict 'banka hesabından çekmek'), branch (FreeDict 'şube'), mortgage (FreeDict 'ipotek'; konut alımı için ipotekli kredi), interest (FreeDict 'faiz'), identity card 'a card certifying the identity of the bearer', savings 'a fund of money put by as a reserve', fee (FreeDict 'ücret'), balance 'equality between the totals of the credit and debit sides of an account' (bakiye), credit card, teller (FreeDict 'veznedar, kasa memuru'), signature (FreeDict 'imza'), bank statement 'a periodic statement prepared by a bank for each client', currency 'the metal or paper medium of exchange that is presently used', loan 'the temporary provision of money (usually at interest)', debit card 'enables the holder to withdraw money… charged directly to the holder's bank account', transfer (FreeDict 'havale'), cheque 'a written order directing a bank to pay money' (BrE; AmE check). password: FreeDict 'parola' (Türkçede bankada 'şifre'). CEFR (cefrpy): account/branch/interest/fee/statement/cheque/credit A2, password/signature/currency B1, withdraw/mortgage/savings/balance/loan/transfer/debit B2. Önceki testlerle tekrar yok (cash, deposit, receipt, coin, exchange, debt, change, bill, customer, queue elendi). 1 Oca 2027."
+}
