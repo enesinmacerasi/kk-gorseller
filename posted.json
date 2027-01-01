@@ -1810,7 +1810,7 @@
    "neden": "Meyve suyunda şeker ve kalori var, sodada yok; votkanın tadı temiz kalır, limon ferahlık katar",
    "kaynak": "healthline.com/health/food-nutrition/vodka-calories; vinepair.com/articles/calorie-count-in-every-spirit-and-cocktail-ingredient",
    "ses": "ElevenLabs eleven_v3, Recep, tek parça; r89.json; 333 karakter = 133 kredi; %5 için yeniden üretildi (v2, 145 kredi)",
-   "caption": "Votkayı meyve suyu yerine sodayla iç, limon sık!\n\nBardağı buzla doldur, votkayı dök, üstüne soğuk soda ekle. Bir dilim limonu sık ve bardağa at. Meyve suyunda şeker ve kalori var, sodada yok; votkanın tadı temiz kalır, limon da ferahlık katar. Yeni yıla hafif başlamak isteyene.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisi de %5 indirimli. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\n\nKaydet, yeni yılın ilk haftasında lazım olacak. Sen votkayı neyle içiyorsun? Votka seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #votka #votkasoda",
+   "caption": "Votkayı meyve suyu yerine sodayla iç, limon sık!\n\nBardağı buzla doldur, votkayı dök, üstüne soğuk soda ekle. Bir dilim limonu sık ve bardağa at. Meyve suyunda şeker ve kalori var, sodada yok; votkanın tadı temiz kalır, limon da ferahlık katar.\n\nÖlçüler, yapılış ve barmen notları \"100 Klasik Kokteyl\" e-kitabında. Yanında da \"Evde Kokteyl\": shaker'sız, jigger'sız, kavanozla ve kaşıkla kokteyl rehberi. İkisi de %5 indirimli. İkisinin linki profilin açıklama kısmında: shopier.com/konusankokteyller\n\nKaydet, hafif bir içki istediğinde lazım olacak. Sen votkayı neyle içiyorsun? Votka seven arkadaşına gönder.\n\n#konusankokteyller #kokteyltarifi #kokteyl #votka #votkasoda",
    "buffer_id": "6b3755a5392b2fb2d390f909"
   },
   {
@@ -1859,7 +1859,8 @@
   "marka": "Enes, 21 Aralık 2026: marka isimleri KATİYEN kullanılmaz (görsel, ses, açıklama, hashtag, konu). Tür adı yazılır: Baileys -> krema likörü. Ayrıntı TALIMAT.md.",
   "konsept": "Enes, 25 Aralık 2026: 'O tutan içeriklerin konseptine dön.' Evde herkesin içtiği içki + mutfakta olan tek ucuz şey; ayrıntı TALIMAT.md 'Tutan konsept'.",
   "klasik": "Enes, 30 Aralık 2026: 'Klasik tariflerden şaşma bi daha eğer klasik kokteyl tarifi veriyorsan.' Adı olan klasik kokteylde tüm klasik malzemeler eksiksiz; evde bulunmayan malzeme gerekiyorsa o kokteyl seçilmez. Ayrıntı TALIMAT.md.",
-  "kampanya": "Enes, 1 Ocak 2027: '%20 indirim sona erdi, yılbaşı bitti; %5 indirim kalsın sadece' (üç kitapta). Fiyat yazılmaz. Kapanışlar cta_kitaplar_sade(indirim='%5') / cta_yilbasi(fiyat=False, indirim='%5'). Ayrıntı TALIMAT.md."
+  "kampanya": "Enes, 1 Ocak 2027: '%20 indirim sona erdi, yılbaşı bitti; %5 indirim kalsın sadece' (üç kitapta). Fiyat yazılmaz. Kapanışlar cta_kitaplar_sade(indirim='%5') / cta_yilbasi(fiyat=False, indirim='%5'). Ayrıntı TALIMAT.md.",
+  "yilbasi": "Enes, 1 Ocak 2027: yılbaşı geçti; 'yılbaşı', 'yeni yıl' hiçbir yerde yazılmaz/söylenmez. Ayrıntı TALIMAT.md."
  },
  "rankings": [
   {
