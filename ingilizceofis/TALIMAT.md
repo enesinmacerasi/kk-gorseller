@@ -256,3 +256,5 @@ TEK fikir sorusu (durum.json sorular'a ekle, cevaplanmışı sorma).
   EKRAN kanca_ekran "BU HİKÂYEYİ ANLAYABİLİYOR MUSUN?" + rozet "İNGİLİZCEN B1 SEVİYESİNDE OLABİLİR"; icerik.json "sayac": "CÜMLE" (İPUCU yerine).
   10 cümle, ~115-125 kelime, B1, özgün hikâye (sonunda küçük sürpriz); kapanışta anlama sorusu ("Yaşlı adam aslında kimdi? Cevabını yorumlara yaz.", kapanis_ekran soru).
   Her cümlede bir "kelime = Türkçesi" hapı. Akış dizi tahminle aynı (dizi_ses.py → sahne_ek.py en az 6 yeni çizim → kart_dizi.py). Örnek reels/091-b1-hikaye1 (091.mp4).
+- KISALTMALAR (Enes 1 Oca: 089'da ATM "a-te-me" diye okundu, video arşivlendi): kelime testi/diyalog seslerinde İngilizce kısaltmalar (ATM, ID, TV, CEO…) eleven_v3 diyalogda Türkçe harflerle okunabilir.
+  Seslendirme metnine harfleri ayrı yaz ("A. T. M.") ya da o satırı eleven_multilingual_v2 + language_code "en" ile ayrı üret; ekranda kısaltma aynen kalır. Yayından önce kısaltmalı satırları özellikle kontrol et.
