@@ -1,0 +1,78 @@
+{
+ "format": "dizi_tahmin",
+ "dosya_no": 94,
+ "seviye": "B1",
+ "tur": "dinleme",
+ "konu": "İngilizce anlatılan Türk dizisini tahmin et #5 (cevap: Muhteşem Yüzyıl; videoda/açıklamada söylenmez)",
+ "cevap": "Muhteşem Yüzyıl",
+ "kanca_ekran": "HANGİ TÜRK DİZİSİ?",
+ "rozet": "10 İPUCU · İNGİLİZCE",
+ "baslik_ekran": "HANGİ TÜRK DİZİSİ?",
+ "giris": "Sana bir Türk dizisini İngilizce anlatacağım. Bakalım kaçıncı ipucunda bileceksin?",
+ "kapanis": "Diziyi bildin mi? Kaçıncı ipucunda bildiğini yorumlara yaz.",
+ "kapanis_ekran": "KAÇINCI İPUCUNDA BİLDİN?",
+ "ipuclari": [
+  {
+   "en": "This is a historical drama set about five hundred years ago.",
+   "kelime": "historical",
+   "tr": "tarihî",
+   "sahne": "eski"
+  },
+  {
+   "en": "A young girl arrives at a huge palace as a slave.",
+   "kelime": "slave",
+   "tr": "köle",
+   "sahne": "saray"
+  },
+  {
+   "en": "The story shows a time when women had great power in the palace.",
+   "kelime": "power",
+   "tr": "güç",
+   "sahne": "guc"
+  },
+  {
+   "en": "The most powerful man in the empire falls in love with her.",
+   "kelime": "falls in love",
+   "tr": "âşık olur",
+   "sahne": "ask"
+  },
+  {
+   "en": "In the end, she becomes his wife, not just a slave.",
+   "kelime": "wife",
+   "tr": "eş, karı",
+   "sahne": "dugun"
+  },
+  {
+   "en": "His best friend is also his closest adviser.",
+   "kelime": "adviser",
+   "tr": "danışman",
+   "sahne": "danisman"
+  },
+  {
+   "en": "This friend rises very high, but later he loses his life.",
+   "kelime": "loses his life",
+   "tr": "hayatını kaybeder",
+   "sahne": "kayip"
+  },
+  {
+   "en": "Another woman is the mother of his first son, the heir to the throne.",
+   "kelime": "heir",
+   "tr": "varis, veliaht",
+   "sahne": "anne"
+  },
+  {
+   "en": "He is the longest-reigning sultan in the history of his empire.",
+   "kelime": "empire",
+   "tr": "imparatorluk",
+   "sahne": "taht"
+  },
+  {
+   "en": "It was on TV from 2011 to 2014, and over two hundred million people in more than fifty countries watched it.",
+   "kelime": "countries",
+   "tr": "ülkeler",
+   "sahne": "dunya"
+  }
+ ],
+ "durum": "YARIM: ses_giris.mp3 üretildi; ipucu sesi ElevenLabs kotası bitti (237 kredi kaldı, 253 gerekti), ipucu+kapanış sesi yok, video yok",
+ "kaynak": "Olay örgüsü: en.wikipedia 'Muhteşem Yüzyıl' (2 Oca okundu, saklı kopya 2026-12-14): 'Suleiman the Magnificent, the longest-reigning Sultan of the Ottoman Empire', Hürrem 'a slave girl who became his wife', 'Sultanate of Women'; İbrahim Paşa 'Grand Vizier… Sultan Suleiman's best friend' / 'friend and advisor', 'after the execution of Ibrahim Pasha'; Mahidevran 'the mother of Şehzade Mustafa', Mustafa 'first heir to the throne'; yayın January 5, 2011 – June 11, 2014; '200 million viewers in over 50 countries'. Sözcükler FreeDict eng-tur + WordNet 3.0: historical 'tarihi', slave 'köle', power 'güç', fall in love (WN 'begin to experience feelings of love'), wife 'eş', adviser 'danışman', lose 'kaybetmek', heir (WN 'a person who inherits some title or office'; FreeDict heirer 'varis'), empire 'imparatorluk', country 'ülke'. Dizi adı, karakter adı, oyuncu, afiş, replik, müzik kullanılmadı. 2 Oca 2027."
+}

@@ -1,0 +1,465 @@
+{
+ "format": "kelime",
+ "dosya_no": 95,
+ "seviye": "B2",
+ "konu": "ARABA KİRALARKEN DUYDUĞUN 20 KELİME (B1-B2 karışık, Amerikan İngilizcesi)",
+ "kanca_ekran": "ARABA KİRALAYABİLİR MİSİN?",
+ "ust": "ARABA KİRALARKEN DUYDUĞUN 20 KELİME",
+ "rozet": "20 KELİME · 2 SANİYE",
+ "sure": 2,
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Yurt dışında araba kiralamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?"
+  ],
+  [
+   "hoca",
+   "",
+   "Seat belt.",
+   {
+    "en": "Seat belt",
+    "tr": "emniyet kemeri",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Emniyet kemeri.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Gas station.",
+   {
+    "en": "Gas station",
+    "tr": "benzin istasyonu",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Benzin istasyonu.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Insurance.",
+   {
+    "en": "Insurance",
+    "tr": "sigorta",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Sigorta.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Toll.",
+   {
+    "en": "Toll",
+    "tr": "geçiş ücreti",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Geçiş ücreti.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Traffic jam.",
+   {
+    "en": "Traffic jam",
+    "tr": "trafik sıkışıklığı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Trafik sıkışıklığı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dent.",
+   {
+    "en": "Dent",
+    "tr": "göçük",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Göçük.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Driver's license.",
+   {
+    "en": "Driver's license",
+    "tr": "ehliyet",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ehliyet.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Mileage.",
+   {
+    "en": "Mileage",
+    "tr": "kat edilen yol",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kat edilen yol.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Trunk.",
+   {
+    "en": "Trunk",
+    "tr": "bagaj",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Bagaj.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Fuel.",
+   {
+    "en": "Fuel",
+    "tr": "yakıt",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Yakıt.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Breakdown.",
+   {
+    "en": "Breakdown",
+    "tr": "arıza",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Arıza.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Highway.",
+   {
+    "en": "Highway",
+    "tr": "otoyol",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Otoyol.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Scratch.",
+   {
+    "en": "Scratch",
+    "tr": "çizik",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Çizik.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Windshield.",
+   {
+    "en": "Windshield",
+    "tr": "ön cam",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Ön cam.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Speed limit.",
+   {
+    "en": "Speed limit",
+    "tr": "hız sınırı",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hız sınırı.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Flat tire.",
+   {
+    "en": "Flat tire",
+    "tr": "patlak lastik",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Patlak lastik.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rental car.",
+   {
+    "en": "Rental car",
+    "tr": "kiralık araba",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kiralık araba.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Speeding ticket.",
+   {
+    "en": "Speeding ticket",
+    "tr": "hız cezası",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Hız cezası.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Rearview mirror.",
+   {
+    "en": "Rearview mirror",
+    "tr": "dikiz aynası",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Dikiz aynası.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Parking lot.",
+   {
+    "en": "Parking lot",
+    "tr": "otopark",
+    "rol": "en"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Otopark.",
+   {
+    "rol": "tr"
+   }
+  ],
+  [
+   "hoca",
+   "",
+   "Kaçını bildin? Kaydet."
+  ]
+ ],
+ "kelimeler": [
+  [
+   "Seat belt",
+   "emniyet kemeri"
+  ],
+  [
+   "Gas station",
+   "benzin istasyonu"
+  ],
+  [
+   "Insurance",
+   "sigorta"
+  ],
+  [
+   "Toll",
+   "geçiş ücreti"
+  ],
+  [
+   "Traffic jam",
+   "trafik sıkışıklığı"
+  ],
+  [
+   "Dent",
+   "göçük"
+  ],
+  [
+   "Driver's license",
+   "ehliyet"
+  ],
+  [
+   "Mileage",
+   "kat edilen yol"
+  ],
+  [
+   "Trunk",
+   "bagaj"
+  ],
+  [
+   "Fuel",
+   "yakıt"
+  ],
+  [
+   "Breakdown",
+   "arıza"
+  ],
+  [
+   "Highway",
+   "otoyol"
+  ],
+  [
+   "Scratch",
+   "çizik"
+  ],
+  [
+   "Windshield",
+   "ön cam"
+  ],
+  [
+   "Speed limit",
+   "hız sınırı"
+  ],
+  [
+   "Flat tire",
+   "patlak lastik"
+  ],
+  [
+   "Rental car",
+   "kiralık araba"
+  ],
+  [
+   "Speeding ticket",
+   "hız cezası"
+  ],
+  [
+   "Rearview mirror",
+   "dikiz aynası"
+  ],
+  [
+   "Parking lot",
+   "otopark"
+  ]
+ ],
+ "kaynak": "Princeton WordNet 3.0 + FreeDict eng-tur: seat belt (WN 'safety belt used in a car… to hold you in your seat'; FreeDict seat+belt), gas station (WN 'service station that sells gasoline'; FreeDict gas 'A.B.D. benzin'), insurance (FreeDict 'sigorta'), toll (WN 'fee levied for the use of roads or bridges'; FreeDict 'köprü veya yol parası, geçiş'), traffic jam (WN; FreeDict jam 'sıkışmak'), dent (WN 'impression in a surface made by a blow'; FreeDict 'çarpmaktan meydana gelen çukur, göçmek'), driver's license (WN; FreeDict license 'ehliyet'), mileage (WN 'distance measured in miles'), trunk (WN luggage compartment; FreeDict 'otomobil bagajı'), fuel (FreeDict 'yakıt'), breakdown (WN 'cessation of normal operation'; FreeDict 'bozulma, durma (makina)'), highway (WN 'major road'; FreeDict 'anayol'), scratch (WN 'depression scratched into a surface'; FreeDict 'çizmek'), windshield (FreeDict '(oto.) ön cam'), speed limit (WN; FreeDict limit 'sınır'), flat tire (WN flat.n.05 'deflated pneumatic tire'), rental car (WN car_rental 'a rented car'), speeding ticket (WN; FreeDict ticket 'trafik cezası'), rearview mirror (WN; FreeDict mirror 'ayna'), parking lot (WN). Amerikan İngilizcesi (İngiliz: petrol station, boot, windscreen, car park, driving licence, tyre). Kısaltma yok. CEFR (cefrpy) A1-C1, ağırlık B1-B2. 2 Oca 2027."
+}

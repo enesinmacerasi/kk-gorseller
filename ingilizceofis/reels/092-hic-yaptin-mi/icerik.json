@@ -1,0 +1,114 @@
+{
+ "format": "defter_liste",
+ "dosya_no": 92,
+ "konu": "HİÇ …-DIN MI?: Have you ever + fiilin 3. hâli? (deneyim sorusu, 4 cümle, sonuncusu yorumda)",
+ "tur": "gunluk_kalip",
+ "seviye": "A2",
+ "sistem": "A (kalıp)",
+ "baslik": "HİÇ …-DIN MI?",
+ "kanca_ekran": "“HİÇ SUŞİ YEDİN Mİ?” NASIL DENİR?",
+ "rozet": "BİRLİKTE KURALIM",
+ "cumleler": [
+  [
+   "Hiç suşi yedin mi?",
+   "Have you ever eaten sushi?"
+  ],
+  [
+   "Hiç yurt dışına gittin mi?",
+   "Have you ever been abroad?"
+  ],
+  [
+   "Hiç ünlü biriyle tanıştın mı?",
+   "Have you ever met a famous person?"
+  ],
+  [
+   "Hiç ata bindin mi?",
+   null
+  ]
+ ],
+ "satirlar": [
+  [
+   "hoca",
+   "",
+   "Birine hayatında hiç bir şey yapıp yapmadığını İngilizce nasıl sorarsın? Gel, birlikte kuralım."
+  ],
+  [
+   "hoca",
+   "",
+   "Hiç suşi yedin mi?"
+  ],
+  [
+   "hoca",
+   "",
+   "Have you ever eaten sushi?"
+  ],
+  [
+   "hoca",
+   "",
+   "Hayatında hiç, yani ever. Soru have you ile başlar, sonra ever, sonra fiilin üçüncü hâli gelir. Eat, eaten."
+  ],
+  [
+   "hoca",
+   "",
+   "Hiç yurt dışına gittin mi?"
+  ],
+  [
+   "hoca",
+   "",
+   "Have you ever been abroad?"
+  ],
+  [
+   "hoca",
+   "",
+   "Dikkat: gitmek go, ama burada gone değil, been derin. Gidip geri döndün mü, diye sorarsın. Abroad, yurt dışı."
+  ],
+  [
+   "hoca",
+   "",
+   "Hiç ünlü biriyle tanıştın mı?"
+  ],
+  [
+   "hoca",
+   "",
+   "Have you ever met a famous person?"
+  ],
+  [
+   "hoca",
+   "",
+   "Meet, tanışmak. Üçüncü hâli met. Famous person, ünlü biri."
+  ],
+  [
+   "hoca",
+   "",
+   "Hiç ata bindin mi?"
+  ],
+  [
+   "hoca",
+   "",
+   "Şimdi sıra sende. Binmek, ride. Üçüncü hâli ridden. Have you ever ile başla. Cevabını yorumlara yaz."
+  ]
+ ],
+ "cevap_son": "Have you ever ridden a horse?",
+ "anlatim": true,
+ "notlar": [
+  "Have you ever + 3. hâl? = Hiç …-dın mı? · eat → eaten",
+  "been = gidip dönmek · abroad = yurt dışı",
+  "meet → met = tanışmak · famous = ünlü",
+  "ipucu: ride → ridden = binmek"
+ ],
+ "parcalar": [
+  4,
+  1,
+  1,
+  7,
+  1,
+  1,
+  9,
+  1,
+  1,
+  6,
+  1,
+  7
+ ],
+ "kaynak": "Have you ever + 3. hâl (deneyim sorusu): Princeton WordNet 3.0 ever.r.01 'at any time' ('did you ever smoke?'), örnek 'have you ever known hunger?'; FreeDict eng-tur eat (ate, eaten) 'yemek', meet (met) 'tanışmak, karşılaşmak', ride (rode, ridden) 'binmek'. abroad: WordNet abroad.r.01 'to or in a foreign country' ('they had never travelled abroad'), FreeDict 'yurt dışında'. been (go'nun 'gidip dönmek' anlamındaki 3. hâli, gone = gitti, hâlâ orada) standart dilbilgisi kuralı. famous: WordNet celebrated.s.01 'a famous actor', FreeDict 'ünlü, meşhur'. ride a horse: WordNet ride.v.01 'sit and travel on the back of animal' ('Did you ever ride a camel?'). CEFR (cefrpy): ever/abroad A2, eat/meet/ride/famous A1. Oxford/Cambridge bu ortamdan açılmadı; iki kaynak WordNet + FreeDict. 2 Oca 2027."
+}
