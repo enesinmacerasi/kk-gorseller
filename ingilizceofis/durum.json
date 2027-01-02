@@ -1,5 +1,5 @@
 {
- "dosya_no": 92,
+ "dosya_no": 96,
  "buffer_kanal": "6b1bdd975ead0a865d942290",
  "slotlar": {
   "ek_gun (Pzt Çar Per Cmt)": "12:15 defter, 16:00 tahta, 19:00 dizi, 21:30 kelime",
@@ -1006,8 +1006,55 @@
    "seviye": "B1",
    "konu": "B1 hikâye #1: fırıncı Lily ve yaşlı adam (cevap: yaşlı adam gazete yazarı) – şipşak kancası",
    "klasor": "reels/091-b1-hikaye1",
+   "tarih": "2027-01-02 19:00",
+   "durum": "planlandı (094 dizi yerine: ElevenLabs kotası bitti)",
+   "buffer": "6b389f9e6f411e80c7e75155"
+  },
+  {
+   "no": "092",
+   "tur": "gunluk_kalip",
+   "format": "defter_liste",
+   "seviye": "A2",
+   "sistem": "A (kalıp)",
+   "konu": "HİÇ …-DIN MI?: Have you ever eaten sushi / been abroad / met a famous person?; 4. 'Hiç ata bindin mi?' boş, yorumda (Have you ever ridden a horse?)",
+   "klasor": "reels/092-hic-yaptin-mi",
+   "tarih": "2027-01-02 12:15",
+   "durum": "planlandı",
+   "buffer": "6b389f9d5871fb99d5d85d65"
+  },
+  {
+   "no": "093",
+   "tur": "kelime_farki",
+   "format": "tahta",
+   "seri": "phrasal verbs",
+   "seviye": "B1",
+   "konu": "phrasal verbs #3 anlatımlı TAKE (take off your shoes, plane takes off, take out the trash, take after, take care of, take it back)",
+   "klasor": "reels/093-take-phrasal",
+   "tarih": "2027-01-02 16:00",
+   "durum": "planlandı (müziksiz)",
+   "buffer": "6b389f9d4ded4d9c915f8762"
+  },
+  {
+   "no": "094",
+   "tur": "dinleme",
+   "format": "dizi_tahmin",
+   "seviye": "B1",
+   "konu": "İngilizce anlatılan Türk dizisini tahmin et #5 (cevap Muhteşem Yüzyıl; videoda/açıklamada söylenmez)",
+   "klasor": "reels/094-dizi-tahmin5",
    "tarih": "-",
-   "durum": "örnek hazır, planlanmadı (slot Enes'in kararı)"
+   "durum": "YARIM: icerik.json + sahne_ek.py (7 yeni çizim) + ses_giris.mp3 hazır; ipucu ve kapanış sesi ElevenLabs kotası bittiği için üretilemedi (237 kredi kaldı, 253 gerekti). Kredi gelince: dizi_ses.py sadece ipucu+kapanış (giriş tekrar üretilmez) → kart_dizi.py",
+   "cevap": "Muhteşem Yüzyıl"
+  },
+  {
+   "no": "095",
+   "tur": "kelime",
+   "format": "kelime",
+   "seviye": "B2",
+   "konu": "araba kiralarken duyduğun 20 kelime (seat belt…parking lot, B1-B2, Amerikan İngilizcesi), 2 sn",
+   "klasor": "reels/095-araba-kiralama-20kelime",
+   "tarih": "2027-01-02 21:30",
+   "durum": "planlandı",
+   "buffer": "6b389f9e392b2fb2d3209aad"
   }
  ],
  "kuyruk": {
@@ -1179,6 +1226,11 @@
    "tarih": "2027-01-01",
    "soru": "Yeni iki format (090 'Fiilin 2. hali ne demek?', 091 'Bu hikâyeyi anlayabiliyorsan B1') hangi günlerde ve hangi slotlarda dönsün?",
    "cevap": null
+  },
+  {
+   "tarih": "2027-01-02",
+   "soru": "ElevenLabs kredisi bitti (237 kaldı; bugünkü dizi videosu 094 Muhteşem Yüzyıl bu yüzden yarım kaldı, 19:00'a hazır B1 hikâye 091'i koydum). Günde 4 Reels için ~1.500 kredi lazım. Kredi yükleyecek misin, yoksa yükleyene kadar hazır videolarla (090 fiilin 2. hali, 051 gramer quiz, 052 kitchen/cuisine, 066 telaffuz) mı idare edeyim?",
+   "cevap": null
   }
  ],
  "fikirler": [
@@ -1199,7 +1251,7 @@
   "günlük kalıplar",
   "düzensiz fiiller"
  ],
- "siradaki_reels_seri": "phrasal verbs",
+ "siradaki_reels_seri": "zamanlar",
  "dolu_slotlar": {
   "2026-12-28 12:15": "070 defter_liste",
   "2026-12-28 16:00": "071 tahta",
@@ -1219,7 +1271,11 @@
   "2027-01-01 12:15": "086 dizi_tahmin (Ezel)",
   "2027-01-01 16:00": "087 defter_liste B",
   "2027-01-01 19:00": "088 dizi_tahmin (Leyla ile Mecnun)",
-  "2027-01-01 21:30": "089 kelime"
+  "2027-01-01 21:30": "089 kelime",
+  "2027-01-02 12:15": "092 defter_liste A",
+  "2027-01-02 16:00": "093 tahta",
+  "2027-01-02 19:00": "091 B1 hikâye (094 dizi yerine, ElevenLabs kotası)",
+  "2027-01-02 21:30": "095 kelime"
  },
  "seviye_dagilimi": {
   "A1": 1,
@@ -1227,7 +1283,7 @@
   "B1": 4,
   "B2": 1,
   "not": "Enes 14 Ara: her seviyeye video, yoğunluk A2-B1 (sayılar hedef oran)",
-  "son": "087 A2 (defter), 088 B1 (dizi), 089 B1 (kelime)"
+  "son": "092 A2 (defter), 093 B1 (tahta), 091 B1 (hikâye), 095 B2 (kelime)"
  },
  "pasaparola_son": "2026-12-29 (074 B1, 12:15) – SON pasaparola; 30 Ara'dan itibaren KALKTI (Enes 29 Ara), yerine dizi tahmin",
  "kanca_testi": {
@@ -1890,6 +1946,34 @@
     "tarih": "2027-01-01 21:30",
     "varyant": "C (fayda: 'Yurt dışında bankada işini halletmek istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran BANKACIYI ANLAR MISIN? + rozet 20 KELİME · 2 SANİYE; K3)",
     "buffer": "6b374e184ded4d9c91ce3d0f",
+    "olcum": null
+   },
+   {
+    "no": "092",
+    "tarih": "2027-01-02 12:15",
+    "varyant": "kalıp defteri: 'Birine hayatında hiç bir şey yapıp yapmadığını İngilizce nasıl sorarsın? Gel, birlikte kuralım.' + ekran “HİÇ SUŞİ YEDİN Mİ?” NASIL DENİR? + rozet BİRLİKTE KURALIM; müzikli; K2",
+    "buffer": "6b389f9d5871fb99d5d85d65",
+    "olcum": null
+   },
+   {
+    "no": "093",
+    "tarih": "2027-01-02 16:00",
+    "varyant": "B (yaygın hata: 'Çoğu kişi, ayakkabını çıkar demek için take out your shoes der. Ama bu yanlış. Doğrusu ne?' + ekran “TAKE OUT YOUR SHOES” YANLIŞ + rozet 6 ÖRNEK · 1 FİİL; anlatımlı tahta; MÜZİKSİZ; K1)",
+    "buffer": "6b389f9d4ded4d9c915f8762",
+    "olcum": null
+   },
+   {
+    "no": "091",
+    "tarih": "2027-01-02 19:00",
+    "varyant": "B1 hikâye (şipşak kancası): 'Bu hikâyeyi anlayabiliyorsan, İngilizcen B1 seviyesinde olabilir!' + ekran BU HİKÂYEYİ ANLAYABİLİYOR MUSUN? + rozet İNGİLİZCEN B1 SEVİYESİNDE OLABİLİR; K2 hep ekranda; müzikli",
+    "buffer": "6b389f9e6f411e80c7e75155",
+    "olcum": null
+   },
+   {
+    "no": "095",
+    "tarih": "2027-01-02 21:30",
+    "varyant": "C (fayda: 'Yurt dışında araba kiralamak istiyorsan, bu 20 kelimeyi bilmen lazım. Bakalım kaçını biliyorsun?' + ekran ARABA KİRALAYABİLİR MİSİN? + rozet 20 KELİME · 2 SANİYE; K3)",
+    "buffer": "6b389f9e392b2fb2d3209aad",
     "olcum": null
    }
   ],
@@ -3870,15 +3954,106 @@
     }
    ],
    "bulgu": "İkinci dizi tahmin 080 (Avrupa Yakası) ölçümde ~24 saatte 4.492 izlenme ve 23 sn ortalama izlemeyle son haftanın defterler dışındaki en iyisi (073: 2.391); ama iki dizi videosu da az kaydediliyor (14 ve 5). Defterler kayıtta önde: 070 254, 068 181."
+  },
+  "olcum_2_oca": {
+   "not": "list_posts includeMetrics, metrikler 2027-01-01 13:29Z (saat = yayından metrik zamanına). 087-089 metrik henüz yok/az.",
+   "48sa_ustu": [
+    {
+     "no": "078",
+     "izlenme": 2139,
+     "kayit": 36,
+     "paylasim": 8,
+     "ort_izleme_sn": 10.76,
+     "saat": 52
+    },
+    {
+     "no": "079",
+     "izlenme": 1793,
+     "kayit": 12,
+     "paylasim": 3,
+     "ort_izleme_sn": 10.7,
+     "saat": 48
+    },
+    {
+     "no": "080",
+     "izlenme": 5496,
+     "kayit": 18,
+     "paylasim": 5,
+     "ort_izleme_sn": 23.34,
+     "saat": 45,
+     "varyant": "dizi tahmin"
+    },
+    {
+     "no": "081",
+     "izlenme": 1622,
+     "kayit": 25,
+     "paylasim": 3,
+     "ort_izleme_sn": 13.63,
+     "saat": 43
+    },
+    {
+     "no": "077",
+     "izlenme": 3377,
+     "kayit": 97,
+     "paylasim": 16,
+     "ort_izleme_sn": 30.3,
+     "saat": 67
+    }
+   ],
+   "erken_48sa_alti": [
+    {
+     "no": "082",
+     "izlenme": 1230,
+     "kayit": 7,
+     "paylasim": 3,
+     "ort_izleme_sn": 6.18,
+     "saat": 28
+    },
+    {
+     "no": "083",
+     "izlenme": 2601,
+     "kayit": 78,
+     "paylasim": 10,
+     "ort_izleme_sn": 11.19,
+     "saat": 24
+    },
+    {
+     "no": "085",
+     "izlenme": 1678,
+     "kayit": 5,
+     "paylasim": 4,
+     "ort_izleme_sn": 12.5,
+     "saat": 21,
+     "varyant": "film tahmin"
+    },
+    {
+     "no": "084",
+     "izlenme": 1246,
+     "kayit": 11,
+     "paylasim": 0,
+     "ort_izleme_sn": 8.93,
+     "saat": 19
+    },
+    {
+     "no": "086",
+     "izlenme": 1422,
+     "kayit": 2,
+     "paylasim": 8,
+     "ort_izleme_sn": 17.39,
+     "saat": 4,
+     "varyant": "dizi tahmin"
+    }
+   ],
+   "bulgu": "Yaygın hata kancalı 083 borrow/lend tahtası ~24 saatte 2.601 izlenme / 78 kayıtla son 4 günün en çok kaydedilen videosu (kayıt oranı %3; 080 dizi %0,3). Dizi videoları izlenmede, yaygın hata tahtası ve defterler kayıtta önde."
   }
  },
  "haftalik_format_sayaci": {
   "hafta": "2026-12-28/2027-01-03",
-  "tahta": 3,
-  "defter": 5,
-  "kelime": 5,
+  "tahta": 4,
+  "defter": 6,
+  "kelime": 6,
   "pasaparola": 1,
-  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün); 31 Ara: defter A + tahta + kelime + film tahmin 085 (Ezel doğrulanamadı, Enes: yabancı film); 1 Oca: dizi 086 Ezel + defter B + dizi 088 Leyla ile Mecnun (Cuma 2. dizi) + kelime",
+  "not": "28 Ara: defter B + tahta + kelime (aydınlık kart ilk gün); 29 Ara: pasaparola B1 + defter A + kelime + dizi 073 (karusel yerine); 30 Ara: defter B + tahta + dizi 080 + kelime (yeni düzen ilk gün); 31 Ara: defter A + tahta + kelime + film tahmin 085 (Ezel doğrulanamadı, Enes: yabancı film); 1 Oca: dizi 086 Ezel + defter B + dizi 088 Leyla ile Mecnun (Cuma 2. dizi) + kelime; 2 Oca: defter A + tahta (take) + B1 hikâye 091 (dizi 094 yerine, ElevenLabs kotası) + kelime",
   "onceki": {
    "hafta": "2026-12-21/27",
    "tahta": 3,
@@ -3888,16 +4063,17 @@
    "not": "21 Ara: pasaparola + defter A + kelime; 22 Ara: defter B + tahta + kelime (+ karusel); 23 Ara: pasaparola + defter A + kelime; 24 Ara: defter B + tahta + kelime; 25 Ara: pasaparola + defter A + kelime (+ karusel); 26 Ara: defter B + tahta + kelime; 27 Ara: pasaparola + defter A + kelime"
   },
   "karusel": 0,
-  "dizi": 5
+  "dizi": 5,
+  "b1_hikaye": 1
  },
- "defter_sistemi_sonraki": "A (kalıp) – 2027-01-02",
- "muziksiz_son": "087 (2027-01-01 defter); sonraki müziksiz ~091 civarı",
+ "defter_sistemi_sonraki": "B (anlam) – 2027-01-03",
+ "muziksiz_son": "093 (2027-01-02 tahta); sonraki müziksiz ~097 civarı",
  "hazir_bekleyen": [
   "051 gramer quiz (reels/051.mp4, 85 sn)",
   "052 kitchen/cuisine tahta (reels/052.mp4, 55 sn)",
   "066 telaffuz testi #1 (reels/066.mp4, ~83 sn)",
   "090 fiilin 2. hali (reels/090.mp4, 44 sn)",
-  "091 B1 hikâye #1 (reels/091.mp4, 46 sn)"
+  "094 dizi tahmin #5 YARIM (Muhteşem Yüzyıl; ipucu+kapanış sesi eksik)"
  ],
  "tasarim": "aydınlık kart (pipeline/kart.py, kart_*.py) – Enes 28 Ara"
 }
